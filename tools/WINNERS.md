@@ -17,9 +17,10 @@ tools/winners.json = {"candidates": {<file or shortcode>: {"ig_plays":n, "sc":..
   Experiment 1). The file must still exist (trial-queue/trial-posted branch, or Drive).
 - Status approved → counts toward the stock. Failed both second chances → "failed".
 
-STOCK READY = 5 approved winners. When the stock first reaches 5, message Hilal (one line, with the list). Public
-posting starts only then (up to 2 a day, each with a linked part 2, per the second-opinion doc) — say the start date in
-that message so he can say wait. Until then: no trial is ever shared to followers.
+NOTHING GOES PUBLIC WITHOUT HILAL'S EXPLICIT YES (Hilal, 28 Nov: "you just present me and I approve").
+STOCK READY = 5 approved winners → send Hilal the list (title, plays on each account, the 2nd proof, a link to each
+clip) and ASK. Only the clips he approves go public, exactly as he says. No yes = nothing public, ever. Until then no
+trial is ever shared to followers.
 
 Seed (from insights Oct 14–Nov 10, trials ≥400K): DekNY5tCqsN 2.11M (drive), De2oYp5DwHn 539K (drive),
 Derd7LnERcu 462K (story), Denn0haj_rH 444K (story), DfSPBSyjk_7 425K (drive). None on TikTok yet; no repost yet.
