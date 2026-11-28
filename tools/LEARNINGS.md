@@ -59,5 +59,6 @@
 - AUC 0.59 overall; story items (whose secret, narrator's role, tone) 0.78; hook/visual items ≈ coin flip.
 
 ## Operations
+- Roles (Hilal, 28 Nov): @_ilal_ = main · @ilalstories = the lab · TikTok = the bin (leftovers only, nothing made for it).
 - Instagram blocks at ~10–11 posts/24 h → 9 a day at fixed slots 13:04–15:44 (catch-up to 17:44), 23 h rolling count.
 - Max 2 clips per story per day. Makers have no daily limit. Spacing check 15 min.

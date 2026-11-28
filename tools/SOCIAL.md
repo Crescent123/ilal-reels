@@ -46,6 +46,8 @@ Posting tool: Upload-Post, `bash tools/post.sh job.json` (see POSTER.md / tools/
 - If no eligible clip: post nothing (fine).
 
 ## TikTok (public)
+- ROLE (Hilal, 28 Nov): TikTok is the bin — post to post. NOTHING is ever made, cut or re-edited for TikTok; it only gets
+  clips that already exist (IG-posted, IG-proven, old stock, salvage leftovers). Never count TikTok numbers as a reason to make clips.
 - 6 Nov: TikTok runs just do `bash tools/tiktok_run.sh 2` (run it with a 10-min tool timeout). It picks by the rules
   below, pushes the jobs with a "log" field, and the workflow logs each post. Don't hand-pick unless the script says
   "nothing eligible". Caption is generic (the hook is already on screen).
