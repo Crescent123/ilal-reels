@@ -16,9 +16,18 @@ for f in glob.glob('post/jobs/*.json'):
     if d.get('platforms')==['tiktok']: done.add(d['video'].split('/')[-1])
 skip=set(json.load(open('tools/social_skip.json')))
 plays=json.load(open('tools/ig_plays.json')).get('plays',{})
+# 28 Nov: ig_plays.json went stale -> use the latest fixed-age snapshot plays of every IG post (both accounts)
+for l in open('tools/snapshots.jsonl'):
+    try: s=json.loads(l)
+    except Exception: continue
+    f=s.get('file')
+    if f: plays[f]=max(plays.get(f,0),s.get('plays') or 0)
 arch=os.environ['ARCH'].split(); q=os.environ['Q'].split()
 ok=lambda f:('_story_' in f or '_explainer_' in f) and f not in done and f not in skip
 st=[('trial-posted',f) for f in sorted([f for f in arch if ok(f) and '_story_' in f and plays.get(f,0)>=10000],key=lambda f:-plays[f])]
+# then every story clip already posted as an IG trial (either account), newest first (Hilal 28 Nov: "9 for IG and the same or old 9 for TikTok")
+igf=[d.get('file') for d in log if d.get('event')=='posted' and d.get('platform') in (None,'instagram') and '_story_' in (d.get('file') or '')]
+st+=[('trial-posted',f) for f in reversed(igf) if f in arch and ok(f) and ('trial-posted',f) not in st]
 st+=[('trial-queue',f) for f in q if ok(f) and '_story_' in f and '_s8_' in f]
 st+=[('trial-queue',f) for f in q if ok(f) and '_story_' in f and '_s7_' in f]
 try: pool=json.load(open('tools/tiktok_pool.json')).get('files',[])
@@ -28,9 +37,9 @@ st+=[('trial-posted',f) for f in arch if ok(f) and '_story_' in f and re.search(
 # explainers (Hilal, 8 Nov: "post the explainers on tiktok too"): already-on-Instagram ones first, then queued
 ex=[('trial-posted',f) for f in sorted(arch) if ok(f) and '_explainer_' in f]+[('trial-queue',f) for f in q if ok(f) and '_explainer_' in f]
 c=[]
-while (st or ex) and len(c)<int(os.environ['N']):   # alternate: 1 explainer, 1 story
-    if ex: c.append(ex.pop(0))
-    if st and len(c)<int(os.environ['N']): c.append(st.pop(0))
+while (st or ex) and len(c)<int(os.environ['N']):   # 28 Nov: stories first; an explainer only every 3rd pick
+    if st: c.append(st.pop(0))
+    if ex and len(c)<int(os.environ['N']) and (len(c)%3==2 or not st): c.append(ex.pop(0))
 for b,f in c: print(b,f)
 PY
 )

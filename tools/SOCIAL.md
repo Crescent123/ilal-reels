@@ -49,7 +49,9 @@ Posting tool: Upload-Post, `bash tools/post.sh job.json` (see POSTER.md / tools/
 - 6 Nov: TikTok runs just do `bash tools/tiktok_run.sh 2` (run it with a 10-min tool timeout). It picks by the rules
   below, pushes the jobs with a "log" field, and the workflow logs each post. Don't hand-pick unless the script says
   "nothing eligible". Caption is generic (the hook is already on screen).
-- Pick from trial-posted (best Instagram plays first, 10K+), then trial-queue score 8 (`_s8_`), then 7.
+- Pick (28 Nov, Hilal: "the same or old clips for TikTok"): IG-proven clips first (plays from tools/snapshots.jsonl, 10K+, most first),
+  then every clip already posted as an IG trial on either account (newest first), then old queue s8/s7, then the salvage pool.
+  TikTok had posted nothing since 22 Nov because the old rules only matched _s7_/_s8_ names and a stale ig_plays.json.
 - Job: {"user":"default","platforms":["tiktok"],"video":"<raw url>","title":"<question line> 😳 القصة كاملة فيوتيوب: ilal Stories",
         "fields":{"privacy_level":"PUBLIC_TO_EVERYONE"}}
 - Up to 12 a day (2 per run). If TikTok returns a rate/limit/spam error, stop TikTok for the rest of the day and log it. All 650 old TikToks are "Only me": never change that.
