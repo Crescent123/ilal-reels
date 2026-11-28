@@ -21,6 +21,9 @@ ok=lambda f:('_story_' in f or '_explainer_' in f) and f not in done and f not i
 st=[('trial-posted',f) for f in sorted([f for f in arch if ok(f) and '_story_' in f and plays.get(f,0)>=10000],key=lambda f:-plays[f])]
 st+=[('trial-queue',f) for f in q if ok(f) and '_story_' in f and '_s8_' in f]
 st+=[('trial-queue',f) for f in q if ok(f) and '_story_' in f and '_s7_' in f]
+try: pool=json.load(open('tools/tiktok_pool.json')).get('files',[])
+except Exception: pool=[]
+st+=[('trial-queue',f) for f in pool if f in q and ok(f) and ('trial-queue',f) not in st]  # salvage drops (28 Nov)
 st+=[('trial-posted',f) for f in arch if ok(f) and '_story_' in f and re.search(r'_s[78]_',f) and ('trial-posted',f) not in st]
 # explainers (Hilal, 8 Nov: "post the explainers on tiktok too"): already-on-Instagram ones first, then queued
 ex=[('trial-posted',f) for f in sorted(arch) if ok(f) and '_explainer_' in f]+[('trial-queue',f) for f in q if ok(f) and '_explainer_' in f]

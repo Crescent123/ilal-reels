@@ -17,6 +17,11 @@ posts only 9 a day; the extra clips build the pool the slate ranks from (better 
 - Pause marker shared with the other posting task: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1 (title "reels-trial-state: active" or "… paused until <ISO>").
 - Used-story log: storyreel/used.json in this repo (video_id → {date, queued|permalink}). Push it after every reel.
 
+## STOCK GATE (Hilal, 28 Nov: "chill on the makers — no batching extra clips we don't post while the formula is still moving")
+Before anything else in a run: count the story clips the posters can use today = trial-queue files with a clip_meta entry,
+v4.reject false, ws ≥ 5, not yet posted on either account. If that count is ≥ 36 (two days of both accounts), STOP this run
+with one line "stock full (N usable)" — make nothing. While tools/SALVAGE.md is running, re-edited clips fill the stock first.
+
 ## LAB TESTS (26 Nov, tools/LAB.md + tools/HYPOTHESES.md)
 Every 3rd run, make a TEST clip for an ACTIVE hypothesis in tools/HYPOTHESES.md that needs clips (e.g. H10: a story
 narrated by a woman; a new topic or title style the ledger lists) and set "test": "H<n>" in its clip_meta entry —
