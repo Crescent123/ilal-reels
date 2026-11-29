@@ -3502,10 +3502,21 @@
     "hook": "",
     "status": "skip",
     "note": "dad knocks while girlfriend hides in his room: overlaps the first clip (737.7-776.7) and narrator's own wrongdoing"
+   },
+   {
+    "k": 8,
+    "start": 1190.55,
+    "end": 1217.32,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش ما خافتش خالتي تبات معايا؟",
+    "status": "queued",
+    "date": "2026-11-29",
+    "file": "1795983142_story_s9_iXmznDnI6Bg_m8.mp4",
+    "maker": "A"
    }
   ],
-  "reserved": "2026-11-29T20:00:56Z",
-  "reserved_by": "A"
+  "note": "A 29 Nov re-read 826-1011 (father fight, stepmother intro; khalti setup 983-1011 leads into m2), 1116-1139 (Hilal's own attraction aside), 1190-1225 now m8; 1225+ the night = sexual skip. Fully mined."
  },
  "bPSVD-5c-wo": {
   "mined": "2026-11-25",
