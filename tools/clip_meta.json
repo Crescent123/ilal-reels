@@ -3851,7 +3851,8 @@
   "exp2_slot": 8,
   "length": 28.95,
   "made": "2026-11-24T00:22:00Z",
-  "maker": "B"
+  "maker": "B",
+  "salvaged": "replaced"
  },
  "1795482660_story_s12_fpnlHglfEPU_m2.mp4": {
   "story": "fpnlHglfEPU",
@@ -7785,5 +7786,43 @@
    "title": "علاش الخدامة كتخبي عليا؟"
   },
   "salvage_why": "retitle only: 'شنو كدير الخدامة فالليل؟' -> motive question aimed at him (H7); length 51.55 s already in the long slot, no shorter cut possible without a clip transcript (OpenAI credits out)"
+ },
+ "1795919318_story_s14_h3bWhPkoMs4_r2.mp4": {
+  "story": "h3bWhPkoMs4",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": 8,
+  "length": 22.37,
+  "made": "2026-11-29T02:50:00Z",
+  "maker": "salvage",
+  "ws": 8,
+  "ws_why": "+3 the maid (house woman) +1 question about what she did +1 secret +2 aimed at him (lies to him about the chickens) +1 علاش motive; act not visible/physical 0; not a winner story",
+  "salvaged": true,
+  "from": "1795479511_story_s13_h3bWhPkoMs4_m2.mp4",
+  "edit": {
+   "start": 6.58,
+   "end": 28.95,
+   "title": "علاش كذبات عليا الخدامة؟"
+  },
+  "salvage_why": "cut the 6.6 s 'came home early' setup so it opens on the empty cage + feathers; name 'فاطيمة' now at 8.3 s (was 14.9); title 'شنو دارت الخدامة للفراخ؟' -> motive question aimed at him (H7); short slot 22.4 s (H8)"
  }
 }
