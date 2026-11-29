@@ -8050,5 +8050,38 @@
   "ws": 8,
   "ws_why": "+3 household woman (khalti = stepmother's sister) +1 question +1 secret +2 aimed at narrator (she shares a one-room house with him) +1 علاش; not on winner list (m3 39K, just under 40K); no visible physical act",
   "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads. A re-read 7dd81A4zfu4, s-gDstpbBGM, lCzehIOldVQ (all fully mined now). iXmznDnI6Bg 1190.55-1217.32: right after m3 ('only one room'): he says he'll sleep in the salon, she takes the room, old man leaves the key, they walk the beach, dinner at a cafe, dark falls and they head back up; cut before the night (sexual, skipped). No names, Moroccan coast."
+ },
+ "1795987633_story_s13_JKNbzIL9GsE_m11.mp4": {
+  "story": "JKNbzIL9GsE",
+  "moment": 11,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.93,
+  "made": "2026-11-29T21:28:39Z",
+  "maker": "B",
+  "test": null,
+  "ws": 9,
+  "ws_why": "+3 house woman (neighbour) +2 winner story +1 question +1 secret +2 aimed at narrator (she was waiting for him in her flat); not علاش; act not clearly visible/physical",
+  "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads; all todo moments are woman-narrated/killed/girlfriend, so B re-transcribed winner JKNbzIL9GsE and re-read gaps 985-1180, 1255-1510. 1041.40-1062.30 (old m3 span, skipped, never posted): mom sends him up to help the neighbour, she was waiting, a knock at her door, 'who could it be, nobody visits me', she dresses and goes to open; cut right before he hears mom's voice. No names (Khadija at 1069, after the cut)."
  }
 }
