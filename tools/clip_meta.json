@@ -7852,5 +7852,38 @@
    "title": "علاش كذبات عليا الخدامة؟"
   },
   "salvage_why": "cut the 6.6 s 'came home early' setup so it opens on the empty cage + feathers; name 'فاطيمة' now at 8.3 s (was 14.9); title 'شنو دارت الخدامة للفراخ؟' -> motive question aimed at him (H7); short slot 22.4 s (H8)"
+ },
+ "1795924372_story_s13_VHgFPkz9Cxw_m9.mp4": {
+  "story": "VHgFPkz9Cxw",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.28,
+  "made": "2026-11-29T03:54:27Z",
+  "maker": "A",
+  "test": null,
+  "ws": 7,
+  "ws_why": "+3 family woman (sister) +2 winner story +1 question +1 secret +2 hidden from narrator -2 co-centres on my wife; no visible-act bonus",
+  "note": "all Exp2 slots full: overflow SHORT (short ahead, H8). No new Drive uploads. Re-mined winner VHgFPkz9Cxw: unposted lead-in right before m1 (659.62-682.85): sister latches onto wife, moves to Jakarta and shares everything, wife shows him at first then starts hiding the phone; cut on 'and the shock began'. No names. Narrator in Morocco."
  }
 }

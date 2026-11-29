@@ -4141,9 +4141,21 @@
     "hook": "",
     "status": "skip",
     "why": "asks audience what to do: take"
+   },
+   {
+    "k": 9,
+    "start": 659.62,
+    "end": 682.85,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو كتخبي ختي ومراتي عليا؟",
+    "status": "queued",
+    "date": "2026-11-29",
+    "file": "1795924372_story_s13_VHgFPkz9Cxw_m9.mp4",
+    "maker": "A",
+    "note": "short overflow; lead-in to m1, no overlap"
    }
-  ],
-  "reserved": "2026-11-29T03:42:09Z"
+  ]
  },
  "jrlypkYnwuA": {
   "mined": "2026-11-26",
