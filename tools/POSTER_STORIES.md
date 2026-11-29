@@ -20,3 +20,4 @@ Follow tools/POSTER.md exactly, with these differences:
 - Lock: use the same poster lock as POSTER.md so the two posters never edit the queue at the same moment.
 
 - 28 Nov: after the test clips, order the rest like POSTER step 2c (ws ≥ 5 filter, winner-list stories first, then random) — ws is not a ranking any more.
+- 29 Nov: apply POSTER step c0 (no wife/girlfriend-as-actor clips) to the non-test clips too.

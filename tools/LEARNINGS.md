@@ -1,5 +1,16 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 28 Nov — daily loop (27 Nov at 24 h on both accounts; 28 Nov at 3 h)
+- @_ilal_ since 24 Nov (copy-the-winners): median 24 h 7.25K (n=36), 36% over 20K, 3 over 100K — vs 3.3K / 6% on 18–23 Nov.
+- @_ilal_ 27 Nov at 24 h: 75.8K ("شنو لقيت فتيليفون ختي؟", story cH4ajjE3xMw → winner list), 11.6K, 6.2K, 6.1K, rest 2.0–4.2K.
+- @_ilal_ 28 Nov at 3 h: 11.4K ("علاش ماماه ما خلاتش البنت تمشي؟"), 4.9K, 3.3K, rest ~2K. Three "مراتي" clips all ~2K →
+  wife/girlfriend-as-actor clips are now a HARD filter (POSTER c0, both posters). H12 kept.
+- LAB 27 Nov at 24 h: 45.4K ("علاش صيفطات ليه بنت الحلوى فالليل؟"), 16.3K ("علاش ختي كتهضر مع مراتي فالسر؟"), 11.3K, 3.8K (H10).
+  APPROVED 2 (tMcdf896iHI already on list; VHgFPkz9Cxw added). Lab clean 3 days → cap 10.
+- H10 (woman narrator): 7 of 7 tests under 4K — leaning flop; no new tests, verdict at 24 h.
+- H8 short vs long: 7.25K vs 5.15K, p=0.26 — still alternating.
+- Followers: main 363,347; lab 53.6K.
+
 ## 27 Nov — daily loop (26 Nov posts at 24 h on both accounts; 27 Nov at 3 h)
 - LAB DAY 1 EXPLODED: "مرات خويا قربات ليا فالليل؟" 561.5K at 24 h, "علاش عيطات ليا مرات خويا لبيتها؟" 129.9K, plus 20.0K and 17.7K.
   @ilalstories followers 46.2K → 52.4K (+6.2K in one day). APPROVED 4 lab clips; stories 7dd81A4zfu4, iXmznDnI6Bg, 5xbZb6He3Ww

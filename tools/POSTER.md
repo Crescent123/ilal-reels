@@ -49,6 +49,10 @@ Pause marker: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1, title "reels-trial-s
    b. POOL (24 Nov – Experiment 2, tools/exp2.json): the pool is the eligible Exp2 clips (clip_meta "exp2_slot" not null)
       until 63 slot files have been posted. If fewer than 9 − (drive items) are eligible, add leftover Experiment 1 clips,
       then other eligible clips.
+   c0. NO WIFE/GIRLFRIEND CLIPS (29 Nov, H12 kept — 9 such clips 1.7–3.1K, 28 Nov had 3 more at ~2K): drop any clip whose title or
+      clip_meta woman is the narrator's wife (مراتي/مرتي), girlfriend (صاحبتي) or fiancée (خطيبتي) as the ACTOR. Exception: a family
+      woman (ختي, ماما, مرات خويا, خالتي, عمتي, بنت عمي/خالي) is the actor and the wife is only the other person — e.g. 16.3K
+      "علاش ختي كتهضر مع مراتي فالسر؟". This is a hard filter, before the ws ≥ 5 filter.
    c. PICK (28 Nov, daily loop: ws ranked clips BACKWARDS two days running — rho −0.57 n=13, −0.73 n=9 — so ws is now
       only a filter): eligible = ws ≥ 5. Order: clips from stories on the RUNBOOK winner list first, newest first; then the
       rest in a random order (random.Random("<date>")). pick = "winner" or "rand". Keep ≥3 short and ≥3 long when available.
