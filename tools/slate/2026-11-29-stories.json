@@ -70,7 +70,8 @@
     "build": 1,
     "ending": 1
    },
-   "status": "waiting"
+   "status": "skipped",
+   "reason": "salvaged to TikTok pool (clip_meta salvaged=tiktok, woman-narrated) — not for Instagram"
   },
   {
    "pos": 5,
@@ -86,7 +87,9 @@
     "build": 1,
     "ending": 0
    },
-   "status": "waiting"
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/DgVmWLRhPma/",
+   "posted_t": "2026-11-29T19:39:10Z"
   },
   {
    "pos": 6,
