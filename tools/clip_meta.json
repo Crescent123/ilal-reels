@@ -3820,7 +3820,10 @@
   "exp2_slot": 7,
   "length": 51.55,
   "made": "2026-11-23T23:56:52Z",
-  "maker": "A"
+  "maker": "A",
+  "salvaged": "replaced",
+  "salvage_t": "2026-11-29T01:50:00Z",
+  "replaced_by": "1795915815_story_s14_h3bWhPkoMs4_r1.mp4"
  },
  "1795479511_story_s13_h3bWhPkoMs4_m2.mp4": {
   "story": "h3bWhPkoMs4",
@@ -7732,5 +7735,43 @@
   "ws": 2,
   "test": "H10",
   "note": "H10 lab test (woman narrator), B's every-3rd-run test (B had none yet). All 64 Exp2 slots full: overflow SHORT (as A/B today). No new uploads in Stories audio (Drive checked); todo moments weak, winners exhausted; took never-mined story o6JR7LjP96Q (aunt story, first clip Oct). One piece 1164.0-1188.1 (voice 24.28 s): on her first date with a foreign guy (in Rabat) she brings her aunt (close in age) as chaperone and pulls her into the conversation, three going out, she teaches her aunt English like a big sister; back home he sends a message, before reading it she knows something is wrong, he asks her forgiveness; cut before 'he likes your aunt' (1188.5). Guy's name (Arman) at 1107/1120 only, narrator's name at 6.8 s; none in the clip. Date set in Morocco. ws: +3 family woman, +1 question, +1 secret, -3 woman narrator."
+ },
+ "1795915815_story_s14_h3bWhPkoMs4_r1.mp4": {
+  "story": "h3bWhPkoMs4",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": 7,
+  "length": 51.55,
+  "made": "2026-11-29T01:50:00Z",
+  "maker": "salvage",
+  "ws": 8,
+  "ws_why": "+3 the maid (house woman) +1 question about what she did +1 secret +2 aimed at him (hides what she does at night from him, evasive when he asks) +1 علاش motive; vague act (noises, smell, glass) 0; not a winner story",
+  "salvaged": true,
+  "from": "1795478057_story_s14_h3bWhPkoMs4_m1.mp4",
+  "edit": {
+   "start": 0,
+   "end": 51.55,
+   "title": "علاش الخدامة كتخبي عليا؟"
+  },
+  "salvage_why": "retitle only: 'شنو كدير الخدامة فالليل؟' -> motive question aimed at him (H7); length 51.55 s already in the long slot, no shorter cut possible without a clip transcript (OpenAI credits out)"
  }
 }
