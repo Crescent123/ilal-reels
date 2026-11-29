@@ -1,6 +1,6 @@
 DAILY LEARNING LOOP (ilal reels — @_ilal_ main + @ilalstories lab). Repo /home/claude/ilal-reels (Crescent123/ilal-reels, PUBLIC; commit only with -c user.name=Hilal -c user.email=ilal-bot@users.noreply.github.com, plus the session's Co-Authored-By / Claude-Session trailers). Never print or commit keys. Never delete posts. NOTHING GOES PUBLIC WITHOUT HILAL'S EXPLICIT YES.
 
-1. PULL DATA. git pull. @_ilal_: vidiq_instagram_owner_insights (reels mode, platformAccountId 28479362468423214). @ilalstories: vidiq_ig_profile_reels (plays only). Fill tools/snapshots.jsonl for every trial clip that reached 3/24/72/168 h (match clips via the post logs). Append followers for both accounts to tools/followers.jsonl.
+1. PULL DATA. git pull. @_ilal_: vidiq_instagram_owner_insights (reels mode, platformAccountId 28479362468423214). @ilalstories: Upload-Post analytics (see tools/SNAPSHOT.md, 29 Nov note — vidIQ has 0 credits until 22 Dec; owner insights for @_ilal_ stay free). Fill tools/snapshots.jsonl for every trial clip that reached 3/24/72/168 h (match clips via the post logs). Append followers for both accounts to tools/followers.jsonl.
 
 2. ANALYZE. @_ilal_ 24 h median + 20K+/100K+ rate since 24 Nov vs earlier periods. Yesterday's clips at 24 h and today's at 3 h, both accounts, with titles. Short (20–30 s) vs long (44–54 s) with a p-value (H8). Check every active hypothesis in tools/HYPOTHESES.md against new data. Any story with a clip ≥40K at 24 h not yet on the RUNBOOK winner list → add it (storyreel/RUNBOOK.md, COPY THE WINNERS).
 
