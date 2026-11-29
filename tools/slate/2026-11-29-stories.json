@@ -1,0 +1,166 @@
+{
+ "date": "2026-11-29",
+ "account": "stories",
+ "built": "2026-11-29T18:32:40Z",
+ "note": "no active test clips in queue. Pool = eligible story clips minus today's @_ilal_ slate, ws>=5, c0 applied (dropped wife/girlfriend-actor: cH4ajjE3xMw m8 (cousin as secret girlfriend), VHgFPkz9Cxw m9, nrVKL m1/m2/m3, GzgMeEmVj0A m2, 3cw7uqgowws m1/m2/m4, TNtq2upOdnE m1, 4KwcgXEsxdU m1/m2; kept family/house-woman actors: nrVKL m6 mom, 4KwcgXEsxdU m6 mom, bPSVD m8 gf's mom, bPSVD m9 neighbour, s-gDstpbBGM m8/m9 brother's wife, VHgFPkz9Cxw m10 sister). Winner-list stories first (newest first), rest random.Random('2026-11-29'), max 2 per story. cap 10.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1795967498_story_s14_VHgFPkz9Cxw_m10.mp4",
+   "pick": "winner",
+   "test": null,
+   "v4": 14,
+   "ws": 8,
+   "story_id": "VHgFPkz9Cxw",
+   "length": 25.7,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 2,
+   "file": "1795470769_story_s14_t_11yIcRc8M_m3.mp4",
+   "pick": "winner",
+   "test": null,
+   "v4": 14,
+   "ws": 12,
+   "story_id": "t_11yIcRc8M",
+   "length": 27.78,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 3,
+   "file": "1795281723_story_s11_qpUDTizlg3c_m4.mp4",
+   "pick": "winner",
+   "test": null,
+   "v4": 11,
+   "ws": 6,
+   "story_id": "qpUDTizlg3c",
+   "length": 53.5,
+   "arm": {
+    "build": 0,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 4,
+   "file": "1795110728_story_s12_L8p5gnqtTTY_m1.mp4",
+   "pick": "winner",
+   "test": null,
+   "v4": 12,
+   "ws": 6,
+   "story_id": "L8p5gnqtTTY",
+   "length": 53.7,
+   "arm": {
+    "build": 1,
+    "ending": 1
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 5,
+   "file": "1795818139_story_s12_xveraYYfnNA_m1.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 12,
+   "ws": 7,
+   "story_id": "xveraYYfnNA",
+   "length": 50.65,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 6,
+   "file": "1795744834_story_s11_4KwcgXEsxdU_m6.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 11,
+   "ws": 7,
+   "story_id": "4KwcgXEsxdU",
+   "length": 21.5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 7,
+   "file": "1795838076_story_s11_s-gDstpbBGM_m8.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 11,
+   "ws": 8,
+   "story_id": "s-gDstpbBGM",
+   "length": 24.75,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 8,
+   "file": "1795816281_story_s13_xveraYYfnNA_m2.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 13,
+   "ws": 10,
+   "story_id": "xveraYYfnNA",
+   "length": 23.84,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 9,
+   "file": "1795749886_story_s13_5CB-xNRcg7E_m1.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 13,
+   "ws": 6,
+   "story_id": "5CB-xNRcg7E",
+   "length": 52.78,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  },
+  {
+   "pos": 10,
+   "file": "1795830577_story_s12_bPSVD-5c-wo_m9.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 12,
+   "ws": 10,
+   "story_id": "bPSVD-5c-wo",
+   "length": 45.36,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "waiting"
+  }
+ ]
+}
