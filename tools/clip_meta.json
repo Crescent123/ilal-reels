@@ -5546,8 +5546,12 @@
   "length": 49.58,
   "made": "2026-11-26T00:00:21Z",
   "maker": "A",
-  "ws": 1,
-  "note": "all 64 Exp2 slots full: overflow clip in the length ahead on 24 h plays (long median 22K vs short 5.6K, n=5/4)"
+  "ws": 0,
+  "note": "all 64 Exp2 slots full: overflow clip in the length ahead on 24 h plays (long median 22K vs short 5.6K, n=5/4)",
+  "ws_why": "school story: the principal's daughter, narrator a minor, 'took her to the doctor' implication; no family/house woman secret",
+  "salvaged": "skip",
+  "salvage_why": "never-content: minors in a romance with a sexual implication (principal suspects the under-age narrator of taking his daughter to the doctor); school story too - neither pool",
+  "salvage_t": "2026-11-29T04:45:00Z"
  },
  "1795652635_story_s14_tXvmlojzJOY_m1.mp4": {
   "story": "tXvmlojzJOY",
