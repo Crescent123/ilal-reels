@@ -30,4 +30,9 @@ Posts with "account": "stories" in tools/post_log.jsonl. vidIQ owner insights on
 plays from vidiq_ig_profile_reels (handle "ilalstories", public data, 5 credits per call — one call per run covers the
 latest 12, page with nextUntil only if a due post is older). Match by shortcode. Append the same snapshot line with
 "account": "stories", plays, likes, comments, dur; watch/skip = null. Same 3/24/72/168 h ages and tolerances.
+29 Nov: vidIQ is at 0 credits (resets 22 Dec), so vidiq_ig_profile_reels fails. USE UPLOAD-POST INSTEAD (free, owner data):
+write {"action":"analytics","request_ids":[<request_id of each due stories post from post_log, max 40>]} to a json file and
+run `bash tools/post.sh that.json` (2-3 min). Per id: platforms.instagram.post_metrics → plays = views, likes, comments,
+watch = avg_watch_seconds, skip = reels_skip_rate, shares, saves; match by post_url shortcode. Use this even when vidIQ
+has credits again (better data). Followers for @ilalstories: skip while vidIQ has no credits (log nothing, don't guess).
 Once a day also log @ilalstories followers (vidiq_ig_profile) in tools/followers.jsonl with "account": "stories".
