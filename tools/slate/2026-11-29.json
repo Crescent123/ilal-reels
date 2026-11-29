@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-29",
+ "built": "2026-11-29T18:08:53Z",
+ "note": "pool: 8 eligible Exp2 clips (ws>=5, c0 applied) -> 7 after story cap (t_11yIcRc8M m3 dropped, oldest); +2 approved lab clips (7dd81A4zfu4 m8 129.9K, iXmznDnI6Bg m1 20K at 24h, both >48h). c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9). 3 short / 6 long; no Drive items.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1795537084_story_s12_rO5a-bkixf0_m5.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 3,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 5,
+   "length": 53.61,
+   "exp2_slot": 20,
+   "status": "waiting"
+  },
+  {
+   "pos": 2,
+   "file": "1795915815_story_s14_h3bWhPkoMs4_r1.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 51.55,
+   "exp2_slot": 7,
+   "status": "waiting"
+  },
+  {
+   "pos": 3,
+   "file": "1795476623_story_s12_t_11yIcRc8M_m4.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 12,
+   "length": 28.99,
+   "exp2_slot": 6,
+   "status": "waiting"
+  },
+  {
+   "pos": 4,
+   "file": "1795472302_story_s12_t_11yIcRc8M_m2.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 10,
+   "length": 46.42,
+   "exp2_slot": 4,
+   "status": "waiting"
+  },
+  {
+   "pos": 5,
+   "file": "1795548220_story_s12_7dd81A4zfu4_m8.mp4",
+   "pick": "approved",
+   "v4": 12,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 7,
+   "length": 29.73,
+   "exp2_slot": 26,
+   "status": "waiting",
+   "lab_sc": "DgN8haYhnQ4",
+   "url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-posted/1795548220_story_s12_7dd81A4zfu4_m8.mp4"
+  },
+  {
+   "pos": 6,
+   "file": "1795555531_story_s12_rO5a-bkixf0_m1.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 4,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 10,
+   "length": 46.19,
+   "exp2_slot": 30,
+   "status": "waiting"
+  },
+  {
+   "pos": 7,
+   "file": "1795631429_story_s13_iXmznDnI6Bg_m1.mp4",
+   "pick": "approved",
+   "v4": 13,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 53.5,
+   "exp2_slot": 54,
+   "status": "waiting",
+   "lab_sc": "DgNuwukMPD7",
+   "url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-posted/1795631429_story_s13_iXmznDnI6Bg_m1.mp4"
+  },
+  {
+   "pos": 8,
+   "file": "1795559343_story_s12_JKNbzIL9GsE_m8.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 9,
+   "length": 45.45,
+   "exp2_slot": 32,
+   "status": "waiting"
+  },
+  {
+   "pos": 9,
+   "file": "1795919318_story_s14_h3bWhPkoMs4_r2.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 6,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 22.37,
+   "exp2_slot": 8,
+   "status": "waiting"
+  }
+ ]
+}
