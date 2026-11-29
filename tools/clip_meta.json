@@ -7951,5 +7951,38 @@
   "ws": 7,
   "ws_why": "+3 family woman (sister) +2 winner story +1 question +1 secret +2 hidden from narrator -2 co-centres on my wife; no visible-act bonus",
   "note": "all Exp2 slots full: overflow SHORT (short ahead, H8). No new Drive uploads. Re-mined winner VHgFPkz9Cxw: unposted lead-in right before m1 (659.62-682.85): sister latches onto wife, moves to Jakarta and shares everything, wife shows him at first then starts hiding the phone; cut on 'and the shock began'. No names. Narrator in Morocco."
+ },
+ "1795967498_story_s14_VHgFPkz9Cxw_m10.mp4": {
+  "story": "VHgFPkz9Cxw",
+  "moment": 10,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 25.7,
+  "made": "2026-11-29T15:50:00Z",
+  "maker": "A",
+  "test": null,
+  "ws": 8,
+  "ws_why": "+3 family woman (sister) +2 winner story +1 question +1 secret +2 aimed at narrator +1 علاش -2 co-centres on the girlfriend; whispering = no visible-act bonus",
+  "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads. Re-mined winner VHgFPkz9Cxw 190-660 (cached transcript): 381.86-403.52 sister secretly turns her friend (his girlfriend) against him, he reads their chat; cut before what she plans. Before m9 (659), no overlap; set in Casablanca (before Jakarta)."
  }
 }
