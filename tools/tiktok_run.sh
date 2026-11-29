@@ -3,10 +3,10 @@
 # Picks the next TikTok clips by fixed rules and pushes Upload-Post jobs; the workflow logs each post itself.
 # Order: archived IG-proven clips (tools/ig_plays.json, most plays first) -> queue s8 -> queue s7. Story clips only.
 # Skips: tools/social_skip.json, anything already on TikTok (post_log or post/jobs). Never trend/drive files.
-N=${1:-2}; cd "$(dirname "$0")/.." || exit 1; git pull -q
+N=${1:-2}; MODE=${2:-proven}; cd "$(dirname "$0")/.." || exit 1; git pull -q
 git fetch -q origin trial-posted 2>/dev/null; ARCH=$(git ls-tree --name-only FETCH_HEAD 2>/dev/null)
 Q=$(bash tools/queue_list.sh 2>/dev/null | awk '{print $1}')
-PICKS=$(ARCH="$ARCH" Q="$Q" N="$N" python3 - <<'PY'
+PICKS=$(ARCH="$ARCH" Q="$Q" N="$N" MODE="$MODE" python3 - <<'PY'
 import json,glob,os,re
 log=[json.loads(l) for l in open('tools/post_log.jsonl') if l.strip()]
 done={d.get('file') for d in log if d.get('platform')=='tiktok'}
@@ -25,6 +25,11 @@ for l in open('tools/snapshots.jsonl'):
 arch=os.environ['ARCH'].split(); q=os.environ['Q'].split()
 ok=lambda f:('_story_' in f or '_explainer_' in f) and f not in done and f not in skip
 st=[('trial-posted',f) for f in sorted([f for f in arch if ok(f) and '_story_' in f and plays.get(f,0)>=10000],key=lambda f:-plays[f])]
+# 29 Nov (Hilal OK'd "do u"): TikTok = only IG-proven clips (>=10K plays as an IG trial, either account), most plays first,
+# 3 a day. Week of 16-22 Nov (12/day of leftovers) fell to a 324-view median. Pass MODE=all to use the old leftover order.
+if os.environ.get('MODE')=='proven':
+    for b,f in st[:int(os.environ['N'])]: print(b,f)
+    raise SystemExit
 # then every story clip already posted as an IG trial (either account), newest first (Hilal 28 Nov: "9 for IG and the same or old 9 for TikTok")
 igf=[d.get('file') for d in log if d.get('event')=='posted' and d.get('platform') in (None,'instagram') and '_story_' in (d.get('file') or '')]
 st+=[('trial-posted',f) for f in reversed(igf) if f in arch and ok(f) and ('trial-posted',f) not in st]

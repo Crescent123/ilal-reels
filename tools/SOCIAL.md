@@ -80,3 +80,7 @@ status_poll.results[0].post_url. Log every post (even ones found late) BEFORE st
 (TikTok: views, likes, shares, avg watch time, new followers; Facebook: views/reactions). Request ids are in
 post-out/<stamp>/result.json of each post job. First read (4 Nov): on TikTok the Instagram-proven clips won by far
 (R81K… 8.7K views, KjEr… 4.8K) vs ~300–1,100 for unproven ones → TikTok picks proven clips FIRST, then 8s.
+- 29 Nov (Hilal: "do u" on the TikTok numbers): TikTok = only IG-proven story clips (≥10K plays as an IG trial on either
+  account), most plays first, 3 a day (task at 12:41, 16:41, 20:41 Toronto, 1 clip each: `bash tools/tiktok_run.sh 1`).
+  Why: 2–22 Nov, 215 TikToks = 298K views, 954 followers; weekly median 635 → 522 → 324 as volume went to 12/day of
+  leftovers; the 78.5K / 17K / 14K hits were IG-proven clips. TikTok views also count as the "second proof" for winners.
