@@ -681,7 +681,7 @@
  },
  "lCzehIOldVQ": {
   "mined": "2026-11-17",
-  "note": "earlier clip 343.95-393.85 (pajamas in kitchen) | B 25 Nov re-mined 400-938: knock/mom at door, Hilal's digressions (series, rooms, comments plug ~600-630), then the narrator's own affair with the cousin (sexual, T2=0) — nothing usable.",
+  "note": "earlier clip 343.95-393.85 (pajamas in kitchen) | B 25 Nov re-mined 400-938: knock/mom at door, Hilal's digressions (series, rooms, comments plug ~600-630), then the narrator's own affair with the cousin (sexual, T2=0) — nothing usable. | A 29 Nov re-read 150-292, 1092-1225, 1266-1480: Hilal comments/plug, room handed to cousin (name at 210/240), uncle's plan, confession, mom's apology, take - fully mined.",
   "moments": [
    {
     "k": 1,
@@ -786,9 +786,7 @@
     "why": "A 24 Nov re-mine: right after m2; hijabi cousin changes into short pyjama when alone with narrator, teases him, knock on door. Name 'Amina' at 362.3 (11.8 s in)."
    }
   ],
-  "remined": "2026-11-29 B: re-read 395-660; 520-566 (she dresses up, makeup, alone at home) leads straight into sexual content + name at 536 -> skip",
-  "reserved": "2026-11-29T19:54:04Z",
-  "reserved_by": "A"
+  "remined": "2026-11-29 B: re-read 395-660; 520-566 (she dresses up, makeup, alone at home) leads straight into sexual content + name at 536 -> skip"
  },
  "fetOcS0fBSg": {
   "mined": "2026-11-17",
@@ -3505,7 +3503,9 @@
     "status": "skip",
     "note": "dad knocks while girlfriend hides in his room: overlaps the first clip (737.7-776.7) and narrator's own wrongdoing"
    }
-  ]
+  ],
+  "reserved": "2026-11-29T20:00:56Z",
+  "reserved_by": "A"
  },
  "bPSVD-5c-wo": {
   "mined": "2026-11-25",
