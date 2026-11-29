@@ -28,7 +28,12 @@ st=[('trial-posted',f) for f in sorted([f for f in arch if ok(f) and '_story_' i
 # 29 Nov (Hilal OK'd "do u"): TikTok = only IG-proven clips (>=10K plays as an IG trial, either account), most plays first,
 # 3 a day. Week of 16-22 Nov (12/day of leftovers) fell to a 324-view median. Pass MODE=all to use the old leftover order.
 if os.environ.get('MODE')=='proven':
-    for b,f in st[:int(os.environ['N'])]: print(b,f)
+    import datetime
+    day=(datetime.datetime.utcnow()-datetime.timedelta(hours=5)).strftime('%Y-%m-%d')   # Toronto day (approx.)
+    today=sum(1 for d in log if d.get('platform')=='tiktok' and d.get('event')=='posted' and
+              (datetime.datetime.fromisoformat(d['t'].replace('Z',''))-datetime.timedelta(hours=5)).strftime('%Y-%m-%d')==day)
+    room=max(0,min(1,3-today))   # hard cap: 1 per run, 3 per Toronto day, whatever N the task passes
+    for b,f in st[:room]: print(b,f)
     raise SystemExit
 # then every story clip already posted as an IG trial (either account), newest first (Hilal 28 Nov: "9 for IG and the same or old 9 for TikTok")
 igf=[d.get('file') for d in log if d.get('event')=='posted' and d.get('platform') in (None,'instagram') and '_story_' in (d.get('file') or '')]
