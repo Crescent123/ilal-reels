@@ -127,9 +127,11 @@
    "ws": 8,
    "length": 53.5,
    "exp2_slot": 54,
-   "status": "waiting",
+   "status": "skipped",
    "lab_sc": "DgNuwukMPD7",
-   "url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-posted/1795631429_story_s13_iXmznDnI6Bg_m1.mp4"
+   "url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-posted/1795631429_story_s13_iXmznDnI6Bg_m1.mp4",
+   "skip_reason": "approved file missing: not on trial-posted (404) nor trial-queue/trial-reserve",
+   "skipped_t": "2026-11-29T19:46:58Z"
   },
   {
    "pos": 8,
@@ -145,7 +147,9 @@
    "ws": 9,
    "length": 45.45,
    "exp2_slot": 32,
-   "status": "waiting"
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/DgVnXx2Bd9D/",
+   "posted_t": "2026-11-29T19:47:53Z"
   },
   {
    "pos": 9,
