@@ -13,6 +13,22 @@ if job.get('action')=='analytics':
         time.sleep(1)
     txt=json.dumps(res,indent=1).replace(key,'[key]')
     open(os.path.join(out,'result.json'),'w').write(txt); open(os.path.join(out,'done.txt'),'w').write(''); sys.exit(0)
+if job.get('action')=='media_scan':
+    # {"action":"media_scan","platform":"instagram","user":"default","stop_before":"2026-09-15"} -> [{id,permalink,timestamp,caption}] newest->oldest
+    import urllib.parse
+    items=[]; cur=None
+    for _ in range(80):
+        q={'platform':job['platform'],'user':job['user'],'limit':100}
+        if cur: q['cursor']=cur
+        s=subprocess.run(['curl','-sS','-m','60','https://api.upload-post.com/api/uploadposts/media?'+urllib.parse.urlencode(q),'-H','Authorization: Apikey '+key],capture_output=True,text=True).stdout
+        try: d=json.loads(s)
+        except Exception: items.append({'raw':s[:200]}); break
+        for m in d.get('media',[]): items.append({k:m.get(k) for k in ('id','permalink','timestamp','caption','media_type')})
+        pg=d.get('pagination') or {}; cur=pg.get('next_cursor')
+        if not pg.get('has_more') or not cur or (items and str(items[-1].get('timestamp',''))[:10] < job.get('stop_before','0')): break
+        time.sleep(1)
+    txt=json.dumps(items,ensure_ascii=False,indent=0).replace(key,'[key]')
+    open(os.path.join(out,'result.json'),'w').write(txt); open(os.path.join(out,'done.txt'),'w').write(''); sys.exit(0)
 if job.get('action')=='get':
     # 30 Nov: read-only GET to whitelisted Upload-Post endpoints. {"action":"get","calls":[{"path":"/api/uploadposts/media","params":{...}},...]}
     import urllib.parse
