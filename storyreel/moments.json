@@ -5628,7 +5628,71 @@
   ]
  },
  "O7fBehxZCjU": {
-  "reserved": "2026-11-30T21:14:29Z",
-  "maker": "B"
+  "mined": "2026-11-30",
+  "maker": "B",
+  "note": "Hilal tells (third person) the story of a 23-year-old woman whose brother brings his friend home to watch World Cup matches; she falls for the friend, they date secretly, she gets pregnant, rushed marriage. Names (Batoul, Khalid, Anas) spoken often. Earlier clip (23 Oct) location unknown: assume first 90 s. 0-218 = intro/her character + Hilal digressions.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 255.8,
+    "end": 280.5,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش ختو ولات كتبغي الماتشات؟",
+    "status": "queued",
+    "date": "2026-11-30",
+    "file": "1796073815_story_s14_O7fBehxZCjU_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 286.4,
+    "end": 317.7,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو وقع بين ختو وصاحبو ورا الماتش؟",
+    "status": "todo",
+    "note": "they go out after a match, swap numbers, Morocco knocked out, she misses him; friend's name at ~297 (check first 8 s)"
+   },
+   {
+    "k": 3,
+    "start": 324.0,
+    "end": 378.0,
+    "type": "secret",
+    "score": 7,
+    "hook": "علاش بغا صاحب خوها تجي لدارو؟",
+    "status": "skip",
+    "note": "he confesses and asks her to come to his flat secretly so her brother won't see; suggestive, names"
+   },
+   {
+    "k": 4,
+    "start": 440.6,
+    "end": 492.2,
+    "type": "conflict",
+    "score": 5,
+    "hook": "علاش زربو على الزواج؟",
+    "status": "skip",
+    "note": "rushed marriage request; implies pregnancy, names throughout"
+   },
+   {
+    "k": 5,
+    "start": 492.2,
+    "end": 534.0,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "note": "pregnancy reveal - sexual, twist"
+   },
+   {
+    "k": 6,
+    "start": 542.5,
+    "end": 589.8,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "note": "Hilal's take/advice"
+   }
+  ]
  }
 }

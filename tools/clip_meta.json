@@ -8291,5 +8291,38 @@
   "ws": 7,
   "ws_why": "+1 question +1 secret +2 aimed at narrator (the rich older lady invites him to swim at her villa, offers to buy him a swimsuit) +1 علاش +2 visible physical act (pool invite, undresses); stranger not family/house woman, not winner list",
   "note": "all Exp2 slots full: overflow SHORT (H8 leaning short). No new Drive uploads; winner stories exhausted; skipped woman-narrated todos (H10 parked). Cut 1003.42-1024.60 (voice 21.4 s): lunch at her Casablanca villa, she invites him to swim, he has no swimsuit, she'll buy one, hot day, he goes to cool off, 'didn't expect her to be that beautiful when she undressed... no details'; cut before the 'genetics' line. No names. Mildly suggestive, no explicit content."
+ },
+ "1796073815_story_s14_O7fBehxZCjU_m1.mp4": {
+  "story": "O7fBehxZCjU",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.82,
+  "made": "2026-11-30T21:23:00Z",
+  "maker": "B",
+  "test": null,
+  "ws": 8,
+  "ws_why": "+3 family/house woman (his sister) secretly drawn to her brother's friend +1 question +1 secret +1 علاش +2 visible act (keeps passing by the room, quick hug with the friend); not winner list, not aimed at narrator",
+  "note": "all Exp2 slots full: overflow SHORT (H8 leaning short). New story (case c, not in moments.json; no new Drive uploads, winners mined). Third-person story told by Hilal (not woman-narrated). Cut 255.80-280.50 (voice 25.0 s): sister suddenly asks her brother if the national team plays today, wishes it played daily; next match she keeps passing by the room, a small hug with the brother's friend; 'her head isn't on the match'; cut before they start going out. Friend's name first spoken at 10.9 s, brother's at 15.6 s (after 8 s). No sexual content in the cut."
  }
 }
