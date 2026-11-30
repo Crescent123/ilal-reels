@@ -8219,5 +8219,38 @@
   "ws": 5,
   "ws_why": "+1 question +1 secret +2 aimed at narrator (the customer who got him fired) +1 علاش; stranger not family/house woman, not winner list, act not physical",
   "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads; winner stories exhausted, todo moments woman-narrated/girlfriend/wife. Mined new story qJ3CAp6BljQ (Casablanca supermarket worker; a 40s customer's complaint gets him fired; he meets her at a shisha lounge). Cut 680.95-705.32 (voice 24.6 s): sees her, she's with a friend, friend leaves, he goes to greet her, still resentful; cut before her apology/motive (divorce hearing). Names (Haitam 679, Khadija 844) outside the cut."
+ },
+ "1796059108_story_s12_qJ3CAp6BljQ_m3.mp4": {
+  "story": "qJ3CAp6BljQ",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.0,
+  "made": "2026-11-30T17:17:00Z",
+  "maker": "B",
+  "test": null,
+  "ws": 5,
+  "ws_why": "+1 question +1 secret +2 aimed at narrator (the customer who got him fired now wants to send him money) +1 علاش; stranger not family/house woman, not winner list, act not physical",
+  "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads; winner stories exhausted. Took todo m3 of qJ3CAp6BljQ (mined by A today). Cut 748.29-771.20 (voice 23.2 s): she drives him and his friends home, next morning WhatsApp, asks for his RIB to send money for the job he lost; cut before he refuses / the 10,000 DH. No names in cut. Casablanca."
  }
 }
