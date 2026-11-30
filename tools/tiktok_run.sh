@@ -32,6 +32,15 @@ if os.environ.get('MODE')=='proven':
     day=(datetime.datetime.utcnow()-datetime.timedelta(hours=5)).strftime('%Y-%m-%d')   # Toronto day (approx.)
     today=sum(1 for d in log if d.get('platform')=='tiktok' and d.get('event')=='posted' and
               (datetime.datetime.fromisoformat(d['t'].replace('Z',''))-datetime.timedelta(hours=5)).strftime('%Y-%m-%d')==day)
+    # 30 Nov: also count TikTok jobs already PUSHED today (the log line only lands when the workflow finishes, so a re-run
+    # inside the same task posted a 2nd clip 5 min later). post/jobs/<unix>_<rand>.json
+    import time
+    for f in glob.glob('post/jobs/*.json'):
+        try:
+            d=json.load(open(f)); ts=int(os.path.basename(f).split('_')[0])
+        except Exception: continue
+        if d.get('platforms')==['tiktok'] and time.strftime('%Y-%m-%d',time.gmtime(ts-5*3600))==day and \
+           d['video'].split('/')[-1] not in {x.get('file') for x in log if x.get('platform')=='tiktok'}: today+=1
     room=max(0,min(1,3-today))   # hard cap: 1 per run, 3 per Toronto day, whatever N the task passes
     for b,f in st[:room]: print(b,f)
     raise SystemExit

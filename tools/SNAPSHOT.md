@@ -25,6 +25,10 @@ read TikTok views (vidIQ) and apply WINNERS.md rule 2; mark "approved" or keep "
 "approved" first reaches 5, send Hilal one line with the list and the planned public start date.
 
 
+## FALLBACK for @_ilal_ (30 Nov): vidIQ renamed/removed vidiq_instagram_owner_insights. If it (or its replacement
+vidiq_instagram_my_post_analytics) is unavailable or costs credits, take @_ilal_ plays the same way as the lab: Upload-Post
+analytics with the post's request_id from tools/post_log.jsonl (see the @ilalstories section). Same snapshot line format.
+
 ## @ilalstories (second account, from 26 Nov)
 Posts with "account": "stories" in tools/post_log.jsonl. vidIQ owner insights only cover @_ilal_, so for these take
 plays from vidiq_ig_profile_reels (handle "ilalstories", public data, 5 credits per call — one call per run covers the
