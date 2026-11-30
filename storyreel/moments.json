@@ -5594,13 +5594,16 @@
    },
    {
     "k": 4,
-    "start": 1003.4,
-    "end": 1023.6,
+    "start": 1003.42,
+    "end": 1024.6,
     "type": "secret",
     "score": 7,
     "hook": "علاش عرضات عليا نعومو فدارها؟",
-    "status": "todo",
-    "note": "lunch at her villa, she invites him to swim (pool), buys him a swimsuit; check length/sexual tone"
+    "status": "queued",
+    "note": "lunch at her villa, she invites him to swim (pool), buys him a swimsuit; check length/sexual tone",
+    "date": "2026-11-30",
+    "file": "1796068486_story_s11_qJ3CAp6BljQ_m4.mp4",
+    "maker": "A"
    },
    {
     "k": 5,
@@ -5622,7 +5625,6 @@
     "status": "skip",
     "why": "Turkey trip (abroad) + take"
    }
-  ],
-  "reserved": "2026-11-30T19:43:24Z"
+  ]
  }
 }
