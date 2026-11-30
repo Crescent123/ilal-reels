@@ -1,0 +1,151 @@
+{
+ "date": "2026-11-30",
+ "built": "2026-11-30T18:09:23Z",
+ "note": "pool: 0 eligible Exp2 slot clips with ws>=5 (42/64 slot files posted) and no Exp1 leftovers -> other eligible clips ws>=5. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9). Approved: none usable - all approved files not yet on @_ilal_ (5xbZb6He3Ww m6, 7dd81A4zfu4 m7, tMcdf896iHI m5, VHgFPkz9Cxw m1, Lwms6x8Y6ec m1, jrlypkYnwuA m1) are missing from trial-posted/trial-reserve/trial-queue (c1 check) -> marked file_lost; Lwms/jrly also <48h. Winners first: JKNbzIL9GsE m11, cH4ajjE3xMw m8; rest random.Random(date). Only 2 long clips eligible (both included). No Drive items.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1795987633_story_s13_JKNbzIL9GsE_m11.mp4",
+   "pick": "winner",
+   "v4": 13,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 9,
+   "length": 24.93,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 2,
+   "file": "1795658146_story_s14_5qfbg1tlgLo_m1.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 6,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 5,
+   "length": 51.49,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 3,
+   "file": "1795996777_story_s12_h3bWhPkoMs4_m8.mp4",
+   "pick": "rand",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 10,
+   "length": 24.48,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 4,
+   "file": "1796010935_story_s12_R81K3EPbTZ4_m8.mp4",
+   "pick": "rand",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 7,
+   "length": 29.54,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 5,
+   "file": "1795983142_story_s9_iXmznDnI6Bg_m8.mp4",
+   "pick": "rand",
+   "v4": 9,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 27.03,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 6,
+   "file": "1795719290_story_s11_nrVKL_UkW4w_m6.mp4",
+   "pick": "rand",
+   "v4": 11,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 6,
+   "length": 48.47,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 7,
+   "file": "1795792654_story_s14_NTSe5HOvayw_m3.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 6,
+   "length": 29.08,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 8,
+   "file": "1795839552_story_s14_s-gDstpbBGM_m9.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 5,
+   "length": 27.21,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 9,
+   "file": "1795975200_story_s12_cH4ajjE3xMw_m8.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 29.1,
+   "exp2_slot": null,
+   "status": "pending"
+  }
+ ]
+}
