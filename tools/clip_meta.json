@@ -8186,5 +8186,38 @@
   "ws": 7,
   "ws_why": "+3 house woman (landlady's daughter) +1 question +2 aimed at narrator (she brings him food) +1 علاش; act is mild (food) so +0 visible; not secret type, not winner list",
   "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads; winner stories exhausted. Two pieces of one passage (Hilal's banter dropped), voice 25.7 s, total 29.5 s. No names in first 8 s; Moroccan town."
+ },
+ "1796054180_story_s12_qJ3CAp6BljQ_m1.mp4": {
+  "story": "qJ3CAp6BljQ",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.43,
+  "made": "2026-11-30T16:05:00Z",
+  "maker": "A",
+  "test": null,
+  "ws": 5,
+  "ws_why": "+1 question +1 secret +2 aimed at narrator (the customer who got him fired) +1 علاش; stranger not family/house woman, not winner list, act not physical",
+  "note": "all Exp2 slots full: overflow SHORT. No new Drive uploads; winner stories exhausted, todo moments woman-narrated/girlfriend/wife. Mined new story qJ3CAp6BljQ (Casablanca supermarket worker; a 40s customer's complaint gets him fired; he meets her at a shisha lounge). Cut 680.95-705.32 (voice 24.6 s): sees her, she's with a friend, friend leaves, he goes to greet her, still resentful; cut before her apology/motive (divorce hearing). Names (Haitam 679, Khadija 844) outside the cut."
  }
 }
