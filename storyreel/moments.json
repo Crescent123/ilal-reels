@@ -5645,13 +5645,16 @@
    },
    {
     "k": 2,
-    "start": 286.4,
-    "end": 317.7,
+    "start": 286.36,
+    "end": 308.6,
     "type": "secret",
     "score": 9,
     "hook": "شنو وقع بين ختو وصاحبو ورا الماتش؟",
-    "status": "todo",
-    "note": "they go out after a match, swap numbers, Morocco knocked out, she misses him; friend's name at ~297 (check first 8 s)"
+    "status": "queued",
+    "note": "they go out after a match, swap numbers, Morocco knocked out, she misses him; friend's name at ~297 (check first 8 s)",
+    "date": "2026-11-30",
+    "file": "1796082647_story_s15_O7fBehxZCjU_m2.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
@@ -5693,7 +5696,6 @@
     "status": "skip",
     "note": "Hilal's take/advice"
    }
-  ],
-  "reserved": "2026-11-30T23:42:03Z"
+  ]
  }
 }
