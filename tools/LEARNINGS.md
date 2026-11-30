@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 29 Nov — daily loop (28 Nov at 24 h on both accounts; 29 Nov at 3 h)
+- @_ilal_ 29 Nov at 3 h: 328.0K ("t_11yIcRc8M m2", sister's friend staying in the house, 46 s) — best 3 h start ever; then 11.4K,
+  10.8K, 9.0K, 3.9K, 2.4K, 2.1K. Only 7/9 posted: the 2 approved lab clips were never archived (files lost) → POSTER c1 now verifies.
+- @_ilal_ 28 Nov at 24 h: 26.1K, 16.3K, 14.3K, then 2.0–3.7K, 355. Since 24 Nov: median 6.1K (n=45), 14 over 20K (31%), 3 over 100K.
+- LAB 28 Nov at 24 h: 20.2K (Lwms6x8Y6ec m1), 17.6K (jrlypkYnwuA m1) → APPROVED, stories on the winner list. Lab clean 4 days (cap 10).
+  LAB 29 Nov at 3 h: 14.8K (t_11yIcRc8M m3), 11.3K. t_11yIcRc8M is now the hottest story on both accounts.
+- H10 PARKED: woman-narrator tests = same median as other lab clips, but no hits → no more tests.
+- H8: short 6.2K vs long 4.0K, p=0.47 — nothing yet; Exp 2 verdict 1 Dec.
+- vidIQ at 0 credits: lab data now from Upload-Post analytics (better: watch time + skip rate). TikTok back on: IG-proven only, 3/day.
+
 ## 28 Nov — daily loop (27 Nov at 24 h on both accounts; 28 Nov at 3 h)
 - @_ilal_ since 24 Nov (copy-the-winners): median 24 h 7.25K (n=36), 36% over 20K, 3 over 100K — vs 3.3K / 6% on 18–23 Nov.
 - @_ilal_ 27 Nov at 24 h: 75.8K ("شنو لقيت فتيليفون ختي؟", story cH4ajjE3xMw → winner list), 11.6K, 6.2K, 6.1K, rest 2.0–4.2K.
