@@ -1,0 +1,88 @@
+{
+ "date": "2026-11-30",
+ "account": "stories",
+ "built": "2026-11-30T18:33:15Z",
+ "note": "no active test clips in queue (active H8/H9/H11/H13/H15; no clip_meta test tags). Pool = eligible story clips (POSTER 2a) minus today's @_ilal_ slate and files already posted, ws>=5, c0 applied (dropped wife/girlfriend-actor: nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - same as @_ilal_ slate). L8p5gnqtTTY m1 excluded (woman-narrated, salvaged to TikTok, skipped 29 Nov). No winner-list clips left -> all rand, random.Random('2026-11-30'), max 2 per story. cap 10 but only 5 eligible.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1795819722_story_s12_xveraYYfnNA_m5.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 12,
+   "ws": 5,
+   "story_id": "xveraYYfnNA",
+   "length": 27.91,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "pending"
+  },
+  {
+   "pos": 2,
+   "file": "1796054180_story_s12_qJ3CAp6BljQ_m1.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 12,
+   "ws": 5,
+   "story_id": "qJ3CAp6BljQ",
+   "length": 28.43,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "pending"
+  },
+  {
+   "pos": 3,
+   "file": "1796059108_story_s12_qJ3CAp6BljQ_m3.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 12,
+   "ws": 5,
+   "story_id": "qJ3CAp6BljQ",
+   "length": 27.0,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "pending"
+  },
+  {
+   "pos": 4,
+   "file": "1795829073_story_s11_bPSVD-5c-wo_m8.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 11,
+   "ws": 10,
+   "story_id": "bPSVD-5c-wo",
+   "length": 27.97,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "pending"
+  },
+  {
+   "pos": 5,
+   "file": "1795821745_story_s11_xveraYYfnNA_m9.mp4",
+   "pick": "rand",
+   "test": null,
+   "v4": 11,
+   "ws": 6,
+   "story_id": "xveraYYfnNA",
+   "length": 27.41,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": "pending"
+  }
+ ]
+}
