@@ -56,6 +56,9 @@ Pause marker: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1, title "reels-trial-s
    c. PICK (28 Nov, daily loop: ws ranked clips BACKWARDS two days running — rho −0.57 n=13, −0.73 n=9 — so ws is now
       only a filter): eligible = ws ≥ 5. Order: clips from stories on the RUNBOOK winner list first, newest first; then the
       rest in a random order (random.Random("<date>")). pick = "winner" or "rand". Keep ≥3 short and ≥3 long when available.
+   c1. (30 Nov) When building the slate, check each approved file exists: curl -sI the trial-posted raw URL must be 200 and
+      clip_meta must not say "file_lost". If not, take the next approved clip, else a normal eligible clip — never leave a
+      slot empty (29 Nov lost 2 of 9 slots to two approved files that were never archived).
    c1. APPROVED (26 Nov, tools/LAB.md): up to 2 of the 9 may be "approved" lab clips (the biggest first) (≥15K at 24 h on @ilalstories,
       posted there ≥48 h ago), pick "approved". Skip clips whose clip_meta "test" names a hypothesis still active.
       The approved file is no longer in trial-queue (the lab removed it): it lives on branch trial-posted — use
