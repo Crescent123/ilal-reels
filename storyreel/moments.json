@@ -2430,7 +2430,7 @@
  "h3bWhPkoMs4": {
   "maker": "A",
   "mined": "2026-11-23",
-  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on.",
+  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on. | A 30 Nov re-read 470-560 (decides to install the camera = lead-in of the first clip, Whisper lost 505-513), 630-760 (fqih visit; names at 698/703/713, 'her' unexplained) - no other standalone moment; m6 window 785-847 still holds the confession (reveal).",
   "moments": [
    {
     "k": 1,
@@ -2508,9 +2508,20 @@
     "hook": "",
     "status": "skip",
     "why": "police, missing-person report, mental illness, interrogation: crime/heavy"
+   },
+   {
+    "k": 8,
+    "start": 776.7,
+    "end": 797.16,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بكات الخدامة فاش واجهتها؟",
+    "status": "queued",
+    "date": "2026-11-30",
+    "file": "1795996777_story_s12_h3bWhPkoMs4_m8.mp4",
+    "maker": "A"
    }
-  ],
-  "reserved": "2026-11-29T23:47:35Z"
+  ]
  },
  "Dguqml2SLtg": {
   "mined": "2026-11-24",
