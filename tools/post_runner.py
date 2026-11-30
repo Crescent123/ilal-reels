@@ -13,6 +13,20 @@ if job.get('action')=='analytics':
         time.sleep(1)
     txt=json.dumps(res,indent=1).replace(key,'[key]')
     open(os.path.join(out,'result.json'),'w').write(txt); open(os.path.join(out,'done.txt'),'w').write(''); sys.exit(0)
+if job.get('action')=='get':
+    # 30 Nov: read-only GET to whitelisted Upload-Post endpoints. {"action":"get","calls":[{"path":"/api/uploadposts/media","params":{...}},...]}
+    import urllib.parse
+    OK=('/api/uploadposts/media','/api/uploadposts/post-analytics','/api/uploadposts/post-analytics/cached')
+    res=[]
+    for c in job.get('calls',[])[:60]:
+        if c.get('path') not in OK: res.append({'error':'path not allowed'}); continue
+        u='https://api.upload-post.com'+c['path']+'?'+urllib.parse.urlencode(c.get('params',{}))
+        s=subprocess.run(['curl','-sS','-m','60',u,'-H','Authorization: Apikey '+key],capture_output=True,text=True).stdout
+        try: res.append(json.loads(s))
+        except Exception: res.append({'raw':s[:300]})
+        time.sleep(1)
+    txt=json.dumps(res,indent=1).replace(key,'[key]')
+    open(os.path.join(out,'result.json'),'w').write(txt); open(os.path.join(out,'done.txt'),'w').write(''); sys.exit(0)
 if job.get('action')=='list_users':
     s=subprocess.run(['curl','-sS','-m','60','https://api.upload-post.com/api/uploadposts/users','-H','Authorization: Apikey '+key],capture_output=True,text=True).stdout
     try:
