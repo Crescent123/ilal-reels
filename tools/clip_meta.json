@@ -8392,5 +8392,37 @@
   "ws": 4,
   "ws_why": "+2 her angry act is aimed at the narrator +1 question +1 علاش; stranger customer (not family/house woman), conflict not secret, act vague (angry/glaring) 0, not winner list",
   "note": "all Exp2 slots full: overflow SHORT. Case b (no family-woman story left: GBHoxRPMmVY and N2AXlUfc1no mined this run, both skip). Cut 341.6-364.82 (voice 23.4 s): a well-off lady in her 40s storms into the supermarket angry, asks him for an item not on his aisle, the aisle is empty, he searches, she glares and sends him to the stock; cut before she walks out and files the complaint. No names."
+ },
+ "1796097342_story_s13_XjaWnt08Vu0_m3.mp4": {
+  "story": "XjaWnt08Vu0",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 48.47,
+  "made": "2026-12-01T03:58:00Z",
+  "maker": "A",
+  "ws": 10,
+  "ws_why": "+3 family woman (his mom) +1 question title +1 secret +2 aimed at narrator (she hides why, sends him away, packs to leave) +1 علاش +2 visible physical (cries, packs suitcases); not winner list",
+  "note": "all Exp2 slots full: overflow LONG (no short window fits: 448.6-479.6 = 31 s). Cut 448.62-492.98 (voice 44.7 s): back from the uncle's 'school' trip, mom sees the needle mark on his hand, face pales, asks what his uncle did, calls the uncle crying, sends him to his room, she and his sister pack suitcases, 'we are going to your aunt in Berrechid', 'come sit, I want to talk to you'; cut before the zouhri reveal. No names."
  }
 }

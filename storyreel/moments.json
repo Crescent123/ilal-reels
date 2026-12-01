@@ -5714,7 +5714,72 @@
   "moments": []
  },
  "XjaWnt08Vu0": {
-  "reserved": "2026-12-01T03:44:56Z",
-  "maker": "A"
+  "mined": "2026-11-30",
+  "maker": "A",
+  "note": "Narrator (27, Casablanca/Derb Sultan; 'Issa' said in the intro at ~15 s) kept indoors as a child; after dad dies (age 5) his uncle takes him 'to see the school', actually to a sorcerer who draws his blood (zouhri child: two-coloured eyes, hand lines) to dig for treasure; mom finds out, flees at night by taxi to her sister in Berrechid; grows up there. First clip (26 Oct) location unknown: assume first 90 s. 529+ = zouhri explanation/digression; 735+ = later life + take/plug.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 275.74,
+    "end": 322.1,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش داني عمي لدار غريبة؟",
+    "status": "todo",
+    "why": "long ~46 s: uncle drives him far 'to the school', takes him into a house, a man comes with a long needle and a small bottle, pricks his hand and the blood flows; cut before the blood-collecting/explanation. Tense (child, blood). Uncle = man (ws lower)."
+   },
+   {
+    "k": 2,
+    "start": 362.8,
+    "end": 395.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "sorcerer says 'if his blood is not good no need to kill him' - child-killing talk (dark)"
+   },
+   {
+    "k": 3,
+    "start": 448.62,
+    "end": 492.98,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش جمعات ماما الباليزات؟",
+    "status": "queued",
+    "date": "2026-11-30",
+    "file": "1796097342_story_s13_XjaWnt08Vu0_m3.mp4",
+    "note": "A, overflow long (44.7 s voice, 48.5 s clip)"
+   },
+   {
+    "k": 4,
+    "start": 612.9,
+    "end": 647.0,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش هربات بينا ماما فالليل؟",
+    "status": "todo",
+    "why": "~34 s (trim to short or skip): mom now hates the uncle, packs at night, taxi at 3 am to Berrechid, he wakes scared, she holds him; partly repeats m3 (packing) - make only if m3 does well."
+   },
+   {
+    "k": 5,
+    "start": 669.5,
+    "end": 697.9,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "at the aunt's: scared of his cousin, mom reassures - weak"
+   },
+   {
+    "k": 6,
+    "start": 816.0,
+    "end": 872.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "aftermath + genetics take/plug"
+   }
+  ]
  }
 }
