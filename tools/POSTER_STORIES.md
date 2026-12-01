@@ -21,3 +21,5 @@ Follow tools/POSTER.md exactly, with these differences:
 
 - 28 Nov: after the test clips, order the rest like POSTER step 2c (ws ≥ 5 filter, winner-list stories first, then random) — ws is not a ranking any more.
 - 29 Nov: apply POSTER step c0 (no wife/girlfriend-as-actor clips) to the non-test clips too.
+
+- 1 Dec: when fewer clips than the cap are eligible, fill with POSTER step c-FILL clips (after @_ilal_'s slate).

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "built": "2026-12-01T18:11:45Z",
- "note": "Only 6 eligible: Exp2 slot clips all used/ws<5, no Exp1 leftovers; other eligible clips with ws>=5 after c0. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - wife hides the phone). Approved: t_11yIcRc8M m3 and xveraYYfnNA m1 posted on @ilalstories 29 Nov 18:58Z/19:39Z = <48h at build (18:1xZ) -> not yet (eligible tomorrow); other approved files file_lost. Repost test: candidate files (lCzehIOldVQ m10, t_11y s7, 5xbZb6He3Ww s8) missing from trial-posted/trial-queue (404) -> none. Winner first: L8p5gnqtTTY m1; rest random.Random(date). 2 long / 4 short. No Drive items. 3 slots empty (nothing eligible).",
+ "note": "Only 6 eligible: Exp2 slot clips all used/ws<5, no Exp1 leftovers; other eligible clips with ws>=5 after c0. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - wife hides the phone). Approved: t_11yIcRc8M m3 and xveraYYfnNA m1 posted on @ilalstories 29 Nov 18:58Z/19:39Z = <48h at build (18:1xZ) -> not yet (eligible tomorrow); other approved files file_lost. Repost test: candidate files (lCzehIOldVQ m10, t_11y s7, 5xbZb6He3Ww s8) missing from trial-posted/trial-queue (404) -> none. Winner first: L8p5gnqtTTY m1; rest random.Random(date). 2 long / 4 short. No Drive items. 3 slots empty (nothing eligible). | 1 Dec 19:15Z FILL (Hilal: use the stock): +3 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4) to reach 9.",
  "items": [
   {
    "pos": 1,
@@ -107,6 +107,14 @@
    "ws": 6,
    "length": 26.31,
    "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 7,
+   "file": "1792902958_story_s7_B4gI60tE8M4.mp4",
+   "pick": "fill",
+   "v4": 9,
+   "length": 45.5,
    "status": "pending"
   }
  ]

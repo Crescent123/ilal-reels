@@ -53,6 +53,10 @@ Pause marker: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1, title "reels-trial-s
       clip_meta woman is the narrator's wife (مراتي/مرتي), girlfriend (صاحبتي) or fiancée (خطيبتي) as the ACTOR. Exception: a family
       woman (ختي, ماما, مرات خويا, خالتي, عمتي, بنت عمي/خالي) is the actor and the wife is only the other person — e.g. 16.3K
       "علاش ختي كتهضر مع مراتي فالسر؟". This is a hard filter, before the ws ≥ 5 filter.
+   c-FILL (1 Dec, Hilal: "what about the stock?"): if fewer than 9 clips are eligible after c0 and the ws ≥ 5 filter, fill the
+      rest with queue clips that have NO ws yet (old s7/s8 clips): v4.reject false, v4 T1 ≥ 1, length 20–30 or 40–55 s, not in
+      tools/tiktok_pool.json, c0 applied, highest v4 total first, max 2 per story. pick "fill". POSTER_STORIES does the same
+      for the lab after @_ilal_ has taken its 9. Never leave a slot empty while such clips exist.
    c. PICK (28 Nov, daily loop: ws ranked clips BACKWARDS two days running — rho −0.57 n=13, −0.73 n=9 — so ws is now
       only a filter): eligible = ws ≥ 5. Order: clips from stories on the RUNBOOK winner list first, newest first; then the
       rest in a random order (random.Random("<date>")). pick = "winner" or "rand". Keep ≥3 short and ≥3 long when available.
