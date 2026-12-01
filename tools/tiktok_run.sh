@@ -42,6 +42,12 @@ if os.environ.get('MODE')=='proven':
         if d.get('platforms')==['tiktok'] and time.strftime('%Y-%m-%d',time.gmtime(ts-5*3600))==day and \
            d['video'].split('/')[-1] not in {x.get('file') for x in log if x.get('platform')=='tiktok'}: today+=1
     room=max(0,min(1,3-today))   # hard cap: 1 per run, 3 per Toronto day, whatever N the task passes
+    if not st:   # 1 Dec: nothing proven left -> @_ilal_'s recent clips, most plays first (Hilal: post the same stuff as ilal)
+        import datetime as _d
+        cut=(_d.datetime.utcnow()-_d.timedelta(days=3)).strftime('%Y-%m-%d')
+        rec=[d['file'] for d in log if d.get('event')=='posted' and not d.get('account') and d.get('platform') in (None,'instagram')
+             and d.get('t','')>=cut and '_story_' in (d.get('file') or '')]
+        st=[('trial-posted',f) for f in sorted(set(rec),key=lambda f:-plays.get(f,0)) if f in arch and ok(f)]
     for b,f in st[:room]: print(b,f)
     raise SystemExit
 # then every story clip already posted as an IG trial (either account), newest first (Hilal 28 Nov: "9 for IG and the same or old 9 for TikTok")

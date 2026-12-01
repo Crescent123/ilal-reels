@@ -22,4 +22,9 @@ Follow tools/POSTER.md exactly, with these differences:
 - 28 Nov: after the test clips, order the rest like POSTER step 2c (ws ≥ 5 filter, winner-list stories first, then random) — ws is not a ranking any more.
 - 29 Nov: apply POSTER step c0 (no wife/girlfriend-as-actor clips) to the non-test clips too.
 
-- 1 Dec: when fewer clips than the cap are eligible, fill with POSTER step c-FILL clips (after @_ilal_'s slate).
+- 1 Dec (Hilal: "you can publish the same stuff you post on ilal on ilalstories"): slate order = test clips → eligible fresh
+  clips not in today's @_ilal_ slate → @_ilal_'s clips from YESTERDAY not yet on the lab, best plays first (pick
+  "repost_main", "src":"trial-posted": video URL https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-posted/<file>,
+  NO archive and NO queue_rm for these — they're already archived) → FILL: old unscored queue clips (v4.reject false,
+  T1 ≥ 1, length 20–30/40–55 s, not in tools/tiktok_pool.json, not yet on Instagram, c0, highest v4, max 2/story;
+  pick "fill"; archive + queue_rm as usual). Fill only after the reposts — the stock is worse than @_ilal_'s clips.

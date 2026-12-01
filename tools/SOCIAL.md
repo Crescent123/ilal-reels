@@ -84,3 +84,4 @@ post-out/<stamp>/result.json of each post job. First read (4 Nov): on TikTok the
   account), most plays first, 3 a day (task at 12:41, 16:41, 20:41 Toronto, 1 clip each: `bash tools/tiktok_run.sh 1`).
   Why: 2–22 Nov, 215 TikToks = 298K views, 954 followers; weekly median 635 → 522 → 324 as volume went to 12/day of
   leftovers; the 78.5K / 17K / 14K hits were IG-proven clips. TikTok views also count as the "second proof" for winners.
+- 1 Dec (Hilal): TikTok may use anything already posted on @_ilal_. tiktok_run.sh: IG-proven (≥10K) first; if none left, @_ilal_'s clips from the last 3 days, most plays first. Still max 3/day.

@@ -3,7 +3,10 @@
 Goal per run: turn ONE new story from the Drive folder "Stories audio" into a 30–50 s vertical 2D reel in Hilal's own
 voice (length from the clip's Experiment 2 slot: 20–30 s or 44–54 s) and ADD IT TO THE SHARED TRIAL QUEUE (branch "trial-queue"). Several story makers run in parallel; the poster task
 publishes the queue as MANUAL Trial Reels with NO caption, as many as Instagram allows. Story makers never publish.
-NO DAILY TARGET (Hilal, 23 Nov: "we are unlimited"): every run makes one clip, all day (9:00–23:00). The poster still
+DAILY TARGET (Hilal, 1 Dec: "for ilal we want only great clips, u can make even 9 daily"): @_ilal_ posts ONLY fresh clips
+from these runs, so aim for 9+ new winner-formula clips per Toronto day: each run makes up to 2 clips (two moments, can be the
+same story; t_11yIcRc8M first) until 10 new clips have been queued today, then 1 per run. The STOCK GATE still applies.
+(Old line:) NO DAILY TARGET (Hilal, 23 Nov: "we are unlimited"): every run makes one clip, all day (9:00–23:00). The poster still
 posts only 9 a day; the extra clips build the pool the slate ranks from (better top 6), the repost/winners stock and TikTok.
 
 ## IDs
