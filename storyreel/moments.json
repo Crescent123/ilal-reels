@@ -5755,13 +5755,16 @@
    },
    {
     "k": 4,
-    "start": 612.9,
-    "end": 647.0,
+    "start": 623.36,
+    "end": 646.16,
     "type": "secret",
     "score": 10,
     "hook": "علاش هربات بينا ماما فالليل؟",
-    "status": "todo",
-    "why": "~34 s (trim to short or skip): mom now hates the uncle, packs at night, taxi at 3 am to Berrechid, he wakes scared, she holds him; partly repeats m3 (packing) - make only if m3 does well."
+    "status": "queued",
+    "why": "~34 s (trim to short or skip): mom now hates the uncle, packs at night, taxi at 3 am to Berrechid, he wakes scared, she holds him; partly repeats m3 (packing) - make only if m3 does well.",
+    "date": "2026-12-01",
+    "file": "1796145846_story_s13_XjaWnt08Vu0_m4.mp4",
+    "note": "B, overflow short (23.1 s voice, 26.9 s clip)"
    },
    {
     "k": 5,
@@ -5783,8 +5786,7 @@
     "status": "skip",
     "why": "aftermath + genetics take/plug"
    }
-  ],
-  "reserved": "2026-12-01T17:12:54Z"
+  ]
  },
  "pTZ-Cbg3TzE": {
   "mined": "2026-12-01",
