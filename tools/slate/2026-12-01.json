@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-01",
+ "built": "2026-12-01T18:11:45Z",
+ "note": "Only 6 eligible: Exp2 slot clips all used/ws<5, no Exp1 leftovers; other eligible clips with ws>=5 after c0. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - wife hides the phone). Approved: t_11yIcRc8M m3 and xveraYYfnNA m1 posted on @ilalstories 29 Nov 18:58Z/19:39Z = <48h at build (18:1xZ) -> not yet (eligible tomorrow); other approved files file_lost. Repost test: candidate files (lCzehIOldVQ m10, t_11y s7, 5xbZb6He3Ww s8) missing from trial-posted/trial-queue (404) -> none. Winner first: L8p5gnqtTTY m1; rest random.Random(date). 2 long / 4 short. No Drive items. 3 slots empty (nothing eligible).",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1796097342_story_s13_XjaWnt08Vu0_m3.mp4",
+   "pick": "rand",
+   "v4": 13,
+   "story": 4,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 10,
+   "length": 48.47,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 2,
+   "file": "1796145846_story_s13_XjaWnt08Vu0_m4.mp4",
+   "pick": "rand",
+   "v4": 13,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 10,
+   "length": 26.86,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 3,
+   "file": "1796073815_story_s14_O7fBehxZCjU_m1.mp4",
+   "pick": "rand",
+   "v4": 14,
+   "story": 6,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 8,
+   "length": 28.82,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 4,
+   "file": "1795110728_story_s12_L8p5gnqtTTY_m1.mp4",
+   "pick": "winner",
+   "v4": 12,
+   "story": 2,
+   "arm": {
+    "build": 1,
+    "ending": 1,
+    "length": "long"
+   },
+   "ws": 6,
+   "length": 53.7,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 5,
+   "file": "1796068486_story_s11_qJ3CAp6BljQ_m4.mp4",
+   "pick": "rand",
+   "v4": 11,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 7,
+   "length": 25.2,
+   "exp2_slot": null,
+   "status": "pending"
+  },
+  {
+   "pos": 6,
+   "file": "1796082647_story_s15_O7fBehxZCjU_m2.mp4",
+   "pick": "rand",
+   "v4": 15,
+   "story": 6,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 6,
+   "length": 26.31,
+   "exp2_slot": null,
+   "status": "pending"
+  }
+ ]
+}
