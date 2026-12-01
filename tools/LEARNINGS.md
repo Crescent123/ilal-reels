@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 30 Nov — daily loop (29 Nov at 24 h; 30 Nov at 3 h)
+- @_ilal_ 29 Nov at 24 h: 1,255,827 (t_11yIcRc8M m2 — sister's friend staying in the house, 46 s) and 271.3K (t_11yIcRc8M m4, 29 s),
+  then 27.8K, 14.0K, 6.0K, 6.0K, 4.2K. LAB same story m3: 128.8K at 24 h. One story = 1.65M plays in a day across 3 clips.
+- Since 24 Nov: median 6.2K at 24 h (n=52), 17 over 20K (33%), 5 over 100K.
+- WINNERS STOCK: t_11yIcRc8M m2 APPROVED (1.26M IG + 71.7K on TikTok in 1 day vs a 13K TikTok median) — 1 of 5.
+  7dd81A4zfu4 m7 on TikTok 26.7K so far (needs 50K).
+- TikTok proven-only (from 29 Nov): 71.7K, 26.7K, 13.0K, 8.0K, 3.9K vs a 324 median the week of 16–22 Nov. Proven-only works.
+- LAB 29 Nov at 24 h: 128.8K (t_11yIcRc8M m3), 30.8K (xveraYYfnNA m1) → APPROVED. Lab posted only 5 on 30 Nov (stock low: 10 usable).
+- @_ilal_ 30 Nov at 3 h: 15.8K, 14.4K, 10.5K, 6.1K, rest 2–3.6K. 9/9 posted.
+
 ## 29 Nov — daily loop (28 Nov at 24 h on both accounts; 29 Nov at 3 h)
 - @_ilal_ 29 Nov at 3 h: 328.0K ("t_11yIcRc8M m2", sister's friend staying in the house, 46 s) — best 3 h start ever; then 11.4K,
   10.8K, 9.0K, 3.9K, 2.4K, 2.1K. Only 7/9 posted: the 2 approved lab clips were never archived (files lost) → POSTER c1 now verifies.
