@@ -5870,6 +5870,59 @@
  },
  "IlW5uOO-oKQ": {
   "reserved": "2026-12-01T21:17:30Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-01",
+  "note": "B 1 Dec: village douar near a city; told by Hilal (3rd person) from Ahmed (name spoken often, e.g. 11, 35, 248, 275, 310). The faqih (named Abdeljabbar at 11-13) beats the kids, 'treats' possessed women; Ahmed's mom is 'possessed' weekly, glares and insults him; the faqih shuts the door to 'read' on her; Ahmed peeks from the tin roof and sees him abusing her (sexual, 500-515); Ahmed tells his dad, dad splits the faqih's head (violence, 590-610), faqih vanishes. First clip location unknown (Oct 18): assume 0-90. 375-454 = Hilal's own jinn-hallucination aside.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 266.25,
+    "end": 294.8,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش ماما كتخنزر فيا؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 299.0,
+    "end": 321.8,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش الجن ما بغانيش؟",
+    "status": "todo",
+    "why": "faqih closes the door and reads on mom; the 'jinn' speaks in a man's voice: that boy, I can't stand him, get him away. Needs 'she' explained in the first sentence; Ahmed at 310 (11 s in) ok."
+   },
+   {
+    "k": 3,
+    "start": 454.76,
+    "end": 505.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "شنو كان كيدير الفقيه مع ماما؟",
+    "status": "skip",
+    "why": "peeking through the roof at the faqih and mom ends in sexual abuse; probably the Oct first clip's area"
+   },
+   {
+    "k": 4,
+    "start": 572.0,
+    "end": 612.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "dad splits the faqih's head - violence"
+   },
+   {
+    "k": 5,
+    "start": 375.0,
+    "end": 454.0,
+    "type": "take",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "Hilal's own aside, take"
+   }
+  ]
  }
 }
