@@ -5780,10 +5780,13 @@
     "status": "skip",
     "why": "aftermath + genetics take/plug"
    }
-  ]
+  ],
+  "reserved": "2026-12-01T15:42:09Z"
  },
  "pTZ-Cbg3TzE": {
-  "reserved": "2026-12-01T15:41:57Z",
-  "maker": "A"
+  "mined": "2026-12-01",
+  "maker": "A",
+  "note": "used.json says skip: sexual abuse of a minor - not for reels",
+  "moments": []
  }
 }
