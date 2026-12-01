@@ -5572,13 +5572,16 @@
    },
    {
     "k": 2,
-    "start": 342.6,
-    "end": 388.1,
+    "start": 341.6,
+    "end": 364.82,
     "type": "conflict",
     "score": 9,
-    "hook": "علاش شكات بيا هاد السيدة؟",
-    "status": "todo",
-    "note": "angry customer in the supermarket, he can't find her item, she walks out and files a complaint in the app; long cut, ends before the boss arrives"
+    "hook": "علاش تعصبات عليا هاد السيدة؟",
+    "status": "queued",
+    "note": "angry customer in the supermarket, he can't find her item, she walks out and files a complaint in the app; long cut, ends before the boss arrives",
+    "date": "2026-11-30",
+    "file": "1796088837_story_s10_qJ3CAp6BljQ_m2.mp4",
+    "maker": "B"
    },
    {
     "k": 3,
@@ -5625,8 +5628,7 @@
     "status": "skip",
     "why": "Turkey trip (abroad) + take"
    }
-  ],
-  "reserved": "2026-12-01T01:26:12Z"
+  ]
  },
  "O7fBehxZCjU": {
   "mined": "2026-11-30",

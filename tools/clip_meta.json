@@ -8357,5 +8357,38 @@
   "ws": 6,
   "ws_why": "+3 family/house woman (his sister) secretly texting her brother's friend +1 question +1 secret +1 علاش; message = vague act (0); not winner list, not aimed at narrator",
   "note": "all Exp2 slots full: overflow SHORT (H8 leaning short). Third-person story told by Hilal. Cut 286.36-308.60 (voice 22.5 s): she goes out with her brother's friend after a match, they swap numbers, Morocco is knocked out and they part, she misses him, on the day of the final she texts him 'where are you watching today?' while her brother is at work; cut before they meet. First name (friend) at 13.2 s, brother's at 20.8 s. No names on screen."
+ },
+ "1796088837_story_s10_qJ3CAp6BljQ_m2.mp4": {
+  "story": "qJ3CAp6BljQ",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.18,
+  "made": "2026-12-01T01:35:21Z",
+  "maker": "B",
+  "test": null,
+  "ws": 4,
+  "ws_why": "+2 her angry act is aimed at the narrator +1 question +1 علاش; stranger customer (not family/house woman), conflict not secret, act vague (angry/glaring) 0, not winner list",
+  "note": "all Exp2 slots full: overflow SHORT. Case b (no family-woman story left: GBHoxRPMmVY and N2AXlUfc1no mined this run, both skip). Cut 341.6-364.82 (voice 23.4 s): a well-off lady in her 40s storms into the supermarket angry, asks him for an item not on his aisle, the aisle is empty, he searches, she glares and sends him to the stock; cut before she walks out and files the complaint. No names."
  }
 }
