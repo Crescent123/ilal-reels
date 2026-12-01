@@ -54,13 +54,16 @@ Pause marker: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1, title "reels-trial-s
       woman (ختي, ماما, مرات خويا, خالتي, عمتي, بنت عمي/خالي) is the actor and the wife is only the other person — e.g. 16.3K
       "علاش ختي كتهضر مع مراتي فالسر؟". This is a hard filter, before the ws ≥ 5 filter.
    c-ALWAYS 9 (1 Dec, Hilal: "for ilal only great clips … WE always post"): @_ilal_ never takes old/unscored stock. Order:
-      fresh clips (c0 + ws ≥ 5) → approved lab clips (any number, biggest first) → REPOSTS of proven clips: @_ilal_ or lab
-      clips with ≥40K plays at 24 h (biggest first; winners-stock candidates first = their repost test), not posted on @_ilal_ in
-      the last 14 days, max 2 per story incl. fresh ones. Always fill all 9 slots.
+      fresh clips (c0 + ws ≥ 5) → approved lab clips (any number, biggest first) → REPOSTS from the c-REPOST CHAIN (biggest first;
+      winners-stock candidates first = their repost test), max 2 per story incl. fresh ones. Always fill all 9 slots.
       Video source: file on branch trial-posted if it's there (raw URL, "src":"trial-posted"); else the Instagram copy:
       run {"action":"media_scan","platform":"instagram","user":"default" (or "Stories" for lab clips),"stop_before":<post date−1>}
       via bash tools/post.sh, find the permalink, video = bytes.fromhex(media_url_hex).decode() ("src":"ig","video_url":…).
       Items with "src" trial-posted/ig: NO queue_rm, NO archive. Log pick "approved"/"repost" and orig_sc/orig_plays.
+   c-REPOST CHAIN (1 Dec, Hilal: "winner clips gotta be juiced out with a repost, and if that repost also goes viral it needs
+      a repost later"): a clip (same file name) is repost-eligible when its LAST post (either account) did ≥40K at 24 h and
+      that post is ≥7 days old. Each repost that does ≥40K again re-arms it for another repost 7+ days later; a repost under
+      40K at 24 h ends the chain for that clip. Biggest last-24 h first. Log every repost with "repost_n" (1, 2, 3…).
    c. PICK (28 Nov, daily loop: ws ranked clips BACKWARDS two days running — rho −0.57 n=13, −0.73 n=9 — so ws is now
       only a filter): eligible = ws ≥ 5. Order: clips from stories on the RUNBOOK winner list first, newest first; then the
       rest in a random order (random.Random("<date>")). pick = "winner" or "rand". Keep ≥3 short and ≥3 long when available.
