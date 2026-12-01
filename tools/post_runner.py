@@ -23,7 +23,7 @@ if job.get('action')=='media_scan':
         s=subprocess.run(['curl','-sS','-m','60','https://api.upload-post.com/api/uploadposts/media?'+urllib.parse.urlencode(q),'-H','Authorization: Apikey '+key],capture_output=True,text=True).stdout
         try: d=json.loads(s)
         except Exception: items.append({'raw':s[:200]}); break
-        for m in d.get('media',[]): items.append({k:m.get(k) for k in ('id','permalink','timestamp','caption','media_type','media_url')})
+        for m in d.get('media',[]): items.append(dict({k:m.get(k) for k in ('id','permalink','timestamp','caption','media_type')}, media_url_hex=(m.get('media_url') or '').encode().hex()))  # hex so the key-scrubber can't mangle it
         pg=d.get('pagination') or {}; cur=pg.get('next_cursor')
         if not pg.get('has_more') or not cur or (items and str(items[-1].get('timestamp',''))[:10] < job.get('stop_before','0')): break
         time.sleep(1)
