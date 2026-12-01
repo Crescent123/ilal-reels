@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "built": "2026-12-01T18:11:45Z",
- "note": "Only 6 eligible: Exp2 slot clips all used/ws<5, no Exp1 leftovers; other eligible clips with ws>=5 after c0. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - wife hides the phone). Approved: t_11yIcRc8M m3 and xveraYYfnNA m1 posted on @ilalstories 29 Nov 18:58Z/19:39Z = <48h at build (18:1xZ) -> not yet (eligible tomorrow); other approved files file_lost. Repost test: candidate files (lCzehIOldVQ m10, t_11y s7, 5xbZb6He3Ww s8) missing from trial-posted/trial-queue (404) -> none. Winner first: L8p5gnqtTTY m1; rest random.Random(date). 2 long / 4 short. No Drive items. 3 slots empty (nothing eligible). | 1 Dec 19:15Z FILL (Hilal: use the stock): +3 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4) to reach 9. | 19:30Z Hilal: @_ilal_ gets only great clips — fill clips removed from this slate.",
+ "note": "Only 6 eligible: Exp2 slot clips all used/ws<5, no Exp1 leftovers; other eligible clips with ws>=5 after c0. c0 dropped wife-actor clips (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - wife hides the phone). Approved: t_11yIcRc8M m3 and xveraYYfnNA m1 posted on @ilalstories 29 Nov 18:58Z/19:39Z = <48h at build (18:1xZ) -> not yet (eligible tomorrow); other approved files file_lost. Repost test: candidate files (lCzehIOldVQ m10, t_11y s7, 5xbZb6He3Ww s8) missing from trial-posted/trial-queue (404) -> none. Winner first: L8p5gnqtTTY m1; rest random.Random(date). 2 long / 4 short. No Drive items. 3 slots empty (nothing eligible). | 1 Dec 19:15Z FILL (Hilal: use the stock): +3 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4) to reach 9. | 19:30Z Hilal: @_ilal_ gets only great clips — fill clips removed from this slate. | 19:55Z Hilal: we ALWAYS post 9 — +2 approved lab clips (trial-posted) +1 repost of a 606K @_ilal_ winner (video from Instagram).",
  "items": [
   {
    "pos": 1,
@@ -108,6 +108,33 @@
    "length": 26.31,
    "exp2_slot": null,
    "status": "pending"
+  },
+  {
+   "pos": 7,
+   "file": "1795470769_story_s14_t_11yIcRc8M_m3.mp4",
+   "pick": "approved",
+   "src": "trial-posted",
+   "lab_sc": 128780,
+   "status": "pending"
+  },
+  {
+   "pos": 8,
+   "file": "1795818139_story_s12_xveraYYfnNA_m1.mp4",
+   "pick": "approved",
+   "src": "trial-posted",
+   "lab_sc": 30800,
+   "status": "pending"
+  },
+  {
+   "pos": 9,
+   "file": "1795564467_story_s14_lCzehIOldVQ_m10.mp4",
+   "pick": "repost",
+   "src": "ig",
+   "video_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO4W_U-fHqm-L9cMuamLAjHp4M7DdtTlnKCVCZjzwCMoA2tOBT_HDb8rgkZHIwUUm5yGbvcOdgtB1woQluTiBut7XcPNgem0HL20Ag.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=h789xFPKSnwQ7kNvwF13wSP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgxMzk3NjIwMzE1MDU1OSwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=934020850e4e6f99&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FN0Y2N0M3RUM3OTY0MDVGQTFEMUU3MEE3QTk1NzE1NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VCNEJCQUYyQzhDQzQ4QzlCNTVGNTVFNDU5OTIxNzgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-k8Lzp_O4BhUCKAJDMywXQErMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jqGl6IcEfaGZCwYvVNVGNw&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQKA4-sshlfLjIXYT3uwBhH_r2546p9lKMGA5S4fSAS0RfUnQI3lz-MFUs7C45aqJ9MQHhp0iDEsmg&_nc_enc=U_sthcYEfl1rR0gUWYRAGdcbL3YL3Yi7LDudGXr-yl5ofceiJf3z5uM8mC3CnUVW931JQP_J5Y4guuz3WaWtwZPMfLJnJBuMS03bySbZmFXvbmBXhbCionn7ZV8hbbXv9qF2eryYzYGLb9KH&oh=00_AQWqvYQGwTP3QBbzqmTMCxYFGP-XA6W4DOxkTz1p_d1-VQ&oe=6B1119F8",
+   "orig_sc": "DgLbLi8Bl1d",
+   "orig_plays": 606533,
+   "status": "pending",
+   "note": "winners repost test (2nd proof)"
   }
  ]
 }

@@ -28,3 +28,7 @@ Follow tools/POSTER.md exactly, with these differences:
   NO archive and NO queue_rm for these — they're already archived) → FILL: old unscored queue clips (v4.reject false,
   T1 ≥ 1, length 20–30/40–55 s, not in tools/tiktok_pool.json, not yet on Instagram, c0, highest v4, max 2/story;
   pick "fill"; archive + queue_rm as usual). Fill only after the reposts — the stock is worse than @_ilal_'s clips.
+- 1 Dec (Hilal: "just repost all clips from before that went to ilal and were winners"): the lab ALWAYS fills its cap. Order:
+  test clips → fresh clips not in today's @_ilal_ slate → @_ilal_ WINNERS from any date (≥20K plays at 24 h on @_ilal_), not yet
+  on the lab, biggest first → @_ilal_'s clips from yesterday → old stock fill. Video source exactly as POSTER c-ALWAYS 9
+  (trial-posted file, else the Instagram copy via media_scan user "default"); no queue_rm/archive for those.
