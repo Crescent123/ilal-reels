@@ -2,7 +2,7 @@
  "date": "2026-12-01",
  "account": "stories",
  "built": "2026-12-01T18:26:01Z",
- "note": "EMPTY: no eligible clips. Queue has 147 story files; after POSTER 2a (meta/reject/length 20-30|40-55/skip), ws>=5, minus today's @_ilal_ slate (6 files) and files already posted on Instagram, only 5 remain and all are c0 wife-actor drops (nrVKL_UkW4w m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - same drops as @_ilal_ slate). No active test-tagged clips. cap 10, 0 eligible. Later runs today: rebuild only if new clips land (clip_meta) - nothing to post now. | 1 Dec 19:15Z FILL: 8 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4 first, max 2/story). | 19:30Z Hilal (1 Dec): lab may repost @_ilal_'s clips — 9 of @_ilal_'s 30 Nov clips (best plays first, from trial-posted) + 1 fill. | 19:58Z: per POSTER_STORIES 1 Dec winners rule, inserted @_ilal_ winners (>=20K at 24h) available on trial-posted (t_11yIcRc8M m2 1.26M, m4 271K) ahead of yesterday's clips; other winners lack a trial-posted file (need IG media_scan). | 21:40Z: added fresh 1796160484_story_s13_IlW5uOO-oKQ_m1.mp4 (SLOTS 3.3) as pos 13, posted.",
+ "note": "EMPTY: no eligible clips. Queue has 147 story files; after POSTER 2a (meta/reject/length 20-30|40-55/skip), ws>=5, minus today's @_ilal_ slate (6 files) and files already posted on Instagram, only 5 remain and all are c0 wife-actor drops (nrVKL_UkW4w m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - same drops as @_ilal_ slate). No active test-tagged clips. cap 10, 0 eligible. Later runs today: rebuild only if new clips land (clip_meta) - nothing to post now. | 1 Dec 19:15Z FILL: 8 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4 first, max 2/story). | 19:30Z Hilal (1 Dec): lab may repost @_ilal_'s clips — 9 of @_ilal_'s 30 Nov clips (best plays first, from trial-posted) + 1 fill. | 19:58Z: per POSTER_STORIES 1 Dec winners rule, inserted @_ilal_ winners (>=20K at 24h) available on trial-posted (t_11yIcRc8M m2 1.26M, m4 271K) ahead of yesterday's clips; other winners lack a trial-posted file (need IG media_scan). | 21:40Z: added fresh 1796160484_story_s13_IlW5uOO-oKQ_m1.mp4 (SLOTS 3.3) as pos 13, posted. | 22:01Z: added fresh 1796155139_story_s13_zKtD4s-kxyQ_m1.mp4 as pos 14, posted.",
  "items": [
   {
    "pos": 1,
@@ -105,6 +105,20 @@
    "status": "posted",
    "src": "queue",
    "note": "21:38Z run: fresh queue clip (ws 10, queued 21:31Z, not in @_ilal_ slate) taken ahead of the trial-posted reposts per SLOTS 3.3; this scheduled task's prompt limits it to queue clips"
+  },
+  {
+   "pos": 14,
+   "file": "1796155139_story_s13_zKtD4s-kxyQ_m1.mp4",
+   "pick": "fresh",
+   "src": "queue",
+   "v4": 13,
+   "story": 4,
+   "arm": {
+    "build": 1,
+    "ending": 0
+   },
+   "status": "posted",
+   "note": "22:01Z run: fresh queue clip taken ahead of trial-posted reposts (SLOTS 3.3); task prompt limits this run to queue clips"
   }
  ]
 }
