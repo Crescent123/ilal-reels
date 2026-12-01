@@ -31,6 +31,16 @@ Every 3rd run, make a TEST clip for an ACTIVE hypothesis in tools/HYPOTHESES.md 
 narrated by a woman; a new topic or title style the ledger lists) and set "test": "H<n>" in its clip_meta entry —
 those go to @ilalstories first. Approved lab stories (≥15K at 24 h there) join the winner list.
 
+## H17 FOLLOW END SLIDE (lab test, 2–6 Dec)
+Every 2nd clip you make that is NOT for @_ilal_ (i.e. a lab test) gets "cta":"follow" in its build json → build.py swaps the
+YouTube end slide for "كل نهار قصة جديدة / دير فولو باش ما تفوتكش" + avatar + @ilalstories. Set clip_meta "test":"H17",
+"cta":"follow" and name the file ..._f.mp4. Never put a follow slide on a clip for @_ilal_ until H17 wins.
+
+## H18 THE TOP FORMAT (1 Dec): a woman STAYING/SLEEPING in the house (sister's friend, a guest, the brother's wife, a cousin
+visiting) who does something secret or aimed at the narrator. Search new Drive stories for this setup first (transcript
+keywords: باتت، ناعسة، جات تبات، ضيفة، صاحبة ختي، مرات خويا، بنت خالتي/عمتي جات عندنا). When you find one, make 2–3 of its
+moments; the first goes to the lab as a test.
+
 ## COPY THE WINNERS (Hilal, 24 Nov: "analyze whatever went viral, do the same"). This is the pick order now.
 Winner stories (a clip ≥40K): t_11yIcRc8M 1.26M (29 Nov m2; m4 271K, lab m3 129K — MINE EVERY REMAINING MOMENT FIRST), t_11yIcRc8M 431K, 5xbZb6He3Ww 415K, 7dd81A4zfu4 357K, qpUDTizlg3c 165K, rO5a-bkixf0 145K,
 lCzehIOldVQ 115K, tMcdf896iHI 88K, YA-w9mM73fI 74K, JKNbzIL9GsE 66K, gKM0ONyDmV4 56K, kQoSHBH_y9c 48K, L8p5gnqtTTY 48K,

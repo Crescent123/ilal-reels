@@ -43,6 +43,11 @@ CSS=f"""@font-face{{font-family:Cairo;src:url('file://{A}Cairo.ttf');font-weight
 .pl{{position:absolute;top:226px;left:120px;right:150px;display:flex;justify-content:center}}.pl span{{background:#FFC426;color:#0F0F0F;font-family:Anton;font-size:50px;letter-spacing:3px;padding:4px 30px 8px;border-radius:14px;line-height:1.1;box-shadow:0 4px 14px rgba(0,0,0,.6)}}.bd .t{{top:312px}}
 .gt{{position:absolute;top:0;left:0;right:0;height:520px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,0))}}.gb{{position:absolute;bottom:0;left:0;right:0;height:760px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.7) 55%)}}"""
 OR,MA,RD,BK='#FFAF32','#890219','#C00000','#0F0F0F'
+# H17 (1 Dec): "cta":"follow" swaps the YouTube end slide for a follow slide (lab test)
+CTA_LINES=('<div class=l>كل نهار قصة جديدة</div><div class=l>دير فولو باش ما تفوتكش</div><div class=a>👆 فولو</div>' if S.get('cta')=='follow'
+           else '<div class=l>القصة كاملة كتسناك</div><div class=l>فقناة ilal Stories</div><div class=a>الرابط فالبيو</div>')
+CTA_FOLLOW_CSS=('.th,.yb,.ti{display:none}.txt{top:420px}.l{font-size:80px}.hd{top:900px;flex-direction:column;gap:34px}'
+                '.hd img{width:300px;height:300px;border-width:12px}.hd span{font-size:84px;padding:14px 50px 20px}') if S.get('cta')=='follow' else ''
 CTA=f"""<html><head><meta charset=utf-8><style>{CSS}
 body{{background:{OR}}}.txt{{position:absolute;top:280px;left:120px;right:150px;direction:rtl;text-align:center;font-family:Cairo;font-weight:900;color:{BK}}}
 .l{{font-size:68px;line-height:1.3}}.a{{font-size:76px;line-height:1.25;width:max-content;margin:16px auto 0;color:#fff;background:{MA};padding:6px 36px 16px;border-radius:20px;transform:rotate(-1.5deg)}}
@@ -51,7 +56,7 @@ body{{background:{OR}}}.txt{{position:absolute;top:280px;left:120px;right:150px;
 .ti{{position:absolute;top:1225px;left:120px;right:150px;direction:rtl;text-align:center;font-family:Cairo;font-weight:900;font-size:42px;line-height:1.35;color:{BK};display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 .hd{{position:absolute;top:1365px;left:120px;right:150px;display:flex;justify-content:center;align-items:center;gap:20px;direction:ltr}}
 .hd img{{width:96px;height:96px;border-radius:50%;border:6px solid {BK}}}.hd span{{background:{BK};color:{OR};font-family:Anton;font-size:52px;padding:8px 34px 12px;border-radius:60px;line-height:1}}
-</style></head><body><div class=txt><div class=l>القصة كاملة كتسناك</div><div class=l>فقناة ilal Stories</div><div class=a>الرابط فالبيو</div></div>
+{CTA_FOLLOW_CSS}</style></head><body><div class=txt>{CTA_LINES}</div>
 <div class=th>{'<img src="'+b64(S['thumb'],'image/jpeg')+'">' if S.get('thumb') and os.path.exists(S['thumb']) else ''}</div><div class=yb><svg width=60 height=60 viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
 <div class=ti>{S.get('video_title','')}</div><div class=hd><img src="{b64(A+'avatar.png','image/png')}"><span>@ilalstories</span></div></body></html>"""
 FIT="document.fonts.ready.then(()=>{document.querySelectorAll('.t,.l').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);e.style.whiteSpace='nowrap';e.style.width='max-content';e.style.margin='0 auto';while(e.getBoundingClientRect().width>800&&f>30){f-=2;e.style.fontSize=f+'px'}});document.querySelectorAll('.c').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);while(e.getBoundingClientRect().height>170&&f>40){f-=2;e.style.fontSize=f+'px'}})})"
