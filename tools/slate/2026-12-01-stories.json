@@ -119,6 +119,17 @@
    },
    "status": "posted",
    "note": "22:01Z run: fresh queue clip taken ahead of trial-posted reposts (SLOTS 3.3); task prompt limits this run to queue clips"
+  },
+  {
+   "pos": 15,
+   "file": "1796140112_story_s12_XjaWnt08Vu0_m1.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 12,
+   "length": 50.41,
+   "status": "posted",
+   "note": "22:40Z run: SLOTS 3.6 old-stock fill from the queue (task prompt limits this run to queue clips); no fresh ws>=5 clip passes c0",
+   "permalink": "https://www.instagram.com/reel/DgbEqSTTr4k/"
   }
  ]
 }
