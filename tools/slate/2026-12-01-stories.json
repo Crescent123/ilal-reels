@@ -2,79 +2,95 @@
  "date": "2026-12-01",
  "account": "stories",
  "built": "2026-12-01T18:26:01Z",
- "note": "EMPTY: no eligible clips. Queue has 147 story files; after POSTER 2a (meta/reject/length 20-30|40-55/skip), ws>=5, minus today's @_ilal_ slate (6 files) and files already posted on Instagram, only 5 remain and all are c0 wife-actor drops (nrVKL_UkW4w m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - same drops as @_ilal_ slate). No active test-tagged clips. cap 10, 0 eligible. Later runs today: rebuild only if new clips land (clip_meta) - nothing to post now. | 1 Dec 19:15Z FILL: 8 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4 first, max 2/story). | 19:30Z Hilal (1 Dec): lab may repost @_ilal_'s clips — 9 of @_ilal_'s 30 Nov clips (best plays first, from trial-posted) + 1 fill.",
+ "note": "EMPTY: no eligible clips. Queue has 147 story files; after POSTER 2a (meta/reject/length 20-30|40-55/skip), ws>=5, minus today's @_ilal_ slate (6 files) and files already posted on Instagram, only 5 remain and all are c0 wife-actor drops (nrVKL_UkW4w m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 - same drops as @_ilal_ slate). No active test-tagged clips. cap 10, 0 eligible. Later runs today: rebuild only if new clips land (clip_meta) - nothing to post now. | 1 Dec 19:15Z FILL: 8 old unscored queue clips (v4 not reject, T1>=1, length ok, highest v4 first, max 2/story). | 19:30Z Hilal (1 Dec): lab may repost @_ilal_'s clips — 9 of @_ilal_'s 30 Nov clips (best plays first, from trial-posted) + 1 fill. | 19:58Z: per POSTER_STORIES 1 Dec winners rule, inserted @_ilal_ winners (>=20K at 24h) available on trial-posted (t_11yIcRc8M m2 1.26M, m4 271K) ahead of yesterday's clips; other winners lack a trial-posted file (need IG media_scan).",
  "items": [
   {
    "pos": 1,
-   "file": "1795658146_story_s14_5qfbg1tlgLo_m1.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 2,
-   "file": "1795792654_story_s14_NTSe5HOvayw_m3.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 3,
-   "file": "1795987633_story_s13_JKNbzIL9GsE_m11.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 4,
-   "file": "1795975200_story_s12_cH4ajjE3xMw_m8.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 5,
-   "file": "1795983142_story_s9_iXmznDnI6Bg_m8.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 6,
-   "file": "1795839552_story_s14_s-gDstpbBGM_m9.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 7,
-   "file": "1796010935_story_s12_R81K3EPbTZ4_m8.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 8,
-   "file": "1795996777_story_s12_h3bWhPkoMs4_m8.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 9,
-   "file": "1795719290_story_s11_nrVKL_UkW4w_m6.mp4",
-   "pick": "repost_main",
-   "src": "trial-posted",
-   "status": "pending"
-  },
-  {
-   "pos": 10,
    "file": "1794839169_story_s7_JKNbzIL9GsE_m2.mp4",
    "pick": "fill",
    "v4": 13,
    "length": 44.4,
    "status": "posted",
    "permalink": "https://www.instagram.com/reel/DgawOfFMoR3/"
+  },
+  {
+   "file": "1795472302_story_s12_t_11yIcRc8M_m2.mp4",
+   "pick": "repost_winner",
+   "src": "trial-posted",
+   "orig_plays": 1255827,
+   "status": "pending",
+   "pos": 2
+  },
+  {
+   "file": "1795476623_story_s12_t_11yIcRc8M_m4.mp4",
+   "pick": "repost_winner",
+   "src": "trial-posted",
+   "orig_plays": 271261,
+   "status": "pending",
+   "pos": 3
+  },
+  {
+   "pos": 4,
+   "file": "1795658146_story_s14_5qfbg1tlgLo_m1.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 5,
+   "file": "1795792654_story_s14_NTSe5HOvayw_m3.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 6,
+   "file": "1795987633_story_s13_JKNbzIL9GsE_m11.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 7,
+   "file": "1795975200_story_s12_cH4ajjE3xMw_m8.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 8,
+   "file": "1795983142_story_s9_iXmznDnI6Bg_m8.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 9,
+   "file": "1795839552_story_s14_s-gDstpbBGM_m9.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 10,
+   "file": "1796010935_story_s12_R81K3EPbTZ4_m8.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 11,
+   "file": "1795996777_story_s12_h3bWhPkoMs4_m8.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
+  },
+  {
+   "pos": 12,
+   "file": "1795719290_story_s11_nrVKL_UkW4w_m6.mp4",
+   "pick": "repost_main",
+   "src": "trial-posted",
+   "status": "pending"
   }
  ]
 }
