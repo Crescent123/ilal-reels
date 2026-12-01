@@ -5725,8 +5725,11 @@
     "type": "secret",
     "score": 12,
     "hook": "علاش داني عمي لدار غريبة؟",
-    "status": "todo",
-    "why": "long ~46 s: uncle drives him far 'to the school', takes him into a house, a man comes with a long needle and a small bottle, pricks his hand and the blood flows; cut before the blood-collecting/explanation. Tense (child, blood). Uncle = man (ws lower)."
+    "status": "queued",
+    "why": "long ~46 s: uncle drives him far 'to the school', takes him into a house, a man comes with a long needle and a small bottle, pricks his hand and the blood flows; cut before the blood-collecting/explanation. Tense (child, blood). Uncle = man (ws lower).",
+    "date": "2026-12-01",
+    "file": "1796140112_story_s12_XjaWnt08Vu0_m1.mp4",
+    "note": "A, overflow long (46.6 s voice, 50.4 s clip)"
    },
    {
     "k": 2,
@@ -5780,8 +5783,7 @@
     "status": "skip",
     "why": "aftermath + genetics take/plug"
    }
-  ],
-  "reserved": "2026-12-01T15:42:09Z"
+  ]
  },
  "pTZ-Cbg3TzE": {
   "mined": "2026-12-01",
