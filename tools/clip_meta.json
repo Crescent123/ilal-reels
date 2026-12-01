@@ -8555,5 +8555,38 @@
   "ws": 10,
   "ws_why": "+3 family woman (his mom) +1 question title +1 secret +2 aimed at narrator (she glares at him, insults him) +1 علاش +2 visible physical (glares, spits, screams, fights whoever holds her); not winner list",
   "note": "all Exp2 slots full: overflow SHORT (others lean short). Cut 266.25-294.8 (voice 28.75 s): whenever the boy comes home his mom glares at him from the table with strange eyes, he gets scared and runs to the corner of his room, she insults him, spits, screams alone and fights whoever tries to hold her; cut before the faqih is called and the 'jinn' talks. Name Ahmed first at 9.1 s; faqih's name not in clip. Village in Morocco."
+ },
+ "1796169019_story_s14_IlW5uOO-oKQ_m2.mp4": {
+  "story": "IlW5uOO-oKQ",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.35,
+  "made": "2026-12-01T23:50:00Z",
+  "maker": "A",
+  "test": null,
+  "ws": 10,
+  "ws_why": "+3 family woman (his mom) +1 question title +1 secret +2 aimed at narrator (the 'jinn' in her says: that boy, I can't stand him, get him away) +1 علاش +2 visible physical (shouts in a man's voice, points at the door); not winner list",
+  "note": "all Exp2 slots full: overflow SHORT (as today's other clips). One piece 299.0-323.2 (voice 24.35 s), right after m1 (266.25-294.8), no overlap: they call the faqih for mom, he sends everyone out, shuts the door, holds her head and reads, talks to 'the one living in her'; the boy listens at the door and hears a man's voice from her: that boy, I can't stand him, get him away. Cut before the faqih answers/the abuse reveal (far later, never shown). 'Ahmed' spoken at 10.6 s (309.58), faqih's name not in clip. Village in Morocco. Reused B's transcript (ai job 1796159934_2101122750)."
  }
 }
