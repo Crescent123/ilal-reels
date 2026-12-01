@@ -1,3 +1,5 @@
+> **1 Dec 2026: what goes in today's slate (order, reposts, crossings, fill) is defined in tools/SLOTS.md — read it first; it wins over anything below about picking.**
+
 # Poster for @ilalstories (second account, Hilal approved 26 Nov 2026)
 
 Follow tools/POSTER.md exactly, with these differences:

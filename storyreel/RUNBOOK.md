@@ -6,7 +6,7 @@ publishes the queue as MANUAL Trial Reels with NO caption, as many as Instagram 
 DAILY TARGET (Hilal, 1 Dec: "for ilal we want only great clips, u can make even 9 daily"): @_ilal_ posts ONLY fresh clips
 from these runs, so aim for 9+ new winner-formula clips per Toronto day: each run makes up to 2 clips (Claude's call, 1 Dec: reposts of winners now carry volume, so fresh clips go for quality —
 12 a day) until 12 new clips have been queued today, winner-list stories first (t_11yIcRc8M moments first), then stop for the
-day. If @_ilal_ had to fill 3+ slots with reposts two days running, raise to 3 per run / 18 a day. Goal: a buffer of great clips so @_ilal_ always has 9 fresh ones. The STOCK GATE still applies.
+day. If @_ilal_ needed SLOTS.md steps 4/5 for 3+ slots two days running, raise to 3 per run / 18 a day (tools/SLOTS.md §6). Goal: a buffer of great clips so @_ilal_ always has 9 fresh ones. The STOCK GATE still applies.
 (Old line:) NO DAILY TARGET (Hilal, 23 Nov: "we are unlimited"): every run makes one clip, all day (9:00–23:00). The poster still
 posts only 9 a day; the extra clips build the pool the slate ranks from (better top 6), the repost/winners stock and TikTok.
 

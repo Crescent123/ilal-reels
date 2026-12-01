@@ -1,3 +1,5 @@
+> **1 Dec 2026: what goes in today's slate (order, reposts, crossings, fill) is defined in tools/SLOTS.md — read it first; it wins over anything below about picking.**
+
 # Trial-reel poster runbook (one run = at most one post from the day's slate; runs at :04/:24/:44)
 
 > TWO ACCOUNTS (26 Nov): lines in tools/post_log.jsonl with "account": "stories" belong to @ilalstories (tools/POSTER_STORIES.md).
