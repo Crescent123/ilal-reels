@@ -5795,7 +5795,71 @@
   "moments": []
  },
  "zKtD4s-kxyQ": {
-  "reserved": "2026-12-01T19:43:46Z",
-  "maker": "A"
+  "mined": "2026-12-01",
+  "maker": "A",
+  "note": "Narrator (Farid, named ~140) has an affair with his married boss (woman, 40s, named 'Meryem' at 13.9/25.7/260) in a Casablanca office. First clip (28 Oct) = the wine night at the office (~136-200), found from its old image job. Later: secret meetings, bar, her flat (sexual), she breaks it off, her husband confronts her at work, gossip, HR inquiry, he's demoted and she's fired. Narrator cheats with a married woman (T2=0) and sexual content from ~140 on, so only the opening is usable.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 32.0,
+    "end": 56.62,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بقات المديرة كتشوف فيا؟",
+    "status": "queued",
+    "date": "2026-12-01",
+    "file": "1796155139_story_s13_zKtD4s-kxyQ_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 259.0,
+    "end": 304.0,
+    "type": "secret",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "morning after the kiss, she avoids him then arrives dressed up: follows the affair (needs earlier clip, sexual)"
+   },
+   {
+    "k": 3,
+    "start": 304.0,
+    "end": 380.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "garden talk: 'it was a mistake' - affair, name"
+   },
+   {
+    "k": 4,
+    "start": 395.0,
+    "end": 545.0,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "secret dates, bar, her flat - sexual"
+   },
+   {
+    "k": 5,
+    "start": 650.0,
+    "end": 780.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "her husband storms out of her office, she cries 'he knows I cheat' - narrator is the lover (T2=0)"
+   },
+   {
+    "k": 6,
+    "start": 900.0,
+    "end": 1010.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "gossip, HR inquiry, demotion/firing - narrator's wrongdoing"
+   }
+  ]
  }
 }

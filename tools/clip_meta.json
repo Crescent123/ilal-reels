@@ -8489,5 +8489,38 @@
   "ws": 10,
   "ws_why": "+3 family woman (his mom) +1 question title +1 secret +2 aimed at narrator (she takes him and flees at night) +1 علاش +2 visible physical (packs suitcases at night, carries them down, hugs him in the taxi); not winner list",
   "note": "all Exp2 slots full: overflow SHORT (H8 leaning short). Cut 623.36-646.16 (voice 23.1 s): mom packs their things at night, slips out 5 min and comes back, goes down for a taxi, carries the suitcases down alone, they leave, long road, he wakes at 3 am scared, she holds him 'nothing is wrong'. Why she flees (the uncle/sorcerer) never said. Dropped the lead-in 612.9-622.5 (refers back to m3 and says where they go)."
+ },
+ "1796155139_story_s13_zKtD4s-kxyQ_m1.mp4": {
+  "story": "zKtD4s-kxyQ",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.72,
+  "made": "2026-12-01T19:59:00Z",
+  "maker": "A",
+  "test": null,
+  "ws": 5,
+  "ws_why": "+1 question title +1 secret (her hidden intention) +2 aimed at narrator (lingers at his desk staring, 'take a break') +1 علاش; boss = workplace, not family/house; staring = vague (0); not winner list",
+  "note": "all Exp2 slots full: overflow SHORT (H8 leaning short). Cut 32.0-56.62 (voice 24.9 s): late night at the office, his boss (woman, 40s) brings papers but doesn't leave, stands staring at him; he asks if she needs anything; 'no, keep working, take a break sometimes'; 'you'd say that's normal... but no, her voice wasn't normal or innocent'. Name spoken at 25.7 avoided. Ends before the wine night (first clip, Oct)."
  }
 }
