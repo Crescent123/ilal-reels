@@ -8755,5 +8755,43 @@
   "overflow": true,
   "test": null,
   "ws_why": "+2 winner-list story +1 secret +2 her lie (fake sick mom) aimed at the narrator -2 centres on the narrator's girlfriend"
+ },
+ "1796246549_story_s13_o6JR7LjP96Q_m3.mp4": {
+  "story": "o6JR7LjP96Q",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 48.88,
+  "made": "2026-12-02T21:35:00Z",
+  "maker": "B",
+  "test": null,
+  "title": "شنو قالت حماتي لراجلي؟",
+  "cut": [
+   726.65,
+   775.28
+  ],
+  "ws": 3,
+  "ws_why": "+3 family woman (mother-in-law) +1 question title +2 her act aimed at the narrator (retells the wife's English call to the husband and adds lies) -3 woman narrator; conflict type, verbal act (0); not winner list",
+  "note": "B 2 Dec: no new Drive uploads since 27 Nov; winner stories fully mined; highest todo moment o6JR m3, re-cut to fit LONG (all Exp2 slots full, draw verdict keeps 50/50, last 2 makes short). One piece 726.65-775.28 (starts right after m2's end, no overlap): mother-in-law retells the call in Arabic and adds her own, husband flares, Hilal admits he'd be suspicious too, she says nothing happened, 'married, in his mother's house, talking to an American', ends on 'the first thing he did...' before he smashes the phone. No name in first 8 s; scene set in Morocco."
  }
 }

@@ -5474,12 +5474,15 @@
    },
    {
     "k": 3,
-    "start": 785.66,
-    "end": 810.1,
+    "start": 726.65,
+    "end": 775.28,
     "type": "conflict",
     "score": 8,
     "hook": "شنو قالت حماتي لراجلي؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-02",
+    "file": "1796246549_story_s13_o6JR7LjP96Q_m3.mp4",
+    "note": "re-cut 2 Dec to the build-up before the husband's reaction (old plan 785.66-810.1, the aftermath, is unused)"
    },
    {
     "k": 4,
@@ -5501,8 +5504,7 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-02T21:13:33Z"
+  ]
  },
  "vTvtBhM4Fto": {
   "maker": "B",
