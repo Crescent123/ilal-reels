@@ -1,5 +1,14 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 1 Dec — daily loop (30 Nov at 24 h; 1 Dec at 3 h)
+- @_ilal_ 30 Nov at 24 h: 22.6K, 20.0K, 15.7K, 15.5K, 12.2K, 6.1K, 5.1K, 3.0K, 2.5K (no 40K+). Since 24 Nov: median 6.2K (n=61), 18 over 20K, 5 over 100K.
+- @_ilal_ 1 Dec at 3 h: 41.4K ("علاش ختو ولات كتبغي الماتشات؟"), 25.8K = the REPOST of the 606K clip (same account → works),
+  16.4K, 15.7K, 9.0K, 8.1K (lab→main xveraYYfnNA m1), 7.7K, 6.8K, 901 (lab→main t_11yIcRc8M m3).
+- CROSSINGS FLOP (H19): lab reposts of @_ilal_ clips at 3 h: 771 (the 1.26M clip!), 292, 247, 191, 188 vs fresh lab 1.7–2.3K.
+  Instagram buries the same video on a second account. Crossings paused (SLOTS §3); same-account reposts stay.
+- LAB 30 Nov at 24 h: 17.6K, 11.5K (qJ3CAp6BljQ m3/m1) → APPROVED. Lab clean 6 days → cap 11.
+- Followers: main 373,755 (+6,053 on 1 Dec), lab 56,478.
+
 ## 2 Dec — Experiment 2 verdict (length): DRAW. Main median short 12.2K vs long 5.1K (p 0.13), means reversed by long mega hits; shares/1K long 6.5 vs short 3.5. Keep alternating 50/50 to 9 Dec.
 
 ## 30 Nov — daily loop (29 Nov at 24 h; 30 Nov at 3 h)

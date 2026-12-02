@@ -1,6 +1,6 @@
 {
- "cap": 10,
- "clean_days": 5,
+ "cap": 11,
+ "clean_days": 6,
  "last_block": null,
  "history": [
   {
@@ -33,6 +33,12 @@
    "posted": 5,
    "block": false,
    "note": "only 5 eligible clips (stock low)"
+  },
+  {
+   "date": "2026-12-01",
+   "cap": 10,
+   "posted": 9,
+   "block": false
   }
  ]
 }

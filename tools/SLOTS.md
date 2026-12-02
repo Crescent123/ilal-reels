@@ -26,6 +26,11 @@ hitting; very big ones also go to the other account."
 Never old/unscored stock on @_ilal_.
 
 ## 3. @ilalstories (lab) — cap from tools/lab_state.json, in this order
+2 Dec DATA (daily loop): the SAME video posted on the other account is buried — 1 Dec lab reposts of @_ilal_ clips did 771,
+292, 247, 191, 188 at 3 h (incl. the 1.26M clip) vs 1.7–2.3K for fresh lab clips; lab→@_ilal_ t_11yIcRc8M m3 (129K on the lab)
+did 901. Same-account reposts work (@_ilal_ repost of the 606K clip: 25.8K at 3 h). So until a 24 h read says otherwise:
+crossings (§1) and step 4/5 below are PAUSED; the lab order is 1 → 2 (own reposts only) → 3 → 6 (old stock, ~1.7K) and
+only then 4/5. @_ilal_ keeps approved lab clips (xveraYYfnNA m1 did 8.1K at 3 h) but no more than 1 a day until the 24 h read.
 1. Test clips (LAB TESTS).
 2. Crossings from @_ilal_ (BIG/MEGA, due) + the lab's own MEGA/BIG reposts that are due.
 3. FRESH clips not in today's @_ilal_ slate.
