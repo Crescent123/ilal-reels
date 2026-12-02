@@ -1,6 +1,10 @@
 # 2D story reel runbook (ilal Stories → Instagram Trial Reels)
 
-Goal per run: turn ONE new story from the Drive folder "Stories audio" into a 30–50 s vertical 2D reel in Hilal's own
+**2 Dec — READ FIRST: each run makes TWO clips (two moments; same story is fine), not one — see DAILY TARGET below. Do NOT make
+clips whose actor is the narrator's wife/girlfriend/fiancée (POSTER c0 drops them — wasted images). Every 2nd lab-test clip uses
+"cta":"follow" (H17). Story choice: H18 top format first.**
+
+Goal per run (old wording, the 2-clip rule above wins): turn ONE new story from the Drive folder "Stories audio" into a 30–50 s vertical 2D reel in Hilal's own
 voice (length from the clip's Experiment 2 slot: 20–30 s or 44–54 s) and ADD IT TO THE SHARED TRIAL QUEUE (branch "trial-queue"). Several story makers run in parallel; the poster task
 publishes the queue as MANUAL Trial Reels with NO caption, as many as Instagram allows. Story makers never publish.
 DAILY TARGET (Hilal, 1 Dec: "for ilal we want only great clips, u can make even 9 daily"): @_ilal_ posts ONLY fresh clips
