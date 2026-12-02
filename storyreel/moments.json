@@ -5480,12 +5480,14 @@
    },
    {
     "k": 4,
-    "start": 1228.6,
-    "end": 1252.9,
+    "start": 1205.3,
+    "end": 1252.95,
     "type": "secret",
     "score": 11,
-    "hook": "علاش عمتي ما بقاتش كتديني معاها؟",
-    "status": "todo"
+    "hook": "علاش خرجات عمتي بلا بيا؟",
+    "status": "queued",
+    "date": "2026-12-02",
+    "file": "1796226947_story_s14_o6JR7LjP96Q_m4.mp4"
    },
    {
     "k": 5,
@@ -5496,8 +5498,7 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-02T15:41:42Z"
+  ]
  },
  "vTvtBhM4Fto": {
   "maker": "B",
