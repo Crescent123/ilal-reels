@@ -1,5 +1,7 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 2 Dec — Experiment 2 verdict (length): DRAW. Main median short 12.2K vs long 5.1K (p 0.13), means reversed by long mega hits; shares/1K long 6.5 vs short 3.5. Keep alternating 50/50 to 9 Dec.
+
 ## 30 Nov — daily loop (29 Nov at 24 h; 30 Nov at 3 h)
 - @_ilal_ 29 Nov at 24 h: 1,255,827 (t_11yIcRc8M m2 — sister's friend staying in the house, 46 s) and 271.3K (t_11yIcRc8M m4, 29 s),
   then 27.8K, 14.0K, 6.0K, 6.0K, 4.2K. LAB same story m3: 128.8K at 24 h. One story = 1.65M plays in a day across 3 clips.

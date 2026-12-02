@@ -16,3 +16,12 @@ rejects stay. Slate: Exp2 clips first, 6 top by story score + 3 random, max 2 pe
 Outcome (24 h fixed-age snapshot): plays (primary), watched SECONDS and skip %; one-sided Mann–Whitney p < 0.05.
 Watched % is NOT the primary outcome here because it is biased toward short clips by construction.
 Also report: 20K+ rate per arm, shares per 1K, and the 72 h plays.
+
+## VERDICT 2 Dec 2026 — DRAW (keep 50/50 one more week)
+24 h plays, @_ilal_: short median 12.2K (n=27) vs long 5.1K (n=26); one-sided p short>long 0.13, long>short 0.87.
+Means go the other way (short 32K, long 83K) because the mega hits were long (1.26M at 46 s) and short (271K at 29 s).
+Both accounts: short 6.2K (n=45) vs long 5.1K (n=42), p 0.32. 20K+ rate 30% vs 31% (main). Shares per 1K: long 6.5 vs
+short 3.5 (main). 72 h: short 6.3K vs long 4.0K, p 0.28. Watch-seconds data mixes units across sources — not used.
+→ Neither length wins. Makers keep alternating 50/50 for another week (to 9 Dec); then re-read. Story-score ranking:
+already dropped 28 Nov (H14: rho −0.57/−0.73) — the slate order is now tools/SLOTS.md. Next experiment: H17 (follow end
+slide on the lab, 2–6 Dec).
