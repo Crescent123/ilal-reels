@@ -5544,13 +5544,16 @@
    },
    {
     "k": 4,
-    "start": 902.0,
-    "end": 960.0,
+    "start": 904.46,
+    "end": 933.85,
     "type": "conflict",
     "score": 7,
     "hook": "علاش جات طليقتي لعندي؟",
-    "status": "todo",
-    "note": "ex-wife waits for him outside work, apologises, asks him to call Ibrahim and explain; 'ابراهيم' at 929"
+    "status": "queued",
+    "note": "ex-wife waits for him outside work, apologises, asks him to call Ibrahim and explain; 'ابراهيم' at 929",
+    "date": "2026-12-02",
+    "file": "1796255748_story_s11_vTvtBhM4Fto_m4.mp4",
+    "maker": "A"
    },
    {
     "k": 5,
@@ -5562,8 +5565,7 @@
     "status": "skip",
     "note": "advice/take"
    }
-  ],
-  "reserved": "2026-12-02T23:42:36Z"
+  ]
  },
  "qJ3CAp6BljQ": {
   "mined": "2026-11-30",
