@@ -5929,7 +5929,61 @@
   ]
  },
  "g-ChhnfJix4": {
-  "reserved": "2026-12-02T01:14:29Z",
-  "maker": "B"
+  "mined": "2026-12-01",
+  "maker": "B",
+  "note": "Narrator (named Ayoub at 1 s) is sterile; wife wants a child, he learns azoospermia (~255 s), wife humiliates him and proposes marrying someone else to have a child (384-405), divorce 2018; then single, a girl claims she is pregnant by him (514-538), she confesses she does this to guys for abortion money (546-562, reveal); later a girl from Facebook who also cannot have kids (562-605, they marry). First clip (17 Oct) location unknown, assume 0-90 s. Mostly a wife story (H12).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 384.9,
+    "end": 405.7,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو طلبات مني مراتي؟",
+    "status": "todo",
+    "why": "wife: 'marry me off to someone, I have a child with him, divorce and come back to you'; wife clip (c0 risk), ~21 s short"
+   },
+   {
+    "k": 2,
+    "start": 514.25,
+    "end": 538.92,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش قالت ليا حاملة وأنا عقيم؟",
+    "status": "queued",
+    "date": "2026-12-01",
+    "file": "1796174598_story_s8_g-ChhnfJix4_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 538.9,
+    "end": 562.2,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "the reveal of k2 (she does it with guys for money)"
+   },
+   {
+    "k": 4,
+    "start": 562.2,
+    "end": 605.2,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "new partner also infertile - wholesome twist, ends on outro"
+   },
+   {
+    "k": 5,
+    "start": 206.6,
+    "end": 233.5,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "doctor visit, wife story, low hook"
+   }
+  ]
  }
 }

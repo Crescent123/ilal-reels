@@ -8588,5 +8588,38 @@
   "ws": 10,
   "ws_why": "+3 family woman (his mom) +1 question title +1 secret +2 aimed at narrator (the 'jinn' in her says: that boy, I can't stand him, get him away) +1 علاش +2 visible physical (shouts in a man's voice, points at the door); not winner list",
   "note": "all Exp2 slots full: overflow SHORT (as today's other clips). One piece 299.0-323.2 (voice 24.35 s), right after m1 (266.25-294.8), no overlap: they call the faqih for mom, he sends everyone out, shuts the door, holds her head and reads, talks to 'the one living in her'; the boy listens at the door and hears a man's voice from her: that boy, I can't stand him, get him away. Cut before the faqih answers/the abuse reveal (far later, never shown). 'Ahmed' spoken at 10.6 s (309.58), faqih's name not in clip. Village in Morocco. Reused B's transcript (ai job 1796159934_2101122750)."
+ },
+ "1796174598_story_s8_g-ChhnfJix4_m2.mp4": {
+  "story": "g-ChhnfJix4",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.92,
+  "made": "2026-12-02T01:24:51Z",
+  "maker": "B",
+  "test": null,
+  "ws": 5,
+  "ws_why": "+2 her odd act aimed at the narrator (claims she is pregnant by him) +1 question title +1 secret +1 علاش title; not a family woman; she is a casual partner, never called girlfriend/wife (if the poster counts her as girlfriend under c0, ws would be 3)",
+  "note": "B 2 Dec: family-woman pool exhausted (all winner stories fully mined, no new Drive uploads), so mined an unmined used story. Clip 514.25-538.92: a girl he sees says she is pregnant, test positive, he redoes his tests: still sterile; he tells her 'I want the child and I am its father' - cut before she confesses she does this to guys for money."
  }
 }
