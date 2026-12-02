@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-02",
+ "account": "stories",
+ "built": "2026-12-02T18:24:36Z",
+ "note": "Built per SLOTS.md §3 with the 2 Dec note (crossings + steps 4/5 paused; order 1 → 2 own reposts → 3 → 6). cap 11 (lab_state). 1 tests: none (no clip_meta test names an active hypothesis). 2 lab's own MEGA/BIG reposts due: 7dd81A4zfu4 m8 129.9K (BIG, lab 26 Nov, never reposted) - src ig (not on trial-posted, Stories media_scan); 7dd81A4zfu4 m7 561K skipped (in today's @_ilal_ slate as approved), t_11yIcRc8M m3 skipped (last post = 1 Dec lab→main crossing at 901, chain ended). 3 fresh: 0 - the 5 ws>=5 clips not in @_ilal_'s slate are all c0 wife-actor drops (nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9). 6 old stock fill by v4, max 2/story, c0 checked via moments.json hooks / first-frame titles: dropped YA-w9mM73fI m7 (wife's 'sister' brought by wife - ambiguous), s-gDstpbBGM m3 (story cap), vTvtBhM4Fto m1, g-ChhnfJix4 m1 (wife actor). Reserve: 1794511396_story_s7_cPDG8s0gvKs.mp4 (v4 11, Hajj's wife in hammam).",
+ "items": [
+  {
+   "file": "1795548220_story_s12_7dd81A4zfu4_m8.mp4",
+   "pick": "repost",
+   "tier": "BIG",
+   "repost_n": 1,
+   "src": "ig",
+   "video_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOpuzzt0pkeTK2X_v93ISRZL5gqZty3b55QLDvzeZVV1PvLtA7hAm0cE2I10dXSyFB0qXuWwnENUvD6EsezgbsuJXyaomE2zEqBt1I.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=1Pz34JJSr4kQ7kNvwGK9qtJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4MjY2MDA4NjU2NDc1OSwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b938dc7d4cd6e64&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yREJEMzhFQjVCRTY0NkVEODBDNDUxMTQ4MDc5QjQ4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzEwMkU0OEE2ODU4OTQwQTQ5RjI0QkU2OEQ1NUI3RjUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaunubL2pf9BRUCKAJDMywXQD27peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=b0fhkDhRB87ZNRtJnKdF4g&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQL7X9cH4zbHRFrXPoSiRaNkGMq5q8G9ikwCvxtf4qNyL_I_dyrEUZIUlR__HY_AHB-Gb2pHa28gsA&_nc_enc=UwMH4DSW6CBmvCkI_VpJwfPtjDxEZIKXXyaldLZHfi-a757z1YNGXd3bmOzsifTWOMC3fMfGTdb9vFJ1ur3KOxXR2jzzHbYlEm_VAdcJQvz8WOSeLA7fa4hbnNPlyuqqKsqy3-UBnQ-wuS5g&oh=00_AQX9eneW5F9rLBtzY6ZjQpRSrnoLYMiiYbnzhE8AKfuwXg&oe=6B123EB0",
+   "orig_sc": "DgN8haYhnQ4",
+   "orig_plays": 129900,
+   "v4": 12,
+   "arm": null,
+   "pos": 1
+  },
+  {
+   "file": "1794804565_story_s7_7dd81A4zfu4_m5.mp4",
+   "pick": "fill",
+   "v4": 14,
+   "T1": 2,
+   "length": 43.6,
+   "arm": null,
+   "pos": 2
+  },
+  {
+   "file": "1794842727_story_s8_s-gDstpbBGM_m1.mp4",
+   "pick": "fill",
+   "v4": 14,
+   "T1": 2,
+   "length": 53.0,
+   "arm": null,
+   "pos": 3
+  },
+  {
+   "file": "1794927049_story_s7_s-gDstpbBGM_m2.mp4",
+   "pick": "fill",
+   "v4": 13,
+   "T1": 2,
+   "length": 51.4,
+   "arm": null,
+   "pos": 4
+  },
+  {
+   "file": "1793203181_story_s7_qXGc5bUb1OU.mp4",
+   "pick": "fill",
+   "v4": 12,
+   "T1": 1,
+   "length": 52.1,
+   "arm": null,
+   "pos": 5
+  },
+  {
+   "file": "1793893976_story_s7_otTS1qJnVhc.mp4",
+   "pick": "fill",
+   "v4": 12,
+   "T1": 1,
+   "length": 46.4,
+   "arm": null,
+   "pos": 6
+  },
+  {
+   "file": "1794239817_story_s7_xveraYYfnNA.mp4",
+   "pick": "fill",
+   "v4": 12,
+   "T1": 2,
+   "length": 51.6,
+   "arm": null,
+   "pos": 7
+  },
+  {
+   "file": "1794443163_story_s8_iK2cmT4V44Y.mp4",
+   "pick": "fill",
+   "v4": 12,
+   "T1": 1,
+   "length": 54.0,
+   "arm": null,
+   "pos": 8
+  },
+  {
+   "file": "1795272866_story_s12_L8p5gnqtTTY_m6.mp4",
+   "pick": "fill",
+   "v4": 12,
+   "T1": 1,
+   "length": 51.9,
+   "arm": {
+    "build": 1,
+    "ending": 0
+   },
+   "pos": 9
+  },
+  {
+   "file": "1792824123_story_s7_QKC5nn4s9f0.mp4",
+   "pick": "fill",
+   "v4": 11,
+   "T1": 2,
+   "length": 50.3,
+   "arm": null,
+   "pos": 10
+  },
+  {
+   "file": "1792827796_story_s7_z9IZlaKQAHU.mp4",
+   "pick": "fill",
+   "v4": 11,
+   "T1": 1,
+   "length": 52.0,
+   "arm": null,
+   "pos": 11
+  }
+ ]
+}
