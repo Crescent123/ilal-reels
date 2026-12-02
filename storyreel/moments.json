@@ -5939,13 +5939,16 @@
   "moments": [
    {
     "k": 1,
-    "start": 384.9,
-    "end": 405.7,
+    "start": 384.85,
+    "end": 407.96,
     "type": "secret",
     "score": 9,
-    "hook": "شنو طلبات مني مراتي؟",
-    "status": "todo",
-    "why": "wife: 'marry me off to someone, I have a child with him, divorce and come back to you'; wife clip (c0 risk), ~21 s short"
+    "hook": "علاش بغات مراتي تتزوج بواحد آخر؟",
+    "status": "queued",
+    "why": "wife: 'marry me off to someone, I have a child with him, divorce and come back to you'; wife clip (c0 risk), ~21 s short",
+    "date": "2026-12-02",
+    "file": "1796232417_story_s12_g-ChhnfJix4_m1.mp4",
+    "maker": "B"
    },
    {
     "k": 2,
@@ -5988,7 +5991,6 @@
     "status": "skip",
     "why": "doctor visit, wife story, low hook"
    }
-  ],
-  "reserved": "2026-12-02T17:13:58Z"
+  ]
  }
 }

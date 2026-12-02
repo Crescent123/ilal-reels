@@ -8685,5 +8685,38 @@
   "ws": 5,
   "ws_why": "+3 family woman (aunt) +1 question title +1 secret +1 علاش title +2 her act aimed at the narrator (goes out with him and leaves her behind) -3 woman narrator",
   "note": "A 2 Dec: no new Drive uploads; highest todo moment (o6JR m4, est. 11), re-cut so it stands alone. All Exp2 slots full, draw verdict keeps 50/50 and 9 of the last 12 makes were short, so LONG. One piece 1205.3-1252.95 (voice 47.9 s): her date tells her he likes her aunt, she wakes the aunt, aunt refuses then is convinced, chats with him all night, next day goes out with him alone without her; cut before 'a month later he proposed'. No names; set in Morocco. Does not overlap m1 (1164-1188)."
+ },
+ "1796232417_story_s12_g-ChhnfJix4_m1.mp4": {
+  "story": "g-ChhnfJix4",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.42,
+  "made": "2026-12-02T17:27:00Z",
+  "maker": "B",
+  "test": null,
+  "ws": 3,
+  "ws_why": "+1 question title +1 secret +2 her act aimed at the narrator (asks him to marry her off to another man to have a child, taunts she could come back pregnant from a stranger) +1 علاش title -2 centres on 'my wife'; not family/house woman; verbal act only (0); not winner list",
+  "note": "B 2 Dec: no new Drive uploads (checked, none since 28 Nov), family-woman todo moments all woman-narrated or used; took highest todo (g-ChhnfJix4 m1, est. 9). All Exp2 slots full, last 2 makes long -> SHORT. One piece 384.85-407.96 (voice 23.4 s): one day she said marry me to someone, I have a child with him, divorce and come back to you; another time: imagine I come to you pregnant from a man in the street, what would you do; cut on 'I felt humiliated' before his advice part. No names (Ayoub at 1 s is outside); Casablanca/Morocco. No overlap with m2 (514-539)."
  }
 }
