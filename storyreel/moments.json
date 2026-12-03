@@ -5640,9 +5640,30 @@
     "hook": "",
     "status": "skip",
     "why": "Turkey trip (abroad) + take"
+   },
+   {
+    "k": 7,
+    "start": 866.05,
+    "end": 890.5,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بغات السيدة تشوفني؟",
+    "status": "queued",
+    "date": "2026-12-02",
+    "file": "1796270982_story_s12_qJ3CAp6BljQ_m7.mp4"
+   },
+   {
+    "k": 8,
+    "start": 845.5,
+    "end": 866.0,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش ما بغاتش السيدة تنساني؟",
+    "status": "skip",
+    "why": "overlaps m7 / short build-up only"
    }
   ],
-  "reserved": "2026-12-03T03:42:58Z"
+  "mined2": "2026-12-02"
  },
  "O7fBehxZCjU": {
   "mined": "2026-11-30",
