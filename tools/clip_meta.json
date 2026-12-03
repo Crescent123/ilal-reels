@@ -9013,5 +9013,43 @@
   "ws": 1,
   "ws_why": "+1 question title; actor is a stranger (asks dad for mom's hand thinking she is his daughter), mom is the object not the actor; not winner list; twist/comic moment",
   "note": "A 3 Dec: no new Drive uploads; winner stories exhausted; re-read iXmznDnI6Bg gaps (nothing new, released). All Exp2 slots full, last make short -> LONG. One piece 216.80-262.56 (voice 45.9 s): out in Marrakech, mom ~30 at the peak of her beauty, dad not jealous, all Marrakech looks at her, a big black car stops, a nervous man walks to dad: 'uncle, with all respect, if your daughter isn't married I want to propose' - 'you'd burst out laughing'; cut before dad answers 'this is my wife'. Comic, no names. Transcript reused from ai-out 1796312757."
+ },
+ "1796333153_story_s11_5cES3XSUDt8_m2.mp4": {
+  "story": "5cES3XSUDt8",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.86,
+  "made": "2026-12-03T21:27:00Z",
+  "maker": "B",
+  "test": null,
+  "title": "مراتي حاملة وأنا فمراكش؟",
+  "cut": [
+   1219.3,
+   1243.95
+  ],
+  "ws": 2,
+  "ws_why": "+1 question title +1 secret +2 her lie is aimed at the narrator (pregnancy announced while he was away 3 months) -2 centres on 'my wife'; not winner list",
+  "note": "B 3 Dec: all Exp2 slots filled -> overflow, short (last clip long). Winner stories / H18 / new uploads all mined; story from used.json case c."
  }
 }
