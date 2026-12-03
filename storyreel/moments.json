@@ -6031,13 +6031,16 @@
   "moments": [
    {
     "k": 1,
-    "start": 216.4,
-    "end": 262.6,
+    "start": 216.8,
+    "end": 262.56,
     "type": "twist",
     "score": 10,
     "hook": "شنو طلب هاد السيد من بابا؟",
-    "status": "todo",
-    "why": "stranger asks dad for his \"daughter\" = mom (comic); end before dad answers"
+    "status": "queued",
+    "why": "stranger asks dad for his \"daughter\" = mom (comic); end before dad answers",
+    "date": "2026-12-03",
+    "file": "1796328764_story_s11_G5L7FvdIxcA_m1.mp4",
+    "maker": "A"
    },
    {
     "k": 2,
@@ -6103,7 +6106,6 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-03T20:04:24Z"
+  ]
  }
 }

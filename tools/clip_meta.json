@@ -8975,5 +8975,43 @@
   "ws": 7,
   "ws_why": "+3 family woman (mom hid dad's first family) +1 question title +1 secret +2 hidden from the narrator; dad is the other actor; not winner list",
   "note": "B 3 Dec: no new Drive uploads (checked); all Exp2 slots full, last make long -> SHORT. One piece 1026.86-1054.85 (voice 28.2 s): 'before he married mom he had a family', mom knew and hid it from us, five kids in a poor neighbourhood, the eldest nearly 40; cut before the visit. Marrakech, no names."
+ },
+ "1796328764_story_s11_G5L7FvdIxcA_m1.mp4": {
+  "story": "G5L7FvdIxcA",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.9,
+  "made": "2026-12-03T20:14:06Z",
+  "maker": "A",
+  "test": null,
+  "title": "شنو طلب هاد السيد من بابا؟",
+  "cut": [
+   216.8,
+   262.56
+  ],
+  "ws": 1,
+  "ws_why": "+1 question title; actor is a stranger (asks dad for mom's hand thinking she is his daughter), mom is the object not the actor; not winner list; twist/comic moment",
+  "note": "A 3 Dec: no new Drive uploads; winner stories exhausted; re-read iXmznDnI6Bg gaps (nothing new, released). All Exp2 slots full, last make short -> LONG. One piece 216.80-262.56 (voice 45.9 s): out in Marrakech, mom ~30 at the peak of her beauty, dad not jealous, all Marrakech looks at her, a big black car stops, a nervous man walks to dad: 'uncle, with all respect, if your daughter isn't married I want to propose' - 'you'd burst out laughing'; cut before dad answers 'this is my wife'. Comic, no names. Transcript reused from ai-out 1796312757."
  }
 }
