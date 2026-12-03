@@ -8899,5 +8899,43 @@
   "ws": 7,
   "title": "علاش بغات السيدة تشوفني؟",
   "maker": "A"
+ },
+ "1796313498_story_s14_G5L7FvdIxcA_m3.mp4": {
+  "story": "G5L7FvdIxcA",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.48,
+  "made": "2026-12-03T15:57:00Z",
+  "maker": "A",
+  "test": null,
+  "title": "علاش ما رجعش بابا للدار؟",
+  "cut": [
+   969.06,
+   1021.1
+  ],
+  "ws": 2,
+  "ws_why": "+1 question title +1 secret/main hook (amnesiac dad vanishes, found living with his hidden first family); actor is the father, not a family/house woman; not winner list",
+  "note": "A 3 Dec: no new Drive uploads since 25 Nov (checked); XETMK2uvliw m3 skipped (story killed, woman-narrated). All Exp2 slots full, last make short -> LONG. One piece 969.06-1021.10 (voice 52.5 s): day 3 dad insists on going to work alone, never comes back, boss says he was fine and left for home, police report, family finds him happy, he stares: 'who are you? I was always with my family'; cut before 'what's going on... before marrying mom he had a family' (1025). Marrakech, no names ('فلان' at 1003 is a placeholder, after 8 s). Audio cache was gone: re-fetched (Drive 1ElAvAWKwyoZ_1AF_k5j8fAW5T-dqdOXy)."
  }
 }

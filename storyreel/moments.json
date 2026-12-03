@@ -6052,13 +6052,15 @@
    },
    {
     "k": 3,
-    "start": 974.6,
-    "end": 1024.9,
+    "start": 969.06,
+    "end": 1021.1,
     "type": "secret",
     "score": 11,
     "hook": "علاش ما رجعش بابا للدار؟",
-    "status": "todo",
-    "why": "day 3 he goes to work alone and vanishes, police, found, \"who are you? I was always with my family\"; cut before the reveal (name-like word at ~1003, after 8 s)"
+    "status": "queued",
+    "why": "day 3 he goes to work alone and vanishes, police, found, \"who are you? I was always with my family\"; cut before the reveal (name-like word at ~1003, after 8 s)",
+    "date": "2026-12-03",
+    "file": "1796313498_story_s14_G5L7FvdIxcA_m3.mp4"
    },
    {
     "k": 4,
@@ -6098,7 +6100,6 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-03T15:43:30Z"
+  ]
  }
 }
