@@ -1,5 +1,17 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 2 Dec — daily loop (1 Dec at 24 h; 2 Dec at 3 h)
+- SAME-ACCOUNT REPOST WORKS: the 606K clip (lCzehIOldVQ m10) reposted on @_ilal_ = 152.8K at 24 h (BIG → reposts again from 4 Dec).
+  2 Dec @_ilal_ reposts at 3 h: 15.6K, 6.9K, 6.8K, 4.7K. Lab's own repost of its 160K clip: 2.5K at 3 h.
+- CROSSINGS (H19) at 24 h: main→lab 844, 300, 257, 199, 195 → dropped for good. Lab→main: 623K lab clip 16.9K at 3 h on main,
+  xveraYYfnNA m1 17.0K at 24 h, t_11yIcRc8M m3 954 → keep, max 2/day, not a story main posted in the last 3 days.
+- @_ilal_ 1 Dec at 24 h: 152.8K (repost), 121.2K (fresh "علاش ختو ولات كتبغي الماتشات؟" → winner list), 30.9K, 23.5K, 18.2K, 17.6K,
+  17.0K, 13.6K, 954. Since 24 Nov: median 11.9K at 24 h (n=70; was 6.2K two days ago), 22 over 20K, 7 over 100K.
+- LAB: old-stock fill clips are doing fine (6.9K, 5.2K at 3–24 h) — better than crossings. No lab clip ≥15K on 1 Dec → none approved
+  (dropped the "top 2" approval rule). Lab clean 7 days.
+- Followers: main 374,785 (+1,030 on 2 Dec), lab 56,894.
+- Makers still make 1 clip/run (their scheduled prompts likely say one) — ~7/day; @_ilal_ fills 9 with same-account reposts.
+
 ## 1 Dec — daily loop (30 Nov at 24 h; 1 Dec at 3 h)
 - @_ilal_ 30 Nov at 24 h: 22.6K, 20.0K, 15.7K, 15.5K, 12.2K, 6.1K, 5.1K, 3.0K, 2.5K (no 40K+). Since 24 Nov: median 6.2K (n=61), 18 over 20K, 5 over 100K.
 - @_ilal_ 1 Dec at 3 h: 41.4K ("علاش ختو ولات كتبغي الماتشات؟"), 25.8K = the REPOST of the 606K clip (same account → works),

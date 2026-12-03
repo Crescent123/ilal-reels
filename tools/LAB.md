@@ -26,3 +26,5 @@ analyze both accounts → update tools/HYPOTHESES.md (evidence per hypothesis) �
 (≥15 clips or 2 days in a row, or a clear effect) → apply (RUNBOOK / POSTER / ws / lab cap) → log in tools/LEARNINGS.md
 → queue new hypotheses as lab tests (status "active", the makers tag clips for them) → repeat.
 Never re-test a hypothesis marked "kept" or "dropped" unless the ledger says why (stops us circling back).
+
+- 3 Dec: approval = ≥15K at 24 h ONLY (the 'or top 2 of the day' rule is dropped — on weak days it approved 2–5K clips).

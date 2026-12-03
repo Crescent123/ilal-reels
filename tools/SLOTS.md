@@ -7,8 +7,8 @@ hitting; very big ones also go to the other account."
 ## 1. Clip tiers (by the clip's LAST post, 24 h plays, either account; same file name = same clip)
 | tier   | last post at 24 h | repost again after | goes to the other account |
 |--------|-------------------|--------------------|---------------------------|
-| MEGA   | ≥ 400K            | 3 days             | yes, the next day         |
-| BIG    | ≥ 100K            | 3 days             | yes, the next day         |
+| MEGA   | ≥ 400K            | 3 days             | lab→@_ilal_ only (H19)    |
+| BIG    | ≥ 100K            | 3 days             | lab→@_ilal_ only (H19)    |
 | WIN    | ≥ 40K             | 3 days, ONCE       | no                        |
 - Chain: a repost that does ≥100K at 24 h re-arms the clip (it's BIG/MEGA again → another repost 3+ days later, and so on).
   A repost under 100K ends the chain (a WIN clip gets exactly one repost). Never the same clip twice within 3 days on one
@@ -26,11 +26,11 @@ hitting; very big ones also go to the other account."
 Never old/unscored stock on @_ilal_.
 
 ## 3. @ilalstories (lab) — cap from tools/lab_state.json, in this order
-2 Dec DATA (daily loop): the SAME video posted on the other account is buried — 1 Dec lab reposts of @_ilal_ clips did 771,
-292, 247, 191, 188 at 3 h (incl. the 1.26M clip) vs 1.7–2.3K for fresh lab clips; lab→@_ilal_ t_11yIcRc8M m3 (129K on the lab)
-did 901. Same-account reposts work (@_ilal_ repost of the 606K clip: 25.8K at 3 h). So until a 24 h read says otherwise:
-crossings (§1) and step 4/5 below are PAUSED; the lab order is 1 → 2 (own reposts only) → 3 → 6 (old stock, ~1.7K) and
-only then 4/5. @_ilal_ keeps approved lab clips (xveraYYfnNA m1 did 8.1K at 3 h) but no more than 1 a day until the 24 h read.
+3 Dec VERDICT (24 h, H19): @_ilal_ clips reposted on the lab are BURIED — 844 (the 1.26M clip), 300, 257, 199, 195 at 24 h
+vs fresh/old-stock lab clips 1.8–5.2K. So: NO @_ilal_ → lab crossings and NO steps 4/5 below, permanently. Lab → @_ilal_ is mixed
+(623K lab clip did 16.9K at 3 h on @_ilal_, xveraYYfnNA m1 17.0K at 24 h, but t_11yIcRc8M m3 only 954 — 3rd clip of a story
+@_ilal_ had just posted twice): keep approved lab clips on @_ilal_, max 2 a day, never a story @_ilal_ posted in the last 3 days.
+Lab order: 1 → 2 (lab's OWN reposts only) → 3 → 6.
 1. Test clips (LAB TESTS).
 2. Crossings from @_ilal_ (BIG/MEGA, due) + the lab's own MEGA/BIG reposts that are due.
 3. FRESH clips not in today's @_ilal_ slate.
