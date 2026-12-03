@@ -6064,13 +6064,16 @@
    },
    {
     "k": 4,
-    "start": 1024.5,
-    "end": 1068.5,
+    "start": 1026.86,
+    "end": 1054.85,
     "type": "secret",
     "score": 8,
-    "hook": "شكون هاد العائلة لي عند بابا؟",
-    "status": "todo",
-    "why": "reveal: secret first family, mom knew; reveal-heavy"
+    "hook": "شنو خبات علينا ماما على بابا؟",
+    "status": "queued",
+    "why": "reveal: secret first family, mom knew; reveal-heavy",
+    "date": "2026-12-03",
+    "file": "1796318603_story_s14_G5L7FvdIxcA_m4.mp4",
+    "maker": "B"
    },
    {
     "k": 5,
@@ -6100,7 +6103,6 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-03T17:12:00Z"
+  ]
  }
 }
