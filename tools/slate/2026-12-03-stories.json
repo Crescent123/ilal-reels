@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-03",
+ "account": "stories",
+ "built": "2026-12-03T18:23:40Z",
+ "note": "Built per SLOTS.md §3 (3 Dec verdict: no @_ilal_->lab crossings, no steps 4/5). cap 11 (lab_state). 1 tests: none (only H10-tagged clips, H10 parked; no H17-tagged clip in queue). 2 lab's own MEGA/BIG reposts due: none (7dd81A4zfu4 m8 reposted on lab 2 Dec, 7dd m7 last post main 2 Dec, t_11yIcRc8M m2/m3/m4 last posts 1 Dec under 100K). 3 fresh (c0 + ws>=5) not in @_ilal_ slate: 0 - nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4, TNtq2upOdnE m1, VHgFPkz9Cxw m9 are c0 wife-actor drops (as 2 Dec). 6 old stock fill by v4, max 2/story; c0 dropped YA-w9mM73fI m7 (ambiguous, as 2 Dec), vTvtBhM4Fto m1, g-ChhnfJix4 m1 (wife actor), vTvtBhM4Fto m4 (ex-wife actor, precaution). c0 checked by moments.json hooks / first-frame titles (lkTT = rich man's girlfriend, not narrator's; cPDG8 = Hajj's wife). o6JR7 m3 is a woman narrator (H10 parked) with the mother-in-law as actor. G5L7FvdIxcA m4 is on today's @_ilal_ slate; m2/m3 here are different moments. Reserve: 1792902958_story_s7_B4gI60tE8M4.mp4 (v4 9).",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1796313498_story_s14_G5L7FvdIxcA_m3.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 14,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": null
+  },
+  {
+   "pos": 2,
+   "file": "1796246549_story_s13_o6JR7LjP96Q_m3.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 13,
+   "story": 4,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": null
+  },
+  {
+   "pos": 3,
+   "file": "1794844253_story_s7_s-gDstpbBGM_m3.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 12,
+   "story": 4,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 4,
+   "file": "1796261191_story_s12_G5L7FvdIxcA_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "status": null
+  },
+  {
+   "pos": 5,
+   "file": "1794511396_story_s7_cPDG8s0gvKs.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 11,
+   "story": 4,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 6,
+   "file": "1794928803_story_s7_YA-w9mM73fI_m9.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 11,
+   "story": 4,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 7,
+   "file": "1794939716_story_s7_fetOcS0fBSg_m5.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 11,
+   "story": 5,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 8,
+   "file": "1793059076_story_s7__-Cv0tlsQsM.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 10,
+   "story": 3,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 9,
+   "file": "1793069366_story_s7_1Pve0786FjI.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 10,
+   "story": 4,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 10,
+   "file": "1793370585_story_s7_lkTTmSs4pP4.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 10,
+   "story": 4,
+   "arm": null,
+   "status": null
+  },
+  {
+   "pos": 11,
+   "file": "1796088837_story_s10_qJ3CAp6BljQ_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "status": null
+  }
+ ]
+}
