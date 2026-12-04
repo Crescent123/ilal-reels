@@ -6115,13 +6115,15 @@
   "moments": [
    {
     "k": 1,
-    "start": 1160.52,
-    "end": 1208.94,
+    "start": 1157.92,
+    "end": 1209.0,
     "type": "secret",
     "score": 10,
     "hook": "علاش مراتي ولات كتهرب مني؟",
-    "status": "todo",
-    "why": "long ~48 s: when he leaves for Marrakech the wife is unhappy, keeps her old tablet, refuses a new phone; two weeks in she stops answering, dodges, cuts calls, says the tablet is weak; 'why would I doubt my wife'. Wife (ws -2)."
+    "status": "queued",
+    "why": "long ~48 s: when he leaves for Marrakech the wife is unhappy, keeps her old tablet, refuses a new phone; two weeks in she stops answering, dodges, cuts calls, says the tablet is weak; 'why would I doubt my wife'. Wife (ws -2).",
+    "date": "2026-12-04",
+    "file": "1796343018_story_s10_5cES3XSUDt8_m1.mp4"
    },
    {
     "k": 2,
@@ -6186,7 +6188,6 @@
     "status": "skip",
     "why": "take/advice"
    }
-  ],
-  "reserved": "2026-12-03T23:44:03Z"
+  ]
  }
 }
