@@ -9315,5 +9315,44 @@
    843.44
   ],
   "note": "B 4 Dec: all Exp2 slots full -> overflow; previous clip short -> LONG. No new Drive uploads; XETMK2uvliw m3 skipped (story killed, woman-narrated); took highest todo. One piece 789.86-843.44: he tells dad the card is blocked, dad believes him, a week of panic, dad demands his money, curses him, beats him, he confesses and dad throws him out; cut before the 'one month to bring my money' line. No names."
+ },
+ "1796428451_story_s11_xTFHdHxbyCA_m2.mp4": {
+  "story": "xTFHdHxbyCA",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.37,
+  "made": "2026-12-04T23:56:31Z",
+  "maker": "A",
+  "test": null,
+  "cta": null,
+  "title": "شنو دار لينا عمي فالليل؟",
+  "cut": [
+   93.38,
+   120.5
+  ],
+  "ws": 1,
+  "ws_why": "+1 question title about what he did; actor is the uncle (man), moment type twist, not winner list",
+  "note": "A 4 Dec: all Exp2 slots full -> overflow; previous clip long -> SHORT. Winner stories fully mined, no new Drive uploads, H10 parked so woman-narrated todos skipped; took best male-narrated todo. 'Hilal' spoken at 20.6 s (outside first 8 s)."
  }
 }

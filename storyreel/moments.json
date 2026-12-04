@@ -4470,13 +4470,16 @@
    },
    {
     "k": 2,
-    "start": 93.42,
-    "end": 132.24,
+    "start": 93.38,
+    "end": 120.5,
     "type": "twist",
     "score": 7,
-    "hook": "شنو شفت فالظلام ملي كنا صغار؟",
-    "status": "todo",
-    "why": "uncle scares the kids with jinn stories at night by the river, then a white figure behind me, I faint; ~39 s: fits neither length cleanly (could trim to a short 20-30 s); 'Hilal' spoken at 112.7 (name in first 8 s if started after 105)."
+    "hook": "شنو دار لينا عمي فالليل؟",
+    "status": "queued",
+    "why": "uncle scares the kids with jinn stories at night by the river, then a white figure behind me, I faint; ~39 s: fits neither length cleanly (could trim to a short 20-30 s); 'Hilal' spoken at 112.7 (name in first 8 s if started after 105).",
+    "date": "2026-12-04",
+    "file": "1796428451_story_s11_xTFHdHxbyCA_m2.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
@@ -4528,8 +4531,7 @@
     "status": "skip",
     "why": "morning after, divorce, reveals ending; Sweden after"
    }
-  ],
-  "reserved": "2026-12-04T23:43:02Z"
+  ]
  },
  "3cw7uqgowws": {
   "mined": "2026-11-26",
