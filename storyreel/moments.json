@@ -6389,12 +6389,15 @@
    {
     "k": 5,
     "start": 789.86,
-    "end": 848.12,
+    "end": 843.44,
     "type": "conflict",
     "score": 9,
     "hook": "علاش جرا عليا الواليد من الدار؟",
-    "status": "todo",
-    "why": "he lies to dad about the card, dad finds out, beats him and throws him out; narrator at fault (T2 0-1); long ~48-54 s, check start sentence"
+    "status": "queued",
+    "why": "he lies to dad about the card, dad finds out, beats him and throws him out; narrator at fault (T2 0-1); long ~48-54 s, check start sentence",
+    "date": "2026-12-04",
+    "file": "1796419503_story_s7_bQueVfCLG-Y_m5.mp4",
+    "maker": "B"
    },
    {
     "k": 6,
@@ -6416,7 +6419,6 @@
     "status": "skip",
     "why": "asks advice; advice type"
    }
-  ],
-  "reserved": "2026-12-04T21:14:53Z"
+  ]
  }
 }
