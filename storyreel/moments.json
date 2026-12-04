@@ -6340,6 +6340,81 @@
   ]
  },
  "bQueVfCLG-Y": {
-  "reserved": "2026-12-04T19:54:00Z"
+  "reserved": "2026-12-04T19:54:00Z",
+  "mined": "2026-12-04",
+  "maker": "A",
+  "note": "Gharb douar, narrator 28 (name at ~40). Brother steals 70K dh from dad's locked chest and vanishes; dad trusts the narrator to bank the rest; narrator dates a Casablanca girl (gf), rents a flat with dad's money, she takes his bank card and drains 40K+; dad beats him and throws him out; police catch her. All gf moments skipped (runbook: no gf-actor clips).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 496.48,
+    "end": 525.02,
+    "type": "secret",
+    "score": 15,
+    "hook": "شنو دار خويا بفلوس الواليد؟",
+    "status": "todo",
+    "why": "brother stole dad's money and vanished, dad near death of grief, only trusts me, asks me to keep the rest in my bank; short ~28.5 s"
+   },
+   {
+    "k": 2,
+    "start": 570.94,
+    "end": 599.52,
+    "type": "twist",
+    "score": 9,
+    "hook": "",
+    "status": "skip",
+    "why": "flexing on the Casablanca girlfriend with dad's money (gf actor, narrator at fault)"
+   },
+   {
+    "k": 3,
+    "start": 599.52,
+    "end": 640.82,
+    "type": "secret",
+    "score": 8,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend takes his card and vanishes (gf actor)"
+   },
+   {
+    "k": 4,
+    "start": 707.2,
+    "end": 770.86,
+    "type": "secret",
+    "score": 8,
+    "hook": "",
+    "status": "skip",
+    "why": "finds the card gone, 40K withdrawn (gf actor)"
+   },
+   {
+    "k": 5,
+    "start": 789.86,
+    "end": 848.12,
+    "type": "conflict",
+    "score": 9,
+    "hook": "علاش جرا عليا الواليد من الدار؟",
+    "status": "todo",
+    "why": "he lies to dad about the card, dad finds out, beats him and throws him out; narrator at fault (T2 0-1); long ~48-54 s, check start sentence"
+   },
+   {
+    "k": 6,
+    "start": 898.74,
+    "end": 950.58,
+    "type": "twist",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "police/court outcome of the girlfriend; reveals ending"
+   },
+   {
+    "k": 7,
+    "start": 993.24,
+    "end": 1020.34,
+    "type": "advice",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "asks advice; advice type"
+   }
+  ]
  }
 }
