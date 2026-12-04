@@ -6213,7 +6213,61 @@
   ]
  },
  "uOwl22S6k3c": {
-  "reserved": "2026-12-04T03:50:00Z",
-  "maker": "A"
+  "mined": "2026-12-04",
+  "maker": "A",
+  "note": "Beni Mellal narrator (24); girlfriend Lamia (named ~630, 717, 731, 843, 964) seen with a guy with a big motorbike; he later threatens her with intimate photos and goes to prison (narrator's own wrongdoing); she was secretly buying him the motorbike as a birthday gift. First clip (10 Nov) assumed 0-90 s. 0-220 intro + membership plug; 218-600 school/Beni Mellal digressions.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 617.96,
+    "end": 667.14,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو كانت كدير صاحبتي فالقهوة؟",
+    "status": "queued",
+    "date": "2026-12-03",
+    "file": "1796357521_story_s10_uOwl22S6k3c_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 733.04,
+    "end": 794.26,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "Hilal explains the motorbike was her secret birthday gift = the reveal; name at 731/733"
+   },
+   {
+    "k": 3,
+    "start": 862.92,
+    "end": 886.42,
+    "type": "conflict",
+    "score": 2,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator threatens her with intimate photos: his own wrongdoing, sexual, crime"
+   },
+   {
+    "k": 4,
+    "start": 1078.0,
+    "end": 1120.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "police arrive at home: crime, needs earlier context"
+   },
+   {
+    "k": 5,
+    "start": 1344.0,
+    "end": 1386.0,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "audios reveal she was buying him the motorbike: reveal of m1; name at 1347"
+   }
+  ]
  }
 }

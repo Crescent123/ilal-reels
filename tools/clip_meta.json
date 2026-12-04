@@ -9128,5 +9128,43 @@
   "ws": 7,
   "ws_why": "+3 family woman (the brother's sister secretly meets his friend) +2 winner story (O7fBehxZCjU 121K) +1 question title +1 secret; act aimed at the friend, not the narrator",
   "note": "B 4 Dec: all Exp2 slots full -> overflow; last clip long -> SHORT. Winner story re-mined (unmined gaps 308-324, 378-440; 378-440 sexual, skipped). One piece 308.62-332.3 (voice 23.85 s): she tells her brother she's going for a coffee, gets his OK, the friend picks her up, they talk shyly at the cafe during the match, she puts her hand near his and he takes it; cut right before his confession (332.66). Name Anas at 307.2 is before the cut; Khalid first at 8.4 s."
+ },
+ "1796357521_story_s10_uOwl22S6k3c_m1.mp4": {
+  "story": "uOwl22S6k3c",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 49.37,
+  "made": "2026-12-04T04:35:00Z",
+  "maker": "A",
+  "test": null,
+  "title": "شنو كانت كدير صاحبتي فالقهوة؟",
+  "cut": [
+   617.96,
+   667.14
+  ],
+  "ws": 0,
+  "ws_why": "+1 question title about what she did +1 secret -2 centres on the narrator's girlfriend; not winner list",
+  "note": "A 4 Dec: all Exp2 slots full -> overflow; last clip short -> LONG. No new Drive uploads, winner stories fully mined, no family-woman story left unmined, so case c (story_rank order). One piece 617.96-667.14 (voice 49.4 s): riding to a friend he finds his girlfriend sitting with a guy in their café, holds back, they only watch a series on a phone, the guy has a big 40K-dh motorbike; cut before the motorbike explanation. Name Lamia at 629.8 (11.8 s in, outside first 8 s)."
  }
 }
