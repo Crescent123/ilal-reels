@@ -6102,12 +6102,15 @@
    },
    {
     "k": 5,
-    "start": 1095.0,
-    "end": 1150.0,
+    "start": 1122.0,
+    "end": 1150.9,
     "type": "conflict",
     "score": 6,
     "hook": "علاش ما خلاوناش نشوفو بابا؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-04",
+    "file": "1796400082_story_s12_G5L7FvdIxcA_m5.mp4",
+    "maker": "A"
    },
    {
     "k": 6,
@@ -6128,8 +6131,7 @@
     "hook": "",
     "status": "skip"
    }
-  ],
-  "reserved": "2026-12-04T15:54:03Z"
+  ]
  },
  "5cES3XSUDt8": {
   "maker": "B",

@@ -9166,5 +9166,43 @@
   "ws": 0,
   "ws_why": "+1 question title about what she did +1 secret -2 centres on the narrator's girlfriend; not winner list",
   "note": "A 4 Dec: all Exp2 slots full -> overflow; last clip short -> LONG. No new Drive uploads, winner stories fully mined, no family-woman story left unmined, so case c (story_rank order). One piece 617.96-667.14 (voice 49.4 s): riding to a friend he finds his girlfriend sitting with a guy in their café, holds back, they only watch a series on a phone, the guy has a big 40K-dh motorbike; cut before the motorbike explanation. Name Lamia at 629.8 (11.8 s in, outside first 8 s)."
+ },
+ "1796400082_story_s12_G5L7FvdIxcA_m5.mp4": {
+  "story": "G5L7FvdIxcA",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.85,
+  "made": "2026-12-04T16:03:24Z",
+  "maker": "A",
+  "test": null,
+  "title": "علاش ما خلاوناش نشوفو بابا؟",
+  "cut": [
+   1122.0,
+   1150.9
+  ],
+  "ws": 0,
+  "ws_why": "+1 question title +1 asks motive (علاش) -2 family-conflict; actor is dad's first family (a man blocks the door), no woman's secret; not winner list",
+  "note": "A 4 Dec: all Exp2 slots full -> overflow; last clip long -> SHORT. No new Drive uploads; 0ckLNhrIaKI checked and skipped (woman-narrated). Case b: G5L7FvdIxcA m5. One piece 1122.0-1150.9 (voice ~28.9 s): taking dad was revenge for his first family, they hold the house and money, you kiss your dad and he doesn't know you, they protect him from us and threaten to call the police. Cut before 'after many attempts we cried'. Marrakech, no names."
  }
 }
