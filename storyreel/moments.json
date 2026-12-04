@@ -5668,7 +5668,7 @@
  "O7fBehxZCjU": {
   "mined": "2026-11-30",
   "maker": "B",
-  "note": "Hilal tells (third person) the story of a 23-year-old woman whose brother brings his friend home to watch World Cup matches; she falls for the friend, they date secretly, she gets pregnant, rushed marriage. Names (Batoul, Khalid, Anas) spoken often. Earlier clip (23 Oct) location unknown: assume first 90 s. 0-218 = intro/her character + Hilal digressions.",
+  "note": "Hilal tells (third person) the story of a 23-year-old woman whose brother brings his friend home to watch World Cup matches; she falls for the friend, they date secretly, she gets pregnant, rushed marriage. Names (Batoul, Khalid, Anas) spoken often. Earlier clip (23 Oct) location unknown: assume first 90 s. 0-218 = intro/her character + Hilal digressions. | B 4 Dec re-transcribed: 308-332 made as m7; 378-440 sexual (skip). Story now fully mined.",
   "moments": [
    {
     "k": 1,
@@ -5733,9 +5733,30 @@
     "hook": "",
     "status": "skip",
     "note": "Hilal's take/advice"
+   },
+   {
+    "k": 7,
+    "start": 308.62,
+    "end": 332.3,
+    "type": "secret",
+    "score": 15,
+    "hook": "مع من مشات ختو تتفرج؟",
+    "status": "queued",
+    "date": "2026-12-03",
+    "file": "1796347917_story_s15_O7fBehxZCjU_m7.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 8,
+    "start": 378.0,
+    "end": 440.0,
+    "type": "twist",
+    "score": 2,
+    "hook": "",
+    "status": "skip",
+    "why": "condoms/pharmacy, sexual"
    }
-  ],
-  "reserved": "2026-12-04T01:13:30Z"
+  ]
  },
  "GBHoxRPMmVY": {
   "mined": "2026-11-30",
