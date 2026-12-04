@@ -6293,6 +6293,53 @@
   "moments": []
  },
  "MDfeZ4_U5N0": {
-  "reserved": "2026-12-04T19:47:39Z"
+  "mined": "2026-12-04",
+  "maker": "A",
+  "note": "Casablanca, narrator Marwan (self-declared cheater). Girlfriend Sanaa (rich, older) funds his PlayStation garage project; he cheats with a bac girl at the beach; Sanaa blocks him everywhere. Every moment centres on the girlfriend or his own cheating -> runbook: no gf-actor clips (POSTER c0 drops them). Name Sanaa at 596, 1036, 1062, 1085, 1122, 1259, 1277, 1336.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 816.76,
+    "end": 866.0,
+    "type": "secret",
+    "score": 6,
+    "hook": "علاش بغات صاحبتي تسلفني؟",
+    "status": "skip",
+    "why": "girlfriend actor (runbook 2 Dec: no gf clips)"
+   },
+   {
+    "k": 2,
+    "start": 1337.54,
+    "end": 1362.84,
+    "type": "secret",
+    "score": 7,
+    "hook": "علاش بلوكاتني صاحبتي؟",
+    "status": "skip",
+    "why": "girlfriend actor; blocked after his own cheating (T2 0)"
+   },
+   {
+    "k": 3,
+    "start": 1291.12,
+    "end": 1333.12,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator's own cheating, sexual"
+   },
+   {
+    "k": 4,
+    "start": 1156.0,
+    "end": 1240.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "take on lending money, digression"
+   }
+  ]
+ },
+ "bQueVfCLG-Y": {
+  "reserved": "2026-12-04T19:54:00Z"
  }
 }
