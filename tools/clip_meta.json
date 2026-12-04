@@ -9242,5 +9242,39 @@
   "ws": 3,
   "ws_why": "+1 question title +1 secret (uncle hides it from mom) +1 asks motive (علاش); actor is the uncle (man), not winner list; story's m3/m4 did 17.6K/23.5K at 24 h",
   "note": "B 4 Dec: all Exp2 slots full -> overflow; last clip short -> LONG. No new Drive uploads; todo moments all weak/killed/woman-narrated; winner stories fully mined, so took the strongest recent story (XjaWnt08Vu0) and cut the unmined 322-371 gap. One piece, fast open, cliffhanger before the 'kill him' line. 8 scenes, suspense_3."
+ },
+ "1796414713_story_s15_bQueVfCLG-Y_m1.mp4": {
+  "story": "bQueVfCLG-Y",
+  "moment": 1,
+  "maker": "A",
+  "title": "شنو دار خويا بفلوس الواليد؟",
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 15,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 28.84,
+  "ws": 2,
+  "ws_why": "+1 question about what he did, +1 secret; no family woman, not a winner story",
+  "test": null,
+  "cta": null,
+  "made": "2026-12-04T20:13:00Z",
+  "note": "exp2 slots all filled; alternating lengths (previous clip long)"
  }
 }

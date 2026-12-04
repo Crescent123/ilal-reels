@@ -6340,7 +6340,6 @@
   ]
  },
  "bQueVfCLG-Y": {
-  "reserved": "2026-12-04T19:54:00Z",
   "mined": "2026-12-04",
   "maker": "A",
   "note": "Gharb douar, narrator 28 (name at ~40). Brother steals 70K dh from dad's locked chest and vanishes; dad trusts the narrator to bank the rest; narrator dates a Casablanca girl (gf), rents a flat with dad's money, she takes his bank card and drains 40K+; dad beats him and throws him out; police catch her. All gf moments skipped (runbook: no gf-actor clips).",
@@ -6352,8 +6351,10 @@
     "type": "secret",
     "score": 15,
     "hook": "شنو دار خويا بفلوس الواليد؟",
-    "status": "todo",
-    "why": "brother stole dad's money and vanished, dad near death of grief, only trusts me, asks me to keep the rest in my bank; short ~28.5 s"
+    "status": "queued",
+    "why": "brother stole dad's money and vanished, dad near death of grief, only trusts me, asks me to keep the rest in my bank; short ~28.5 s",
+    "date": "2026-12-04",
+    "file": "1796414713_story_s15_bQueVfCLG-Y_m1.mp4"
    },
    {
     "k": 2,
