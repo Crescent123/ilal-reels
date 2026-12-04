@@ -5773,7 +5773,7 @@
  "XjaWnt08Vu0": {
   "mined": "2026-11-30",
   "maker": "A",
-  "note": "Narrator (27, Casablanca/Derb Sultan; 'Issa' said in the intro at ~15 s) kept indoors as a child; after dad dies (age 5) his uncle takes him 'to see the school', actually to a sorcerer who draws his blood (zouhri child: two-coloured eyes, hand lines) to dig for treasure; mom finds out, flees at night by taxi to her sister in Berrechid; grows up there. First clip (26 Oct) location unknown: assume first 90 s. 529+ = zouhri explanation/digression; 735+ = later life + take/plug.",
+  "note": "Narrator (27, Casablanca/Derb Sultan; 'Issa' said in the intro at ~15 s) kept indoors as a child; after dad dies (age 5) his uncle takes him 'to see the school', actually to a sorcerer who draws his blood (zouhri child: two-coloured eyes, hand lines) to dig for treasure; mom finds out, flees at night by taxi to her sister in Berrechid; grows up there. First clip (26 Oct) location unknown: assume first 90 s. 529+ = zouhri explanation/digression; 735+ = later life + take/plug. | B 4 Dec: m7 from the 322-371 gap. Left: 395-448 (field digging, uncle over-friendly, lies to mom) possible long; 493-529 = mom explains zouhri.",
   "moments": [
    {
     "k": 1,
@@ -5842,9 +5842,21 @@
     "hook": "",
     "status": "skip",
     "why": "aftermath + genetics take/plug"
+   },
+   {
+    "k": 7,
+    "start": 322.12,
+    "end": 370.98,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بغا عمي الدم ديالي؟",
+    "status": "queued",
+    "date": "2026-12-04",
+    "file": "1796405234_story_s12_XjaWnt08Vu0_m7.mp4",
+    "maker": "B",
+    "note": "B, overflow long (48.9 s voice): re-transcribed; gap after m1 — he screams at the blood, uncle holds him, the man fills a little bottle, uncle hides the hand under the coat, 'stays between us, tell mom you fell at school', the man rides with them; ends on 'now we'll see if his blood is the right one' (before the dark 'kill him' line = m2 skip)."
    }
-  ],
-  "reserved": "2026-12-04T17:13:16Z"
+  ]
  },
  "pTZ-Cbg3TzE": {
   "mined": "2026-12-01",
