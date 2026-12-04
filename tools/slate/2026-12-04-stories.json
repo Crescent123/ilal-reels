@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-04",
+ "account": "stories",
+ "built": "2026-12-04T18:27:14Z",
+ "note": "Built per SLOTS.md §3 (13:14 run, started late ~13:25 waiting on the @_ilal_ lock). cap 11 (lab_state). 1 tests: none (no clip_meta test naming an active hypothesis in queue). 2 lab's own MEGA/BIG reposts due: none (7dd81A4zfu4 m8 lab repost 2 Dec did 6.1K at 24 h -> chain ended; m7 last post main 2 Dec 43.5K < 100K -> ended; t_11yIcRc8M m3 last post main 1 Dec < 100K). 3 fresh (c0 + ws>=5) not in @_ilal_ slate: 0 - VHgFPkz9Cxw m9, GzgMeEmVj0A m2, TNtq2upOdnE m1, nrVKL m1, 3cw7uqgowws m4 stay c0 wife-actor drops (as 2-3 Dec). 6 old stock fill by v4 (T1>=1, not in tiktok_pool, never on IG), max 2/story; c0 dropped YA-w9mM73fI m7, vTvtBhM4Fto m1/m4, g-ChhnfJix4 m1 (as 3 Dec), 5cES3XSUDt8 m1/m2 (wife), jrlypkYnwuA m9 and uOwl22S6k3c m1 (girlfriend). s7 backlog clips c0-checked by first-frame titles (prison, tourist, mom's gold, village wedding, chair, mom wants me to marry her [mother actor], uncle vs cousin, car) - no wife/girlfriend actor. Reserve (next by v4): 1792968950_story_s7_TOSB_WyCPLQ.mp4 (v4 8, not c0-checked).",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1796405234_story_s12_XjaWnt08Vu0_m7.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 12,
+   "story": 4,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   }
+  },
+  {
+   "pos": 2,
+   "file": "1796400082_story_s12_G5L7FvdIxcA_m5.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 12,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   }
+  },
+  {
+   "pos": 3,
+   "file": "1796328764_story_s11_G5L7FvdIxcA_m1.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 11,
+   "story": 5,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   }
+  },
+  {
+   "pos": 4,
+   "file": "1792902958_story_s7_B4gI60tE8M4.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 3,
+   "arm": null
+  },
+  {
+   "pos": 5,
+   "file": "1793116633_story_s7_znfI2JXCKR4.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 4,
+   "arm": null
+  },
+  {
+   "pos": 6,
+   "file": "1794173313_story_s7_REZDGMQeWGA.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 1,
+   "arm": null
+  },
+  {
+   "pos": 7,
+   "file": "1794500813_story_s7_GuxbyLGkv94.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 4,
+   "arm": null
+  },
+  {
+   "pos": 8,
+   "file": "1794506536_story_s7_fi0YVLQDFqM.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 4,
+   "arm": null
+  },
+  {
+   "pos": 9,
+   "file": "1794930545_story_s7_YA-w9mM73fI_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 4,
+   "arm": null
+  },
+  {
+   "pos": 10,
+   "file": "1794938532_story_s7_lCzehIOldVQ_m6.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 9,
+   "story": 4,
+   "arm": null
+  },
+  {
+   "pos": 11,
+   "file": "1792816801_story_s7_6xfs23VyiME.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 8,
+   "story": 2,
+   "arm": null
+  }
+ ]
+}
