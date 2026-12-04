@@ -1,6 +1,6 @@
 {
  "cap": 11,
- "clean_days": 7,
+ "clean_days": 8,
  "last_block": null,
  "history": [
   {
@@ -42,6 +42,12 @@
   },
   {
    "date": "2026-12-02",
+   "cap": 11,
+   "posted": 11,
+   "block": false
+  },
+  {
+   "date": "2026-12-03",
    "cap": 11,
    "posted": 11,
    "block": false

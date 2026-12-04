@@ -30,6 +30,8 @@ Never old/unscored stock on @_ilal_.
 vs fresh/old-stock lab clips 1.8–5.2K. So: NO @_ilal_ → lab crossings and NO steps 4/5 below, permanently. Lab → @_ilal_ is mixed
 (623K lab clip did 16.9K at 3 h on @_ilal_, xveraYYfnNA m1 17.0K at 24 h, but t_11yIcRc8M m3 only 954 — 3rd clip of a story
 @_ilal_ had just posted twice): keep approved lab clips on @_ilal_, max 2 a day, never a story @_ilal_ posted in the last 3 days.
+4 Dec UPDATE: lab→@_ilal_ crossings at 3 h: 269 and 204 (lab 20K and 63K clips) — buried too. Only the 623K lab clip worked
+(43.5K at 24 h on @_ilal_). So lab→@_ilal_ ONLY for lab clips with ≥400K (MEGA); everything else stays on its own account.
 Lab order: 1 → 2 (lab's OWN reposts only) → 3 → 6.
 1. Test clips (LAB TESTS).
 2. Crossings from @_ilal_ (BIG/MEGA, due) + the lab's own MEGA/BIG reposts that are due.

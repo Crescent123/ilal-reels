@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 3 Dec — daily loop (2 Dec at 24 h; 3 Dec at 3 h)
+- @_ilal_ 2 Dec at 24 h: 43.5K (lab→main 623K clip), reposts 24.6K / 22.4K / 15.4K / 14.2K, fresh 15.9K / 5.0K / 4.8K / 3.8K.
+  Since 24 Nov: median 13.6K (n=79), 25 over 20K, 7 over 100K.
+- Lab→@_ilal_ crossings: 3 Dec at 3 h 269 and 204 (lab 20K/63K clips) → buried. Only the 623K clip worked. Lab→main now MEGA-only.
+- LAB old stock is good: 2 Dec fill 19.6K at 24 h (qXGc5bUb1OU s7 → approved); 3 Dec fills 21.4K and 12.4K at 3 h.
+- Reposts on @_ilal_ 3 Dec at 3 h: 19.0K, 8.0K, 6.8K, 4.9K, 2.8K. Fresh: 2.8K, 2.5K (makers ~7/day, few fresh).
+- H17 follow-slide test: 0 clips made — makers' scheduled prompts make 1 clip/run and ignore RUNBOOK extras; can't run until
+  Hilal OKs editing maker prompts.
+- Followers: main 376,192 (+1.4K), lab 57.3K. Lab clean 8 days.
+
 ## 2 Dec — daily loop (1 Dec at 24 h; 2 Dec at 3 h)
 - SAME-ACCOUNT REPOST WORKS: the 606K clip (lCzehIOldVQ m10) reposted on @_ilal_ = 152.8K at 24 h (BIG → reposts again from 4 Dec).
   2 Dec @_ilal_ reposts at 3 h: 15.6K, 6.9K, 6.8K, 4.7K. Lab's own repost of its 160K clip: 2.5K at 3 h.
