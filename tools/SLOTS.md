@@ -3,6 +3,8 @@
 > got 7–15 views and @_ilal_ fresh clips fell to 2–3K while the lab stayed normal. So: NO reposts at all (0/day) until Hilal
 > confirms @_ilal_'s Account Status is clean AND fresh reach recovers. @_ilal_ slots: fresh → never-posted old stock. Every
 > video posted must be one that was never on Instagram before (either account).
+> LAB FILL (5 Dec): after fresh + old stock, the lab may post ANY never-on-Instagram queue clip that isn't a hard reject
+> (incl. salvage/TikTok-pool and low-ws clips; c0 still applies), highest v4 first, max 2/story — it's the lab, it tests.
 
 > **5 Dec — REPOSTS THROTTLED (daily loop).** 4 Dec: 7 of 8 @_ilal_ reposts got 3–9 views (still 3–9 after 8 h), 1 got 3.1K —
 > the same kind of IG-sourced reposts did 11–29K on 2–3 Dec. Instagram seems to have started treating them as unoriginal

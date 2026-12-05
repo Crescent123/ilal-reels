@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "account": "stories",
  "built": "2026-12-05T18:22:00Z",
- "note": "Built per SLOTS.md §3 + 5 Dec 13:00Z note (NO reposts/crossings; only never-on-Instagram videos). cap 12 (lab_state) but only 2 eligible. 1 tests: none (no clip_meta 'test' set in queue). 2 lab reposts: stopped (5 Dec). 3 fresh (c0 + ws>=5) not in @_ilal_ slate: 0 - TNtq2upOdnE m1, VHgFPkz9Cxw m9, nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4 stay c0 wife-actor drops. 6 old-stock fill (v4.reject false, T1>=1, length ok, not in tiktok_pool, never on IG, c0): c0 dropped vTvtBhM4Fto m1/m4 (ex-wife), g-ChhnfJix4 m1, 5cES3XSUDt8 m1/m2 (wife); left xTFHdHxbyCA m2 (uncle, v4 11) and bQueVfCLG-Y m5 (father, v4 7; m1 is in @_ilal_ slate, 2/story ok). Stock exhausted - makers need more clips. Both raw URLs 200.",
+ "note": "Built per SLOTS.md §3 + 5 Dec 13:00Z note (NO reposts/crossings; only never-on-Instagram videos). cap 12 (lab_state) but only 2 eligible. 1 tests: none (no clip_meta 'test' set in queue). 2 lab reposts: stopped (5 Dec). 3 fresh (c0 + ws>=5) not in @_ilal_ slate: 0 - TNtq2upOdnE m1, VHgFPkz9Cxw m9, nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4 stay c0 wife-actor drops. 6 old-stock fill (v4.reject false, T1>=1, length ok, not in tiktok_pool, never on IG, c0): c0 dropped vTvtBhM4Fto m1/m4 (ex-wife), g-ChhnfJix4 m1, 5cES3XSUDt8 m1/m2 (wife); left xTFHdHxbyCA m2 (uncle, v4 11) and bQueVfCLG-Y m5 (father, v4 7; m1 is in @_ilal_ slate, 2/story ok). Stock exhausted - makers need more clips. Both raw URLs 200. | 5 Dec 21:00Z: reposts stopped + old stock shared with @_ilal_ → lab may post ANY never-on-Instagram queue clip (not hard-reject; incl. salvage/TikTok-pool and low-ws clips), highest v4 first, max 2/story.",
  "items": [
   {
    "pos": 1,
@@ -43,6 +43,76 @@
    "status": "posted",
    "permalink": "https://www.instagram.com/reel/Dgk8SI-p2hz/",
    "posted_t": "2026-12-05T18:39:32Z"
+  },
+  {
+   "pos": 3,
+   "file": "1795474341_story_s14_fpnlHglfEPU_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 4,
+   "file": "1795746238_story_s14_TNtq2upOdnE_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 5,
+   "file": "1795798584_story_s14_tXvmlojzJOY_m4.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 6,
+   "file": "1795484490_story_s13_Dguqml2SLtg_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 7,
+   "file": "1795654232_story_s13_tXvmlojzJOY_m3.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 8,
+   "file": "1795667779_story_s13_kP3IVqSuJUA_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 9,
+   "file": "1795722774_story_s13_xTFHdHxbyCA_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 10,
+   "file": "1795735666_story_s13_3cw7uqgowws_m1.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 11,
+   "file": "1795794618_story_s13_NTSe5HOvayw_m4.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
+  },
+  {
+   "pos": 12,
+   "file": "1795924372_story_s13_VHgFPkz9Cxw_m9.mp4",
+   "pick": "fill_lab",
+   "src": "queue",
+   "status": "pending"
   }
  ]
 }
