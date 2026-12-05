@@ -9598,5 +9598,38 @@
   "ws": 2,
   "ws_why": "+1 question title +1 secret +2 she hides something from him; -2 girlfriend; not family, not winner list",
   "note": "B 5 Dec: all Exp2 slots full -> overflow; previous clip long -> SHORT. After the flat break-in she doesn't call him; on the phone she is scared and hesitant, wants to say something and can't; they meet in a cafe, still scared, 'the kind of girl who can't hide anything', she lets him finish -> cut right before she admits the key vanished from her bag (1274.7). Name Khadija at 1243.9 is before the start; 1259.4-1265.8 untranscribed speech kept (no silence there). One continuous passage."
+ },
+ "1796514536_story_s11_jhwZm1vMqwg_m3.mp4": {
+  "story": "jhwZm1vMqwg",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 48.8,
+  "made": "2026-12-05T23:50:00Z",
+  "ws": -1,
+  "maker": "A",
+  "title": "شنو دار الواليد ملي عرف بالعرس؟",
+  "test": null,
+  "cta": null,
+  "note": "overflow (all 64 Exp2 slots filled; alternating, previous overflow clip was short) -> long, 44.97 s voice 497.6-542.4: parents can't accept him marrying an older woman with an 18-yo daughter, dad: 'thief's son, want us all in prison?', mom cries, friends/coworkers shocked; ends before how they arranged the small wedding. ws: +1 question title, -2 family-conflict; no family-woman act. Chosen because no fresh family-woman moment was left (all family-titled Drive stories mined)."
  }
 }

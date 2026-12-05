@@ -6582,12 +6582,15 @@
    {
     "k": 3,
     "start": 497.6,
-    "end": 537.5,
+    "end": 542.4,
     "type": "conflict",
     "score": 7,
-    "hook": "علاش الواليد بغا يطردني من الدار؟",
-    "status": "todo",
-    "why": "parents learn he'll marry a woman 15 yrs older with an 18-yo daughter; dad: thief's son, you'll send us all to prison; mom cries. Family conflict (flop type)."
+    "hook": "شنو دار الواليد ملي عرف بالعرس؟",
+    "status": "queued",
+    "why": "parents learn he'll marry a woman 15 yrs older with an 18-yo daughter; dad: thief's son, you'll send us all to prison; mom cries. Family conflict (flop type).",
+    "date": "2026-12-05",
+    "file": "1796514536_story_s11_jhwZm1vMqwg_m3.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
@@ -6619,7 +6622,6 @@
     "status": "todo",
     "why": "after 2 yrs she threatens to expose everything if he divorces; 'my wife' (-2), tense."
    }
-  ],
-  "reserved": "2026-12-05T23:41:21Z"
+  ]
  }
 }
