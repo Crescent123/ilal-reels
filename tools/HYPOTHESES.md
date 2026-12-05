@@ -24,3 +24,4 @@
 ## H19 — The same video posted on the other account (crossing) is buried by Instagram | kept (main→lab) / mixed (lab→main) | both | 1 Dec at 3 h: 5 lab reposts of @_ilal_ clips 188–771 vs fresh lab 1.7–2.3K; t_11yIcRc8M m3 lab→main 901; xveraYYfnNA m1 lab→main 8.1K; same-account repost 25.8K | crossings paused (SLOTS §3); 24 h read 2 Dec, then keep/drop
   - 3 Dec 24 h: main→lab 844/300/257/199/195 (buried, KEPT: no main→lab); lab→main 16.9K/3 h, 17.0K/24 h, 954 (keep, max 2/day, not a story main posted in 3 days). Same-account repost of the 606K clip: 152.8K at 24 h → BIG, chain continues.
   - 4 Dec: lab→main 269/204 at 3 h (lab 20K/63K clips) vs 43.5K at 24 h for the 623K lab clip → lab→main only for MEGA (≥400K).
+## H20 — Too many reposts get the account's reposts throttled (unoriginal content) | active | @_ilal_ | 2–3 Dec reposts 11–29K; 4 Dec 7/8 reposts 3–9 views (8 reposts that day) | max 1 repost/day; old never-posted stock fills; recheck reposts daily

@@ -1,3 +1,11 @@
+> **5 Dec — REPOSTS THROTTLED (daily loop).** 4 Dec: 7 of 8 @_ilal_ reposts got 3–9 views (still 3–9 after 8 h), 1 got 3.1K —
+> the same kind of IG-sourced reposts did 11–29K on 2–3 Dec. Instagram seems to have started treating them as unoriginal
+> (likely from volume: 3 → 5 → 8 reposts a day). Until the loop sees reposts recover: @_ilal_ takes AT MOST 1 repost a day
+> (only MEGA/BIG, last post ≥7 days ago, prefer the trial-posted original file over the Instagram copy). Slots it can't fill
+> with fresh clips go to the best NEVER-ON-INSTAGRAM old-stock clips (v4.reject false, T1 ≥ 1, length ok, c0, highest v4,
+> max 2/story, not on the lab either) — old stock is original content and is doing 18–64K on the lab. Lab: unchanged, but no
+> lab reposts either until recovery.
+
 # Daily slots — one system for both accounts (Hilal, 1 Dec 2026). THIS FILE WINS over POSTER.md / POSTER_STORIES.md
 # wherever they differ on what goes in today's slate. Their mechanics (times, lock, logging, no caption, trial only) stay.
 
