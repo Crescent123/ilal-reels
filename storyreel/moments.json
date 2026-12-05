@@ -6543,13 +6543,26 @@
    },
    {
     "k": 2,
-    "start": 381.1,
-    "end": 441.4,
+    "start": 382.02,
+    "end": 421.56,
     "type": "secret",
     "score": 8,
     "hook": "شنو بغات مني المحاسبة باش تسكت؟",
-    "status": "todo",
-    "why": "how she found out (same quantities every month), then her demand: marry me or prison (420-422) + condition: marry before she buries the file. Reveal of m1 - cut so the demand stays a question, or short 20-30 s from 381.1 ending ~404/415; overlaps nothing of m1."
+    "status": "queued",
+    "why": "how she found out (same quantities every month), then her demand: marry me or prison (420-422) + condition: marry before she buries the file. Reveal of m1 - cut so the demand stays a question, or short 20-30 s from 381.1 ending ~404/415; overlaps nothing of m1.",
+    "date": "2026-12-05",
+    "file": "1796491050_story_s10_jhwZm1vMqwg_m2.mp4",
+    "maker": "B",
+    "pieces": [
+     [
+      382.02,
+      404.44
+     ],
+     [
+      415.46,
+      421.56
+     ]
+    ]
    },
    {
     "k": 3,
@@ -6591,7 +6604,6 @@
     "status": "todo",
     "why": "after 2 yrs she threatens to expose everything if he divorces; 'my wife' (-2), tense."
    }
-  ],
-  "reserved": "2026-12-05T17:11:07Z"
+  ]
  }
 }

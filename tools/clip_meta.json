@@ -9465,5 +9465,54 @@
   "maker": "A",
   "title": "علاش تزوقات المحاسبة باش تلاقاني؟",
   "note": "overflow (all 64 Exp2 slots filled; alternating, previous overflow clip was short); ws: +1 question title, +1 secret, +2 aimed at narrator, +1 'علاش', +2 visible act (dresses up, makeup for him); workplace woman not family"
+ },
+ "1796491050_story_s10_jhwZm1vMqwg_m2.mp4": {
+  "story": "jhwZm1vMqwg",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.04,
+  "made": "2026-12-05T17:17:00Z",
+  "maker": "B",
+  "test": null,
+  "cta": null,
+  "title": "علاش سكتات عليا المحاسبة؟",
+  "cut": [
+   382.02,
+   421.56
+  ],
+  "pieces": [
+   [
+    382.02,
+    404.44
+   ],
+   [
+    415.46,
+    421.56
+   ]
+  ],
+  "ws": 5,
+  "ws_why": "+1 question title +1 secret +2 her act aimed at the narrator (she uses what she found to pressure him) +1 'علاش' asks her motive; workplace woman, not family, not winner list",
+  "note": "B 5 Dec: all Exp2 slots full -> overflow; previous clip long -> SHORT. Accountant explains how she caught his fake damaged-goods slips (same quantities every month), then 'what she wanted from me so she won't tell the director... or I go to prison' -> cut right before 'she wanted me to marry her' (421.56). Dropped 404.4-415.5 (her praising her own audit). No names."
  }
 }
