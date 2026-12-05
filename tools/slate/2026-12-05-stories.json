@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-05",
+ "account": "stories",
+ "built": "2026-12-05T18:22:00Z",
+ "note": "Built per SLOTS.md §3 + 5 Dec 13:00Z note (NO reposts/crossings; only never-on-Instagram videos). cap 12 (lab_state) but only 2 eligible. 1 tests: none (no clip_meta 'test' set in queue). 2 lab reposts: stopped (5 Dec). 3 fresh (c0 + ws>=5) not in @_ilal_ slate: 0 - TNtq2upOdnE m1, VHgFPkz9Cxw m9, nrVKL m1, GzgMeEmVj0A m2, 3cw7uqgowws m4 stay c0 wife-actor drops. 6 old-stock fill (v4.reject false, T1>=1, length ok, not in tiktok_pool, never on IG, c0): c0 dropped vTvtBhM4Fto m1/m4 (ex-wife), g-ChhnfJix4 m1, 5cES3XSUDt8 m1/m2 (wife); left xTFHdHxbyCA m2 (uncle, v4 11) and bQueVfCLG-Y m5 (father, v4 7; m1 is in @_ilal_ slate, 2/story ok). Stock exhausted - makers need more clips. Both raw URLs 200.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1796428451_story_s11_xTFHdHxbyCA_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 11,
+   "story": 5,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 1,
+   "length": 27.37,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1796428451_story_s11_xTFHdHxbyCA_m2.mp4"
+  },
+  {
+   "pos": 2,
+   "file": "1796419503_story_s7_bQueVfCLG-Y_m5.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "test": null,
+   "v4": 7,
+   "story": 2,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 2,
+   "length": 53.58,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1796419503_story_s7_bQueVfCLG-Y_m5.mp4"
+  }
+ ]
+}
