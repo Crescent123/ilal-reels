@@ -6441,13 +6441,17 @@
    },
    {
     "k": 2,
-    "start": 1262.0,
-    "end": 1318.0,
+    "start": 1271.45,
+    "end": 1296.44,
     "type": "secret",
     "score": 8,
     "hook": "شنو قال صاحبي لبنت لوبيا؟",
-    "status": "todo",
-    "why": "she tells him: while you were paying, your friend sat in your place, said I like you, I earn more than him, house in Agadir; confrontation 'I liked her first'. Name Soukaina at ~1257: start after. Girl he courts (not yet gf)."
+    "status": "queued",
+    "why": "she tells him: while you were paying, your friend sat in your place, said I like you, I earn more than him, house in Agadir; confrontation 'I liked her first'. Name Soukaina at ~1257: start after. Girl he courts (not yet gf).",
+    "date": "2026-12-04",
+    "file": "1796442550_story_s9_OwsrXdqrqe8_m2.mp4",
+    "maker": "A",
+    "note": "A, overflow short (25.3 s voice, 29.1 s clip)"
    },
    {
     "k": 3,
@@ -6490,7 +6494,6 @@
     "status": "skip",
     "why": "sleeping in a stairwell, concierge; take on Moroccans; no secret"
    }
-  ],
-  "reserved": "2026-12-05T03:43:00Z"
+  ]
  }
 }

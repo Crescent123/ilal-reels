@@ -9395,5 +9395,44 @@
   "ws": 3,
   "ws_why": "+1 question title +1 asks motive (علاش) +1 secret (business partner secretly sold the shared shop); actor is a male friend, no family woman, not winner list",
   "note": "B 5 Dec: all Exp2 slots full -> overflow; alternating lengths (previous clip short). Partner says he's going home to Agadir and closes the shop; narrator returns, lock changed, neighbours: 'they sold the shop' -> cut on 'what?' before who/why (Soukaina)."
+ },
+ "1796442550_story_s9_OwsrXdqrqe8_m2.mp4": {
+  "story": "OwsrXdqrqe8",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.09,
+  "made": "2026-12-05T03:55:00Z",
+  "maker": "A",
+  "test": null,
+  "cta": null,
+  "title": "شنو قال صاحبي للبنت اللي بغيت؟",
+  "cut": [
+   1271.45,
+   1296.44
+  ],
+  "ws": 2,
+  "ws_why": "+1 question title +1 secret (business partner secretly hits on the girl the narrator courts); actor is a male friend, no family woman, not winner list",
+  "note": "A 5 Dec: all Exp2 slots full -> overflow; alternating lengths (previous clip long). She tells him on the phone: while you paid, your friend sat in your place, said I like you, I live better than him, house in Agadir; narrator starts boiling -> cut before the confrontation. Narrator's name spoken at ~12.5 s (outside first 8 s); girl's name before the cut start."
  }
 }
