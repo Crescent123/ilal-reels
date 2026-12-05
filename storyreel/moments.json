@@ -6497,6 +6497,23 @@
   ]
  },
  "FZcMPk1nxNg": {
-  "reserved": "2026-12-05T15:42:45Z"
+  "mined": "2026-12-05",
+  "maker": "A",
+  "note": "Woman-narrated: a girl's childhood story about her dad's friend from the factory (drinking sessions at home, he grabs her in the kitchen). Heavy tone (abuse of a minor), narrated by a woman; Whisper output is a garbled MSA translation. No usable moment.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 0,
+    "end": 0,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "woman-narrated + abuse of a minor (T3 heavy, ws -3); whole story skipped"
+   }
+  ]
+ },
+ "jhwZm1vMqwg": {
+  "reserved": "2026-12-05T15:48:05Z"
  }
 }
