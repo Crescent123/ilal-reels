@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 4 Dec — daily loop (3 Dec at 24 h; 4 Dec at 3 h + live)
+- REPOSTS THROTTLED: 4 Dec @_ilal_ had 8 reposts — 7 got 3–9 views (live read 8 h later: same), 1 got 3.1K. On 3 Dec the same kind
+  did 28.9K, 26.2K, 17.3K, 15.7K, 11.3K at 24 h. Likely an unoriginal-content throttle from volume (3→5→8 reposts/day). Now max
+  1 repost/day (MEGA/BIG, ≥7 days, original file preferred); empty slots → never-posted old stock (H20).
+- Lab→main approved: 309 and 222 at 24 h (confirms MEGA-only).
+- LAB old stock is the star: 3 Dec 64.1K and 18.3K at 24 h (approved); 4 Dec 21.1K, 7.6K at 3 h. Lab clean 9 days → cap 12.
+- @_ilal_ since 24 Nov: median 12.9K (n=88), 27 over 20K, 7 over 100K. Since 1 Dec at 24 h: reposts median 19.8K (n=10, before
+  the throttle), fresh/rand 16.7K (n=10), approved lab clips 954 (n=5).
+- Followers: main 376,994 (+0.8K), lab 57.9K. Fresh supply still ~7/day (makers 1 clip/run).
+
 ## 3 Dec — daily loop (2 Dec at 24 h; 3 Dec at 3 h)
 - @_ilal_ 2 Dec at 24 h: 43.5K (lab→main 623K clip), reposts 24.6K / 22.4K / 15.4K / 14.2K, fresh 15.9K / 5.0K / 4.8K / 3.8K.
   Since 24 Nov: median 13.6K (n=79), 25 over 20K, 7 over 100K.
