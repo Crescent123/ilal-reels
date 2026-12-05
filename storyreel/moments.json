@@ -5084,7 +5084,8 @@
     "type": "conflict",
     "score": 6,
     "hook": "شنو لاحظ ولد عمي على صاحبتي؟",
-    "status": "todo"
+    "status": "skip",
+    "why": "B 5 Dec: after m1 (ends 407.7) the passage is a horse-riding day and names Canada at 424-427 (abroad hard reject); before 407.7 overlaps m1."
    },
    {
     "k": 3,
@@ -5143,8 +5144,7 @@
     "status": "skip",
     "why": "insults/revenge talk, heavy"
    }
-  ],
-  "reserved": "2026-12-05T21:15:49Z"
+  ]
  },
  "xveraYYfnNA": {
   "mined": "2026-11-27",
@@ -5328,7 +5328,8 @@
     "status": "skip",
     "why": "take/advice, reveals ending"
    }
-  ]
+  ],
+  "reserved": "2026-12-05T21:21:22Z"
  },
  "XETMK2uvliw": {
   "mined": "2026-11-28",
