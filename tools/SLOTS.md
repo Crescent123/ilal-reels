@@ -1,3 +1,9 @@
+> **5 Dec 13:00Z — REPOSTS STOPPED (both accounts).** Instagram's own rules: trial reels "may get limited reach" if the same
+> content was already shared, and it avoids recommending reposted/unoriginal content — possibly at ACCOUNT level. 4 Dec reposts
+> got 7–15 views and @_ilal_ fresh clips fell to 2–3K while the lab stayed normal. So: NO reposts at all (0/day) until Hilal
+> confirms @_ilal_'s Account Status is clean AND fresh reach recovers. @_ilal_ slots: fresh → never-posted old stock. Every
+> video posted must be one that was never on Instagram before (either account).
+
 > **5 Dec — REPOSTS THROTTLED (daily loop).** 4 Dec: 7 of 8 @_ilal_ reposts got 3–9 views (still 3–9 after 8 h), 1 got 3.1K —
 > the same kind of IG-sourced reposts did 11–29K on 2–3 Dec. Instagram seems to have started treating them as unoriginal
 > (likely from volume: 3 → 5 → 8 reposts a day). Until the loop sees reposts recover: @_ilal_ takes AT MOST 1 repost a day
