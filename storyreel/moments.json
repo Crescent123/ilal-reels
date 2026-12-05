@@ -6514,6 +6514,83 @@
   ]
  },
  "jhwZm1vMqwg": {
-  "reserved": "2026-12-05T15:48:05Z"
+  "mined": "2026-12-05",
+  "maker": "A",
+  "note": "Casablanca-area supermarket stock manager (narrator) fakes damaged-goods slips and steals stock for a year. An older widowed accountant (15 yrs older, has an 18-year-old daughter) who had a crush on him finds out and blackmails him: marry her or prison. Parents furious; small wedding; they live with her daughter (named Salma at 745/868/899), he gets close to the daughter; wife deletes the archive after a year; divorce; he leaves Morocco (end, 880+). 665-699 = Patreon plug. The narrator's own theft runs through the whole story (T2=0).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 321.48,
+    "end": 376.94,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش تزوقات المحاسبة باش تلاقاني؟",
+    "status": "queued",
+    "date": "2026-12-05",
+    "file": "1796486367_story_s11_jhwZm1vMqwg_m1.mp4",
+    "maker": "A",
+    "pieces": [
+     [
+      321.48,
+      329.72
+     ],
+     [
+      338.94,
+      376.94
+     ]
+    ],
+    "note": "long overflow, 46.6 s voice: accountant catches his fake slips, about to show the director; Friday she finds out, weekend calls him to a cafe, legs shaking, thinks the director will be there, finds her alone in her best outfit + makeup, 'like a first date'. Dropped 329.7-338.9 aside ('if you have a partner give her 50%'). Ends before her demand (416-422)."
+   },
+   {
+    "k": 2,
+    "start": 381.1,
+    "end": 441.4,
+    "type": "secret",
+    "score": 8,
+    "hook": "شنو بغات مني المحاسبة باش تسكت؟",
+    "status": "todo",
+    "why": "how she found out (same quantities every month), then her demand: marry me or prison (420-422) + condition: marry before she buries the file. Reveal of m1 - cut so the demand stays a question, or short 20-30 s from 381.1 ending ~404/415; overlaps nothing of m1."
+   },
+   {
+    "k": 3,
+    "start": 497.6,
+    "end": 537.5,
+    "type": "conflict",
+    "score": 7,
+    "hook": "علاش الواليد بغا يطردني من الدار؟",
+    "status": "todo",
+    "why": "parents learn he'll marry a woman 15 yrs older with an 18-yo daughter; dad: thief's son, you'll send us all to prison; mom cries. Family conflict (flop type)."
+   },
+   {
+    "k": 4,
+    "start": 553.3,
+    "end": 605.3,
+    "type": "secret",
+    "score": 6,
+    "hook": "شنو كانت كدير بنت مراتي؟",
+    "status": "todo",
+    "why": "living with the older wife and her daughter; wife asks where the stolen money went, he hides it in another account. Stepdaughter mentioned; 'my wife' centred (-2)."
+   },
+   {
+    "k": 5,
+    "start": 744.2,
+    "end": 772.2,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "stepdaughter named at 745 s (first 8 s) + narrator's own wrongdoing (affair)"
+   },
+   {
+    "k": 6,
+    "start": 822.1,
+    "end": 857.2,
+    "type": "conflict",
+    "score": 5,
+    "hook": "علاش مراتي كتهددني بالحبس؟",
+    "status": "todo",
+    "why": "after 2 yrs she threatens to expose everything if he divorces; 'my wife' (-2), tense."
+   }
+  ]
  }
 }

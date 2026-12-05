@@ -9434,5 +9434,36 @@
   "ws": 2,
   "ws_why": "+1 question title +1 secret (business partner secretly hits on the girl the narrator courts); actor is a male friend, no family woman, not winner list",
   "note": "A 5 Dec: all Exp2 slots full -> overflow; alternating lengths (previous clip long). She tells him on the phone: while you paid, your friend sat in your place, said I like you, I live better than him, house in Agadir; narrator starts boiling -> cut before the confrontation. Narrator's name spoken at ~12.5 s (outside first 8 s); girl's name before the cut start."
+ },
+ "1796486367_story_s11_jhwZm1vMqwg_m1.mp4": {
+  "story": "jhwZm1vMqwg",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 46.6,
+  "made": "2026-12-05T16:01:16Z",
+  "ws": 7,
+  "maker": "A",
+  "title": "علاش تزوقات المحاسبة باش تلاقاني؟",
+  "note": "overflow (all 64 Exp2 slots filled; alternating, previous overflow clip was short); ws: +1 question title, +1 secret, +2 aimed at narrator, +1 'علاش', +2 visible act (dresses up, makeup for him); workplace woman not family"
  }
 }
