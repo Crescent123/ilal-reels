@@ -1,0 +1,162 @@
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cairo;src:url('../../storyreel/assets/Cairo.ttf');font-weight:200 1000}
+body{margin:0;width:1080px;height:1920px;background:#0b0b0b;overflow:hidden;font-family:Cairo,sans-serif}
+svg text{font-family:Cairo}
+#cap{position:absolute;top:1340px;left:80px;width:840px;height:120px;display:flex;align-items:center;justify-content:center;direction:rtl}
+#cap span{background:#fff;color:#000;font-weight:900;padding:4px 22px;border-radius:14px;white-space:nowrap;display:inline-block}
+</style></head><body>
+<svg id="g" width="1080" height="1920" style="position:absolute;top:0;left:0"></svg>
+<div id="cap"></div>
+<script>
+// TRUE STORY test 01: Tham Luang cave, part 1. Helpers from engine. Data = data.json built by engine/build.py from <ep>/ep.json.
+// D = {title, ph:[{a,b,v}], cap:[[a,b,txt]], dur}. v = beat (see explainer/engine/SPEC.md).
+let D={};
+const RED='#e63946', W='#fff', PINK='#ff7eb6', GOLD='#ffd166', GREY='#666', BLUE='#8fd3ff', GREEN='#5c5';
+const COL={w:W,r:RED,p:PINK,g:GOLD,b:BLUE,gr:GREEN,grey:'#999'};
+const col=c=>COL[c]||c||W;
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x,0,1);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const P=(t,a,b)=>ease((t-a)/Math.max(.01,b-a));
+const PB=(t,a,b)=>back((t-a)/Math.max(.01,b-a));
+const lerp=(a,b,k)=>a+(b-a)*k;
+function fsz(str,s,maxw){const n=[...str].length;return Math.min(s,maxw/(n*0.7));}
+function T(x,y,s,c,o,str,w){return `<text x="${x}" y="${y}" fill="${c}" font-size="${s}" font-weight="${w||900}" text-anchor="middle" direction="rtl" opacity="${o==null?1:o}">${str}</text>`;}
+function popT(t,t0,x,y,s,c,str,maxw){if(t<t0)return '';s=fsz(str,s,maxw||820);const k=PB(t,t0,t0+.45);return `<g transform="translate(${x},${y}) scale(${k})">${T(0,0,s,c,cl((t-t0)*4,0,1),str)}</g>`;}
+// figure poses: down|up|reach|hug|point|cross|chest|lift|wave ; flags angry sad smile tear walk op face
+function fig(x,y,c,s,o){o=o||{};const f=o.face||1;const w=o.walk||0;const leg=Math.sin(w)*28, armw=Math.sin(w)*20;let arms;
+ const a=o.arm;
+ if(a==='up') arms=`<line x1="0" y1="72" x2="-55" y2="10"/><line x1="0" y1="72" x2="55" y2="10"/>`;
+ else if(a==='reach') arms=`<line x1="0" y1="72" x2="${-40*f}" y2="125"/><line x1="0" y1="72" x2="${70*f}" y2="80"/>`;
+ else if(a==='hug') arms=`<line x1="0" y1="72" x2="${60*f}" y2="70"/><line x1="0" y1="80" x2="${60*f}" y2="100"/>`;
+ else if(a==='point') arms=`<line x1="0" y1="72" x2="${-42*f}" y2="125"/><line x1="0" y1="72" x2="${88*f}" y2="${58+(o.jab||0)}"/>`;
+ else if(a==='cross') arms=`<line x1="0" y1="72" x2="32" y2="100"/><line x1="0" y1="72" x2="-32" y2="100"/><line x1="-34" y1="100" x2="34" y2="100"/>`;
+ else if(a==='chest') arms=`<line x1="0" y1="72" x2="${-42*f}" y2="125"/><path d="M 0 72 L ${30*f} 108 L ${8*f} 98"/>`;
+ else if(a==='lift') arms=`<line x1="0" y1="72" x2="${-42*f}" y2="125"/><line x1="0" y1="72" x2="${40*f}" y2="-2"/>`;
+ else if(a==='wave') arms=`<line x1="0" y1="72" x2="${-42*f}" y2="125"/><line x1="0" y1="72" x2="${(50+Math.sin(o.tt*10)*18)*f}" y2="0"/>`;
+ else if(a==='head') arms=`<path d="M 0 72 L -46 40 L -20 -20"/><path d="M 0 72 L 46 40 L 20 -20"/>`;
+ else arms=`<line x1="0" y1="72" x2="${-50+armw}" y2="122"/><line x1="0" y1="72" x2="${50-armw}" y2="122"/>`;
+ let face='';
+ if(o.angry) face+=`<g stroke-width="6"><line x1="-24" y1="-20" x2="-6" y2="-10"/><line x1="24" y1="-20" x2="6" y2="-10"/></g>`;
+ if(o.sad) face+=`<path d="M -12 18 Q 0 8 12 18" stroke-width="5" fill="none"/>`;
+ if(o.smile) face+=`<path d="M -13 10 Q 0 22 13 10" stroke-width="5" fill="none"/>`;
+ if(o.shock) face+=`<circle cx="0" cy="14" r="7" stroke-width="5"/>`;
+ if(o.tear) face+=`<path d="M ${-14*f} ${2+o.tear*20} q -6 10 0 14 q 6 -4 0 -14" fill="#7ec8ff" stroke="none"/>`;
+ return `<g transform="translate(${x},${y}) scale(${s})" stroke="${c}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="${o.op==null?1:o.op}">
+ <circle cx="0" cy="0" r="34"/>${face}<line x1="0" y1="34" x2="0" y2="150"/>${arms}
+ <line x1="0" y1="150" x2="${-38+leg}" y2="235"/><line x1="0" y1="150" x2="${38-leg}" y2="235"/></g>`;}
+function heart(x,y,s,o,c){return `<path transform="translate(${x},${y}) scale(${s})" opacity="${o}" fill="${c||RED}" stroke="none" d="M0 30 C -40 -5,-30 -45,0 -20 C 30 -45,40 -5,0 30Z"/>`;}
+function bolt(x,y,s,o,r){return `<path transform="translate(${x},${y}) rotate(${r||0}) scale(${s})" opacity="${o}" fill="${GOLD}" d="M10 -40 L -20 5 L 0 5 L -10 40 L 22 -8 L 2 -8 Z"/>`;}
+function xmark(x,y,s,o,c){return `<g opacity="${o}" transform="translate(${x},${y}) scale(${s})" stroke="${c||RED}" stroke-width="16" stroke-linecap="round"><line x1="-40" y1="-40" x2="40" y2="40"/><line x1="40" y1="-40" x2="-40" y2="40"/></g>`;}
+function check(x,y,s,o){return `<g opacity="${o}" transform="translate(${x},${y}) scale(${s})" stroke="${GREEN}" stroke-width="16" stroke-linecap="round" fill="none"><path d="M -40 0 L -10 30 L 45 -35"/></g>`;}
+function sb(x,y,str,o,s,dark,fs){if(o<=0)return '';fs=fs||40;fs=Math.min(fs,1400/([...str].length+2));const w=Math.min(800,60+[...str].length*fs*.52);x=cl(x,100+w/2,980-w/2-20);
+ return `<g opacity="${o}" transform="translate(${x},${y}) scale(${s||1})"><rect x="${-w/2}" y="${-fs*1.05}" width="${w}" height="${fs*1.9}" rx="${fs*.8}" fill="${dark?RED:'#fff'}"/><path d="M -16 ${fs*.84} L 0 ${fs*1.5} L 16 ${fs*.84} Z" fill="${dark?RED:'#fff'}"/>${T(0,fs*.33,fs,dark?'#fff':'#000',1,str)}</g>`;}
+function meter(x,y,lab,v,c,o){return `<g opacity="${o}" transform="translate(${x},${y})"><rect x="-200" y="-28" width="400" height="56" rx="28" fill="#222" stroke="#555" stroke-width="4"/><rect x="-196" y="-24" width="${392*cl(v,0,1)}" height="48" rx="24" fill="${c}"/>${T(0,-50,44,'#fff',1,lab)}</g>`;}
+function emoji(x,y,s,o,e,r){return `<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" opacity="${o}" transform="rotate(${r||0},${x},${y})">${e}</text>`;}
+// layouts -> figure slots {w:[x,y,s], r:[x,y,s]}
+const FY=820;
+const LAY={couple:{w:[330,FY,1],r:[750,FY,1]},apart:{w:[220,FY,.95],r:[860,FY,.95]},close:{w:[470,FY,1],r:[610,FY,1]},
+ solo_w:{w:[540,FY,1.1],r:[1300,FY,1]},solo_r:{w:[-300,FY,1],r:[540,FY,1.1]},split:{w:[300,FY+60,.8],r:[780,FY+60,.8]},
+ text:{w:[300,1020,.5],r:[780,1020,.5]},cta:{w:[400,1000,.6],r:[680,1000,.6]},list:{w:[180,FY+80,.75],r:[900,FY+80,.75]}};
+function parsePose(s){const o={};(s||'').split(/[ ,]+/).filter(Boolean).forEach(k=>{const [a,b]=k.split(':');if(a==='arm')o.arm=b;else if(['down','up','reach','hug','point','cross','chest','lift','wave','head'].includes(a))o.arm=a;else o[a]=b==null?1:b;});return o;}
+function state(k){ // persistent fields carried from previous phrases
+ const st={L:'couple',w:'',r:'',fx:'',list:[]};
+ for(let i=0;i<=k;i++){const v=D.ph[i].v||{};['L','w','r','fx'].forEach(f=>{if(v[f]!=null)st[f]=v[f];});
+   if(v.L&&v.L!=='list'&&i<k) st.list=[]; if(v.item) st.list.push([v.item,D.ph[i].a]);}
+ return st;}
+function layStart(k){let L=state(k).L,i=k;while(i>0&&state(i-1).L===L)i--;return D.ph[i].a;}
+
+// ---------- cave cross-section ----------
+const CP=[[150,1010],[260,1075],[380,985],[500,1115],[620,1030],[720,1120],[820,975],[885,895]];
+function cpath(){return 'M '+CP.map(p=>p.join(' ')).join(' L ');}
+function along(f){f=cl(f,0,1);const seg=[];let tot=0;for(let i=1;i<CP.length;i++){const d=Math.hypot(CP[i][0]-CP[i-1][0],CP[i][1]-CP[i-1][1]);seg.push(d);tot+=d;}
+ let r=f*tot;for(let i=0;i<seg.length;i++){if(r<=seg[i]){const k=r/seg[i];return [lerp(CP[i][0],CP[i+1][0],k),lerp(CP[i][1],CP[i+1][1],k)];}r-=seg[i];}return CP[CP.length-1];}
+function mountain(){return `<path d="M 60 1240 L 60 760 Q 160 520 300 600 Q 420 380 560 520 Q 700 360 820 560 Q 900 500 960 640 L 960 1240 Z" fill="#2a2a2a" stroke="#444" stroke-width="5"/>
+ <path d="M 60 1240 L 960 1240" stroke="#444" stroke-width="5"/><path d="${cpath()}" stroke="#050505" stroke-width="86" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="850" y="905" width="80" height="20" rx="6" fill="#555"/>`;}
+function water(level,dark){return `<defs><mask id="tm"><path d="${cpath()}" stroke="#fff" stroke-width="86" fill="none" stroke-linecap="round" stroke-linejoin="round"/></mask></defs>
+ <rect x="60" y="${level}" width="960" height="${1300-level}" fill="${dark?'#2a4a5a':'#2f7fa8'}" opacity=".9" mask="url(#tm)"/>
+ <path d="M 60 ${level} q 30 -8 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0 t 60 0" stroke="#8fd3ff" stroke-width="3" fill="none" mask="url(#tm)"/>`;}
+function boy(x,y,s,o,c,walk,tt){return fig(x,y,c||W,s,{walk:walk?tt*12:0,op:o==null?1:o});}
+function group(f,s,t,walk,o){let g='';for(let i=0;i<13;i++){const p=along(f-i*0.012);g+=boy(p[0],p[1]-235*s*(i===0?1.25:1)+8,s*(i===0?1.25:1),o,W,walk,t+i*.3);}return g;}
+function bike(x,y,s){return `<g transform="translate(${x},${y}) scale(${s})" stroke="#bbb" stroke-width="5" fill="none"><circle cx="-22" cy="0" r="16"/><circle cx="22" cy="0" r="16"/><path d="M -22 0 L -4 -22 L 16 -22 L 22 0 M -4 -22 L 0 0 L 16 -22"/></g>`;}
+function rain(t,x0,x1,y0,y1,n){let g='';for(let i=0;i<n;i++){const p=((t*1.4+i*0.137)%1);const x=x0+((i*97)%(x1-x0));g+=`<line x1="${x}" y1="${y0+p*(y1-y0)}" x2="${x-8}" y2="${y0+p*(y1-y0)+30}" stroke="${BLUE}" stroke-width="5" opacity="${.8*(1-p*.5)}"/>`;}return g;}
+function cloud(x,y,s,o){return `<g opacity="${o}" transform="translate(${x},${y}) scale(${s})" fill="#666"><circle cx="-40" cy="0" r="40"/><circle cx="10" cy="-20" r="52"/><circle cx="60" cy="5" r="38"/><rect x="-80" y="0" width="180" height="40" rx="20"/></g>`;}
+function diver(x,y,s,o,ang,tt){return `<g opacity="${o==null?1:o}" transform="translate(${x},${y}) rotate(${ang||0}) scale(${s})" stroke="${BLUE}" stroke-width="9" fill="none" stroke-linecap="round">
+ <circle cx="0" cy="0" r="30"/><rect x="-12" y="-12" width="28" height="16" rx="6" stroke-width="5"/><rect x="-36" y="34" width="22" height="80" rx="10" fill="#555" stroke="#888" stroke-width="4"/>
+ <line x1="0" y1="30" x2="0" y2="140"/><line x1="0" y1="60" x2="${50+Math.sin(tt*6)*10}" y2="20"/><line x1="0" y1="60" x2="-40" y2="110"/>
+ <line x1="0" y1="140" x2="${-30+Math.sin(tt*8)*14}" y2="220"/><line x1="0" y1="140" x2="${30-Math.sin(tt*8)*14}" y2="220"/></g>`;}
+function chamber(){return `<path d="M 110 1260 L 110 640 Q 300 430 540 470 Q 800 430 970 640 L 970 1260 Z" fill="#141414" stroke="#3a3a3a" stroke-width="6"/>
+ <path d="M 120 1100 Q 300 1040 520 1060 Q 760 1040 960 1110 L 960 1260 L 120 1260 Z" fill="#2a2a2a"/>`;}
+function seated(x,y,s,o){return `<g transform="translate(${x},${y}) scale(${s})" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" opacity="${o==null?1:o}"><circle cx="0" cy="0" r="30"/><line x1="0" y1="30" x2="0" y2="110"/><path d="M -50 140 L 0 110 L 50 140 L -30 140"/><path d="M 0 60 L -30 100 M 0 60 L 30 100"/></g>`;}
+function render(t){
+ const N=D.ph.length;let k=0;for(let i=0;i<N;i++) if(t>=D.ph[i].a) k=i;
+ const t0=D.ph[k].a, t1=D.ph[k].b, u=cl((t-t0)/Math.max(.1,t1-t0),0,1);
+ const zoom=1+0.04*u; let g='';
+ const cave=[0,2,3,4,5,6,7,8].includes(k);
+ if(cave){ g+=mountain(); }
+ if(k===0){ // walking in
+   g+=bike(120,1225,.9)+bike(175,1225,.9);
+   g+=group(lerp(0.0,0.3,P(t,0,t1)),.21,t,1);
+   g+=popT(t,0,540,330,70,GOLD,'تايلاند… ألفين وثمنطاش');
+   g+=popT(t,.2,540,440,96,'#fff','الغار اللي تسد عليهم');
+   if(u>.62){ g+=`<rect x="0" y="0" width="1080" height="1920" fill="#000" opacity="${.5*P(t,t0+(t1-t0)*.62,t1)}"/>`; g+=popT(t,t0+(t1-t0)*.62,540,640,110,RED,'…وما خرجوش'); }
+ }
+ if(k===1){ // the team close
+   g+=emoji(540,560,110,1,'⚽',t*90);
+   for(let i=0;i<12;i++){const x=150+i*72, y=900+((i%2)*40); g+=fig(x,y,W,.42,{smile:1,walk:Math.sin(t*3+i)*.5});}
+   g+=fig(540,780,GOLD,.6,{arm:'wave',smile:1,tt:t});
+   g+=popT(t,t0+.4,540,450,58,'#fff','١٢ دراري… من ١١ حتى ١٦ عام',820);
+   if(u>.6) g+=popT(t,t0+(t1-t0)*.6,540,1200,54,GOLD,'المدرب: ٢٥ عام');
+ }
+ if(k===2){ g+=bike(120,1225,.9)+bike(175,1225,.9)+bike(230,1225,.9); g+=group(lerp(.05,.35,u),.21,t,1); g+=popT(t,t0+.2,540,440,60,GOLD,'🚲 البشكليطات قدام الباب'); }
+ if(k===3){ g+=group(.35,.21,t,0);
+   const kk=P(t,t0+.2,t0+1.6); g+=`<g opacity="${kk}"><line x1="150" y1="1290" x2="${150+735*kk}" y2="1290" stroke="${GOLD}" stroke-width="8"/><circle cx="150" cy="1290" r="10" fill="${GOLD}"/></g>`;
+   g+=popT(t,t0+.4,540,440,90,'#fff','١٠ كيلومتر'); g+=popT(t,t0+.8,540,530,48,'#bbb','تحت الجبل'); }
+ if(k===4){ g+=cloud(300,330,1,1)+cloud(720,300,1.1,1)+rain(t,120,980,360,620,26); g+=group(.4,.21,t,1); g+=popT(t,t0+.3,540,1290,56,BLUE,'🌧️ الشتا برا'); }
+ if(k===5){ const lv=lerp(1150,1050,u); g+=rain(t,120,980,360,620,20); g+=water(lv); g+=group(.45,.21,t,1); g+=popT(t,t0+.3,540,440,60,BLUE,'الما كيطلع ⬆️'); }
+ if(k===6){ const lv=lerp(1050,1000,u); g+=water(lv); g+=group(lerp(.45,.75,u),.21,t,1); g+=popT(t,t0+.2,540,440,56,'#fff','كيهربو لداخل…'); }
+ if(k===7){ const lv=lerp(1000,975,u); g+=water(lv); g+=group(lerp(.78,1.0,P(t,t0,t0+1.5)),.21,t,P(t,t0,t0+1.5)<1);
+   const kk=P(t,t0+1.2,t0+2.6); g+=`<g opacity="${kk}"><path d="M 150 1290 L 885 1290" stroke="${GOLD}" stroke-width="6" stroke-dasharray="14 10"/></g>`;
+   g+=popT(t,t0+1.2,540,1260,52,GOLD,'٤ كيلومتر من الباب'); g+=popT(t,t0+.3,540,440,56,'#fff','حجرة عالية… وطلعو'); }
+ if(k===8){ g+=water(960); g+=bike(120,1225,.9)+bike(175,1225,.9)+bike(230,1225,.9);
+   g+=fig(330,990,RED,.38,{sad:1,arm:'head'})+fig(390,995,W,.38,{sad:1})+fig(450,990,RED,.38,{sad:1,tear:(t*1.3)%1});
+   g+=popT(t,t0+.2,540,440,58,'#fff','العائلات برا… كيتسناو'); }
+ if(k===9){ g+=popT(t,t0+.1,540,430,58,'#fff','غطاسين من بلدان بزاف');
+   for(let i=0;i<5;i++){const x=lerp(-150,180+i*170,P(t,t0+i*.25,t0+i*.25+1)); g+=diver(x,820+((i%2)*60),.75,1,0,t+i);} 
+   g+=emoji(540,1180,70,P(t,t0+1,t0+1.4),'🇬🇧 🇺🇸 🇦🇺 🇨🇳 🇯🇵'); }
+ if(k===10){ g+=`<rect x="80" y="520" width="920" height="760" rx="40" fill="#1d3440"/>`;
+   for(let i=0;i<6;i++){const p=((t*.4+i/6)%1);g+=`<circle cx="${200+i*130}" cy="${1200-p*600}" r="${8+i%3*4}" fill="none" stroke="#8fd3ff" stroke-width="3" opacity="${1-p}"/>`;}
+   const back=t>t0+(t1-t0)*.6; const x=back?lerp(620,240,P(t,t0+(t1-t0)*.6,t1)):lerp(200,620,P(t,t0,t0+(t1-t0)*.6));
+   g+=diver(x,820,.8,1,back?-90:90,t); g+=`<path d="M 700 520 L 760 900 L 700 1280" stroke="#000" stroke-width="140" fill="none"/>`;
+   g+=popT(t,t0+.2,540,450,56,'#fff','الما كحل… والممر ضيق'); if(back) g+=xmark(800,700,1,P(t,t0+(t1-t0)*.6,t0+(t1-t0)*.7)); }
+ if(k===11||k===12||k===13){ g+=chamber();
+   for(let i=0;i<13;i++){const x=180+i*58, y=980+((i%2)*30);
+     if(k===12) g+=seated(x,y+40,.42,1); else g+=fig(x,y-20,W,.36,{sad:1,arm:i%3?'down':'head'});}
+   if(k===11){ for(let i=0;i<5;i++){const p=((t*.8+i/5)%1);g+=`<path d="M ${250+i*140} ${560+p*400} q -8 14 0 20 q 8 -6 0 -20" fill="${BLUE}" opacity="${1-p}"/>`;} g+=popT(t,t0+.2,540,430,58,'#fff','بلا ماكلة… فالظلام'); }
+   if(k===12){ const gl=.5+.5*Math.sin(t*2); g+=`<ellipse cx="540" cy="1030" rx="${420+gl*20}" ry="120" fill="${GOLD}" opacity="${.06+.06*gl}"/>`; g+=popT(t,t0+.2,540,430,58,GOLD,'🧘 كيتأملو باش يهدنو'); }
+   if(k===13){ const d=1+Math.floor(P(t,t0,t1-.3)*8); g+=`<rect x="0" y="0" width="1080" height="1920" fill="#000" opacity=".45"/>`; g+=popT(t,t0,540,640,200,'#fff',`اليوم ${['','١','٢','٣','٤','٥','٦','٧','٨','٩'][d]}`); g+=popT(t,t0+.6,540,800,52,'#bbb','واش باقين حيين؟'); }
+ }
+ if(k===14||k===15){ g+=chamber();
+   const dx=k===14?lerp(1000,820,P(t,t0,t0+1.2)):820; const dy=k===14?lerp(1150,980,P(t,t0,t0+1.2)):980;
+   const sweep=k===14?lerp(-20,25,Math.sin(t*1.2)*.5+.5):10;
+   g+=`<path d="M ${dx-40} ${dy-30} L ${dx-760} ${dy-260+sweep*6} L ${dx-760} ${dy+160+sweep*6} Z" fill="#fff6c0" opacity="${k===14?P(t,t0+1,t0+1.6)*.22:.22}"/>`;
+   const lit=k===15; for(let i=0;i<13;i++){const x=150+i*48, y=990+((i%2)*26); g+=fig(x,y-10,W,.34,{smile:lit,arm:lit?'up':'down',op:lit?1:(k===14?.35:1)});}
+   g+=diver(dx,dy-60,.7,1,k===14?-20:0,t);
+   if(k===14) g+=popT(t,t0+.2,540,440,56,BLUE,'جوج غطاسين بريطانيين 🔦');
+   if(k===15){ g+=popT(t,t0+.1,540,440,80,GREEN,'١٣ / ١٣ حيين'); g+=check(540,620,1.4,P(t,t0+.5,t0+.8)); for(let i=0;i<8;i++){const p=((t*.6+i/8)%1);g+=heart(200+i*90,1100-p*400,.4,(1-p)*.6,i%2?W:RED);} }
+ }
+ if(k===16){ g+=`<rect x="0" y="0" width="1080" height="1920" fill="#000"/>`; g+=popT(t,t0,540,820,170,RED,'ولكن…'); g+=popT(t,t0+.6,540,1010,58,'#fff','المشكل الحقيقي'); }
+ if(k===17){ g+=mountain(); g+=water(900,1); g+=group(1,.21,t,0);
+   const kk=P(t,t0+.3,t0+1.8); const p=along(1-kk); g+=`<circle cx="${p[0]}" cy="${p[1]}" r="16" fill="${GOLD}"/>`;
+   g+=popT(t,t0+.2,540,430,58,'#fff','ما كيعرفوش يعومو 🏊'); g+=xmark(540,550,.7,P(t,t0+.5,t0+.7)); g+=popT(t,t0+1.6,540,1290,52,BLUE,'٤ كيلومتر تحت الما'); }
+ if(k===18){ g+=mountain(); g+=water(lerp(900,860,u),1); g+=group(1,.21,t,0); g+=cloud(lerp(-200,320,P(t,t0,t1)),330,1.3,1)+cloud(lerp(1300,760,P(t,t0,t1)),320,1.4,1); g+=rain(t,100,1000,380,640,Math.floor(30*u));
+   g+=popT(t,t0+.3,540,1290,56,RED,'⚠️ الشتا الكبيرة جاية'); }
+ if(k===19){ g+=`<rect x="0" y="0" width="1080" height="1920" fill="#000"/>`; g+=emoji(540,620,150,1,'🕳️',Math.sin(t*2)*6);
+   g+=popT(t,t0,540,800,76,'#fff','كيفاش غادي يخرجوهم؟'); g+=popT(t,t0+.9,540,960,66,GOLD,'الجزء الثاني 👇'); g+=popT(t,t0+1.5,540,1080,44,'#bbb','تابع باش ما يفوتكش'); }
+ document.getElementById('g').innerHTML=`<g transform="translate(540,860) scale(${zoom*0.86}) translate(-540,-860)">${g}</g>`;
+ let c='';for(const q of D.cap){if(t>=q[0]&&t<q[1]){c=q[2];break;}}
+ const el=document.getElementById('cap'); if(k===19||k===16||!c){el.innerHTML='';return;}
+ let fs=62; el.innerHTML=`<span style="font-size:${fs}px">${c}</span>`; const sp=el.firstChild; while(sp.offsetWidth>840&&fs>34){fs-=2;sp.style.fontSize=fs+'px';}
+}
+</script></body></html>
