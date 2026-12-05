@@ -58,7 +58,8 @@
    "file": "1795746238_story_s14_TNtq2upOdnE_m1.mp4",
    "pick": "fill_lab",
    "src": "queue",
-   "status": "pending"
+   "status": "skipped",
+   "reason": "c0: listed as wife-actor drop in this slate note; LAB FILL keeps c0 (16:14 run)"
   },
   {
    "pos": 5,
@@ -114,7 +115,8 @@
    "file": "1795924372_story_s13_VHgFPkz9Cxw_m9.mp4",
    "pick": "fill_lab",
    "src": "queue",
-   "status": "pending"
+   "status": "skipped",
+   "reason": "c0: listed as wife-actor drop in this slate note; LAB FILL keeps c0 (16:14 run)"
   }
  ]
 }
