@@ -6431,13 +6431,17 @@
   "moments": [
    {
     "k": 1,
-    "start": 1204.0,
-    "end": 1256.0,
+    "start": 1202.7,
+    "end": 1252.55,
     "type": "conflict",
     "score": 7,
     "hook": "علاش تبدل صاحبي فجأة؟",
-    "status": "todo",
-    "why": "he tells Hmad about Soukaina; Hmad goes quiet, changed lately (perfume, washes his own clothes, goes out); names Soukaina 1214 + Hmad 1226 -> start after them or check first 8 s"
+    "status": "queued",
+    "why": "he tells Hmad about Soukaina; Hmad goes quiet, changed lately (perfume, washes his own clothes, goes out); names Soukaina 1214 + Hmad 1226 -> start after them or check first 8 s",
+    "date": "2026-12-05",
+    "file": "1796500368_story_s9_OwsrXdqrqe8_m1.mp4",
+    "maker": "A",
+    "note": "long overflow, 50.2 s voice"
    },
    {
     "k": 2,
@@ -6494,8 +6498,7 @@
     "status": "skip",
     "why": "sleeping in a stairwell, concierge; take on Moroccans; no secret"
    }
-  ],
-  "reserved": "2026-12-05T19:43:29Z"
+  ]
  },
  "FZcMPk1nxNg": {
   "mined": "2026-12-05",

@@ -9514,5 +9514,44 @@
   "ws": 5,
   "ws_why": "+1 question title +1 secret +2 her act aimed at the narrator (she uses what she found to pressure him) +1 'علاش' asks her motive; workplace woman, not family, not winner list",
   "note": "B 5 Dec: all Exp2 slots full -> overflow; previous clip long -> SHORT. Accountant explains how she caught his fake damaged-goods slips (same quantities every month), then 'what she wanted from me so she won't tell the director... or I go to prison' -> cut right before 'she wanted me to marry her' (421.56). Dropped 404.4-415.5 (her praising her own audit). No names."
+ },
+ "1796500368_story_s9_OwsrXdqrqe8_m1.mp4": {
+  "story": "OwsrXdqrqe8",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 50.22,
+  "made": "2026-12-05T19:54:24Z",
+  "maker": "A",
+  "test": null,
+  "cta": null,
+  "title": "علاش تبدل صاحبي فجأة؟",
+  "cut": [
+   1202.7,
+   1252.55
+  ],
+  "ws": 3,
+  "ws_why": "+1 question title, +1 secret, +1 'علاش'; friend (not a family woman), not a winner story",
+  "note": "5 Dec: all Exp2 slots full -> overflow; previous clip short -> LONG. No new Drive uploads; all family-woman stories already mined; remaining todos mostly wife/girlfriend actors (POSTER c0 drops). He tells his partner about the girl he wants to marry, expects joy, partner goes silent ('wow'); girl intro (makeup shop, Casa); partner lately wears perfume at home, washes his own clothes, pays for everything, sulks 'since I told him' -> cut before the girl stops coming to breakfast. Gaps re-transcribed (snip). Names: Soukaina at 12 s, Hamad ~23 s (outside first 8 s)."
  }
 }
