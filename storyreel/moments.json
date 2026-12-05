@@ -6425,7 +6425,71 @@
   ]
  },
  "OwsrXdqrqe8": {
-  "reserved": "2026-12-05T01:13:58Z",
-  "maker": "B"
+  "mined": "2026-12-05",
+  "maker": "B",
+  "note": "Narrator Amar (named ~25 s and 1544) from Sidi Bennour works in a Derb Sultan bean-soup eatery with partner Hmad (named often), they rent then buy the shop; girl Soukaina breakfasts there; Hmad secretly courts her, later sells the shop behind his back; years later Hmad's apology audio. First clip (4 Nov): assume 0-90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1204.0,
+    "end": 1256.0,
+    "type": "conflict",
+    "score": 7,
+    "hook": "علاش تبدل صاحبي فجأة؟",
+    "status": "todo",
+    "why": "he tells Hmad about Soukaina; Hmad goes quiet, changed lately (perfume, washes his own clothes, goes out); names Soukaina 1214 + Hmad 1226 -> start after them or check first 8 s"
+   },
+   {
+    "k": 2,
+    "start": 1262.0,
+    "end": 1318.0,
+    "type": "secret",
+    "score": 8,
+    "hook": "شنو قال صاحبي لبنت لوبيا؟",
+    "status": "todo",
+    "why": "she tells him: while you were paying, your friend sat in your place, said I like you, I earn more than him, house in Agadir; confrontation 'I liked her first'. Name Soukaina at ~1257: start after. Girl he courts (not yet gf)."
+   },
+   {
+    "k": 3,
+    "start": 1381.0,
+    "end": 1443.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "علاش ولات كتهرب مني؟",
+    "status": "todo",
+    "why": "she changes, stops answering, blames a woman she saw him talk to; girlfriend -> low"
+   },
+   {
+    "k": 4,
+    "start": 1500.76,
+    "end": 1553.2,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش بدل صاحبي القفل ديال المحل؟",
+    "status": "queued",
+    "date": "2026-12-04",
+    "file": "1796434082_story_s9_OwsrXdqrqe8_m4.mp4"
+   },
+   {
+    "k": 5,
+    "start": 1733.0,
+    "end": 1817.0,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "Hmad's apology audio = the reveal (sold the shop to marry Soukaina)"
+   },
+   {
+    "k": 6,
+    "start": 439.0,
+    "end": 500.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "sleeping in a stairwell, concierge; take on Moroccans; no secret"
+   }
+  ]
  }
 }
