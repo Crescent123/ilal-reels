@@ -5300,13 +5300,22 @@
    },
    {
     "k": 5,
-    "start": 1244.98,
-    "end": 1284.4,
+    "start": 1246.45,
+    "end": 1274.7,
     "type": "secret",
     "score": 6,
     "hook": "علاش كانت خايفة تقولي؟",
-    "status": "todo",
-    "why": "she doesn't call, scared and hesitant, admits her brother took the key from her bag; girlfriend (T1 0); name at 1243.9 just before start"
+    "status": "queued",
+    "why": "she doesn't call, scared and hesitant, admits her brother took the key from her bag; girlfriend (T1 0); name at 1243.9 just before start",
+    "date": "2026-12-05",
+    "file": "1796506372_story_s7_MCrm9jc-aIc_m5.mp4",
+    "maker": "B",
+    "pieces": [
+     [
+      1246.45,
+      1274.7
+     ]
+    ]
    },
    {
     "k": 6,
@@ -5328,8 +5337,7 @@
     "status": "skip",
     "why": "take/advice, reveals ending"
    }
-  ],
-  "reserved": "2026-12-05T21:21:22Z"
+  ]
  },
  "XETMK2uvliw": {
   "mined": "2026-11-28",

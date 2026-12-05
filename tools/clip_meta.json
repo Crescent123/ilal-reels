@@ -9553,5 +9553,50 @@
   "ws": 3,
   "ws_why": "+1 question title, +1 secret, +1 'علاش'; friend (not a family woman), not a winner story",
   "note": "5 Dec: all Exp2 slots full -> overflow; previous clip short -> LONG. No new Drive uploads; all family-woman stories already mined; remaining todos mostly wife/girlfriend actors (POSTER c0 drops). He tells his partner about the girl he wants to marry, expects joy, partner goes silent ('wow'); girl intro (makeup shop, Casa); partner lately wears perfume at home, washes his own clothes, pays for everything, sulks 'since I told him' -> cut before the girl stops coming to breakfast. Gaps re-transcribed (snip). Names: Soukaina at 12 s, Hamad ~23 s (outside first 8 s)."
+ },
+ "1796506372_story_s7_MCrm9jc-aIc_m5.mp4": {
+  "story": "MCrm9jc-aIc",
+  "moment": 5,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.45,
+  "made": "2026-12-05T21:40:00Z",
+  "maker": "B",
+  "test": null,
+  "cta": null,
+  "title": "شنو خبات عليا صاحبتي؟",
+  "cut": [
+   1246.45,
+   1274.7
+  ],
+  "pieces": [
+   [
+    1246.45,
+    1274.7
+   ]
+  ],
+  "ws": 2,
+  "ws_why": "+1 question title +1 secret +2 she hides something from him; -2 girlfriend; not family, not winner list",
+  "note": "B 5 Dec: all Exp2 slots full -> overflow; previous clip long -> SHORT. After the flat break-in she doesn't call him; on the phone she is scared and hesitant, wants to say something and can't; they meet in a cafe, still scared, 'the kind of girl who can't hide anything', she lets him finish -> cut right before she admits the key vanished from her bag (1274.7). Name Khadija at 1243.9 is before the start; 1259.4-1265.8 untranscribed speech kept (no silence there). One continuous passage."
  }
 }
