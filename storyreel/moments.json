@@ -6728,13 +6728,16 @@
    },
    {
     "k": 4,
-    "start": 1440.16,
-    "end": 1494.6,
+    "start": 1439.06,
+    "end": 1492.02,
     "type": "conflict",
     "score": 8,
     "hook": "علاش جا جاري بالكلب لباب داري؟",
-    "status": "todo",
-    "why": "neighbour knocks while the friend is inside, pushes in with a dog, tells her to get out, dog jumps, face to face with the dog, bearded man unleashes it - cut before the bite (1494.9). Manal named 1437.9 so start 1440.16+; also named 1464.7 (24 s in, ok for long). Violence (flop type)."
+    "status": "queued",
+    "why": "neighbour knocks while the friend is inside, pushes in with a dog, tells her to get out, dog jumps, face to face with the dog, bearded man unleashes it - cut before the bite (1494.9). Manal named 1437.9 so start 1440.16+; also named 1464.7 (24 s in, ok for long). Violence (flop type).",
+    "date": "2026-12-06",
+    "file": "1796577370_story_s12_WNYpNp4DRww_m4.mp4",
+    "maker": "B"
    },
    {
     "k": 5,
@@ -6766,7 +6769,6 @@
     "status": "skip",
     "why": "Hilal rant about nosy neighbours; take"
    }
-  ],
-  "reserved": "2026-12-06T17:10:46Z"
+  ]
  }
 }
