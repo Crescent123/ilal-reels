@@ -6745,13 +6745,16 @@
    },
    {
     "k": 5,
-    "start": 1543.0,
-    "end": 1590.0,
+    "start": 1545.4,
+    "end": 1592.1,
     "type": "conflict",
     "score": 6,
-    "hook": "شنو قال الجار لصاحبتي فالكلينيك؟",
-    "status": "todo",
-    "why": "at the clinic she reveals the bearded man threatened her: police, debauchery charge, go home in a taxi; he lies to the doctor about a street dog. Check names in first 8 s."
+    "hook": "علاش هدد جاري صاحبتي بالبوليس؟",
+    "status": "queued",
+    "why": "at the clinic she reveals the bearded man threatened her: police, debauchery charge, go home in a taxi; he lies to the doctor about a street dog. Check names in first 8 s.",
+    "date": "2026-12-06",
+    "file": "1796592194_story_s11_WNYpNp4DRww_m5.mp4",
+    "maker": "B"
    },
    {
     "k": 6,
@@ -6773,7 +6776,6 @@
     "status": "skip",
     "why": "Hilal rant about nosy neighbours; take"
    }
-  ],
-  "reserved": "2026-12-06T21:13:24Z"
+  ]
  }
 }
