@@ -25,3 +25,4 @@
   - 3 Dec 24 h: main→lab 844/300/257/199/195 (buried, KEPT: no main→lab); lab→main 16.9K/3 h, 17.0K/24 h, 954 (keep, max 2/day, not a story main posted in 3 days). Same-account repost of the 606K clip: 152.8K at 24 h → BIG, chain continues.
   - 4 Dec: lab→main 269/204 at 3 h (lab 20K/63K clips) vs 43.5K at 24 h for the 623K lab clip → lab→main only for MEGA (≥400K).
 ## H20 — Too many reposts get the account's reposts throttled (unoriginal content) | active | @_ilal_ | 2–3 Dec reposts 11–29K; 4 Dec 7/8 reposts 3–9 views (8 reposts that day) | max 1 repost/day; old never-posted stock fills; recheck reposts daily
+  - H20 6 Dec: with 0 reposts, @_ilal_ 5 Dec at 3 h = 14.4K, 6.0K, 2.9K, 2.5K, 2.3K, 2.3K, 1.9K, 1.6K, 1.5K → normal, no account-wide penalty. Never-posted old stock works on @_ilal_ (14.4K, 6.0K). Reposts stay OFF (Instagram limits already-shared content).

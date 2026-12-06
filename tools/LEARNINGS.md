@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 5 Dec — daily loop (4 Dec at 24 h; 5 Dec at 3 h)
+- Reposts are dead: 4 Dec @_ilal_ reposts at 24 h = 16, 15, 14, 13, 12, 11, 9 views (one 3.4K). Stopped for good (Instagram limits
+  reach of content already shared). 5 Dec, 0 reposts: @_ilal_ at 3 h 14.4K, 6.0K, 2.9K, 2.5K, 2.3K, 2.3K, 1.9K, 1.6K, 1.5K — normal
+  early numbers → no account-wide penalty. Never-posted old stock is fine on @_ilal_ (14.4K, 6.0K at 3 h).
+- @_ilal_ since 24 Nov median 8.3K at 24 h (dragged down by the 4 Dec repost zeros), 27 over 20K, 7 over 100K.
+- LAB 4 Dec at 24 h: 37.5K, 19.2K → APPROVED. Lab posted 7/12 on 5 Dec (stock). Lab clean 10 days.
+- STOCK: ~6 fresh + ~6 usable old for @_ilal_, ~80 any-original for the lab; makers ~7/day vs ~21 needed. Asked Hilal (5 Dec) to OK
+  maker prompts at 3 clips/run.
+- Followers: main 377,717 (+723), lab 58,547.
+
 ## 4 Dec — daily loop (3 Dec at 24 h; 4 Dec at 3 h + live)
 - REPOSTS THROTTLED: 4 Dec @_ilal_ had 8 reposts — 7 got 3–9 views (live read 8 h later: same), 1 got 3.1K. On 3 Dec the same kind
   did 28.9K, 26.2K, 17.3K, 15.7K, 11.3K at 24 h. Likely an unoriginal-content throttle from volume (3→5→8 reposts/day). Now max
