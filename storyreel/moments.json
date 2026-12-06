@@ -3601,13 +3601,16 @@
    },
    {
     "k": 4,
-    "start": 1236.36,
-    "end": 1282.34,
+    "start": 1240.27,
+    "end": 1286.26,
     "type": "twist",
     "score": 7,
-    "hook": "شكون عيط على البوليس؟",
-    "status": "todo",
-    "note": "police knock at the Bourgogne flat: a boy told them an older woman brought a young boy in; he knew the boy from school. Narrator's own affair context."
+    "hook": "علاش جا البوليس لدار ماما صاحبتي؟",
+    "status": "queued",
+    "note": "police knock at the Bourgogne flat: a boy told them an older woman brought a young boy in; he knew the boy from school. Narrator's own affair context.",
+    "date": "2026-12-05",
+    "file": "1796530032_story_s12_bPSVD-5c-wo_m4.mp4",
+    "maker": "A"
    },
    {
     "k": 5,
@@ -3664,8 +3667,7 @@
     "maker": "A",
     "note": "neighbour woman stops him on the stairs ('mouse business?'), warns him the mom lives alone and neighbours talk; jealous of the mom; ends 'she keeps watching me'. Starts after the name at 1045.9; gap 1062-1069 re-transcribed (ai job 1795830199)."
    }
-  ],
-  "reserved": "2026-12-06T03:55:09Z"
+  ]
  },
  "xTdFufAJVp4": {
   "mined": "2026-11-26",

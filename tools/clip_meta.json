@@ -9678,5 +9678,50 @@
   "ws": 6,
   "ws_why": "+1 question title +2 her act aimed at narrator +1 motive (علاش) +2 visible physical act (in her robe at night, blocks the door, threatens to scream); workplace woman (HR colleague), not family, not winner list; type conflict",
   "note": "B 6 Dec: all Exp2 slots full -> overflow; previous clip (A, 23:50) long -> SHORT. Direct follow-on of the first clip (1257-1307, she locked her flat door): she turns into someone he never saw, he tries to calm her, she threatens to shame him at work and claim he assaulted her, to scream for the neighbours -> cut on 'honestly I didn't know what to do' (1350.85), before what he did. 1294-1309.8 untranscribed (not used). One continuous passage."
+ },
+ "1796530032_story_s12_bPSVD-5c-wo_m4.mp4": {
+  "story": "bPSVD-5c-wo",
+  "moment": 4,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.3,
+  "made": "2026-12-06T04:08:26Z",
+  "maker": "A",
+  "test": null,
+  "cta": null,
+  "title": "علاش جا البوليس لدار ماما صاحبتي؟",
+  "cut": [
+   1240.27,
+   1286.26
+  ],
+  "pieces": [
+   [
+    1240.27,
+    1286.26
+   ]
+  ],
+  "ws": 4,
+  "ws_why": "+3 house woman (girlfriend's mom, as scored on this story's m8/m9) +1 question title; police-knock twist, not her act toward him, story not on the winner list",
+  "note": "6 Dec: all Exp2 slots full -> overflow; previous overflow clip (B 01:25) short -> LONG. No new Drive uploads; sBnRIE88q5Q (gf-only, crude) and jPAypkl5keE (garbled, own affair) mined and skipped. Knock at the Bourgogne flat while he's at the girlfriend's mom's place; she tells him to stay and opens; police; a boy at the building door told them an older woman brought a young boy in; he knows the boy from 6th grade, wants to slap him; terrified, sees prison -> cut before the lady/lawyer helps (1288+). Name Sohaila at 1230 is before the cut."
  }
 }
