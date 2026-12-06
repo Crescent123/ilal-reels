@@ -6689,6 +6689,83 @@
   "moments": []
  },
  "WNYpNp4DRww": {
-  "reserved": "2026-12-06T15:42:18Z"
+  "mined": "2026-12-06",
+  "maker": "A",
+  "note": "Ilyas (18) lives alone in a studio in Agadir; study friend Manal (named often) visits; neighbours gossip. First clip (used.json) 1117.45-1163.0 = kind neighbour warns him on the stairs. Later: he moves building; a bearded ex-convict neighbour across the landing is oddly friendly, then cold, then knocks with a dog while Manal is inside (dog bites him, clinic, threats of police). Long Hilal digressions (Canada, ecommerce, membership plug 290-348, rants 1000-1117). Narrator drinks beer 888-935 (skip).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1117.45,
+    "end": 1163.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "queued",
+    "why": "first clip (used.json), already posted"
+   },
+   {
+    "k": 2,
+    "start": 1367.98,
+    "end": 1389.02,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش ولا جاري الملتحي كيسول عليا؟",
+    "status": "queued",
+    "date": "2026-12-06",
+    "file": "1796572562_story_s14_WNYpNp4DRww_m2.mp4",
+    "maker": "A",
+    "note": "short overflow, 21.35 s voice: neighbour just out of prison, can't tell, long beard, full salam + smile, suddenly keeps asking if I need anything when I go out -> 'I don't understand' (cut before 'I liked it'). No names."
+   },
+   {
+    "k": 3,
+    "start": 1398.22,
+    "end": 1436.12,
+    "type": "secret",
+    "score": 6,
+    "hook": "علاش جاري ما بقاش كيسلم عليا؟",
+    "status": "skip",
+    "why": "Manal named at 1402 (first 8 s); 1392.6-1398.2 lost by Whisper; a later start leaves <20 s"
+   },
+   {
+    "k": 4,
+    "start": 1440.16,
+    "end": 1494.6,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش جا جاري بالكلب لباب داري؟",
+    "status": "todo",
+    "why": "neighbour knocks while the friend is inside, pushes in with a dog, tells her to get out, dog jumps, face to face with the dog, bearded man unleashes it - cut before the bite (1494.9). Manal named 1437.9 so start 1440.16+; also named 1464.7 (24 s in, ok for long). Violence (flop type)."
+   },
+   {
+    "k": 5,
+    "start": 1543.0,
+    "end": 1590.0,
+    "type": "conflict",
+    "score": 6,
+    "hook": "شنو قال الجار لصاحبتي فالكلينيك؟",
+    "status": "todo",
+    "why": "at the clinic she reveals the bearded man threatened her: police, debauchery charge, go home in a taxi; he lies to the doctor about a street dog. Check names in first 8 s."
+   },
+   {
+    "k": 6,
+    "start": 878.12,
+    "end": 940.8,
+    "type": "twist",
+    "score": 2,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator drinking beer + intimacy (own wrongdoing)"
+   },
+   {
+    "k": 7,
+    "start": 955.0,
+    "end": 1010.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "Hilal rant about nosy neighbours; take"
+   }
+  ]
  }
 }
