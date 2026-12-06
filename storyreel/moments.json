@@ -3664,7 +3664,8 @@
     "maker": "A",
     "note": "neighbour woman stops him on the stairs ('mouse business?'), warns him the mom lives alone and neighbours talk; jealous of the mom; ends 'she keeps watching me'. Starts after the name at 1045.9; gap 1062-1069 re-transcribed (ai job 1795830199)."
    }
-  ]
+  ],
+  "reserved": "2026-12-06T03:55:09Z"
  },
  "xTdFufAJVp4": {
   "mined": "2026-11-26",
@@ -6680,7 +6681,9 @@
   "moments": []
  },
  "jPAypkl5keE": {
-  "reserved": "2026-12-06T03:50:07Z",
-  "maker": "A"
+  "mined": "2026-12-05",
+  "maker": "A",
+  "skip": "Whisper output mostly garbled/translated to MSA (0-160 s) and the story is the narrator's own affair with a 36-y-o divorcee (pregnancy scare ~480-505), Beni Mellal; no family/house woman secret. ai job 1796529085.",
+  "moments": []
  }
 }
