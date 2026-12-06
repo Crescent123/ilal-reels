@@ -5374,13 +5374,17 @@
    },
    {
     "k": 3,
-    "start": 446.08,
-    "end": 494.5,
+    "start": 444.95,
+    "end": 474.38,
     "type": "conflict",
     "score": 8,
     "hook": "علاش خالتي كتعاير فيا؟",
-    "status": "todo",
-    "why": "long ~48 s: inviting the family to her wedding, her aunt is cold, sister spread a false story, aunt insults her and her fiancé, mom backed the gossip. Family conflict, woman-narrated (H10 only)."
+    "status": "queued",
+    "why": "long ~48 s: inviting the family to her wedding, her aunt is cold, sister spread a false story, aunt insults her and her fiancé, mom backed the gossip. Family conflict, woman-narrated (H10 only).",
+    "date": "2026-12-06",
+    "file": "1796586828_story_s12_XETMK2uvliw_m3.mp4",
+    "maker": "A",
+    "note": "short 29.7 s voice: inviting family to her wedding, aunt cold, sister spread a false story, aunt insults her: you ruined your sister's first marriage... cut before 'calls my fiance a donkey' (474.3)."
    },
    {
     "k": 4,
@@ -5412,8 +5416,7 @@
     "status": "skip",
     "why": "take + plug"
    }
-  ],
-  "reserved": "2026-12-06T19:44:36Z"
+  ]
  },
  "wvKdKe3lqXU": {
   "mined": "2026-11-28",
