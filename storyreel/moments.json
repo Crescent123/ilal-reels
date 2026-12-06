@@ -6625,7 +6625,52 @@
   ]
  },
  "iK2cmT4V44Y": {
-  "reserved": "2026-12-06T01:12:52Z",
-  "maker": "B"
+  "mined": "2026-12-06",
+  "maker": "B",
+  "note": "Amine (29, Casablanca; lives in France now, events in Morocco), handsome; first clip (used.json) 1257.2-1306.95: HR woman of the bank's finance subsidiary takes him to her flat and locks the door. Transcript is poor (Whisper MSA in the first 900 s).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1328.38,
+    "end": 1350.85,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش هددتني زميلتي فدارها؟",
+    "status": "queued",
+    "date": "2026-12-05",
+    "file": "1796520437_story_s10_iK2cmT4V44Y_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 757.0,
+    "end": 895.0,
+    "type": "secret",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend Lamia away, party at her friend's house, the friend gets close in the kitchen, he suspects a 'test'; drinking + long membership digression in the middle + girlfriend (T1 0)"
+   },
+   {
+    "k": 3,
+    "start": 442.0,
+    "end": 545.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "lycee girlfriend shames him in the derb: minors, girlfriend"
+   },
+   {
+    "k": 4,
+    "start": 1361.0,
+    "end": 1440.0,
+    "type": "twist",
+    "score": 2,
+    "hook": "",
+    "status": "skip",
+    "why": "reveal: she forces him that night; heavy/sexual, ends the story"
+   }
+  ]
  }
 }
