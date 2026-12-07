@@ -10036,5 +10036,35 @@
   "maker": "A",
   "title": "علاش جا بابا للثانوية؟",
   "note": "A 7 Dec 16:xx: all Exp2 slots full -> overflow; previous overflow (A 03:47) short -> LONG. No new Drive uploads; checked 4GXCibxcYZY (woman narrator) and OL-CP7ErBAI (named 3rd-person wife story) - both skipped; todo list otherwise killed/woman-narrated. Cut 863.52-910.34 one passage: he walks into the director's office and finds his dad there, absences, silent drive home, dad explodes, mom cries; ends as dad storms out. No name in first 8 s. Reversal (absences) at ~12-14 s. 7 scenes, fast open, suspense_3. 47.1 s voice, 50.9 s total."
+ },
+ "1796664095_story_s14_sKrcJJcVwSA_m5.mp4": {
+  "story": "sKrcJJcVwSA",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 24.01,
+  "made": "2026-12-07T17:23:43Z",
+  "ws": 5,
+  "maker": "B",
+  "title": "علاش غوتات ماما فالكوزينة؟"
  }
 }

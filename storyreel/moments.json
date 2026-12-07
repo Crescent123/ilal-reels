@@ -6876,7 +6876,82 @@
   "moments": []
  },
  "sKrcJJcVwSA": {
-  "reserved": "2026-12-07T17:12:56Z",
-  "maker": "B"
+  "mined": "2026-12-07",
+  "maker": "B",
+  "note": "Heavy story: narrator (named Rachid at 0 s and 723 s) born of rape, raised by his mom; drunk stepfather beats mom (396-437); narrator drinks to attack him (518-660); they move into grandpa's house where the aunt despises mom; 3 a.m. aunt's husband attacks mom in the kitchen (732-760); narrator fights him (1016-1060). Earlier clip (13 Nov) location unknown: assume first 90 s. Many moments are violence/narrator drinking = skip.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 312.42,
+    "end": 338.5,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش كانت ماما كتبكي فالليل؟",
+    "status": "todo",
+    "why": "2 a.m. he hears mom crying alone, pretends to sleep and watches her; sad/tense, short only"
+   },
+   {
+    "k": 2,
+    "start": 396.72,
+    "end": 437.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "drunk stepfather beats mom - violence"
+   },
+   {
+    "k": 3,
+    "start": 518.08,
+    "end": 574.16,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator steals mom's money and drinks - own wrongdoing"
+   },
+   {
+    "k": 4,
+    "start": 704.72,
+    "end": 729.42,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش خالتي ما بغاتش بناتها يلعبو معايا؟",
+    "status": "todo",
+    "why": "aunt despises mom, tells her daughters not to play with him; name at 723 (>8 s in), short"
+   },
+   {
+    "k": 5,
+    "start": 730.72,
+    "end": 754.44,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش غوتات ماما فالكوزينة؟",
+    "status": "queued",
+    "date": "2026-12-07",
+    "file": "1796664095_story_s14_sKrcJJcVwSA_m5.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 6,
+    "start": 857.38,
+    "end": 900.78,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش خرجات ماما بلا ما تقول لحد؟",
+    "status": "todo",
+    "why": "family gossips that mom goes out to do something bad; aunt abroad sends money; they leave grandpa's house without telling anyone"
+   },
+   {
+    "k": 7,
+    "start": 1016.3,
+    "end": 1060.68,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator fights aunt's husband with an axe handle - violence"
+   }
+  ]
  }
 }
