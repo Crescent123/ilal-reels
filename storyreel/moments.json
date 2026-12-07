@@ -6882,13 +6882,16 @@
   "moments": [
    {
     "k": 1,
-    "start": 312.42,
-    "end": 338.5,
+    "start": 312.37,
+    "end": 360.45,
     "type": "secret",
     "score": 10,
     "hook": "علاش كانت ماما كتبكي فالليل؟",
-    "status": "todo",
-    "why": "2 a.m. he hears mom crying alone, pretends to sleep and watches her; sad/tense, short only"
+    "status": "queued",
+    "why": "2 a.m. he hears mom crying alone, pretends to sleep and watches her; sad/tense, short only",
+    "date": "2026-12-07",
+    "file": "1796673371_story_s13_sKrcJJcVwSA_m1.mp4",
+    "maker": "A"
    },
    {
     "k": 2,
@@ -6952,7 +6955,6 @@
     "status": "skip",
     "why": "narrator fights aunt's husband with an axe handle - violence"
    }
-  ],
-  "reserved": "2026-12-07T19:44:39Z"
+  ]
  }
 }
