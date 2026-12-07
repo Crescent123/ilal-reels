@@ -9964,5 +9964,35 @@
   "ws": 2,
   "ws_why": "+1 question title +1 secret; the hidden thing is the dad's (mom finds hash + money), not a family woman's own secret; story not on the winner list",
   "note": "B 7 Dec 01:xx: all Exp2 slots full -> overflow; previous overflow (A 23:58) short -> LONG. No new Drive uploads, todo list weak/killed -> mined AR7VnQQCUGY (first clip 29K, never mined). Mom finds a bag of hash and cash at home, 'you want to send us to prison?', they learn dad deals; he calls his brother in Rabat, goes out fried, a friend offers him a joint; cut on his first puff (328.62). Reversal at 14 s. No name in first 8 s (Zoubir at ~42 s). 9 scenes, fast open, suspense_2. Total 49.9 s incl. end slide."
+ },
+ "1796615182_story_s12_AR7VnQQCUGY_m2.mp4": {
+  "story": "AR7VnQQCUGY",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 23.01,
+  "made": "2026-12-07T03:46:00Z",
+  "ws": 8,
+  "maker": "A",
+  "title": "علاش وقفاتني بنت الجيران فالزنقة؟"
  }
 }

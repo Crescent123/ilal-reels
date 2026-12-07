@@ -6807,13 +6807,16 @@
    },
    {
     "k": 2,
-    "start": 356.68,
-    "end": 401.62,
+    "start": 356.62,
+    "end": 379.34,
     "type": "secret",
     "score": 9,
     "hook": "علاش وقفاتني بنت الجيران فالزنقة؟",
-    "status": "todo",
-    "why": "neighbour girl warns him to stay away from those boys, he brushes her off; later she stops him: it shows on you, you'll ruin your studies; he hurts her with words. Start after her name (349.4). Narrator's drug use (T2 0)."
+    "status": "queued",
+    "why": "neighbour girl warns him to stay away from those boys, he brushes her off; later she stops him: it shows on you, you'll ruin your studies; he hurts her with words. Start after her name (349.4). Narrator's drug use (T2 0).",
+    "date": "2026-12-06",
+    "file": "1796615182_story_s12_AR7VnQQCUGY_m2.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
@@ -6855,7 +6858,6 @@
     "status": "skip",
     "why": "Yasmine helps him study - wholesome, name at 1150"
    }
-  ],
-  "reserved": "2026-12-07T03:41:00Z"
+  ]
  }
 }
