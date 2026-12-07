@@ -10097,5 +10097,36 @@
   "maker": "A",
   "title": "علاش كانت ماما كتبكي فالليل؟",
   "note": "all 64 Exp2 slots full: overflow LONG (last clip today was short). No new uploads in Stories audio (Drive checked); case b: sKrcJJcVwSA m1 (highest todo), re-cut long. One piece 312.37-360.45 (voice 48.37 s): 2 a.m. he hears mom crying alone, he is 14, pretends to sleep and watches her wipe her tears; money runs out; mom decides to marry a coworker; nobody asks him; they move into the man's house - cut before the stepfather turns on him. Name Rachid only at 0 s and 723 s (outside cut). Reused B's transcript (ai job 1796663664). ws: +3 family woman, +1 question, +1 secret, +1 motive (علاش)."
+ },
+ "1796678248_story_s14_sKrcJJcVwSA_m4.mp4": {
+  "story": "sKrcJJcVwSA",
+  "moment": 4,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 22.06,
+  "made": "2026-12-07T21:16:00Z",
+  "ws": 5,
+  "maker": "B",
+  "title": "علاش منعات خالتي بناتها يلعبو معايا؟",
+  "note": "all Exp2 slots full: overflow SHORT (last clip today was long). No new uploads in Stories audio; case b: sKrcJJcVwSA m4 (highest todo). One piece 708.94-730.74 (voice 22.06 s): aunt can't stand mom, calls her the family's shame, grandparents tolerate her by force, aunt tells her daughters not to play with him or she'll beat them, life like refugees - cut right before the 3 a.m. kitchen scene (m5). Name spoken at ~14 s (outside first 8 s). Reused existing transcript."
  }
 }
