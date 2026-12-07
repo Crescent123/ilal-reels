@@ -10004,5 +10004,37 @@
   "ws": 5,
   "test": "H21",
   "note": "LAB TEST H21, approved by Hilal in chat 7 Dec. Animated true story (not a YouTube story clip): 2018 Thai cave rescue part 1, Darija voice, 2D side-view animation, ends on cliffhanger (found alive but can't swim). Lab only, never @_ilal_ until approved by the normal ≥15K rule. Sources in explainer/true01/ep.json."
+ },
+ "1796659743_story_s13_AR7VnQQCUGY_m4.mp4": {
+  "story": "AR7VnQQCUGY",
+  "moment": 4,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 50.86,
+  "made": "2026-12-07T16:11:03Z",
+  "ws": 1,
+  "ws_why": "+1 question title; dad (not a family woman), conflict moment, narrator at fault (absences/drugs); story not killed (first clip 33K)",
+  "maker": "A",
+  "title": "علاش جا بابا للثانوية؟",
+  "note": "A 7 Dec 16:xx: all Exp2 slots full -> overflow; previous overflow (A 03:47) short -> LONG. No new Drive uploads; checked 4GXCibxcYZY (woman narrator) and OL-CP7ErBAI (named 3rd-person wife story) - both skipped; todo list otherwise killed/woman-narrated. Cut 863.52-910.34 one passage: he walks into the director's office and finds his dad there, absences, silent drive home, dad explodes, mom cries; ends as dad storms out. No name in first 8 s. Reversal (absences) at ~12-14 s. 7 scenes, fast open, suspense_3. 47.1 s voice, 50.9 s total."
  }
 }

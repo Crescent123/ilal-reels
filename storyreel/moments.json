@@ -6830,13 +6830,16 @@
    },
    {
     "k": 4,
-    "start": 858.14,
-    "end": 905.0,
+    "start": 863.52,
+    "end": 910.34,
     "type": "conflict",
     "score": 6,
     "hook": "علاش جا بابا للثانوية؟",
-    "status": "todo",
-    "why": "called to the director's office, dad is there (absences), silent ride home, dad shouts, mom cries. Narrator at fault."
+    "status": "queued",
+    "why": "called to the director's office, dad is there (absences), silent ride home, dad shouts, mom cries. Narrator at fault.",
+    "date": "2026-12-07",
+    "file": "1796659743_story_s13_AR7VnQQCUGY_m4.mp4",
+    "maker": "A"
    },
    {
     "k": 5,
@@ -6858,8 +6861,7 @@
     "status": "skip",
     "why": "Yasmine helps him study - wholesome, name at 1150"
    }
-  ],
-  "reserved": "2026-12-07T15:56:22Z"
+  ]
  },
  "4GXCibxcYZY": {
   "mined": "2026-12-07",
