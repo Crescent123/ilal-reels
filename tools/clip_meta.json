@@ -10128,5 +10128,37 @@
   "maker": "B",
   "title": "علاش منعات خالتي بناتها يلعبو معايا؟",
   "note": "all Exp2 slots full: overflow SHORT (last clip today was long). No new uploads in Stories audio; case b: sKrcJJcVwSA m4 (highest todo). One piece 708.94-730.74 (voice 22.06 s): aunt can't stand mom, calls her the family's shame, grandparents tolerate her by force, aunt tells her daughters not to play with him or she'll beat them, life like refugees - cut right before the 3 a.m. kitchen scene (m5). Name spoken at ~14 s (outside first 8 s). Reused existing transcript."
+ },
+ "1796687530_story_s14_sKrcJJcVwSA_m6.mp4": {
+  "story": "sKrcJJcVwSA",
+  "moment": 6,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 49.1,
+  "made": "2026-12-07T23:53:25Z",
+  "ws": 4,
+  "ws_why": "+3 family woman (mom), +1 question title, +1 secret, +1 motive (علاش), -2 family-conflict (relatives gossip about mom)",
+  "maker": "A",
+  "title": "علاش هربات ماما من دار جدي؟",
+  "note": "all Exp2 slots full: overflow LONG (last clip today was short, B 21:16). No new Drive uploads; case b: sKrcJJcVwSA m6 (highest todo). One piece 851.95-900.85 (voice 49.1 s): mom goes out looking for work, finds nothing; the relatives see her going out, assume she does something shameful and gossip about her with strangers - her own family; aunt abroad sends money; mom rents a house for 3 months and they leave grandpa's house at dawn without telling or saying goodbye to anyone; cut there. No names in the cut (Rachid at 0 s and 723 s). Re-transcribed (ai job 1796687012)."
  }
 }
