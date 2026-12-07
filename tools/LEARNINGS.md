@@ -1,5 +1,14 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 6 Dec — daily loop (5 Dec at 24 h; 6 Dec at 3 h)
+- No-repost day confirmed healthy: @_ilal_ 5 Dec at 24 h 26.5K, 19.7K (never-posted old stock), 5.1K, 5.1K, 4.2K (fresh), 3.8K,
+  2.5K, 1.8K, 1.6K. Old stock = as good as fresh. @_ilal_ 6 Dec at 3 h: 5.5K top, rest 1.6–3.0K (8 old + 1 fresh).
+- Since 24 Nov: median 6.1K at 24 h (n=106), 28 over 20K, 7 over 100K. Since 5 Dec: 4.2K (n=9).
+- LAB 5 Dec at 24 h: 8.2K top (weaker lab-fill clips) → no approvals. Lab posted 12/12 on 6 Dec. Clean 11 days.
+- STOCK 7 Dec: @_ilal_ 6 fresh + 5 old usable (enough for 7 Dec); 75 never-posted non-reject clips total. New rule: @_ilal_ takes the
+  best remaining originals before the lab when short (SLOTS header). Makers still ~7/day; Hilal hasn't answered the 3/run question.
+- Followers: main 378,224 (+507), lab 58,803.
+
 ## 5 Dec — daily loop (4 Dec at 24 h; 5 Dec at 3 h)
 - Reposts are dead: 4 Dec @_ilal_ reposts at 24 h = 16, 15, 14, 13, 12, 11, 9 views (one 3.4K). Stopped for good (Instagram limits
   reach of content already shared). 5 Dec, 0 reposts: @_ilal_ at 3 h 14.4K, 6.0K, 2.9K, 2.5K, 2.3K, 2.3K, 1.9K, 1.6K, 1.5K — normal

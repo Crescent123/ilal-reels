@@ -3,6 +3,9 @@
 > got 7–15 views and @_ilal_ fresh clips fell to 2–3K while the lab stayed normal. So: NO reposts at all (0/day) until Hilal
 > confirms @_ilal_'s Account Status is clean AND fresh reach recovers. @_ilal_ slots: fresh → never-posted old stock. Every
 > video posted must be one that was never on Instagram before (either account).
+> @_ilal_ FILL (7 Dec): if fresh + usable old stock can't fill 9, @_ilal_ takes the best remaining never-on-Instagram clips
+> (not hard-reject, c0, highest v4, max 2/story) BEFORE the lab does — never-posted old clips did 26.5K and 19.7K on @_ilal_
+> on 5 Dec, as well as fresh ones. No empty slots.
 > LAB FILL (5 Dec): after fresh + old stock, the lab may post ANY never-on-Instagram queue clip that isn't a hard reject
 > (incl. salvage/TikTok-pool and low-ws clips; c0 still applies), highest v4 first, max 2/story — it's the lab, it tests.
 
