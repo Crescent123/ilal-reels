@@ -207,7 +207,7 @@
     "score": 6,
     "hook": "ماما شافتني مع الجارة فالدروج",
     "status": "skip",
-    "note": "mom sees them close on the stairs and questions him about her (narrator at risk)"
+    "note": "mom sees them close on the stairs and questions him about her (narrator at risk) | 8 Dec A: 1515-1542 re-cut as m12"
    },
    {
     "k": 7,
@@ -266,11 +266,24 @@
     "file": "1795987633_story_s13_JKNbzIL9GsE_m11.mp4",
     "maker": "B",
     "note": "short re-cut inside the old m3 span (m3 was skip, never posted); ends before mom's voice"
+   },
+   {
+    "k": 12,
+    "start": 1515.14,
+    "end": 1542.02,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو شافت ماما فالدروج؟",
+    "status": "queued",
+    "date": "2026-12-08",
+    "file": "1796760658_story_s11_JKNbzIL9GsE_m12.mp4",
+    "maker": "A",
+    "note": "short (maker A 8 Dec): one piece 1515.14-1542.02 (voice 27.26 s), inside the old m6 skip span (1508-1560, never posted): he and the neighbour climb the stairs laughing too close, he forgets himself, mom is standing at the door, greets the neighbour coldly, that evening calls him to sit next to her - cut before her questions. Neighbour's name spoken at 18.5 s (outside first 8 s), never on screen. 6 scenes, fast open, suspense_4."
    }
   ],
   "mined2": "2026-11-24",
   "note": " | B 25 Nov re-read 409-694 and 801-944: m1's reveal (divorced, husband kept the villa), dad's warning, contract, plug 560-600, mom befriends her, job talk; name Khadija at 599/674/686 and Oussama at 932; Whisper garbled; no new secret moment. | B 29 Nov 21:3x: re-read 985-1180 and 1255-1510: 985-1040 and 1085-1105 sexual (skip), 1105-1180 he lies to mom / job (low), 1271-1310 rant about neighbours abroad (take), 1310-1400 she ignores him at work then explains (workplace, low), 1440-1510 mom starts to suspect + routine (narrator's affair, low). Added m11.",
-  "reserved": "2026-12-08T19:58:58Z"
+  "remined": "8 Dec A: re-read 1400-1700: 1406-1475 garbled routine/affair, 1482-1513 mom suspects + they come home together, 1515-1542 = m12, 1542-1610 mom questions him about the neighbour (name throughout) + work, 1611-1700 'should I go back to her' take + outro. Mined out."
  },
  "s-gDstpbBGM": {
   "maker": "B",
