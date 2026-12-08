@@ -1,3 +1,7 @@
+> **8 Dec — ROLES (Hilal):** @_ilal_ is the account we bet on: it only gets proven concepts/ideas/templates (winner-list
+> stories, approved formats). The lab tests stories and formats; when one hits there, the makers cut NEW moments of it for
+> @_ilal_ (never the same video). Makers: 3 clips per run (~21/day).
+
 > **5 Dec 13:00Z — REPOSTS STOPPED (both accounts).** Instagram's own rules: trial reels "may get limited reach" if the same
 > content was already shared, and it avoids recommending reposted/unoriginal content — possibly at ACCOUNT level. 4 Dec reposts
 > got 7–15 views and @_ilal_ fresh clips fell to 2–3K while the lab stayed normal. So: NO reposts at all (0/day) until Hilal

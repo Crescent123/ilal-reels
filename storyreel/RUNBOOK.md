@@ -1,6 +1,6 @@
 # 2D story reel runbook (ilal Stories → Instagram Trial Reels)
 
-**2 Dec — READ FIRST: each run makes TWO clips (two moments; same story is fine), not one — see DAILY TARGET below. Do NOT make
+**8 Dec — READ FIRST: each run makes THREE clips (Hilal approved 8 Dec; three moments, same story is fine), not one — see DAILY TARGET below. Do NOT make
 clips whose actor is the narrator's wife/girlfriend/fiancée (POSTER c0 drops them — wasted images). Every 2nd lab-test clip uses
 "cta":"follow" (H17). Story choice: H18 top format first.**
 
@@ -8,8 +8,8 @@ Goal per run (old wording, the 2-clip rule above wins): turn ONE new story from 
 voice (length from the clip's Experiment 2 slot: 20–30 s or 44–54 s) and ADD IT TO THE SHARED TRIAL QUEUE (branch "trial-queue"). Several story makers run in parallel; the poster task
 publishes the queue as MANUAL Trial Reels with NO caption, as many as Instagram allows. Story makers never publish.
 DAILY TARGET (Hilal, 1 Dec: "for ilal we want only great clips, u can make even 9 daily"): @_ilal_ posts ONLY fresh clips
-from these runs, so aim for 9+ new winner-formula clips per Toronto day: each run makes up to 2 clips (Claude's call, 1 Dec: reposts of winners now carry volume, so fresh clips go for quality —
-12 a day) until 12 new clips have been queued today, winner-list stories first (t_11yIcRc8M moments first), then stop for the
+from these runs, so aim for 9+ new winner-formula clips per Toronto day: each run makes 3 clips (Hilal, 8 Dec) — ~21 a day, matching what both accounts post now that reposts are off —
+until 21 new clips have been queued today, winner-list stories first (t_11yIcRc8M moments first), then stop for the
 day. If @_ilal_ needed SLOTS.md steps 4/5 for 3+ slots two days running, raise to 3 per run / 18 a day (tools/SLOTS.md §6). Goal: a buffer of great clips so @_ilal_ always has 9 fresh ones. The STOCK GATE still applies.
 (Old line:) NO DAILY TARGET (Hilal, 23 Nov: "we are unlimited"): every run makes one clip, all day (9:00–23:00). The poster still
 posts only 9 a day; the extra clips build the pool the slate ranks from (better top 6), the repost/winners stock and TikTok.
