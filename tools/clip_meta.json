@@ -10448,5 +10448,35 @@
   "maker": "A",
   "title": "شنو شافت ماما فالدروج؟",
   "note": "maker A 8 Dec: winner-story re-mine for @_ilal_, not a lab test (no cta)."
+ },
+ "1796765405_story_s14_SsInZByfzws_m1.mp4": {
+  "story": "SsInZByfzws",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 47.68,
+  "made": "2026-12-08T21:31:43Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 motive (علاش); stranger host, no family woman (lab clip)",
+  "maker": "B"
  }
 }
