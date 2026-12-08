@@ -7170,6 +7170,60 @@
  },
  "SsInZByfzws": {
   "reserved": "2026-12-08T21:14:37Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-08",
+  "note": "Amine (named at 2.5 s, Casablanca, Sidi Othmane) jobless, starts delivering for Glovo; 3 a.m. order from a 40-yo man who invites him in: a party of employees (girls, drinks, the man Saber), he joins, drinking + sexual dare (danone, 337-352: skip). Later a rich 30s woman client (car dealer) hires him for a whole day: her ex marries today, she wants him as her fake fiance at the wedding; she cries, the groom hits him from behind, fight; later they date for a year (social gap take). Whisper lost 351-361, 390?, 498-529, 570-608, 714-725 (speech there, content unknown). First clip (25 Oct) location unknown: assume first 90 s. Plug/outro 815+.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 211.62,
+    "end": 258.96,
+    "type": "twist",
+    "score": 14,
+    "hook": "علاش دخلني السيد لدارو فالليل؟",
+    "status": "todo",
+    "why": "long: 3 a.m. heavy order, 40-yo man opens, insists he come in, he fears the man is gay, enters: girls + drinks on the table, the man starts talking to him - ends on 'astaghfirullah'"
+   },
+   {
+    "k": 2,
+    "start": 467.25,
+    "end": 493.96,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بغاتني الكليانة نهار كامل؟",
+    "status": "todo",
+    "why": "short: rich older client calls, wants him a whole day, pays; 'where are you taking me?' - cut before 'her ex marries today'"
+   },
+   {
+    "k": 3,
+    "start": 284.66,
+    "end": 309.74,
+    "type": "twist",
+    "score": 7,
+    "hook": "شنو عطاتني البنت فالكاس؟",
+    "status": "skip",
+    "why": "narrator drinking (WHAT WORKS: never the narrator's drinking), leads into sexual dare"
+   },
+   {
+    "k": 4,
+    "start": 337.5,
+    "end": 361.0,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "sexual dare"
+   },
+   {
+    "k": 5,
+    "start": 616.16,
+    "end": 652.26,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش بكات الكليانة فالعرس؟",
+    "status": "skip",
+    "why": "starts after a Whisper gap (607-608 unknown), groom hits him = violence; 20-30 s cut lands on the hit"
+   }
+  ]
  }
 }
