@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 7 Dec — daily loop (6 Dec at 24 h; 7 Dec at 3 h)
+- @_ilal_ 6 Dec at 24 h (8 old stock + 1 fresh): 13.2K, 11.2K, 6.1K, 3.9K, 3.7K, 3.7K (fresh), 3.5K, 3.0K, 1.6K. Since 5 Dec (no reposts):
+  median 3.9K (n=18), 1 over 20K — steady but lower than the 24 Nov–3 Dec run (fresh winner-formula clips are scarce).
+- @_ilal_ 7 Dec at 3 h: 28.8K (fresh) — strongest early number in a week; rest 1.6–2.7K. 8/9 posted (stale poster lock ~40 min).
+- LAB 6 Dec at 24 h: 9.3K, 9.0K, 7.2K top → no approvals. Lab clean 12 days → cap 13.
+- STOCK 8 Dec: 8 fresh + 5 old usable for @_ilal_; 66 non-reject originals total → ~4–5 days at ~21/day used vs ~7/day made.
+- Followers: main 378,843 (+619), lab 59,047 (crossed 59K).
+
 ## 6 Dec — daily loop (5 Dec at 24 h; 6 Dec at 3 h)
 - No-repost day confirmed healthy: @_ilal_ 5 Dec at 24 h 26.5K, 19.7K (never-posted old stock), 5.1K, 5.1K, 4.2K (fresh), 3.8K,
   2.5K, 1.8K, 1.6K. Old stock = as good as fresh. @_ilal_ 6 Dec at 3 h: 5.5K top, rest 1.6–3.0K (8 old + 1 fresh).
