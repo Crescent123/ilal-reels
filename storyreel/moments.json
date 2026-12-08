@@ -6982,13 +6982,16 @@
    },
    {
     "k": 2,
-    "start": 1599.2,
+    "start": 1600.5,
     "end": 1652.1,
     "type": "secret",
     "score": 9,
     "hook": "فين كانت مراتي فوقت الخدمة؟",
-    "status": "todo",
-    "why": "night call, then he calls her office: a strange girl says she isn't there; name Iman at ~1640 (>8 s in if start ~1599)"
+    "status": "queued",
+    "why": "night call, then he calls her office: a strange girl says she isn't there; name Iman at ~1640 (>8 s in if start ~1599)",
+    "date": "2026-12-07",
+    "file": "1796701732_story_s11_RgAzpvJTzwg_m2.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
@@ -7010,7 +7013,6 @@
     "status": "skip",
     "why": "reveal + confrontation/violence talk"
    }
-  ],
-  "reserved": "2026-12-08T03:40:37Z"
+  ]
  }
 }

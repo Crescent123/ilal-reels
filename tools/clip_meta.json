@@ -10192,5 +10192,37 @@
   "maker": "B",
   "title": "علاش بغات مراتي تبقى بوحدها فالدار؟",
   "note": "all Exp2 slots full: overflow SHORT (last clip A 23:53 long). No new Drive uploads; todo list weak/killed; family-woman titles all mined -> case c RgAzpvJTzwg (story_rank). One piece 1569.08-1592.65 (voice 24.01 s): he is about to drop her at her parents' before a work trip, she says this time she stays home alone, he asks why, she insists, reasons (rest, guests at her parents'), he accepts - cut before the trip and the call. No names in cut. 5 scenes, fast open, suspense_2."
+ },
+ "1796701732_story_s11_RgAzpvJTzwg_m2.mp4": {
+  "story": "RgAzpvJTzwg",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 51.82,
+  "made": "2026-12-08T03:47:00Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret, +2 odd act aimed at narrator (brushes him off, not at work), -2 my wife",
+  "maker": "A",
+  "title": "فين كانت مراتي فوقت الخدمة؟",
+  "note": "all Exp2 slots full: overflow LONG (last clip B 01:30 short). No new Drive uploads; case b: RgAzpvJTzwg m2 (highest todo). One piece 1600.5-1652.1 (voice 51.82 s): at night wife cuts his call short ('privacy'), next day he decides to come back early, her mobile doesn't answer, he calls her office, a stranger says she isn't there, maybe on leave - cut before he takes the train home. Name (Iman) spoken at ~38 s only. Reused B's transcript (job 1796692471)."
  }
 }
