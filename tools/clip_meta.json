@@ -10352,5 +10352,37 @@
   "maker": "B",
   "title": "شنو وقع لبنت خالتي فدارنا؟",
   "note": "H18 short (maker B 8 Dec, re-mine of winner story): one piece 263.18-292.08 (voice 29.28 s) right before m2 (292.08): the cousin living with them studies Islamic studies, long dress + scarf, never seen with a boy; one day she is not herself, stays washing in her room, tells her family on the phone all is fine, day one, two, three - cut before '10 days like that' / what changed. No names. 6 scenes, fast open, suspense_2."
+ },
+ "1796753077_story_s12_lCzehIOldVQ_m12.mp4": {
+  "story": "lCzehIOldVQ",
+  "moment": 12,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 48.54,
+  "made": "2026-12-08T18:06:05Z",
+  "ws": 8,
+  "ws_why": "+3 house woman (cousin moves into his room, H18 setup), +2 winner story, +1 question title, +1 suspicious act (fake politeness), +1 motive (علاش); not aimed at him, vague 0",
+  "maker": "B",
+  "title": "علاش كتصنع بنت خالتي قدام والديا؟",
+  "note": "H18 long (maker B 8 Dec): one piece 214.36-262.60 (voice 48.54 s), between m1-skip and m11: parents give his room to the cousin, his grudge, parents 'she is like your sister, only 2 years', he accepts, sleeps in the salon (2-room flat), can't stand her fake sweetness to look nice - cut before the Islamic-studies setup (m11). Name (Amina) spoken at 240.5 = 26 s in, never on screen. 8 scenes, fast open, suspense_1."
  }
 }
