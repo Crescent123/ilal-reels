@@ -7017,6 +7017,93 @@
  },
  "HKIgJhptF_A": {
   "reserved": "2026-12-08T15:44:14Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-08",
+  "note": "Narrator (named Fouad at 22 s, again at 1094) from near Rabat; childhood sweetheart/fiancée Safaa (named 58 s) dies in a motorbike accident with her brother the day before the engagement (heavy, 128-290). Depression, moves to Casablanca (friend Driss, named 461/536/565). At Driss's friend's engagement he sees the bride (named Yasmine at 809/959/1017) who looks like Safaa; the groom is a drunk bar regular; he spies on him (fake girl Instagram account), follows him to street girls, pays a street girl to play the groom's 'beaten sister', sends Yasmine the photos, meets her (stepmother abuse, her father forced the match), threatens the groom by a new number, the groom quits; he marries Yasmine. No family/house-woman secret (ws low). Plugs 364-416, 1256-end. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 137.9,
+    "end": 175.0,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش بغات خطيبتي تخرج مع خوها؟",
+    "status": "skip",
+    "why": "fiancée (c0) + leads into her death (heavy)"
+   },
+   {
+    "k": 2,
+    "start": 542.36,
+    "end": 569.84,
+    "type": "twist",
+    "score": 7,
+    "hook": "علاش العروسة كتشبه لخطيبتي؟",
+    "status": "todo",
+    "why": "short: he looks at his friend's bride, she looks exactly like his dead fiancée Safaa (name at 552, 9.6 s in if start 542.36); Driss name at 565"
+   },
+   {
+    "k": 3,
+    "start": 748.3,
+    "end": 774.24,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش درت للعريس كونط ديال بنت؟",
+    "status": "todo",
+    "why": "short: groom ignores his follow request, he makes a fake girl account, groom accepts at once; ends on 'hellish ideas'"
+   },
+   {
+    "k": 4,
+    "start": 845.2,
+    "end": 897.88,
+    "type": "twist",
+    "score": 12,
+    "hook": "علاش تبعت العريس فالليل؟",
+    "status": "todo",
+    "why": "long: follows the groom out of the bar to a street girl, goes back next night, she asks 500 DH, he gives 1000, 'I have a problem only you can solve' - cut before the plan"
+   },
+   {
+    "k": 5,
+    "start": 1023.08,
+    "end": 1050.66,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو صيفطت للعروسة فالأنستغرام؟",
+    "status": "queued",
+    "why": "short: messages the bride, sends a photo of her groom with street girls; she asks 'where did you get this?'",
+    "date": "2026-12-08",
+    "file": "1796747487_story_s13_HKIgJhptF_A_m5.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 6,
+    "start": 1086.36,
+    "end": 1150.74,
+    "type": "twist",
+    "score": 6,
+    "hook": "علاش بكات العروسة فالقهوة؟",
+    "status": "todo",
+    "why": "meets Yasmine, tears, stepmother abuse, dad forced the match, he proposes; name Fouad at 1094 -> start after 1102"
+   },
+   {
+    "k": 7,
+    "start": 1167.02,
+    "end": 1198.34,
+    "type": "twist",
+    "score": 6,
+    "hook": "شنو صيفطت للعريس؟",
+    "status": "todo",
+    "why": "threatens the groom with the video from a new number, groom quits the engagement - reveals the outcome"
+   },
+   {
+    "k": 8,
+    "start": 1199.0,
+    "end": 1256.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "ending/take"
+   }
+  ]
  }
 }

@@ -10224,5 +10224,37 @@
   "maker": "A",
   "title": "فين كانت مراتي فوقت الخدمة؟",
   "note": "all Exp2 slots full: overflow LONG (last clip B 01:30 short). No new Drive uploads; case b: RgAzpvJTzwg m2 (highest todo). One piece 1600.5-1652.1 (voice 51.82 s): at night wife cuts his call short ('privacy'), next day he decides to come back early, her mobile doesn't answer, he calls her office, a stranger says she isn't there, maybe on leave - cut before he takes the train home. Name (Iman) spoken at ~38 s only. Reused B's transcript (job 1796692471)."
+ },
+ "1796747487_story_s13_HKIgJhptF_A_m5.mp4": {
+  "story": "HKIgJhptF_A",
+  "moment": 5,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 27.76,
+  "made": "2026-12-08T16:33:08Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret (exposes the groom); bride of a stranger, not family; act not aimed at narrator",
+  "maker": "A",
+  "title": "شنو صيفطت للعروسة فالأنستغرام؟",
+  "note": "No new Drive uploads; winner stories exhausted, todo list weak (wife/gf/killed) -> case c new story HKIgJhptF_A (unmined first-clip story). Overflow SHORT (last A clip long). One piece 1023.08-1050.66 (voice 27.76 s): messages his friend's bride, sends a photo of her groom with street girls, she asks where he got it - cut before his answer. Names (Yasmine 1017) outside the cut. 6 scenes, fast open, suspense_3."
  }
 }
