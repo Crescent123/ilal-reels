@@ -10288,5 +10288,37 @@
   "maker": "A",
   "title": "علاش تبعت العريس فالليل؟",
   "note": "Overflow LONG (alternating after A's short m5). One piece 845.20-897.88 (voice 52.95 s): follows his friend's bride's groom out of the bar to a street girl, returns next night, she asks 500 DH, he gives 1000, 'I have a problem and you will solve it' - cut before the plan. 'اخويا هلال' (host) at ~13.7 s only. 8 scenes, fast open, suspense_4."
+ },
+ "1796747959_story_s12_HKIgJhptF_A_m3.mp4": {
+  "story": "HKIgJhptF_A",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 26.34,
+  "made": "2026-12-08T16:40:52Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 motive (علاش); no family woman (narrator catfishes the groom)",
+  "maker": "A",
+  "title": "علاش درت للعريس كونط ديال بنت؟",
+  "note": "Overflow SHORT (after A's long m4). One piece 748.30-774.24 (voice 26.34 s): the groom ignores his follow request for 2 days, he makes a fake girl account with a friend's photos, the groom accepts at once - ends on 'I got hellish ideas'. No names in cut. 5 scenes, fast open, suspense_1."
  }
 }
