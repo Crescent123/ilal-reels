@@ -6964,7 +6964,52 @@
   ]
  },
  "RgAzpvJTzwg": {
-  "reserved": "2026-12-08T01:13:02Z",
-  "maker": "B"
+  "mined": "2026-12-07",
+  "maker": "B",
+  "note": "Narrator Aissa (named at 21 s; Tetouan, works in Tangier) - wife (Iman, named 1222, 1538, 1640) cheats while he travels. 0-1220 mostly school/internship/courtship (garbled Whisper). Wife insists on staying home alone 1569-1597; he calls her office, a stranger says she isn't there 1626-1676; comes back to Tangier at night and hears a man laughing inside 1693-1735; finds them 1735+ (reveal). All 'my wife' moments (ws -2).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1569.08,
+    "end": 1592.65,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش بغات مراتي تبقى بوحدها فالدار؟",
+    "status": "queued",
+    "date": "2026-12-07",
+    "file": "1796693299_story_s10_RgAzpvJTzwg_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 1599.2,
+    "end": 1652.1,
+    "type": "secret",
+    "score": 9,
+    "hook": "فين كانت مراتي فوقت الخدمة؟",
+    "status": "todo",
+    "why": "night call, then he calls her office: a strange girl says she isn't there; name Iman at ~1640 (>8 s in if start ~1599)"
+   },
+   {
+    "k": 3,
+    "start": 1652.1,
+    "end": 1716.9,
+    "type": "secret",
+    "score": 9,
+    "hook": "شكون كان مع مراتي فالدار؟",
+    "status": "todo",
+    "why": "phone off, he takes the train back to Tangier, hears his wife laughing with a man behind the door - cut before he pushes the door; trim to 44-54 or 20-30"
+   },
+   {
+    "k": 4,
+    "start": 1735.4,
+    "end": 1800.9,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "reveal + confrontation/violence talk"
+   }
+  ]
  }
 }

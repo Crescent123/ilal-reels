@@ -10160,5 +10160,37 @@
   "maker": "A",
   "title": "علاش هربات ماما من دار جدي؟",
   "note": "all Exp2 slots full: overflow LONG (last clip today was short, B 21:16). No new Drive uploads; case b: sKrcJJcVwSA m6 (highest todo). One piece 851.95-900.85 (voice 49.1 s): mom goes out looking for work, finds nothing; the relatives see her going out, assume she does something shameful and gossip about her with strangers - her own family; aunt abroad sends money; mom rents a house for 3 months and they leave grandpa's house at dawn without telling or saying goodbye to anyone; cut there. No names in the cut (Rachid at 0 s and 723 s). Re-transcribed (ai job 1796687012)."
+ },
+ "1796693299_story_s10_RgAzpvJTzwg_m1.mp4": {
+  "story": "RgAzpvJTzwg",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 24.01,
+  "made": "2026-12-08T01:30:00Z",
+  "ws": 3,
+  "ws_why": "+1 question title, +1 motive (علاش), +1 secret, +2 odd act aimed at narrator, -2 my wife",
+  "maker": "B",
+  "title": "علاش بغات مراتي تبقى بوحدها فالدار؟",
+  "note": "all Exp2 slots full: overflow SHORT (last clip A 23:53 long). No new Drive uploads; todo list weak/killed; family-woman titles all mined -> case c RgAzpvJTzwg (story_rank). One piece 1569.08-1592.65 (voice 24.01 s): he is about to drop her at her parents' before a work trip, she says this time she stays home alone, he asks why, she insists, reasons (rest, guests at her parents'), he accepts - cut before the trip and the call. No names in cut. 5 scenes, fast open, suspense_2."
  }
 }
