@@ -11136,5 +11136,37 @@
   "maker": "B",
   "title": "شنو كان كيخبي بابا فوق الماريو؟",
   "note": "maker B 9 Dec: lab clip (new story sXpsuH3BRiU). Dad keeps no bank account, hides cash in an unlocked hatch above the wardrobe; only he and mom at home; one night he decides to take it and flee to study far away. Ends on the decision, before the theft. Narrator's own wrongdoing (T2=0)."
+ },
+ "1796853411_story_s12_sXpsuH3BRiU_m2.mp4": {
+  "story": "sXpsuH3BRiU",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 49.18,
+  "made": "2026-12-09T21:57:38Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret (dad's hidden cash); actor is the narrator himself / the dad, not a family woman; not winner list",
+  "maker": "B",
+  "title": "شنو لقيت فوق ماريو بابا؟",
+  "note": "maker B 9 Dec: lab clip (sXpsuH3BRiU m2). The night he takes dad's hidden cash: empty room, unlocked hatch, tens of millions, stuffs it in a plastic bag, bus station, coach to a far city. Ends on the coach before what happens at home. Narrator's own theft (T2=0)."
  }
 }
