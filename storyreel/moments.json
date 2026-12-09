@@ -7430,6 +7430,60 @@
  },
  "b0GqfER3tik": {
   "reserved": "2026-12-09T15:43:58Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-09",
+  "note": "maker A 9 Dec: narrator (named Youssef at 32 s) from a small town; older sister teases him (towel-turban 'spells', 'you'll turn into a girl'), marries at 17 to escape; parents fight, mom leaves (~226 s), dad cheated and 15 days after divorce marries a derb woman / ex-chikha (the woman he was caught with, reveal 346 s); dad + stepmom drink every Saturday, narrator drinks leftovers (~695 s, unusable); dad kicks him out (~715-795), he lives with dad's old cousin (Haj) and wife, their visiting daughter whispers against him (~937 s); later bar fights / drinking (970-1090, unusable), the bar owner gives him a kiosk, marriage, Haj dies (1225 s). Whisper dropped 295-300.6.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 116.16,
+    "end": 168.4,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش كانت ختي كتنعسني فالليل؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796832030_story_s14_b0GqfER3tik_m1_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 924.82,
+    "end": 954.62,
+    "type": "secret",
+    "score": 14,
+    "hook": "شنو كانت كتوشوش بنتهم عليا؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 300.64,
+    "end": 345.96,
+    "type": "secret",
+    "score": 11,
+    "hook": "شكون هي مرات بابا الجديدة؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 641.0,
+    "end": 713.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "dad+stepmom drinking parties, narrator (a child) drinks leftovers - T3 heavy, narrator's own drinking"
+   },
+   {
+    "k": 5,
+    "start": 970.0,
+    "end": 1090.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator drunk in bars, fights his dad - narrator's own wrongdoing"
+   }
+  ]
  }
 }
