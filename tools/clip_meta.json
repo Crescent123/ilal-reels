@@ -11038,5 +11038,37 @@
   "test": "H17",
   "cta": "follow",
   "note": "maker A 9 Dec: lab clip (new story Zr6HWSGQzyg), H17 follow slide. New young maid arrives, he is struck by her beauty, weeks pass; ends on 'I didn't know she was smart, she'd trap me well' before what the trap is. She becomes his wife only after 714 s (not in clip)."
+ },
+ "1796846990_story_s15_Zr6HWSGQzyg_m2.mp4": {
+  "story": "Zr6HWSGQzyg",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 15,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 25.41,
+  "made": "2026-12-09T20:11:40Z",
+  "ws": 8,
+  "ws_why": "+3 the old cleaning lady is a household woman, +1 question title, +1 secret, +2 her odd move (sending him a girl) is aimed at the narrator, +1 motive (علاش); not winner list",
+  "maker": "A",
+  "title": "علاش صيفطات ليا الخدامة بنت؟",
+  "note": "maker A 9 Dec: lab clip (Zr6HWSGQzyg m2), short. The sick old cleaning lady calls him: she is a placement broker taking a commission and has a girl for him; ends on 'she works honestly' before who the girl is."
  }
 }
