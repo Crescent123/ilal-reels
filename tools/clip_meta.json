@@ -10542,5 +10542,39 @@
   "maker": "A",
   "title": "علاش جات الشارفة لعندي؟",
   "note": "maker A 9 Dec: lab clip (stranger client woman, not a winner story)."
+ },
+ "1796774557_story_s13_tM5efM6M0AY_m2_f.mp4": {
+  "story": "tM5efM6M0AY",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 27.41,
+  "made": "2026-12-09T00:05:15Z",
+  "ws": 6,
+  "ws_why": "+1 question title, +1 secret (hidden motive behind the money), +2 aimed at the narrator, +2 visible act (presses a thick envelope into his hand); client, not family",
+  "maker": "A",
+  "title": "شنو عطاتني الشارفة فالانفلوب؟",
+  "note": "maker A 9 Dec: lab clip (stranger client woman, not a winner story).",
+  "test": "H17",
+  "cta": "follow"
  }
 }
