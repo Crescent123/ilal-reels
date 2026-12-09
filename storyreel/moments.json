@@ -7233,6 +7233,60 @@
  },
  "tM5efM6M0AY": {
   "reserved": "2026-12-08T23:44:38Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-09",
+  "note": "Abdessamad (named 27 s, wife Sara named often) lives in Lyon NOW but the story happens in Morocco (Casablanca-area bank job). Older rich client (الشارفة) gets him fired via Sara's acquaintance boss (917-951, Sara named 919), then finds him at his cafe to apologise and invites him to lunch (989-1041), gives him an envelope with 20,000 DH (1110-1150), affair (1201-1290, first clip 1169-1221 Nov 9, sexual 1240-1256), pushes him to divorce Sara and go to France with her (1350-1391), no kids, divorce, marries her, regrets in France (1440+). Narrator's own affair runs from 1201 on (T2=0 there). Plugs 729-838, 1584+.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 989.4,
+    "end": 1041.56,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش جات الشارفة لعندي؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796774355_story_s13_tM5efM6M0AY_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 1110.36,
+    "end": 1137.56,
+    "type": "secret",
+    "score": 12,
+    "hook": "شنو عطاتني الشارفة فالانفلوب؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1357.36,
+    "end": 1383.1,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش بغاتني الشارفة نطلق؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 917.2,
+    "end": 951.9,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "Sara named at 919 (first 8 s)"
+   },
+   {
+    "k": 5,
+    "start": 1201.6,
+    "end": 1290.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "first clip area + sexual affair (narrator wrongdoing)"
+   }
+  ]
  }
 }
