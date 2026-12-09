@@ -10906,5 +10906,37 @@
   "note": "maker A 9 Dec: lab clip (b0GqfER3tik m3), H17 follow slide. Ends before the reveal that the new wife is the woman dad was caught with. Clip starts at 300.64 (Whisper dropped 295-300.6).",
   "test": "H17",
   "cta": "follow"
+ },
+ "1796838253_story_s12_fhoN-nV4-Yo_m1.mp4": {
+  "story": "fhoN-nV4-Yo",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 25.4,
+  "made": "2026-12-09T17:46:13Z",
+  "ws": 5,
+  "ws_why": "+1 question title, +1 secret, +2 the brothers' odd plan is aimed at the narrator (they want HIM to carry their sacks), +1 motive (علاش); not a family woman, not winner list",
+  "maker": "B",
+  "title": "علاش بغاو الإخوان نهز ليهم السلعة؟",
+  "note": "maker B 9 Dec: lab clip (new story fhoN-nV4-Yo, derb bearded brothers recruit him to carry charity sacks). Ends on them giving him the tricycle, before what is in the sacks. Family-woman pool is mined out."
  }
 }
