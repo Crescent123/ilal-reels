@@ -7641,7 +7641,70 @@
   "skip": "not a storytime: documentary about Kim Yo-jong / North Korea (abroad)"
  },
  "sXpsuH3BRiU": {
-  "reserved": "2026-12-09T21:46:36Z",
-  "maker": "B"
+  "mined": "2026-12-09",
+  "maker": "B",
+  "note": "maker B 9 Dec: narrator (named Anas at 28 s, near Casablanca) - stingy zellige-master dad pays him half wages, spends nights with shikhat, takes from mom's shop for free; narrator saves for a professional licence, dad refuses to help; dad hides cash in an unlocked hatch above the wardrobe (893-913); one night he takes it (tens of millions) and flees to a far city to study (982-1031); dad blames and beats mom (1166-1180); a month ago mom defends him and leaves dad (1251-1287, reveal/ending). Narrator's own theft runs through 900+ (T2=0). Whisper output MSA-ish. Family-woman pool is mined out; these are lab clips. Earlier clip (used.json) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "score": 10,
+    "status": "queued",
+    "start": 893.24,
+    "end": 921.05,
+    "type": "secret",
+    "hook": "شنو كان كيخبي بابا فوق الماريو؟",
+    "date": "2026-12-09",
+    "file": "1796853172_story_s10_sXpsuH3BRiU_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "score": 9,
+    "status": "todo",
+    "start": 982.46,
+    "end": 1031.36,
+    "type": "secret",
+    "hook": "شنو لقيت فوق ماريو بابا؟"
+   },
+   {
+    "k": 3,
+    "score": 11,
+    "status": "todo",
+    "start": 100.34,
+    "end": 121.8,
+    "type": "conflict",
+    "hook": "علاش بابا كياخد من حانوت ماما؟"
+   },
+   {
+    "k": 4,
+    "start": 1166.7,
+    "end": 1190.1,
+    "type": "conflict",
+    "score": 4,
+    "status": "skip",
+    "hook": "",
+    "why": "dad beats mom - heavy"
+   },
+   {
+    "k": 5,
+    "start": 1251.66,
+    "end": 1287.08,
+    "type": "twist",
+    "score": 5,
+    "status": "skip",
+    "hook": "",
+    "why": "mom defends him and leaves dad = the story ending/reveal, needs earlier context"
+   },
+   {
+    "k": 6,
+    "start": 700.0,
+    "end": 770.0,
+    "type": "conflict",
+    "score": 4,
+    "status": "skip",
+    "hook": "",
+    "why": "job loss + licence money, low value"
+   }
+  ]
  }
 }

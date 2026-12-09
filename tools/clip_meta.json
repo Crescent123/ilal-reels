@@ -11104,5 +11104,37 @@
   "test": "H17",
   "cta": "follow",
   "note": "maker A 9 Dec: lab clip (Zr6HWSGQzyg m3), H17 follow slide. He chats with the new maid, lets her leave early, learns she is an orphan who was harassed by past employers; ends as he first drives her to her far home. Tense (harassment) tone."
+ },
+ "1796853172_story_s10_sXpsuH3BRiU_m1.mp4": {
+  "story": "sXpsuH3BRiU",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 28.04,
+  "made": "2026-12-09T21:54:24Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret (dad hides his cash above the wardrobe); the actor is the dad, not a family woman; not aimed at the narrator; not winner list",
+  "maker": "B",
+  "title": "شنو كان كيخبي بابا فوق الماريو؟",
+  "note": "maker B 9 Dec: lab clip (new story sXpsuH3BRiU). Dad keeps no bank account, hides cash in an unlocked hatch above the wardrobe; only he and mom at home; one night he decides to take it and flee to study far away. Ends on the decision, before the theft. Narrator's own wrongdoing (T2=0)."
  }
 }
