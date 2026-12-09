@@ -10972,5 +10972,37 @@
   "test": "H17",
   "cta": "follow",
   "note": "maker B 9 Dec: lab clip (fhoN-nV4-Yo m2), H17 follow slide. Heavy sacks, brother stops him opening one, 35-min ride; ends as he stops to look inside (before the nails)."
+ },
+ "1796838536_story_s10_fhoN-nV4-Yo_m3.mp4": {
+  "story": "fhoN-nV4-Yo",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.16,
+  "made": "2026-12-09T17:51:54Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret; not aimed at him, not a family woman, not winner list",
+  "maker": "B",
+  "title": "شنو لقيت فالشكارة ديال الإخوان؟",
+  "note": "maker B 9 Dec: lab clip (fhoN-nV4-Yo m3). Opens the small black bags, finds nails; ends on him knowing what nails are for, before the wires/flight and the charity reveal. Whisper garbled 829-838."
  }
 }
