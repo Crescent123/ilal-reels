@@ -7429,7 +7429,6 @@
   ]
  },
  "b0GqfER3tik": {
-  "reserved": "2026-12-09T15:43:58Z",
   "maker": "A",
   "mined": "2026-12-09",
   "note": "maker A 9 Dec: narrator (named Youssef at 32 s) from a small town; older sister teases him (towel-turban 'spells', 'you'll turn into a girl'), marries at 17 to escape; parents fight, mom leaves (~226 s), dad cheated and 15 days after divorce marries a derb woman / ex-chikha (the woman he was caught with, reveal 346 s); dad + stepmom drink every Saturday, narrator drinks leftovers (~695 s, unusable); dad kicks him out (~715-795), he lives with dad's old cousin (Haj) and wife, their visiting daughter whispers against him (~937 s); later bar fights / drinking (970-1090, unusable), the bar owner gives him a kiosk, marriage, Haj dies (1225 s). Whisper dropped 295-300.6.",
@@ -7465,7 +7464,10 @@
     "type": "secret",
     "score": 11,
     "hook": "شكون هي مرات بابا الجديدة؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796832537_story_s11_b0GqfER3tik_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
