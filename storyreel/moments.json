@@ -7500,6 +7500,67 @@
  },
  "fhoN-nV4-Yo": {
   "reserved": "2026-12-09T17:28:42Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-09",
+  "note": "Meknes: narrator (Issam, named at 20 s; Whisper also writes 'عيماد/عيمات' for him) quits drinking after his best friend Imad dies (396-470, heavy); the bearded 'brothers' of the derb recruit him to carry their charity's sacks on a tricycle; he finds nails and wires inside, panics, flees; turns out a real charity (1030-1048 = reveal). Earlier clip location unknown (assume first 90 s).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 679.08,
+    "end": 704.2,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بغاو الإخوان نهز ليهم السلعة؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 755.06,
+    "end": 803.5,
+    "type": "secret",
+    "score": 12,
+    "hook": "شنو كان فالشكاير ديال الإخوان؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 817.98,
+    "end": 846.86,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو لقيت فالشكارة ديال الإخوان؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 396.6,
+    "end": 470.4,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "best friend's death, heavy; names"
+   },
+   {
+    "k": 5,
+    "start": 530.9,
+    "end": 560.2,
+    "type": "secret",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "name Imad at 534 s (first 8 s)"
+   },
+   {
+    "k": 6,
+    "start": 922.3,
+    "end": 1000,
+    "type": "twist",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "flight/aftermath, needs earlier clips; Whisper garbled"
+   }
+  ]
  }
 }
