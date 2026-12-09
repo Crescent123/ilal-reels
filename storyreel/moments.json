@@ -7714,7 +7714,64 @@
   ]
  },
  "lkTTmSs4pP4": {
-  "reserved": "2026-12-09T23:43:27Z",
+  "mined": "2026-12-09",
+  "maker": "A",
+  "note": "maker A 9 Dec: narrator (named Rashid at 15 s, lives in Turkey now; story in Morocco) grows up in grandpa's house, an idle uncle screams at mom, teen narrator hits him with a knife (96-106, violence); after the bac works as a male escort for 'sugar mommies' (narrator's own wrongdoing, sexual). First clip (Oct, 50 s, 76K on lab 3 Dec) = 405.9-456 (cafe: lady stares, her man asks for his number) located by audio cross-correlation. 477-602 sexual/escort work (mocks disabled women, trans woman) - never cut; 617-664 he finds himself in a porn video (T2=0, sexual). Released: no family-woman moment.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 405.9,
+    "end": 456.5,
+    "type": "secret",
+    "score": 10,
+    "hook": "",
+    "status": "queued",
+    "note": "first clip (Oct), located by cross-correlation"
+   },
+   {
+    "k": 2,
+    "start": 69.62,
+    "end": 98.56,
+    "type": "conflict",
+    "score": 9,
+    "hook": "علاش عمي كيغوت على ماما؟",
+    "status": "todo",
+    "why": "short: idle uncle in grandpa's house insults/screams at mom, dad fights him, ends on 'then came a day of fire' before the knife (reveal); ws ~0 (male actor, family conflict)"
+   },
+   {
+    "k": 3,
+    "start": 96.4,
+    "end": 110.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "knife attack on the uncle (violence)"
+   },
+   {
+    "k": 4,
+    "start": 477.0,
+    "end": 602.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "escort work, sexual, mocks disabled women"
+   },
+   {
+    "k": 5,
+    "start": 616.0,
+    "end": 664.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "finds himself in a porn video: narrator's own wrongdoing, sexual"
+   }
+  ]
+ },
+ "KjErjtcXDsY": {
+  "reserved": "2026-12-09T23:49:43Z",
   "maker": "A"
  }
 }
