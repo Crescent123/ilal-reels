@@ -7578,7 +7578,6 @@
   "moments": []
  },
  "Zr6HWSGQzyg": {
-  "reserved": "2026-12-09T19:49:41Z",
   "maker": "A",
   "mined": "2026-12-09",
   "note": "maker A 9 Dec: narrator (named Zouhair at 22.7 s, Rabat) works at a marketing agency in Maarif, Casablanca; his old cleaning lady (2 yrs) gets sick and, working as a placement broker, sends him a young orphan girl (543-547); he falls for the new maid (548-660), proposes (689), marries her (714); from the wedding on she is the wife (named Ikram at 731): scars, hash smoking, disappears, comes back with her old boyfriend who robs him at knifepoint (1021-1060). Everything after 714 = wife as actor (c0) - skip. Plug 1108-1126.",
@@ -7614,7 +7613,10 @@
     "type": "secret",
     "score": 10,
     "hook": "شنو خبات عليا الخدامة الجديدة؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796847110_story_s11_Zr6HWSGQzyg_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
