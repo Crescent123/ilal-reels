@@ -10938,5 +10938,39 @@
   "maker": "B",
   "title": "علاش بغاو الإخوان نهز ليهم السلعة؟",
   "note": "maker B 9 Dec: lab clip (new story fhoN-nV4-Yo, derb bearded brothers recruit him to carry charity sacks). Ends on them giving him the tricycle, before what is in the sacks. Family-woman pool is mined out."
+ },
+ "1796838382_story_s11_fhoN-nV4-Yo_m2_f.mp4": {
+  "story": "fhoN-nV4-Yo",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 48.65,
+  "made": "2026-12-09T17:48:45Z",
+  "ws": 4,
+  "ws_why": "+1 question title, +1 secret, +2 the brother forbids HIM to open the sacks he carries; not a family woman, not winner list",
+  "maker": "B",
+  "title": "شنو كان فالشكاير ديال الإخوان؟",
+  "test": "H17",
+  "cta": "follow",
+  "note": "maker B 9 Dec: lab clip (fhoN-nV4-Yo m2), H17 follow slide. Heavy sacks, brother stops him opening one, 35-min ride; ends as he stops to look inside (before the nails)."
  }
 }
