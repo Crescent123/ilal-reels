@@ -7356,7 +7356,6 @@
   ]
  },
  "e32f3RjDbbs": {
-  "reserved": "2026-12-09T03:42:55Z",
   "maker": "A",
   "mined": "2026-12-09",
   "note": "Short story (6 min), told by Hilal about clients: rich private-school students in Casablanca rent a Marrakech villa for a music-festival weekend party; the 'host' (named Hiba at 200 s and 316 s) rented the same villa to several groups; owners never knew; gardener extorts them, no beds (rooms locked), thugs, phones stolen. Whisper garbled 0-125 (MSA). First clip (Oct) location unknown: assume first 120 s.",
@@ -7392,7 +7391,10 @@
     "type": "twist",
     "score": 10,
     "hook": "علاش ناعسين ولاد الفشوش فالأرض؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796788875_story_s10_e32f3RjDbbs_m3.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
