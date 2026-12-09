@@ -7300,7 +7300,6 @@
   "skip": "girlfriend story (coworker gf Marwa, named at 75 s; she goes out with other guys, police fight) - every passage centres on the narrator's girlfriend (c0); Whisper mostly garbled; Canada-agency plug 119-226"
  },
  "kSOJ7Q3zfXk": {
-  "reserved": "2026-12-09T01:21:57Z",
   "mined": "2026-12-09",
   "maker": "B",
   "note": "Hilal reads Mourad's story (25, sells women's/kids' sandals, Instagram ads; Derb Omar mentioned). A married client keeps coming to his shop, flirts (asks him to put sandals on her foot), says her husband travels and 'let her come'; affair implied/sexual 477-505 + 530-542 (skip); husband finds out via Instagram, walks into the shop and shuts the door (576-603); he only warns him, ends with Hilal's take (690+). First clip (Oct 18) location unknown: assume first 90 s. Whisper partly garbled.",
@@ -7330,6 +7329,29 @@
     "file": "1796780376_story_s11_kSOJ7Q3zfXk_m2.mp4",
     "maker": "B",
     "why": "short 23.3 s: a month later she comes back, same plan, sits on the chair, 'aren't you afraid?', he tells her try and go, ten minutes and 'the game' starts - cut before the intimate part (Whisper garbled here)."
+   },
+   {
+    "k": 3,
+    "start": 553.78,
+    "end": 603.4,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش سد راجلها باب المحل؟",
+    "status": "queued",
+    "date": "2026-12-08",
+    "file": "1796780474_story_s10_kSOJ7Q3zfXk_m3_f.mp4",
+    "maker": "B",
+    "why": "long 50.0 s: she keeps coming (6+ times) while her husband travels; one day the husband stands in the shop door staring, he found out via Instagram/phone, walks in and shuts the door behind him - 'my heart was in my mouth'; cut before the confrontation (604+). Mourad named at 563.0 (9.2 s in)."
+   },
+   {
+    "k": 4,
+    "start": 477.0,
+    "end": 542.8,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "sexual (intimate scenes) + narrator at fault"
    }
   ]
  }

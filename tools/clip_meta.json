@@ -10674,5 +10674,39 @@
   "maker": "B",
   "title": "علاش رجعات الزبونة للمحل؟",
   "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story)."
+ },
+ "1796780474_story_s10_kSOJ7Q3zfXk_m3_f.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 50.0,
+  "made": "2026-12-09T01:43:23Z",
+  "ws": 5,
+  "ws_why": "+1 question title, +1 motive (علاش), +1 secret (the affair), +2 aimed at the narrator (she keeps coming to his shop); husband is the title actor; not family",
+  "maker": "B",
+  "title": "علاش سد راجلها باب المحل؟",
+  "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story).",
+  "test": "H17",
+  "cta": "follow"
  }
 }
