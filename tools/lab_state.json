@@ -1,6 +1,6 @@
 {
  "cap": 13,
- "clean_days": 12,
+ "clean_days": 13,
  "last_block": null,
  "history": [
   {
@@ -76,6 +76,12 @@
    "posted": 9,
    "block": false,
    "note": "~40 min lost to a stale poster lock"
+  },
+  {
+   "date": "2026-12-08",
+   "cap": 13,
+   "posted": 13,
+   "block": false
   }
  ]
 }

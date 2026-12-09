@@ -1,5 +1,16 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 8 Dec — daily loop (7 Dec at 24 h; 8 Dec at 3 h)
+- FRESH HIT: "علاش غوتات ماما فالكوزينة؟" (sKrcJJcVwSA m5) 111.8K at 24 h on @_ilal_ — first 100K+ since the repost stop. Story → winner list,
+  makers mine it. Rest of 7 Dec: 6.3K, 5.4K, 3.7K, then ~2K (fill).
+- @_ilal_ 8 Dec at 3 h: fresh 5.5K, 3.7K, 3.5K, 2.1K; fill ~1.6–2.3K. Fresh clips beat fill again → the 3-clips/run makers matter.
+- Since 24 Nov: median 5.6K (n=123), 29 over 20K, 8 over 100K. Since 5 Dec: 3.8K (n=26), 2 over 20K, 1 over 100K.
+- EXP2 re-read: short 3.7K (n=22) vs long 2.6K (n=72), p 0.14 → draw again; lengths now free (cut to the moment, prefer short). H8 parked.
+- H21 part 1: 2.2K at 24 h → no part 2. LAB 7 Dec top 10.9K → no approvals. Lab 13/13 on 8 Dec, clean 13 days.
+- Makers 8 Dec (first day at 3/run): 7+ clips by 21Z (one run hung on images). Winner stories t_11yIcRc8M, 5xbZb6He3Ww, xveraYYfnNA,
+  Lwms6x8Y6ec are mined out.
+- Followers: main 379,494 (+651), lab 59,313.
+
 ## 7 Dec — daily loop (6 Dec at 24 h; 7 Dec at 3 h)
 - @_ilal_ 6 Dec at 24 h (8 old stock + 1 fresh): 13.2K, 11.2K, 6.1K, 3.9K, 3.7K, 3.7K (fresh), 3.5K, 3.0K, 1.6K. Since 5 Dec (no reposts):
   median 3.9K (n=18), 1 over 20K — steady but lower than the 24 Nov–3 Dec run (fresh winner-formula clips are scarce).

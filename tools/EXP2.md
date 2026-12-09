@@ -25,3 +25,6 @@ short 3.5 (main). 72 h: short 6.3K vs long 4.0K, p 0.28. Watch-seconds data mixe
 → Neither length wins. Makers keep alternating 50/50 for another week (to 9 Dec); then re-read. Story-score ranking:
 already dropped 28 Nov (H14: rho −0.57/−0.73) — the slate order is now tools/SLOTS.md. Next experiment: H17 (follow end
 slide on the lab, 2–6 Dec).
+
+## RE-READ 9 Dec — DRAW again → lengths are FREE
+Since 2 Dec (no reposts), both accounts at 24 h: short median 3.7K (n=22) vs long 2.6K (n=72), p short>long 0.14. Two draws in a row: length isn't what decides a hit. Makers cut each moment to the length it needs (20–30 s or 44–54 s), no forced alternation; prefer short when the moment fits in 30 s.
