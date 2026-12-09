@@ -11168,5 +11168,37 @@
   "maker": "B",
   "title": "شنو لقيت فوق ماريو بابا؟",
   "note": "maker B 9 Dec: lab clip (sXpsuH3BRiU m2). The night he takes dad's hidden cash: empty room, unlocked hatch, tens of millions, stuffs it in a plastic bag, bus station, coach to a far city. Ends on the coach before what happens at home. Narrator's own theft (T2=0)."
+ },
+ "1796853467_story_s11_sXpsuH3BRiU_m3.mp4": {
+  "story": "sXpsuH3BRiU",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 21.84,
+  "made": "2026-12-09T21:58:57Z",
+  "ws": 0,
+  "ws_why": "+1 question title, +1 motive (علاش), -2 family-conflict; actor is the dad, not a family woman; not winner list",
+  "maker": "B",
+  "title": "علاش بابا كياخد من حانوت ماما؟",
+  "note": "maker B 9 Dec: lab clip (sXpsuH3BRiU m3). Mom runs her small shop alone; dad works, spends nights at chaabi parties with shikhat, comes home and takes from mom's shop for free, nobody dares speak; he feels powerless. Starts after the uncle-in-Italy line (possible name)."
  }
 }
