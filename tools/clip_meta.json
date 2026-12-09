@@ -10608,5 +10608,39 @@
   "maker": "A",
   "title": "علاش بغاتني الشارفة نطلق؟",
   "note": "maker A 9 Dec: lab clip (stranger client woman, not a winner story)."
+ },
+ "1796780289_story_s12_kSOJ7Q3zfXk_m1_f.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 45.65,
+  "made": "2026-12-09T01:39:34Z",
+  "ws": 7,
+  "ws_why": "+1 question title, +1 motive (علاش), +1 secret (her hidden intention), +2 aimed at the narrator, +2 visible act (asks him to put the sandal on her foot, stays 4 hours); client, not family",
+  "maker": "B",
+  "title": "علاش بقات الزبونة معايا ربع سوايع؟",
+  "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story).",
+  "test": "H17",
+  "cta": "follow"
  }
 }
