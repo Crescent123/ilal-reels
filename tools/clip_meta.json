@@ -10840,5 +10840,37 @@
   "note": "maker A 9 Dec: lab clip (new story b0GqfER3tik, sister m1), H17 follow slide. Ends before 'so she could go out' reveal.",
   "test": "H17",
   "cta": "follow"
+ },
+ "1796832326_story_s14_b0GqfER3tik_m2.mp4": {
+  "story": "b0GqfER3tik",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.55,
+  "made": "2026-12-09T16:07:27Z",
+  "ws": 7,
+  "ws_why": "+3 woman of the house he lives in (the hosts' daughter), +1 question title, +1 secret, +2 aimed at the narrator (wants him out); whispering = vague act (0); not winner list",
+  "maker": "A",
+  "title": "شنو كانت كتوشوش بنتهم عليا؟",
+  "note": "maker A 9 Dec: lab clip (b0GqfER3tik m2). Ends on 'they want to kick me out?' before he leaves the house."
  }
 }
