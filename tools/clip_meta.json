@@ -10642,5 +10642,37 @@
   "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story).",
   "test": "H17",
   "cta": "follow"
+ },
+ "1796780376_story_s11_kSOJ7Q3zfXk_m2.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 23.26,
+  "made": "2026-12-09T01:41:12Z",
+  "ws": 5,
+  "ws_why": "+1 question title, +1 motive (علاش), +1 secret, +2 aimed at the narrator; client, not family; act only semi-visible",
+  "maker": "B",
+  "title": "علاش رجعات الزبونة للمحل؟",
+  "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story)."
  }
 }
