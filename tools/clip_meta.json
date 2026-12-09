@@ -10708,5 +10708,37 @@
   "note": "maker B 9 Dec: lab clip (married shop client, stranger; not a winner story).",
   "test": "H17",
   "cta": "follow"
+ },
+ "1796788550_story_s12_e32f3RjDbbs_m1.mp4": {
+  "story": "e32f3RjDbbs",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.11,
+  "made": "2026-12-09T03:57:46Z",
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret (someone secretly rented the same villa to several groups); strangers, not family, not aimed at the narrator",
+  "maker": "A",
+  "title": "شكون هادو اللي دخلو للفيلا؟",
+  "note": "maker A 9 Dec: lab clip (Marrakech villa double-rental scam, strangers; story pool for family-woman moments is mined out)."
  }
 }

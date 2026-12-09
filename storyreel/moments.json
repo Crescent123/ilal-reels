@@ -7357,6 +7357,70 @@
  },
  "e32f3RjDbbs": {
   "reserved": "2026-12-09T03:42:55Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-09",
+  "note": "Short story (6 min), told by Hilal about clients: rich private-school students in Casablanca rent a Marrakech villa for a music-festival weekend party; the 'host' (named Hiba at 200 s and 316 s) rented the same villa to several groups; owners never knew; gardener extorts them, no beds (rooms locked), thugs, phones stolen. Whisper garbled 0-125 (MSA). First clip (Oct) location unknown: assume first 120 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 170.42,
+    "end": 199.22,
+    "type": "secret",
+    "score": 12,
+    "hook": "شكون هادو اللي دخلو للفيلا؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796788550_story_s12_e32f3RjDbbs_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 238.66,
+    "end": 262.1,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش طلب مول الجردة 200 درهم؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 267.4,
+    "end": 296.66,
+    "type": "twist",
+    "score": 10,
+    "hook": "علاش ناعسين ولاد الفشوش فالأرض؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 199.2,
+    "end": 237.2,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "name Hiba at 200 s (first 8 s) + reveal"
+   },
+   {
+    "k": 5,
+    "start": 296.6,
+    "end": 348.9,
+    "type": "take",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "beatings/phones stolen (violence), reveal of her profit, Hilal's advice/outro"
+   },
+   {
+    "k": 6,
+    "start": 127.3,
+    "end": 170.4,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "setup: road trip and arrival, no odd act; Whisper partly garbled"
+   }
+  ]
  }
 }
