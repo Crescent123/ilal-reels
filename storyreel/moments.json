@@ -7380,7 +7380,10 @@
     "type": "secret",
     "score": 12,
     "hook": "علاش طلب مول الجردة 200 درهم؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796788720_story_s12_e32f3RjDbbs_m2_f.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
