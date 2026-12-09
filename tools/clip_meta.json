@@ -11004,5 +11004,39 @@
   "maker": "B",
   "title": "شنو لقيت فالشكارة ديال الإخوان؟",
   "note": "maker B 9 Dec: lab clip (fhoN-nV4-Yo m3). Opens the small black bags, finds nails; ends on him knowing what nails are for, before the wires/flight and the charity reveal. Whisper garbled 829-838."
+ },
+ "1796846614_story_s11_Zr6HWSGQzyg_m1_f.mp4": {
+  "story": "Zr6HWSGQzyg",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 51.4,
+  "made": "2026-12-09T20:07:11Z",
+  "ws": 8,
+  "ws_why": "+3 the maid is a household woman, +1 question title, +1 secret, +2 her hidden aim (the trap) is the narrator, +1 motive (علاش); not winner list, act not physical",
+  "maker": "A",
+  "title": "علاش بغات الخدامة تطيحني فالفخ؟",
+  "test": "H17",
+  "cta": "follow",
+  "note": "maker A 9 Dec: lab clip (new story Zr6HWSGQzyg), H17 follow slide. New young maid arrives, he is struck by her beauty, weeks pass; ends on 'I didn't know she was smart, she'd trap me well' before what the trap is. She becomes his wife only after 714 s (not in clip)."
  }
 }
