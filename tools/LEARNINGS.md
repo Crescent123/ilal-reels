@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 9 Dec — daily loop (8 Dec at 24 h; 9 Dec at 3 h)
+- Makers at 3/run: 21 clips queued in 24 h ✔ (stock problem solved).
+- @_ilal_ 8 Dec at 24 h: fresh 14.8K, 5.9K, 5.5K, 4.0K beat fill 3.2K and below. 9 Dec at 3 h: fresh 8.9K top. 9/9 posted.
+  Since 24 Nov: median 5.5K (n=131), 29 over 20K, 8 over 100K. Since 5 Dec: 3.8K (n=34), 2 over 20K, 1 over 100K.
+- LAB 8 Dec at 24 h: 36.5K (old-stock fill) → APPROVED; 11.3K, 9.1K, 8.9K. Lab tests 9 Dec at 3 h: 6.9K, 3.4K, 2.7K. Clean 14 days.
+- Followers: main 379,763 (+269, slowest day in two weeks), lab 59,612 (+299). Growth needs 100K+ hits — only 1 since 5 Dec.
+
 ## 8 Dec — daily loop (7 Dec at 24 h; 8 Dec at 3 h)
 - FRESH HIT: "علاش غوتات ماما فالكوزينة؟" (sKrcJJcVwSA m5) 111.8K at 24 h on @_ilal_ — first 100K+ since the repost stop. Story → winner list,
   makers mine it. Rest of 7 Dec: 6.3K, 5.4K, 3.7K, then ~2K (fill).
