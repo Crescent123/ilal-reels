@@ -1,0 +1,1 @@
+{"action":"get","calls":[{"path":"/api/uploadposts/media","params":{"platform":"instagram","user":"default","limit":40}}]}
