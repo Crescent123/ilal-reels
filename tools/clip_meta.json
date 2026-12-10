@@ -11711,5 +11711,43 @@
   ],
   "note": "maker B 10 Dec: short. He hears mom repeating to dad what he confided (he wants to learn pastry, not study); pretends not to hear in his room; dad bursts in 'what did you tell your mom? you think school isn't for you?' - cut before dad's verdict.",
   "made": "2026-12-10T17:42:08Z"
+ },
+ "1796924538_story_s12_F55lWH-ftbI_m3.mp4": {
+  "story": "F55lWH-ftbI",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 25.74,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret moment; actors are dad and mom whispering (no odd act by the woman)",
+  "maker": "B",
+  "title": "شنو كان كيقول بابا لماما فالليل؟",
+  "pieces": [
+   [
+    552.2,
+    577.68
+   ]
+  ],
+  "note": "maker B 10 Dec: short. Dad ignores him at breakfast, tells him to go back to sleep; at night he listens from his room and hears dad tell mom 'tell him to wake up early tomorrow' - cut before 'to take him to uncle Rachid' (reveal).",
+  "made": "2026-12-10T17:44:07Z"
  }
 }

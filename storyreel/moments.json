@@ -8087,7 +8087,6 @@
   "moments": []
  },
  "F55lWH-ftbI": {
-  "reserved": "2026-12-10T17:19:05Z",
   "maker": "B",
   "mined": "2026-12-10",
   "note": "maker B 10 Dec: narrator (named Haitham at ~8 s, Meknes popular neighbourhood, 27, now in Dubai) - mechanic dad, mom makes cookies to order; fails the bac, learns pastry at uncle Rachid's shop, becomes a hotel pastry chef in Casa, then Dubai. Wholesome career story: no family-woman secret (low ws). First clip (Oct) = 1067-1114 (tells dad he won't go back to school). Names: friend Abdeljalil 174+, uncle Rachid 470+.",
@@ -8123,7 +8122,10 @@
     "type": "secret",
     "score": 11,
     "hook": "شنو كان كيقول بابا لماما فالليل؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-10",
+    "file": "1796924538_story_s12_F55lWH-ftbI_m3.mp4",
+    "maker": "B"
    },
    {
     "k": 4,
