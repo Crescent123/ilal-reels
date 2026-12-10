@@ -11232,5 +11232,39 @@
   "maker": "A",
   "title": "علاش بابا كيجيب الحشيش للدار؟",
   "note": "maker A 9 Dec: lab clip (KjErjtcXDsY m1). Police dad, kind with people but harsh at home, empties hash from his pockets into the trash (he spares small criminals); ends as the teen needs pocket money, before he steals it."
+ },
+ "1796861097_story_s12_KjErjtcXDsY_m2_f.mp4": {
+  "story": "KjErjtcXDsY",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 47.88,
+  "made": "2026-12-10T00:05:57Z",
+  "ws": 0,
+  "ws_why": "+1 question title, +1 motive (علاش), -2 family conflict; actor is the dad, not a family woman; not winner list",
+  "maker": "A",
+  "title": "علاش بابا بغا نص الصالير ديالي؟",
+  "test": "H17",
+  "cta": "follow",
+  "note": "maker A 9 Dec: lab clip (KjErjtcXDsY m2). Strict upbringing makes him hustle for money, he joins the police; his dad imposes half his salary or 'don't come see us'. Opens with 'that problem I told you about with my parents' (mild back-reference). Whisper text 302-316 rough."
  }
 }
