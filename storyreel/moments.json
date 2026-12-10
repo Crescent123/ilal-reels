@@ -8088,6 +8088,60 @@
  },
  "F55lWH-ftbI": {
   "reserved": "2026-12-10T17:19:05Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-10",
+  "note": "maker B 10 Dec: narrator (named Haitham at ~8 s, Meknes popular neighbourhood, 27, now in Dubai) - mechanic dad, mom makes cookies to order; fails the bac, learns pastry at uncle Rachid's shop, becomes a hotel pastry chef in Casa, then Dubai. Wholesome career story: no family-woman secret (low ws). First clip (Oct) = 1067-1114 (tells dad he won't go back to school). Names: friend Abdeljalil 174+, uncle Rachid 470+.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 161.2,
+    "end": 212.75,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش شدنا العساس فالمدرسة؟",
+    "status": "queued",
+    "date": "2026-12-10",
+    "file": "1796924176_story_s11_F55lWH-ftbI_m1_f.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 404.04,
+    "end": 428.0,
+    "type": "conflict",
+    "score": 11,
+    "hook": "شنو قالت ماما لبابا عليا؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 552.2,
+    "end": 577.68,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو كان كيقول بابا لماما فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 828.0,
+    "end": 920.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "first day at the pastry shop / first 30 DH pay: wholesome, no hook"
+   },
+   {
+    "k": 5,
+    "start": 1441.0,
+    "end": 1565.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "Dubai job offer: abroad + success story"
+   }
+  ]
  }
 }

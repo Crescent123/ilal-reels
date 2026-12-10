@@ -11633,5 +11633,45 @@
   ],
   "note": "maker A 10 Dec. Engaged, they meet at work as fiancés, she comes closer, they agree nothing until marriage; mom invites her to family gatherings, women sit apart and some give her looks, she doesn't like it; she stops talking about the wedding, 'slow down'; ends 'it went the opposite of what she said at first'.",
   "made": "2026-12-10T16:08:45Z"
+ },
+ "1796924176_story_s11_F55lWH-ftbI_m1_f.mp4": {
+  "story": "F55lWH-ftbI",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 51.93,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 motive (علاش); actor is the school guard (no family woman)",
+  "maker": "B",
+  "title": "علاش شدنا العساس فالمدرسة؟",
+  "test": "H17",
+  "cta": "follow",
+  "pieces": [
+   [
+    161.2,
+    212.75
+   ]
+  ],
+  "note": "maker B 10 Dec: lab clip. Teen narrator and friend sneak into the closed school to play football, the guard runs at them, they jump the wall and fall, guard grabs them, friend shouts back, neighbours gather and free them; he runs home, changes, dad stands in the doorway 'where were you?' - cut before the slap.",
+  "made": "2026-12-10T17:38:37Z"
  }
 }
