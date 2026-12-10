@@ -8157,6 +8157,50 @@
  },
  "QKC5nn4s9f0": {
   "reserved": "2026-12-10T19:50:18Z",
-  "maker": "A"
+  "mined": "2026-12-10",
+  "maker": "A",
+  "note": "maker A 10 Dec: narrator (named Rida at 11.6 s, Casablanca, 22) drops out of school, works in his mechanic dad's garage; convinces dad to buy broken cars, fix and resell (first one: Renault Express, +8000 DH); then they put everything into a 2006 Land Rover in March 2020, covid hits, car won't sell, they lose the garage, live on loans; dad recovers. No woman actor (dad/business story, ws ~2) - lab clips. Long Hilal advice digressions 116-183, 193-263, 417-483, 634-650, 700+. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 341.82,
+    "end": 393.76,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش شرا بابا طوموبيل خاسرة؟",
+    "status": "todo",
+    "why": "customer brings dad a Renault Express with a burnt engine, narrator talks dad into buying it to fix and resell, dad agrees, they buy the engine and pray it works; ends before the sale (404)"
+   },
+   {
+    "k": 2,
+    "start": 535.04,
+    "end": 560.66,
+    "type": "twist",
+    "score": 10,
+    "hook": "علاش حط بابا كلشي فلاندروفر؟",
+    "status": "todo",
+    "why": "short: they put all their money into a broken 2006 Land Rover, March 2020, covid arrives, they think a month and sell; ends before the shop closure"
+   },
+   {
+    "k": 3,
+    "start": 577.18,
+    "end": 624.02,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش خرجنا أنا وبابا من المحل؟",
+    "status": "todo",
+    "why": "long: the repaired Land Rover will not sell (tax, covid), work slows, no rent, they leave the shop, live on loans; ends before dad renegotiates (662)"
+   },
+   {
+    "k": 4,
+    "start": 87.52,
+    "end": 113.42,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش بابا ما بغانيش نخدم معاه؟",
+    "status": "todo",
+    "why": "short: he leaves school at 17, dad refuses him in his garage; wholesome/dad - low"
+   }
+  ]
  }
 }
