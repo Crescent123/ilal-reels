@@ -7921,7 +7921,6 @@
   ]
  },
  "FTELrpIqsbk": {
-  "reserved": "2026-12-10T03:41:58Z",
   "maker": "A",
   "mined": "2026-12-09",
   "note": "maker A 9 Dec: narrator (named Achraf at 66 s, small Moroccan town, 31) - poor family, dad works at Mr Tazi's building-materials depot (Tazi named 104-106, 432, 853, 936). Tazi built a house inside the depot; his daughter (squint) comes there, narrator recognises her from the faculty (429-474), flirts on Facebook, she blocks him (507-551), restaurant/story trick with friend Yasser (named 232, 574), outing where a junkie harasses her and he fights him (598-700), they date (she = girlfriend from ~725). Tazi finds their hugging photos on her phone (846-892), comes home at 1 pm and beats him (895-919), reveal: Tazi fires dad (920-957). Mom secretly works as a cleaner, he gives her money (976-1010). Ending: he marries the daughter, dad runs the depot (1050-1170). Earlier clip (Oct, used.json) location unknown: assume first 90 s (sponsor plug 0-55 anyway). Family-woman pool mined out: all lab clips.",
@@ -7958,7 +7957,10 @@
     "type": "secret",
     "score": 11,
     "hook": "فين كانت كتمشي ماما كل صباح؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796875156_story_s14_FTELrpIqsbk_m3.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
