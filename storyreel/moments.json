@@ -7737,8 +7737,11 @@
     "type": "conflict",
     "score": 9,
     "hook": "علاش عمي كيغوت على ماما؟",
-    "status": "todo",
-    "why": "short: idle uncle in grandpa's house insults/screams at mom, dad fights him, ends on 'then came a day of fire' before the knife (reveal); ws ~0 (male actor, family conflict)"
+    "status": "queued",
+    "why": "short: idle uncle in grandpa's house insults/screams at mom, dad fights him, ends on 'then came a day of fire' before the knife (reveal); ws ~0 (male actor, family conflict)",
+    "date": "2026-12-10",
+    "file": "1796946923_story_s13_lkTTmSs4pP4_m2.mp4",
+    "maker": "A"
    },
    {
     "k": 3,
@@ -7770,9 +7773,7 @@
     "status": "skip",
     "why": "finds himself in a porn video: narrator's own wrongdoing, sexual"
    }
-  ],
-  "reserved": "2026-12-10T23:41:33Z",
-  "reserved_by": "A"
+  ]
  },
  "KjErjtcXDsY": {
   "mined": "2026-12-09",
