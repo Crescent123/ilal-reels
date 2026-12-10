@@ -110,6 +110,11 @@ Pause marker: Drive file 1To5qPzsP_PVtqHPfC31ShBlz_BaLCl_1, title "reels-trial-s
         Then cover fix (prevents black covers): `URL=$(bash tools/fix_and_host.sh "<videoUrl from vidIQ>" "<short name>")`.
      b. Post URL with the job above.
      c. Only after PUBLISHED: trash the Drive file (Google Drive trash_file). Never trash anything not published.
+     10 Dec: vidIQ has 0 credits until 22 Dec, so if vidiq_video_upload fails, skip the cover fix and post the Drive
+     download URL directly (Upload-Post fetches it; the files are link-shared). If trash_file is refused (Drive only lets
+     the connector trash files it created), keep the file and rely on the log: never post a Drive file id that already has
+     a "posted" line in tools/post_log.jsonl (log "drive_id"). Hilal's own Drive videos are original → allowed on @_ilal_
+     (SLOTS: never-on-Instagram rule still applies).
    For a queue B item (already has a good cover, no fix needed):
      a. Post the item's raw URL with the job above.
      b. Only after PUBLISHED: `bash tools/queue_rm.sh <file>`.
