@@ -11266,5 +11266,37 @@
   "test": "H17",
   "cta": "follow",
   "note": "maker A 9 Dec: lab clip (KjErjtcXDsY m2). Strict upbringing makes him hustle for money, he joins the police; his dad imposes half his salary or 'don't come see us'. Opens with 'that problem I told you about with my parents' (mild back-reference). Whisper text 302-316 rough."
+ },
+ "1796861224_story_s11_KjErjtcXDsY_m3.mp4": {
+  "story": "KjErjtcXDsY",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.28,
+  "made": "2026-12-10T00:08:06Z",
+  "ws": 0,
+  "ws_why": "+1 question title, +1 secret (family moved without telling him), -2 family conflict/rejection; no family woman acting; not winner list",
+  "maker": "A",
+  "title": "شكون حل ليا باب دارنا؟",
+  "note": "maker A 9 Dec: lab clip (KjErjtcXDsY m3). Prison release day: other prisoners' families wait, nobody for him; he takes a taxi home, a stranger opens the door (dad sold the house and moved), he calls dad from the grocer's phone - cut on 'the answer was harsh', before dad's words."
  }
 }
