@@ -11298,5 +11298,39 @@
   "maker": "A",
   "title": "شكون حل ليا باب دارنا؟",
   "note": "maker A 9 Dec: lab clip (KjErjtcXDsY m3). Prison release day: other prisoners' families wait, nobody for him; he takes a taxi home, a stranger opens the door (dad sold the house and moved), he calls dad from the grocer's phone - cut on 'the answer was harsh', before dad's words."
+ },
+ "1796866403_story_s13_1Fl8wlAp0sA_m1_f.mp4": {
+  "story": "1Fl8wlAp0sA",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 48.22,
+  "made": "2026-12-10T01:34:41Z",
+  "ws": 7,
+  "ws_why": "+3 family woman's secret (mom hid that dad is alive), +1 question title, +1 secret, +2 aimed at the narrator; frame 1 is the drunk uncle; not winner list",
+  "maker": "B",
+  "title": "شنو خبات عليا ماما على بابا؟",
+  "test": "H17",
+  "cta": "follow",
+  "note": "maker B 9 Dec: lab clip (1Fl8wlAp0sA m1). Drunk maternal uncle snaps at him: 'go see your dad who abandoned you for a glass and girls' - he always believed dad was dead; family all deny; uncle regrets. Ends on 'to sum up' before the grave reveal (m2). Earlier clip (5 Nov, T1=0 T2=0, 47 s) was not this family passage (scored girlfriend/narrator-at-fault), so the mom passage was treated as unposted."
  }
 }

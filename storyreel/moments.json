@@ -7848,6 +7848,71 @@
  },
  "1Fl8wlAp0sA": {
   "reserved": "2026-12-10T01:19:28Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-09",
+  "note": "maker B 9 Dec: narrator (named Jalal at 8.8 s, Temara) grew up told his dad was dead and visited 'his' grave every Friday; a drunk uncle blurts that dad abandoned them; mom had renamed a stranger's forgotten grave with dad's name (57-134). Then gym/girls digression (160-320), dates a 52-year-old divorcee from France (323-470, older gf), rents her seaside house on Airbnb behind her back with friend Montasser (named 358+), tenants empty the house (578-660), police, jail, she drops charges (700-930, she = gf). Earlier clip (5 Nov, 47 s, v4 T1=0 T2=0) location unknown, likely in the gf/Airbnb part. Whisper lost 621-628.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 57.0,
+    "end": 104.92,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو خبات عليا ماما على بابا؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796866403_story_s13_1Fl8wlAp0sA_m1_f.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 104.92,
+    "end": 134.22,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش ماما بدلات سمية القبر؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 577.26,
+    "end": 638.6,
+    "type": "twist",
+    "score": 9,
+    "hook": "شنو دارت الكاراية فالدار؟",
+    "status": "todo",
+    "note": "pieces [[577.26,586.68],[596.16,638.6]] (dropped bargaining aside); stranger tenant (T1=1), narrator at fault (T2=0)"
+   },
+   {
+    "k": 4,
+    "start": 323.2,
+    "end": 372.5,
+    "type": "secret",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "52-year-old woman from France messages him: older girlfriend (T1=0), possibly the earlier clip"
+   },
+   {
+    "k": 5,
+    "start": 697.0,
+    "end": 760.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "he tells the older gf, police, lock broken from inside - gf actor (c0) and possibly the earlier clip"
+   },
+   {
+    "k": 6,
+    "start": 864.66,
+    "end": 880.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "mom's reproach after jail: 15 s only + reveals the ending"
+   }
+  ]
  }
 }
