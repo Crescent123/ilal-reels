@@ -8156,7 +8156,6 @@
   "moments": []
  },
  "QKC5nn4s9f0": {
-  "reserved": "2026-12-10T19:50:18Z",
   "mined": "2026-12-10",
   "maker": "A",
   "note": "maker A 10 Dec: narrator (named Rida at 11.6 s, Casablanca, 22) drops out of school, works in his mechanic dad's garage; convinces dad to buy broken cars, fix and resell (first one: Renault Express, +8000 DH); then they put everything into a 2006 Land Rover in March 2020, covid hits, car won't sell, they lose the garage, live on loans; dad recovers. No woman actor (dad/business story, ws ~2) - lab clips. Long Hilal advice digressions 116-183, 193-263, 417-483, 634-650, 700+. First clip (Oct) location unknown: assume first 90 s.",
@@ -8194,8 +8193,11 @@
     "type": "conflict",
     "score": 10,
     "hook": "علاش خرجنا أنا وبابا من المحل؟",
-    "status": "todo",
-    "why": "long: the repaired Land Rover will not sell (tax, covid), work slows, no rent, they leave the shop, live on loans; ends before dad renegotiates (662)"
+    "status": "queued",
+    "why": "long: the repaired Land Rover will not sell (tax, covid), work slows, no rent, they leave the shop, live on loans; ends before dad renegotiates (662)",
+    "date": "2026-12-10",
+    "file": "1796933340_story_s10_QKC5nn4s9f0_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
