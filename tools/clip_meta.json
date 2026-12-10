@@ -11749,5 +11749,45 @@
   ],
   "note": "maker B 10 Dec: short. Dad ignores him at breakfast, tells him to go back to sleep; at night he listens from his room and hears dad tell mom 'tell him to wake up early tomorrow' - cut before 'to take him to uncle Rachid' (reveal).",
   "made": "2026-12-10T17:44:07Z"
+ },
+ "1796932966_story_s14_QKC5nn4s9f0_m1_f.mp4": {
+  "story": "QKC5nn4s9f0",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 52.24,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 motive (علاش); no woman actor (dad/business story)",
+  "maker": "A",
+  "title": "علاش شرا بابا طوموبيل خاسرة؟",
+  "test": "H17",
+  "cta": "follow",
+  "pieces": [
+   [
+    341.82,
+    393.76
+   ]
+  ],
+  "note": "maker A 10 Dec: lab clip. A customer brings dad a Renault Express with a burnt engine and offers it cheap; narrator pulls dad aside, swears he won't lose, dad agrees, buys it and a new engine; they work praying it works - ends before the sale.",
+  "made": "2026-12-10T20:03:57Z"
  }
 }
