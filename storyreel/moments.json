@@ -8006,6 +8006,73 @@
  },
  "eoI5YeQYB48": {
   "reserved": "2026-12-10T15:43:35Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-10",
+  "note": "maker A 10 Dec: Hilal + co-host; narrator (named Hamza at 4.7 s, 30, accountant, very religious family) dates colleague Omnia/أمنية (name at 132, 366, 511, 537, 639) who sleeps over as a 'friend'; dad refuses the engagement (not veiled), mom convinces him; engaged, agree nothing until marriage; family women look at her at gatherings, she cools on the wedding; one night she tries to seduce him, he refuses, she leaves the ring (first clip, Oct, 50 s = 521-571, located by cross-correlation; 44.6K lab 8 Dec); she spreads at work that he's impotent; he quits; her confession: she isn't a virgin, it was a test (755-786, reveal). Plugs 665-672, 850-864. Fiancée is the actor almost everywhere (c0), so only non-fiancée-actor moments made. Whisper lost 199-210, 248-257.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 338.48,
+    "end": 383.8,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش رفض بابا الخطبة؟",
+    "status": "queued",
+    "why": "dad refuses (not veiled), throws him out, mom secretly works on dad, he agrees",
+    "date": "2026-12-10",
+    "file": "1796918383_story_s11_eoI5YeQYB48_m1_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 619.1,
+    "end": 638.92,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو كيقولو عليا فالشركة؟",
+    "status": "todo",
+    "why": "colleague at lunch: 'go see a doctor, you have a problem' - rumour going around the company; ends before he confronts her"
+   },
+   {
+    "k": 3,
+    "start": 411.08,
+    "end": 456.96,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش عيالات العائلة كيشوفو فخطيبتي؟",
+    "status": "todo",
+    "why": "engaged; family women give her looks at gatherings; she stops talking about the wedding (actor: family women, fiancée other person)"
+   },
+   {
+    "k": 4,
+    "start": 521.0,
+    "end": 571.0,
+    "type": "secret",
+    "score": 9,
+    "hook": "",
+    "status": "queued",
+    "note": "first clip (Oct), located by cross-correlation"
+   },
+   {
+    "k": 5,
+    "start": 257.36,
+    "end": 303.0,
+    "type": "secret",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "colleague sleeps over 'as friends' - starts after Whisper-lost speech, garbled co-host banter, girlfriend actor (c0)"
+   },
+   {
+    "k": 6,
+    "start": 729.6,
+    "end": 786.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "her confession = the story's reveal; fiancée actor"
+   }
+  ]
  }
 }
