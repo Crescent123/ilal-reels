@@ -11332,5 +11332,37 @@
   "test": "H17",
   "cta": "follow",
   "note": "maker B 9 Dec: lab clip (1Fl8wlAp0sA m1). Drunk maternal uncle snaps at him: 'go see your dad who abandoned you for a glass and girls' - he always believed dad was dead; family all deny; uncle regrets. Ends on 'to sum up' before the grave reveal (m2). Earlier clip (5 Nov, T1=0 T2=0, 47 s) was not this family passage (scored girlfriend/narrator-at-fault), so the mom passage was treated as unposted."
+ },
+ "1796866640_story_s13_1Fl8wlAp0sA_m2.mp4": {
+  "story": "1Fl8wlAp0sA",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.6,
+  "made": "2026-12-10T01:39:45Z",
+  "ws": 8,
+  "ws_why": "+3 family woman's secret (mom put dad's name on a stranger's forgotten grave), +1 question title, +1 secret, +2 aimed at the narrator, +1 motive (علاش); not winner list",
+  "maker": "B",
+  "title": "علاش ماما بدلات سمية القبر؟",
+  "note": "maker B 9 Dec: lab clip (1Fl8wlAp0sA m2, follows m1 without overlap). The grave he visited every Friday was a forgotten stranger's; mom gave it dad's name and knew; ends on the irony of reading Quran for a stranger, before mom explains."
  }
 }
