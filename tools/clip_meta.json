@@ -11595,5 +11595,43 @@
   ],
   "note": "maker A 10 Dec: lab clip, comic/awkward. Colleague who lunches with him: 'a piece of advice, don't be upset - go see a doctor, if it happened with her it'll happen with another, you have a problem' - 'who told you?' - 'that's what's going around the company'; cut before he confronts her (name at 639).",
   "made": "2026-12-10T16:04:50Z"
+ },
+ "1796918692_story_s12_eoI5YeQYB48_m3.mp4": {
+  "story": "eoI5YeQYB48",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 49.86,
+  "ws": 7,
+  "ws_why": "+3 family women's odd act (judging looks at the fiancée at gatherings), +2 winner list (lab 44.6K), +1 question title, +1 motive (علاش); looks are vague (0); c0: actor = family women, fiancée only the other person",
+  "maker": "A",
+  "title": "علاش عيالات العائلة كيشوفو فخطيبتي؟",
+  "pieces": [
+   [
+    411.08,
+    456.96
+   ]
+  ],
+  "note": "maker A 10 Dec. Engaged, they meet at work as fiancés, she comes closer, they agree nothing until marriage; mom invites her to family gatherings, women sit apart and some give her looks, she doesn't like it; she stops talking about the wedding, 'slow down'; ends 'it went the opposite of what she said at first'.",
+  "made": "2026-12-10T16:08:45Z"
  }
 }

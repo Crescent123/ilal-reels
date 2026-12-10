@@ -8005,7 +8005,6 @@
   ]
  },
  "eoI5YeQYB48": {
-  "reserved": "2026-12-10T15:43:35Z",
   "maker": "A",
   "mined": "2026-12-10",
   "note": "maker A 10 Dec: Hilal + co-host; narrator (named Hamza at 4.7 s, 30, accountant, very religious family) dates colleague Omnia/أمنية (name at 132, 366, 511, 537, 639) who sleeps over as a 'friend'; dad refuses the engagement (not veiled), mom convinces him; engaged, agree nothing until marriage; family women look at her at gatherings, she cools on the wedding; one night she tries to seduce him, he refuses, she leaves the ring (first clip, Oct, 50 s = 521-571, located by cross-correlation; 44.6K lab 8 Dec); she spreads at work that he's impotent; he quits; her confession: she isn't a virgin, it was a test (755-786, reveal). Plugs 665-672, 850-864. Fiancée is the actor almost everywhere (c0), so only non-fiancée-actor moments made. Whisper lost 199-210, 248-257.",
@@ -8043,8 +8042,11 @@
     "type": "secret",
     "score": 10,
     "hook": "علاش عيالات العائلة كيشوفو فخطيبتي؟",
-    "status": "todo",
-    "why": "engaged; family women give her looks at gatherings; she stops talking about the wedding (actor: family women, fiancée other person)"
+    "status": "queued",
+    "why": "engaged; family women give her looks at gatherings; she stops talking about the wedding (actor: family women, fiancée other person)",
+    "date": "2026-12-10",
+    "file": "1796918692_story_s12_eoI5YeQYB48_m3.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
