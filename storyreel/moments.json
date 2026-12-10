@@ -7922,6 +7922,81 @@
  },
  "FTELrpIqsbk": {
   "reserved": "2026-12-10T03:41:58Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-09",
+  "note": "maker A 9 Dec: narrator (named Achraf at 66 s, small Moroccan town, 31) - poor family, dad works at Mr Tazi's building-materials depot (Tazi named 104-106, 432, 853, 936). Tazi built a house inside the depot; his daughter (squint) comes there, narrator recognises her from the faculty (429-474), flirts on Facebook, she blocks him (507-551), restaurant/story trick with friend Yasser (named 232, 574), outing where a junkie harasses her and he fights him (598-700), they date (she = girlfriend from ~725). Tazi finds their hugging photos on her phone (846-892), comes home at 1 pm and beats him (895-919), reveal: Tazi fires dad (920-957). Mom secretly works as a cleaner, he gives her money (976-1010). Ending: he marries the daughter, dad runs the depot (1050-1170). Earlier clip (Oct, used.json) location unknown: assume first 90 s (sponsor plug 0-55 anyway). Family-woman pool mined out: all lab clips.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 846.62,
+    "end": 895.1,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو شاف المعلم فتيليفون بنتو؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796874965_story_s10_FTELrpIqsbk_m1.mp4",
+    "maker": "A",
+    "note": "pieces [[846.62,852.98],[854.8,895.1]] (dropped the aside 'that is Mr Tazi, remember' = the name at 853.9)"
+   },
+   {
+    "k": 2,
+    "start": 895.1,
+    "end": 919.44,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش رجع بابا بكري للدار؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 978.46,
+    "end": 1001.4,
+    "type": "secret",
+    "score": 11,
+    "hook": "فين كانت كتمشي ماما كل صباح؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 429.06,
+    "end": 474.54,
+    "type": "secret",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "boss's daughter visits the depot house, he recognises her: no odd act, she becomes the girlfriend (c0 risk), whisper gaps 444-450 and 474-479"
+   },
+   {
+    "k": 5,
+    "start": 598.04,
+    "end": 662.26,
+    "type": "conflict",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "junkie harasses them on a date (stranger + girlfriend, fight/violence hook)"
+   },
+   {
+    "k": 6,
+    "start": 1050.06,
+    "end": 1085.9,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend's hunger strike to marry him - girlfriend actor (c0), wholesome ending"
+   },
+   {
+    "k": 7,
+    "start": 1112.0,
+    "end": 1145.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "wife gets dad to run the depot - wife, wholesome ending/reveal"
+   }
+  ]
  }
 }
