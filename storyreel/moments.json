@@ -7771,7 +7771,73 @@
   ]
  },
  "KjErjtcXDsY": {
-  "reserved": "2026-12-09T23:49:43Z",
-  "maker": "A"
+  "mined": "2026-12-09",
+  "maker": "A",
+  "note": "maker A 9 Dec: narrator (named Rashid at 33.9 s, Rabat, 32) - strict police father; teen narrator steals and sells the hash his dad brings home (214-245, own wrongdoing); becomes a policeman, dad forces him to hand over half his salary (298-316); takes bribes, arrested over a 35 kg hash bribe (353-402), 2 years prison; on release his family has moved and dad rejects him (441-470), homeless, a colleague saves him, marries (wife named Yousra 517). Whisper lost 48-54, 162-169, 316-332, 581-590. First clip (Oct) location unknown: assume first 90 s (80-112 = lycee girl named Nada, skip).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 186.02,
+    "end": 213.78,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بابا كيجيب الحشيش للدار؟",
+    "status": "queued",
+    "date": "2026-12-09",
+    "file": "1796860931_story_s13_KjErjtcXDsY_m1.mp4",
+    "maker": "A",
+    "why": "short: police dad, kind with people, harsh with him, comes home and empties hash from his pockets (mercy on small criminals); ends as the teen looks for pocket money (before he steals it)"
+   },
+   {
+    "k": 2,
+    "start": 268.44,
+    "end": 316.04,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش بابا بغا نص الصالير ديالي؟",
+    "status": "todo",
+    "why": "long: hates himself from the strict upbringing, hustles, joins the police; dad imposes: half your salary or don't come see us"
+   },
+   {
+    "k": 3,
+    "start": 434.86,
+    "end": 463.86,
+    "type": "secret",
+    "score": 11,
+    "hook": "شكون حل ليا باب دارنا؟",
+    "status": "todo",
+    "why": "short: release day, families wait for others, nobody for him; knocks at home, a stranger opens - dad sold the house; calls dad from the grocer, 'the answer was harsh' (cut before it)"
+   },
+   {
+    "k": 4,
+    "start": 214.0,
+    "end": 245.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator steals and sells his dad's hash (own wrongdoing)"
+   },
+   {
+    "k": 5,
+    "start": 353.0,
+    "end": 402.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator takes a bribe / prison (own wrongdoing)"
+   },
+   {
+    "k": 6,
+    "start": 486.0,
+    "end": 540.0,
+    "type": "take",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "rescue by a colleague, marriage (wholesome ending; wife named)"
+   }
+  ]
  }
 }
