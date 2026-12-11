@@ -8418,6 +8418,76 @@
  },
  "7z4kl3bh64k": {
   "reserved": "2026-12-11T17:21:07Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-11",
+  "note": "maker B 11 Dec: narrator (rapper/producer living in Europe, Rachidia roots) - 0-880 rap career/producers (no family woman). 885-955 flight to Marrakech: he takes a veiled woman's window seat, falls asleep on her shoulder, she slaps him; 955-996 she files a harassment complaint with airport police; 996-1049 her sister forgot to pick her up, he offers a ride; 1050-1137 rest-stop bill fight, she forgets her bag/phone and screams at him; 1138-1160 she messages him on WhatsApp; 1160+ they fall in love and marry (she becomes his wife = c0, skip). First clip (Oct) location unknown: assume first 90 s. Whisper garbled but usable.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 940.22,
+    "end": 966.06,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش شكات بيا السيدة للبوليس؟",
+    "status": "queued",
+    "date": "2026-12-11",
+    "file": "1797010633_story_s11_7z4kl3bh64k_m1.mp4",
+    "maker": "B",
+    "pieces": [
+     [
+      940.22,
+      966.06
+     ]
+    ]
+   },
+   {
+    "k": 2,
+    "start": 1060.94,
+    "end": 1112.72,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش غوتات عليا السيدة فالطوموبيل؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1138.04,
+    "end": 1159.9,
+    "type": "twist",
+    "score": 10,
+    "hook": "شنو صيفطات ليا السيدة فالواتساب؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 893.0,
+    "end": 940.2,
+    "type": "twist",
+    "score": 9,
+    "hook": "علاش كانت السيدة كتشوف فيا بحال الثور؟",
+    "status": "todo",
+    "why": "long: he takes her window seat, she glares, he sleeps on her shoulder - cut before the slap (overlaps nothing queued)"
+   },
+   {
+    "k": 5,
+    "start": 1000.9,
+    "end": 1049.4,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش كانت السيدة كتغوت فالمطار؟",
+    "status": "todo",
+    "why": "long: she is stranded at night, shouting at her sister on the phone, he offers a ride, she refuses then accepts"
+   },
+   {
+    "k": 6,
+    "start": 1160.0,
+    "end": 1240.0,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "romance -> she becomes his wife (c0)"
+   }
+  ]
  }
 }

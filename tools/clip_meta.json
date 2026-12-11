@@ -12288,5 +12288,43 @@
   ],
   "note": "maker A 11 Dec: lab clip, long. A kid runs to him: your house is burning; he runs up the smoky stairs, mom halfway down, asks where his siblings are, goes back in for his skateboards and burns his hand - cut before the firemen/damage.",
   "made": "2026-12-11T16:11:49Z"
+ },
+ "1797010633_story_s11_7z4kl3bh64k_m1.mp4": {
+  "story": "7z4kl3bh64k",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 25.84,
+  "ws": 6,
+  "ws_why": "+1 question, +2 aimed at narrator, +1 علاش motive, +2 visible act (slaps him, files a police complaint); stranger woman, not winner list",
+  "maker": "B",
+  "title": "علاش شكات بيا السيدة للبوليس؟",
+  "pieces": [
+   [
+    940.22,
+    966.06
+   ]
+  ],
+  "note": "maker B 11 Dec: lab clip, short. On the flight to Marrakech she slaps him (he fell asleep on her shoulder), he swears he did not feel it; at passport control she is with the police saying he harassed her - cut before his explanation.",
+  "made": "2026-12-11T17:38:39Z"
  }
 }
