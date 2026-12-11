@@ -12094,5 +12094,43 @@
   ],
   "note": "maker A 11 Dec: lab clip, long, H17 follow slide. Aunt who raised him storms his school and beats the teacher who humiliated him; police take her. Cut before the court.",
   "made": "2026-12-11T03:56:09Z"
+ },
+ "1796961463_story_s14_ecYEBfBqL6E_m2.mp4": {
+  "story": "ecYEBfBqL6E",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 26.64,
+  "ws": 5,
+  "ws_why": "+3 aunt (family woman), +1 question title, +1 motive (علاش); court scene, act not visible toward him; not winner list",
+  "maker": "A",
+  "title": "علاش وقفات خالتي فالمحكمة؟",
+  "pieces": [
+   [
+    243.84,
+    270.48
+   ]
+  ],
+  "note": "maker A 11 Dec: lab clip, short. Teacher got stitches, aunt in court, judge calls the boy, asks the teacher true or lie - cut before the acquittal.",
+  "made": "2026-12-11T03:59:02Z"
  }
 }
