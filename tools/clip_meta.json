@@ -12600,5 +12600,43 @@
   "test": "H17",
   "cta": "follow",
   "made": "2026-12-11T21:32:36Z"
+ },
+ "1797024764_story_s10_HKIgJhptF_A_m7.mp4": {
+  "story": "HKIgJhptF_A",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 23.2,
+  "ws": 1,
+  "ws_why": "+1 question; no woman acts, the narrator threatens the groom, not winner list",
+  "maker": "B",
+  "title": "شنو صيفطت للعريس فالليل؟",
+  "pieces": [
+   [
+    1165.94,
+    1188.84
+   ]
+  ],
+  "note": "maker B 11 Dec: lab clip, short. He takes the groom's number, buys a new SIM, sends him the video of him drunk with the street girl: leave the bride (named at 13 s) and cancel the engagement or he exposes him - cut before 'next morning he went to her father'. Narrator blackmails (T2=0).",
+  "made": "2026-12-11T21:33:44Z"
  }
 }

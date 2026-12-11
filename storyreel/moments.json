@@ -7158,13 +7158,16 @@
    },
    {
     "k": 7,
-    "start": 1167.02,
-    "end": 1198.34,
+    "start": 1165.94,
+    "end": 1188.84,
     "type": "twist",
     "score": 6,
-    "hook": "شنو صيفطت للعريس؟",
-    "status": "todo",
-    "why": "threatens the groom with the video from a new number, groom quits the engagement - reveals the outcome"
+    "hook": "شنو صيفطت للعريس فالليل؟",
+    "status": "queued",
+    "why": "threatens the groom with the video from a new number, groom quits the engagement - reveals the outcome",
+    "date": "2026-12-11",
+    "file": "1797024764_story_s10_HKIgJhptF_A_m7.mp4",
+    "maker": "B"
    },
    {
     "k": 8,
@@ -7176,8 +7179,7 @@
     "status": "skip",
     "why": "ending/take"
    }
-  ],
-  "reserved": "2026-12-11T21:17:17Z"
+  ]
  },
  "SsInZByfzws": {
   "maker": "B",
