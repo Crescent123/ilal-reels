@@ -12560,5 +12560,45 @@
   ],
   "note": "maker B 11 Dec: lab clip, short. At his friend's friend's engagement the bride and groom walk in; he looks up and freezes - she looks exactly like his late fiancee (name at 12 s) - cut on 'she reminded me of her', before he tells Driss. No fiancee in the title (c0); the bride is the actor.",
   "made": "2026-12-11T21:31:33Z"
+ },
+ "1797024701_story_s11_HKIgJhptF_A_m6_f.mp4": {
+  "story": "HKIgJhptF_A",
+  "moment": 6,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 48.08,
+  "ws": 4,
+  "ws_why": "+1 question, +1 علاش, +2 visible act (she cries in front of him); stranger bride, not winner list",
+  "maker": "B",
+  "title": "علاش بكات العروسة قدامي؟",
+  "pieces": [
+   [
+    1100.1,
+    1147.8
+   ]
+  ],
+  "note": "maker B 11 Dec: lab clip, long, follow end slide. In a cafe the bride cries: mother died young, stepmother mistreats her, she wants to run away, her father is marrying her to his drunk friend; she turns suspicious ('who are you, what do you want?'), he says he saw her at the engagement and asks to propose - cut before her answer. Starts after 'Fouad' (1093) so no name in the first 8 s.",
+  "test": "H17",
+  "cta": "follow",
+  "made": "2026-12-11T21:32:36Z"
  }
 }
