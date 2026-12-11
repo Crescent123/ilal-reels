@@ -1,5 +1,16 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 10 Dec — daily loop (9 Dec at 24 h; 10 Dec at 3 h)
+- @_ilal_ 9 Dec at 24 h: fresh 21.3K (JKNbzIL9GsE m12, winner story), fill 11.3K, fresh 6.8K; rest 1.7–2.4K; one fresh 200.
+  10 Dec at 3 h: fresh 7.3K top, rest ~1.4–1.7K. Hilal's 2 Drive videos (posted a day early): 1.4K and 176 at 3 h. 9/9 posted.
+  Since 24 Nov: median 5.3K (n=140), 30 over 20K, 8 over 100K. Since 5 Dec: 3.7K (n=43), 3 over 20K, 1 over 100K.
+- LAB 9 Dec at 24 h: 16.8K (kSOJ7Q3zfXk m1_f) and 15.8K (b0GqfER3tik m1_f) → both APPROVED, stories → winner list (new cuts for
+  @_ilal_; makers already cutting b0GqfER3tik m6/m7). Lab 13/13 on 10 Dec → clean 15 days → cap 14.
+- H17 follow slide: _f lab clips median 3.2K vs 2.2K normal at 24 h; both approvals are _f; lab followers/day rising (244 → 357)
+  while main falls. No per-post follow data exists — verdict on 13 Dec from views + followers/day.
+- Followers: main 379,855 (+92 — lowest yet), lab 59,969 (+357). Main needs a 100K+ hit; none since 7 Dec.
+- Makers: ~16 clips queued in 24 h (3/run; one run still going). Queue 113 files.
+
 ## 9 Dec — daily loop (8 Dec at 24 h; 9 Dec at 3 h)
 - Makers at 3/run: 21 clips queued in 24 h ✔ (stock problem solved).
 - @_ilal_ 8 Dec at 24 h: fresh 14.8K, 5.9K, 5.5K, 4.0K beat fill 3.2K and below. 9 Dec at 3 h: fresh 8.9K top. 9/9 posted.
