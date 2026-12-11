@@ -12054,5 +12054,45 @@
   "note": "maker B 11 Dec: lab clip (b0GqfER3tik m7, 713.08-742.32), H17 follow slide. Dad kicks him out with a pretext; ends on 'we need a plan to get you out' before the reveal that the stepmom wanted him gone.",
   "test": "H17",
   "cta": "follow"
+ },
+ "1796961277_story_s12_ecYEBfBqL6E_m1_f.mp4": {
+  "story": "ecYEBfBqL6E",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 50.08,
+  "ws": 7,
+  "ws_why": "+3 aunt (family woman), +1 question title, +1 motive (علاش), +2 visible physical act (marches to school, beats the teacher); acts FOR him, not at him; not winner list",
+  "maker": "A",
+  "title": "علاش مشات خالتي معايا للمدرسة؟",
+  "test": "H17",
+  "cta": "follow",
+  "pieces": [
+   [
+    187.74,
+    237.82
+   ]
+  ],
+  "note": "maker A 11 Dec: lab clip, long, H17 follow slide. Aunt who raised him storms his school and beats the teacher who humiliated him; police take her. Cut before the court.",
+  "made": "2026-12-11T03:56:09Z"
  }
 }

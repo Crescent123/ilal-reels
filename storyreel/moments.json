@@ -8266,6 +8266,73 @@
  },
  "ecYEBfBqL6E": {
   "reserved": "2026-12-11T03:42:21Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-10",
+  "note": "maker A 11 Dec: Hilal reads a man's story (small Moroccan town, now works in France - clips stay in the Moroccan childhood parts). Dad a known hash/pills dealer always in prison, mom also a dealer and brings men home (heavy); a French teacher humiliates him in class over dad's job (33-131), he runs away (131-144), the AUNT (خالتي, Whisper often writes أختي) who lives upstairs and raised him finds him, marches to school next day and beats the teacher, police take her (187-238); court: teacher got stitches, judge hears the boy, asks the teacher if it's true (243-270), reveal: aunt acquitted (271-282). Mom brings men home while aunt calls him upstairs (362-400). Later: police dream refused, Rabat, France, takes aunt with him, cuts parents off, marries an Uzbek woman the aunt picked in a supermarket (665-805, abroad). Whisper lost 220.7-230.1 (speech, content unknown) and 108.5-116.5. No names spoken in the childhood part (teacher named Hayat at 33 s).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 187.74,
+    "end": 237.82,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش مشات خالتي معايا للمدرسة؟",
+    "status": "queued",
+    "why": "long 50.1 s: aunt upstairs raised him, finds him, 'tomorrow I go with you to school', storms the class, beats the teacher, police take her - cut before court",
+    "date": "2026-12-10",
+    "file": "1796961277_story_s12_ecYEBfBqL6E_m1_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 243.84,
+    "end": 270.48,
+    "type": "conflict",
+    "score": 14,
+    "hook": "علاش وقفات خالتي فالمحكمة؟",
+    "status": "todo",
+    "why": "short 26.6 s: teacher stitched, aunt in court, judge calls the boy, asks the teacher true or lie - cut before acquittal"
+   },
+   {
+    "k": 3,
+    "start": 362.64,
+    "end": 384.26,
+    "type": "secret",
+    "score": 13,
+    "hook": "شكون كانت ماما كتدخل للدار؟",
+    "status": "todo",
+    "why": "short 21.6 s: mom a dealer, brings men home when dad is in prison, aunt calls him upstairs, he hears laughter - heavy T3"
+   },
+   {
+    "k": 4,
+    "start": 33.0,
+    "end": 108.5,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "teacher named (Hayat) at 34 s; teacher humiliation, insults"
+   },
+   {
+    "k": 5,
+    "start": 384.26,
+    "end": 412.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "explicit (mom a prostitute, friend on top of mom) - heavy/sexual"
+   },
+   {
+    "k": 6,
+    "start": 665.0,
+    "end": 805.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "set in France (abroad)"
+   }
+  ]
  }
 }
