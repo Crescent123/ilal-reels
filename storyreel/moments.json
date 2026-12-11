@@ -8265,7 +8265,6 @@
   ]
  },
  "ecYEBfBqL6E": {
-  "reserved": "2026-12-11T03:42:21Z",
   "maker": "A",
   "mined": "2026-12-10",
   "note": "maker A 11 Dec: Hilal reads a man's story (small Moroccan town, now works in France - clips stay in the Moroccan childhood parts). Dad a known hash/pills dealer always in prison, mom also a dealer and brings men home (heavy); a French teacher humiliates him in class over dad's job (33-131), he runs away (131-144), the AUNT (خالتي, Whisper often writes أختي) who lives upstairs and raised him finds him, marches to school next day and beats the teacher, police take her (187-238); court: teacher got stitches, judge hears the boy, asks the teacher if it's true (243-270), reveal: aunt acquitted (271-282). Mom brings men home while aunt calls him upstairs (362-400). Later: police dream refused, Rabat, France, takes aunt with him, cuts parents off, marries an Uzbek woman the aunt picked in a supermarket (665-805, abroad). Whisper lost 220.7-230.1 (speech, content unknown) and 108.5-116.5. No names spoken in the childhood part (teacher named Hayat at 33 s).",
@@ -8303,8 +8302,11 @@
     "type": "secret",
     "score": 13,
     "hook": "شكون كانت ماما كتدخل للدار؟",
-    "status": "todo",
-    "why": "short 21.6 s: mom a dealer, brings men home when dad is in prison, aunt calls him upstairs, he hears laughter - heavy T3"
+    "status": "queued",
+    "why": "short 21.6 s: mom a dealer, brings men home when dad is in prison, aunt calls him upstairs, he hears laughter - heavy T3",
+    "date": "2026-12-10",
+    "file": "1796961544_story_s13_ecYEBfBqL6E_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,

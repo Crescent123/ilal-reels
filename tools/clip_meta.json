@@ -12132,5 +12132,45 @@
   ],
   "note": "maker A 11 Dec: lab clip, short. Teacher got stitches, aunt in court, judge calls the boy, asks the teacher true or lie - cut before the acquittal.",
   "made": "2026-12-11T03:59:02Z"
+ },
+ "1796961544_story_s13_ecYEBfBqL6E_m3_f.mp4": {
+  "story": "ecYEBfBqL6E",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 0,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 21.62,
+  "ws": 7,
+  "ws_why": "+3 mom (family woman), +1 question title, +1 secret, +2 visible (lets men into the house at night); not aimed at narrator; heavy topic; not winner list",
+  "maker": "A",
+  "title": "شكون كانت ماما كتدخل للدار؟",
+  "test": "H17",
+  "cta": "follow",
+  "pieces": [
+   [
+    362.64,
+    384.26
+   ]
+  ],
+  "note": "maker A 11 Dec: lab clip, short, H17 follow slide. Mom (a dealer like dad) brings men home while dad is in prison; the aunt calls him upstairs, he hears laughter below. Cut before the explicit part.",
+  "made": "2026-12-11T04:00:24Z"
  }
 }
