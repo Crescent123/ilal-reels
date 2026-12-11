@@ -2788,8 +2788,11 @@
     "type": "conflict",
     "score": 8,
     "hook": "شنو بغا خويا يدير بدار والديه؟",
-    "status": "todo",
-    "why": "Hamza comes to sell his late parents house, dad shouts at him, he cuts ties"
+    "status": "queued",
+    "why": "Hamza comes to sell his late parents house, dad shouts at him, he cuts ties",
+    "date": "2026-12-10",
+    "file": "1796947360_story_s12_gmpMSPIhz9k_m3.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
@@ -2833,9 +2836,7 @@
     "status": "skip",
     "why": "his life ruined, she wont forgive him: take, reveals the ending"
    }
-  ],
-  "reserved": "2026-12-10T23:41:33Z",
-  "reserved_by": "A"
+  ]
  },
  "5xbZb6He3Ww": {
   "mined": "2026-11-24",
