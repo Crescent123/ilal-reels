@@ -12404,5 +12404,45 @@
   ],
   "note": "maker B 11 Dec: lab clip, short. He drops her home and never approaches; two days later she WhatsApps an apology, he ignores it; two hours later another message - imagine what it said - cut before it.",
   "made": "2026-12-11T17:40:25Z"
+ },
+ "1797018943_story_s11_7z4kl3bh64k_m4_f.mp4": {
+  "story": "7z4kl3bh64k",
+  "moment": 4,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 47.82,
+  "ws": 6,
+  "ws_why": "+1 question, +1 علاش motive, +2 aimed at narrator (takes his window seat, stares him down), +2 visible act; stranger woman, not winner list",
+  "maker": "A",
+  "title": "علاش خدات السيدة بلاصتي فالطيارة؟",
+  "pieces": [
+   [
+    892.74,
+    940.22
+   ]
+  ],
+  "note": "maker A 11 Dec: lab clip, long, follow end slide. Flight to Marrakech: a veiled woman sits in his window seat, says any seat is fine, stares; he insists, she gets up muttering; headphones on, he falls asleep on her shoulder - cut before what she does.",
+  "made": "2026-12-11T19:56:49Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
