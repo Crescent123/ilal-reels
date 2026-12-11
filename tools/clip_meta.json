@@ -12522,5 +12522,43 @@
   "made": "2026-12-11T19:59:38Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797024644_story_s12_HKIgJhptF_A_m2.mp4": {
+  "story": "HKIgJhptF_A",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 21.86,
+  "ws": 2,
+  "ws_why": "+1 question, +1 علاش; friend's bride (stranger), not winner list, no act aimed at him",
+  "maker": "B",
+  "title": "علاش تصدمت ملي شفت العروسة؟",
+  "pieces": [
+   [
+    540.0,
+    561.64
+   ]
+  ],
+  "note": "maker B 11 Dec: lab clip, short. At his friend's friend's engagement the bride and groom walk in; he looks up and freezes - she looks exactly like his late fiancee (name at 12 s) - cut on 'she reminded me of her', before he tells Driss. No fiancee in the title (c0); the bride is the actor.",
+  "made": "2026-12-11T21:31:33Z"
  }
 }

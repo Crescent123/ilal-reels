@@ -7093,13 +7093,16 @@
    },
    {
     "k": 2,
-    "start": 542.36,
-    "end": 569.84,
+    "start": 540.0,
+    "end": 561.64,
     "type": "twist",
     "score": 7,
-    "hook": "علاش العروسة كتشبه لخطيبتي؟",
-    "status": "todo",
-    "why": "short: he looks at his friend's bride, she looks exactly like his dead fiancée Safaa (name at 552, 9.6 s in if start 542.36); Driss name at 565"
+    "hook": "علاش تصدمت ملي شفت العروسة؟",
+    "status": "queued",
+    "why": "short: he looks at his friend's bride, she looks exactly like his dead fiancée Safaa (name at 552, 9.6 s in if start 542.36); Driss name at 565",
+    "date": "2026-12-11",
+    "file": "1797024644_story_s12_HKIgJhptF_A_m2.mp4",
+    "maker": "B"
    },
    {
     "k": 3,
