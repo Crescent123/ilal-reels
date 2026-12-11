@@ -8489,13 +8489,15 @@
    },
    {
     "k": 5,
-    "start": 1000.9,
-    "end": 1049.4,
+    "start": 1000.34,
+    "end": 1049.48,
     "type": "twist",
-    "score": 8,
-    "hook": "علاش كانت السيدة كتغوت فالمطار؟",
-    "status": "todo",
-    "why": "long: she is stranded at night, shouting at her sister on the phone, he offers a ride, she refuses then accepts"
+    "score": 12,
+    "hook": "علاش بقات السيدة بوحدها فالمطار؟",
+    "status": "queued",
+    "why": "long: she is stranded at night, shouting at her sister on the phone, he offers a ride, she refuses then accepts",
+    "date": "2026-12-11",
+    "file": "1797019099_story_s12_7z4kl3bh64k_m5_f.mp4"
    },
    {
     "k": 6,

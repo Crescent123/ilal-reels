@@ -12482,5 +12482,45 @@
   ],
   "note": "maker A 11 Dec: lab clip, short. At passport control the cop says the lady accuses him of harassment (head on her shoulder); he swears it was not on purpose, explains his fear of flying - cut before the cop decides. Follows queued m1 (940-966) without overlap.",
   "made": "2026-12-11T19:58:17Z"
+ },
+ "1797019099_story_s12_7z4kl3bh64k_m5_f.mp4": {
+  "story": "7z4kl3bh64k",
+  "moment": 5,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 49.35,
+  "ws": 4,
+  "ws_why": "+1 question, +1 علاش motive, +2 aimed at narrator (shouts at him, then he offers a ride); stranger woman, not winner list",
+  "maker": "A",
+  "title": "علاش بقات السيدة بوحدها فالمطار؟",
+  "pieces": [
+   [
+    1000.34,
+    1049.48
+   ]
+  ],
+  "note": "maker A 11 Dec: lab clip, long, follow end slide. Outside Marrakech airport the lady is stranded (nobody came for her), refuses his help, he offers a ride, she squints at him, laughs - cut before she gets in. Whisper lost 1005-1019.",
+  "made": "2026-12-11T19:59:38Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
