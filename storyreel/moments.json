@@ -7435,7 +7435,7 @@
  "b0GqfER3tik": {
   "maker": "A",
   "mined": "2026-12-09",
-  "note": "maker A 9 Dec: narrator (named Youssef at 32 s) from a small town; older sister teases him (towel-turban 'spells', 'you'll turn into a girl'), marries at 17 to escape; parents fight, mom leaves (~226 s), dad cheated and 15 days after divorce marries a derb woman / ex-chikha (the woman he was caught with, reveal 346 s); dad + stepmom drink every Saturday, narrator drinks leftovers (~695 s, unusable); dad kicks him out (~715-795), he lives with dad's old cousin (Haj) and wife, their visiting daughter whispers against him (~937 s); later bar fights / drinking (970-1090, unusable), the bar owner gives him a kiosk, marriage, Haj dies (1225 s). Whisper dropped 295-300.6.",
+  "note": "maker A 9 Dec: narrator (named Youssef at 32 s) from a small town; older sister teases him (towel-turban 'spells', 'you'll turn into a girl'), marries at 17 to escape; parents fight, mom leaves (~226 s), dad cheated and 15 days after divorce marries a derb woman / ex-chikha (the woman he was caught with, reveal 346 s); dad + stepmom drink every Saturday, narrator drinks leftovers (~695 s, unusable); dad kicks him out (~715-795), he lives with dad's old cousin (Haj) and wife, their visiting daughter whispers against him (~937 s); later bar fights / drinking (970-1090, unusable), the bar owner gives him a kiosk, marriage, Haj dies (1225 s). Whisper dropped 295-300.6. | B 11 Dec 01:3x: re-transcribed, read 165-300, 345-645, 645-930; made m6 (mom leaves) and m7 (stepmom gets him kicked out). Rest: Hilal takes on neighbours (500-640), drinking (641-713), wholesome life at the Haj's (795-924). Story mined out.",
   "moments": [
    {
     "k": 1,
@@ -7492,9 +7492,52 @@
     "hook": "",
     "status": "skip",
     "why": "narrator drunk in bars, fights his dad - narrator's own wrongdoing"
+   },
+   {
+    "k": 6,
+    "start": 209.96,
+    "end": 257.88,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش جمعات ماما حوايجها وخرجات؟",
+    "status": "queued",
+    "date": "2026-12-10",
+    "file": "1796953210_story_s14_b0GqfER3tik_m6.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 7,
+    "start": 713.08,
+    "end": 742.32,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش جرا عليا بابا من الدار؟",
+    "status": "queued",
+    "date": "2026-12-10",
+    "file": "1796953271_story_s13_b0GqfER3tik_m7_f.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 8,
+    "start": 185.66,
+    "end": 209.7,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش خلاتني ختي بوحدي؟",
+    "status": "skip",
+    "why": "Whisper dropped 193.8-203.2 (speech there, content unknown); 'she' not named in the cut"
+   },
+   {
+    "k": 9,
+    "start": 345.08,
+    "end": 370.4,
+    "type": "twist",
+    "score": 8,
+    "hook": "",
+    "status": "skip",
+    "why": "reveal of m3 (stepmom = the woman dad was caught with); needs m3"
    }
-  ],
-  "reserved": "2026-12-11T01:24:06Z"
+  ]
  },
  "enBr7zB2_18": {
   "mined": "2026-12-09",

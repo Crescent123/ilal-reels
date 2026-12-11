@@ -11983,5 +11983,72 @@
   ],
   "note": "maker A 11 Dec: lab clip, long. Dad falls ill from heartbreak, the adopted brother marries and forgets them, comes back as if nothing to ask to sell his late parents house, dad shouts at him, he leaves and cuts ties - ends on dad holding on (before m4, mom visits his house).",
   "made": "2026-12-11T00:03:42Z"
+ },
+ "1796953210_story_s14_b0GqfER3tik_m6.mp4": {
+  "story": "b0GqfER3tik",
+  "moment": 6,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 48.3,
+  "made": "2026-12-11T01:39:00Z",
+  "ws": 5,
+  "ws_why": "+3 mom (family woman), +1 question title, +1 motive (علاش), +2 visible (packs her bag, pushes him off at the door), -2 family-conflict (parents' divorce); not aimed at narrator; not winner list",
+  "maker": "B",
+  "title": "علاش جمعات ماما حوايجها وخرجات؟",
+  "note": "maker B 11 Dec: lab clip (b0GqfER3tik m6, 209.96-257.88). The day mom left; ends on 'all because of dad, from what I learned from my sister and the gossip' before the reveal (dad caught cheating).",
+  "test": "lab"
+ },
+ "1796953271_story_s13_b0GqfER3tik_m7_f.mp4": {
+  "story": "b0GqfER3tik",
+  "moment": 7,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "length": 29.47,
+  "made": "2026-12-11T01:39:30Z",
+  "ws": 7,
+  "ws_why": "+3 stepmother (house woman) behind it, +1 question title, +1 motive (علاش), +2 aimed at the narrator (wants him out of the house); act is vague (0); not winner list",
+  "maker": "B",
+  "title": "علاش جرا عليا بابا من الدار؟",
+  "note": "maker B 11 Dec: lab clip (b0GqfER3tik m7, 713.08-742.32), H17 follow slide. Dad kicks him out with a pretext; ends on 'we need a plan to get you out' before the reveal that the stepmom wanted him gone.",
+  "test": "H17",
+  "cta": "follow"
  }
 }
