@@ -8417,7 +8417,6 @@
   ]
  },
  "7z4kl3bh64k": {
-  "reserved": "2026-12-11T17:21:07Z",
   "maker": "B",
   "mined": "2026-12-11",
   "note": "maker B 11 Dec: narrator (rapper/producer living in Europe, Rachidia roots) - 0-880 rap career/producers (no family woman). 885-955 flight to Marrakech: he takes a veiled woman's window seat, falls asleep on her shoulder, she slaps him; 955-996 she files a harassment complaint with airport police; 996-1049 her sister forgot to pick her up, he offers a ride; 1050-1137 rest-stop bill fight, she forgets her bag/phone and screams at him; 1138-1160 she messages him on WhatsApp; 1160+ they fall in love and marry (she becomes his wife = c0, skip). First clip (Oct) location unknown: assume first 90 s. Whisper garbled but usable.",
@@ -8465,7 +8464,16 @@
     "type": "twist",
     "score": 10,
     "hook": "شنو صيفطات ليا السيدة فالواتساب؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-11",
+    "file": "1797010825_story_s10_7z4kl3bh64k_m3.mp4",
+    "maker": "B",
+    "pieces": [
+     [
+      1138.04,
+      1159.9
+     ]
+    ]
    },
    {
     "k": 4,
