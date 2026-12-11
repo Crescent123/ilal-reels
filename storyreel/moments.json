@@ -6939,7 +6939,7 @@
  "sKrcJJcVwSA": {
   "mined": "2026-12-07",
   "maker": "B",
-  "note": "Heavy story: narrator (named Rachid at 0 s and 723 s) born of rape, raised by his mom; drunk stepfather beats mom (396-437); narrator drinks to attack him (518-660); they move into grandpa's house where the aunt despises mom; 3 a.m. aunt's husband attacks mom in the kitchen (732-760); narrator fights him (1016-1060). Earlier clip (13 Nov) location unknown: assume first 90 s. Many moments are violence/narrator drinking = skip.",
+  "note": "Heavy story: narrator (named Rachid at 0 s and 723 s) born of rape, raised by his mom; drunk stepfather beats mom (396-437); narrator drinks to attack him (518-660); they move into grandpa's house where the aunt despises mom; 3 a.m. aunt's husband attacks mom in the kitchen (732-760); narrator fights him (1016-1060). Earlier clip (13 Nov) location unknown: assume first 90 s. Many moments are violence/narrator drinking = skip. | B 11 Dec 01:2x: re-read 360-1100 (fresh transcript): rest is stepdad beatings, narrator drinking/fighting, aunt's husband assault - no new usable moment.",
   "moments": [
    {
     "k": 1,
@@ -7022,8 +7022,7 @@
     "status": "skip",
     "why": "narrator fights aunt's husband with an axe handle - violence"
    }
-  ],
-  "reserved": "2026-12-11T01:16:19Z"
+  ]
  },
  "RgAzpvJTzwg": {
   "mined": "2026-12-07",
@@ -7494,7 +7493,8 @@
     "status": "skip",
     "why": "narrator drunk in bars, fights his dad - narrator's own wrongdoing"
    }
-  ]
+  ],
+  "reserved": "2026-12-11T01:24:06Z"
  },
  "enBr7zB2_18": {
   "mined": "2026-12-09",
