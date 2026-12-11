@@ -8341,6 +8341,21 @@
   ]
  },
  "QOxirMq8Nfg": {
-  "reserved": "2026-12-11T15:43:33Z"
+  "mined": "2026-12-11",
+  "moments": [
+   {
+    "k": 1,
+    "start": 0,
+    "end": 0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "maker A 11 Dec: school bully + taekwondo story (Saad/Ismail), no woman of the family/house anywhere in the transcript; school story, ws<5 for every passage"
+   }
+  ]
+ },
+ "OOAi1ZuucDE": {
+  "reserved": "2026-12-11T15:49:16Z"
  }
 }
