@@ -13222,5 +13222,45 @@
   ],
   "note": "maker A 12 Dec: right after m1 - he explained the lessons to the whole class, the professor guards his exam desk, he did well, results: zero in one subject - which one? (before 'the one I explained'). No name.",
   "made": "2026-12-12T19:58:29Z"
+ },
+ "1797105511_story_s8_tlTmakqzmjY_m3_f.mp4": {
+  "story": "tlTmakqzmjY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 48.08,
+  "ws": 1,
+  "ws_why": "+1 question; clip is a drunk guy bothering his girlfriend (she is not the actor), fight",
+  "title": "شكون هاد الدري اللي ضربت؟",
+  "pieces": [
+   [
+    237.3,
+    285.1
+   ]
+  ],
+  "note": "maker A 12 Dec: leaving the faculty to meet his girlfriend, a slightly drunk guy bothers her; he hesitates, she shouts, the guy grabs her hand, he knocks him down, people separate them (before learning he is the professor's son). Lab clip with follow slide.",
+  "made": "2026-12-12T19:59:50Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }

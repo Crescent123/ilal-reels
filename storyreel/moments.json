@@ -8846,7 +8846,6 @@
   ]
  },
  "tlTmakqzmjY": {
-  "reserved": "2026-12-12T19:42:30Z",
   "maker": "A",
   "mined": "2026-12-12",
   "note": "maker A 12 Dec: Faisal (named 26 s, 548 s) tells his story: top student at a Moroccan university; 237-285 he beats a drunk guy bothering his girlfriend; 314-361 the guy is the professor's son, admin meeting, threat; 361-400 zero in the subject he taught classmates, redoes a year (first clip Oct, location unknown, assume 0-90 s); 424-475 humiliation/revenge thoughts; 482+ moves to France, works at the consulate abroad where the professor comes for help -> revenge (set abroad, hard reject); 740+ take/outro.",
@@ -8880,7 +8879,9 @@
     "type": "conflict",
     "score": 8,
     "hook": "شكون هاد الدري اللي ضربت؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797105511_story_s8_tlTmakqzmjY_m3_f.mp4"
    },
    {
     "k": 4,
