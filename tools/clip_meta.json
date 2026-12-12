@@ -12992,5 +12992,43 @@
   "test": "H17",
   "note": "maker A 12 Dec: a strong regular at the mixed gym comes with his girl and mocks the narrator's struggles instead of helping - cut on 'one day' (insult + beating follow, 813-915; plug 822-861).",
   "made": "2026-12-12T04:00:18Z"
+ },
+ "1797090923_story_s11_OG43eyvuYw4_m1.mp4": {
+  "story": "OG43eyvuYw4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 48.02,
+  "ws": 7,
+  "ws_why": "+1 question, +1 secret, +2 aimed at him (takes selfies with him), +1 علاش motive, +2 visible act (selfies posted on Instagram); workplace colleague, not family",
+  "title": "علاش زميلتو كتصور معاه سيلفيات؟",
+  "pieces": [
+   [
+    456.2,
+    504.16
+   ]
+  ],
+  "note": "maker A 12 Dec: the new colleague takes selfies with him at every outing and posts them on Instagram; then after work a guy in a black car picks her up, bye bye; is that her boyfriend? he goes home thinking of her. Third-person (Hilal tells Tarek story); no name in the cut.",
+  "made": "2026-12-12T15:56:45Z"
  }
 }
