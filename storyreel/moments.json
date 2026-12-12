@@ -8601,7 +8601,6 @@
   ]
  },
  "TAj4X_mPBLw": {
-  "reserved": "2026-12-12T01:16:39Z",
   "maker": "B",
   "mined": "2026-12-12",
   "note": "maker B 12 Dec: Haitam (name at 18 s), poor Casablanca neighbourhood, mom works as a house cleaner. 90-137 mom hides her hardship, won't let him quit school; 419-470 first theft at 14 (phone from a rich kid in front of the college, sold for 400 DH; Whisper missed 422-428, re-transcribed: no name), comes home with groceries; 470.7-522 = first clip (Nov, mom finds out); 520-548 the buyer already resold the phone; 638-705 cafe hustler's car-rental scam plan; 978-1117 arrest, 6-year sentence (crime, heavy); 1197-1248 mom's illness and death (heavy). Narrator's own scams run through the story (T2 low).",
@@ -8635,7 +8634,9 @@
     "type": "secret",
     "score": 11,
     "hook": "شنو غادي تقول ماما ملي ترجع؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797039326_story_s9_TAj4X_mPBLw_m3.mp4"
    },
    {
     "k": 4,

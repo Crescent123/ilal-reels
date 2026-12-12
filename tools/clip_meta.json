@@ -12830,5 +12830,43 @@
   "made": "2026-12-12T01:33:59Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797039326_story_s9_TAj4X_mPBLw_m3.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 51.9,
+  "ws": 2,
+  "ws_why": "+1 question, +1 secret; the narrator's own theft hidden from mom, no woman's act",
+  "title": "شنو غادي تقول ماما ملي ترجع؟",
+  "pieces": [
+   [
+    419.08,
+    470.74
+   ]
+  ],
+  "note": "maker B 12 Dec: at 14 he steals a phone from a rich kid in front of the middle school, sells it for 400 DH, feels the rush, stays silent, buys the week's groceries and waits for mom - cut right before she walks in (the Nov first clip starts at 470.7). Whisper missed 422-428; re-transcribed that slice: no name.",
+  "made": "2026-12-12T01:36:41Z"
  }
 }
