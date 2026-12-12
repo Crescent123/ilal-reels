@@ -13030,5 +13030,43 @@
   ],
   "note": "maker A 12 Dec: the new colleague takes selfies with him at every outing and posts them on Instagram; then after work a guy in a black car picks her up, bye bye; is that her boyfriend? he goes home thinking of her. Third-person (Hilal tells Tarek story); no name in the cut.",
   "made": "2026-12-12T15:56:45Z"
+ },
+ "1797091058_story_s11_OG43eyvuYw4_m2.mp4": {
+  "story": "OG43eyvuYw4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.62,
+  "ws": 7,
+  "ws_why": "+1 question, +1 secret, +2 aimed at him (leaves with another guy in front of him), +1 علاش motive, +2 visible act (gets into a car, waves bye bye); workplace colleague, not family",
+  "title": "علاش ركبات زميلتو مع واحد آخر؟",
+  "pieces": [
+   [
+    296.02,
+    322.26
+   ]
+  ],
+  "note": "maker A 12 Dec: one day leaving work a guy in a car picks up the colleague he likes, she waves bye bye, he is crushed - is it her boyfriend? he keeps trying to take her out. Third person, no name in the cut.",
+  "made": "2026-12-12T15:59:05Z"
  }
 }
