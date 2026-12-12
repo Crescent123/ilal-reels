@@ -7636,7 +7636,7 @@
  "Zr6HWSGQzyg": {
   "maker": "A",
   "mined": "2026-12-09",
-  "note": "maker A 9 Dec: narrator (named Zouhair at 22.7 s, Rabat) works at a marketing agency in Maarif, Casablanca; his old cleaning lady (2 yrs) gets sick and, working as a placement broker, sends him a young orphan girl (543-547); he falls for the new maid (548-660), proposes (689), marries her (714); from the wedding on she is the wife (named Ikram at 731): scars, hash smoking, disappears, comes back with her old boyfriend who robs him at knifepoint (1021-1060). Everything after 714 = wife as actor (c0) - skip. Plug 1108-1126.",
+  "note": "maker A 9 Dec: narrator (named Zouhair at 22.7 s, Rabat) works at a marketing agency in Maarif, Casablanca; his old cleaning lady (2 yrs) gets sick and, working as a placement broker, sends him a young orphan girl (543-547); he falls for the new maid (548-660), proposes (689), marries her (714); from the wedding on she is the wife (named Ikram at 731): scars, hash smoking, disappears, comes back with her old boyfriend who robs him at knifepoint (1021-1060). Everything after 714 = wife as actor (c0) - skip. Plug 1108-1126. | B 12 Dec: re-transcribed; 0-398 = backstory/studies/advice (no woman), 398-479 old cleaning lady intro (wholesome), 504-528 = m5, 656-714 courtship/proposal (c0). Story mined out.",
   "moments": [
    {
     "k": 1,
@@ -7683,9 +7683,30 @@
     "hook": "",
     "status": "skip",
     "why": "after the wedding the maid is the narrator's wife (c0), named Ikram at 731; drugs/knife robbery heavy"
+   },
+   {
+    "k": 5,
+    "start": 504.76,
+    "end": 527.9,
+    "type": "secret",
+    "score": 11,
+    "hook": "شكون البنت اللي جابت ليا الخدامة؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797096444_story_s11_Zr6HWSGQzyg_m5.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 6,
+    "start": 656.32,
+    "end": 714.56,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "he falls for the maid and proposes (689) - romance/fiancée actor (c0), no secret"
    }
-  ],
-  "reserved": "2026-12-12T17:15:44Z"
+  ]
  },
  "enO2izBDb3A": {
   "mined": "2026-12-09",

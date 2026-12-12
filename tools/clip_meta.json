@@ -13108,5 +13108,43 @@
   "made": "2026-12-12T16:01:53Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797096444_story_s11_Zr6HWSGQzyg_m5.mp4": {
+  "story": "Zr6HWSGQzyg",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 23.48,
+  "ws": 6,
+  "ws_why": "+3 the old cleaning lady (house woman) talks him into taking a girl, +2 winner story (24.8K lab), +1 question title; not a secret/visible act",
+  "title": "شكون البنت اللي جابت ليا الخدامة؟",
+  "pieces": [
+   [
+    504.76,
+    527.9
+   ]
+  ],
+  "note": "maker B 12 Dec: right after m2 - the old cleaning lady tells him the new girl's situation: orphan, parents dead, only an aunt she visits; ends on 'she tells me who this girl is' (before he meets her, m1 548+). No name in the cut.",
+  "made": "2026-12-12T17:27:30Z"
  }
 }
