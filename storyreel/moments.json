@@ -8752,6 +8752,67 @@
  },
  "OG43eyvuYw4": {
   "reserved": "2026-12-12T15:41:51Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-12",
+  "note": "maker A 12 Dec: Hilal tells (3rd person) the story of Tarek (named at 0/29.6/90.6/404/628/722 s), content moderator at a big Casablanca call center (nearshore). A new girl joins (Sofia, named 586/663/963; her boyfriend 'Amine' 561/594/694); she befriends Tarek, they go out weekly, she posts their selfies on Instagram while a guy in a car picks her up after work; the boyfriend sees the selfies, she lied that it was a work outing; next day he waits at the exit in his car, confronts Tarek ('you're Tarek right?' 722), humiliates him in front of the crowd (755-906, filmed), Tarek quits. Workplace woman (T1=1), not family. Whisper badly garbled throughout. Plugs/digression 79-89, 174-209.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 456.2,
+    "end": 504.16,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش زميلتو كتصور معاه سيلفيات؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 296.02,
+    "end": 322.26,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش ركبات زميلتو مع واحد آخر؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 596.24,
+    "end": 646.36,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش كذبات زميلتو على صاحبها؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 694.64,
+    "end": 723.68,
+    "type": "conflict",
+    "score": 9,
+    "hook": "شكون كان كيتسناه فباب الخدمة؟",
+    "status": "todo",
+    "why": "short 29 s: next day the boyfriend brings his car to the exit and waits; ends on 'you're Tarek right?' (name at 27 s, after 8 s); man as actor (low ws)"
+   },
+   {
+    "k": 5,
+    "start": 83.66,
+    "end": 130.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "new girl joins; name Tarek at 90.6 (first 8 s) + garbled"
+   },
+   {
+    "k": 6,
+    "start": 755.0,
+    "end": 906.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "public humiliation / filmed beating - heavy, garbled"
+   }
+  ]
  }
 }
