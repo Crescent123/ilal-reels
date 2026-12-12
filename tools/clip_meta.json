@@ -12790,5 +12790,45 @@
   ],
   "note": "maker B 12 Dec: mom comes home exhausted, hides her suffering at the cleaning job, he wants to quit school, she refuses and spends her own money on his clothes - ends on 'so I wanted to do anything that brings money' (before his first theft).",
   "made": "2026-12-12T01:44:08Z"
+ },
+ "1797039181_story_s11_TAj4X_mPBLw_m2_f.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.75,
+  "ws": 1,
+  "ws_why": "+1 question; no woman (cafe hustler's plan)",
+  "title": "شنو بغا مني الدلال فالقهوة؟",
+  "pieces": [
+   [
+    638.0,
+    665.5
+   ]
+  ],
+  "note": "maker B 12 Dec: lab clip, short, follow end slide. Broke at 24, sitting in the cafe on its wifi, a flashy hustler sits by him: 'up for a plan?' - an agency that rents cars to MRE without card, passport or deposit - cut before the plan itself.",
+  "made": "2026-12-12T01:33:59Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
