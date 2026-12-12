@@ -12872,5 +12872,45 @@
   ],
   "note": "maker B 12 Dec: at 14 he steals a phone from a rich kid in front of the middle school, sells it for 400 DH, feels the rush, stays silent, buys the week's groceries and waits for mom - cut right before she walks in (the Nov first clip starts at 470.7). Whisper missed 422-428; re-transcribed that slice: no name.",
   "made": "2026-12-12T01:36:41Z"
+ },
+ "1797047766_story_s11_9zwrbtV9dMY_m1_f.mp4": {
+  "story": "9zwrbtV9dMY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.53,
+  "ws": 6,
+  "ws_why": "+1 question, +1 علاش motive, +2 aimed at the narrator, +2 visible act (comes to his house, hugs him); female friend, not family",
+  "title": "علاش جات صديقتي عندي للدار؟",
+  "pieces": [
+   [
+    958.57,
+    985.51
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "maker A 12 Dec: after the gym beating he shuts himself in; his female friend hears, comes to his home, he cries in front of her, she hugs him and keeps visiting - cut before 'I'll skip to the end' (reveal: they marry, 1023).",
+  "made": "2026-12-12T03:57:46Z"
  }
 }
