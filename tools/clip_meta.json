@@ -12714,5 +12714,43 @@
   ],
   "note": "maker A 12 Dec: two months on, the guard keeps calling the father; he knows his son is spoiled, counts the money in the farm safe, it is short - 100% sure his son steals from him; cut on \"he got angry\" before what he does.",
   "made": "2026-12-12T00:06:17Z"
+ },
+ "1797033978_story_s12_L37vV-d5j7A_m3.mp4": {
+  "story": "L37vV-d5j7A",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 50.29,
+  "ws": 2,
+  "ws_why": "+1 question, +1 secret; son secretly partying at the farm, no woman",
+  "title": "شنو دار الولد فالفيرما فالليل؟",
+  "pieces": [
+   [
+    525.36,
+    575.2
+   ]
+  ],
+  "note": "maker A 12 Dec: father stays silent; one night the guard calls; the son skipped class, took school friends to a roadside grill, paid for everyone, came back to the farm to eat - cut before the father arrives with the stick (602+). Whisper \"دلريال\" at 531.3 judged not a name (likely ديال الريال = money). Whisper missed 544-552 (speech).",
+  "made": "2026-12-12T00:07:16Z"
  }
 }
