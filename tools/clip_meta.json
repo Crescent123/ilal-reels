@@ -13184,5 +13184,43 @@
   ],
   "note": "maker A 12 Dec: next morning he learns the guy he beat is the professor's son; at the administration the professor crushes his hand, 'I'll teach you', 1.5 h meeting; ends on 'I felt something was waiting for me - what?' No name in the cut.",
   "made": "2026-12-12T19:57:17Z"
+ },
+ "1797105441_story_s7_tlTmakqzmjY_m2.mp4": {
+  "story": "tlTmakqzmjY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 21.5,
+  "ws": 2,
+  "ws_why": "+1 question, +1 علاش motive; male teacher",
+  "title": "علاش عطاني الأستاذ زيرو؟",
+  "pieces": [
+   [
+    361.76,
+    383.1
+   ]
+  ],
+  "note": "maker A 12 Dec: right after m1 - he explained the lessons to the whole class, the professor guards his exam desk, he did well, results: zero in one subject - which one? (before 'the one I explained'). No name.",
+  "made": "2026-12-12T19:58:29Z"
  }
 }
