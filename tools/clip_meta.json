@@ -12752,5 +12752,43 @@
   ],
   "note": "maker A 12 Dec: father stays silent; one night the guard calls; the son skipped class, took school friends to a roadside grill, paid for everyone, came back to the farm to eat - cut before the father arrives with the stick (602+). Whisper \"دلريال\" at 531.3 judged not a name (likely ديال الريال = money). Whisper missed 544-552 (speech).",
   "made": "2026-12-12T00:07:16Z"
+ },
+ "1797039048_story_s13_TAj4X_mPBLw_m1.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.49,
+  "ws": 3,
+  "ws_why": "+3 family woman (mom) hiding something, +1 question, +1 secret, -2 wholesome hardship secret; not aimed at him",
+  "title": "شنو كانت كتخبي ماما فالخدمة؟",
+  "pieces": [
+   [
+    90.56,
+    137.8
+   ]
+  ],
+  "note": "maker B 12 Dec: mom comes home exhausted, hides her suffering at the cleaning job, he wants to quit school, she refuses and spends her own money on his clothes - ends on 'so I wanted to do anything that brings money' (before his first theft).",
+  "made": "2026-12-12T01:44:08Z"
  }
 }

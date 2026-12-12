@@ -8602,6 +8602,79 @@
  },
  "TAj4X_mPBLw": {
   "reserved": "2026-12-12T01:16:39Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-12",
+  "note": "maker B 12 Dec: Haitam (name at 18 s), poor Casablanca neighbourhood, mom works as a house cleaner. 90-137 mom hides her hardship, won't let him quit school; 419-470 first theft at 14 (phone from a rich kid in front of the college, sold for 400 DH; Whisper missed 422-428, re-transcribed: no name), comes home with groceries; 470.7-522 = first clip (Nov, mom finds out); 520-548 the buyer already resold the phone; 638-705 cafe hustler's car-rental scam plan; 978-1117 arrest, 6-year sentence (crime, heavy); 1197-1248 mom's illness and death (heavy). Narrator's own scams run through the story (T2 low).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 90.56,
+    "end": 137.8,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو كانت كتخبي ماما فالخدمة؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797039048_story_s13_TAj4X_mPBLw_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 638.04,
+    "end": 665.46,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو بغا مني الدلال فالقهوة؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 419.12,
+    "end": 470.78,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو غادي تقول ماما ملي ترجع؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 520.0,
+    "end": 548.8,
+    "type": "conflict",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "follows the first clip directly (needs it: the sold phone)"
+   },
+   {
+    "k": 5,
+    "start": 978.6,
+    "end": 1030.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "arrest / crime, heavy"
+   },
+   {
+    "k": 6,
+    "start": 1085.8,
+    "end": 1117.1,
+    "type": "take",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "verdict, heavy"
+   },
+   {
+    "k": 7,
+    "start": 1197.2,
+    "end": 1248.4,
+    "type": "take",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "mom's illness and death"
+   }
+  ]
  }
 }
