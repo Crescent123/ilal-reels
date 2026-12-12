@@ -12912,5 +12912,45 @@
   "test": "H17",
   "note": "maker A 12 Dec: after the gym beating he shuts himself in; his female friend hears, comes to his home, he cries in front of her, she hugs him and keeps visiting - cut before 'I'll skip to the end' (reveal: they marry, 1023).",
   "made": "2026-12-12T03:57:46Z"
+ },
+ "1797047868_story_s11_9zwrbtV9dMY_m2_f.mp4": {
+  "story": "9zwrbtV9dMY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.39,
+  "ws": 4,
+  "ws_why": "+1 question, +1 علاش motive, +2 she brings the girl to their meetups (aimed at him); female friend, not family",
+  "title": "علاش ولات صديقتي كتجيب بنت معاها؟",
+  "pieces": [
+   [
+    229.75,
+    276.57
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "maker A 12 Dec: his female friend starts bringing a new girl (met at the book fair) to their park meetups; he falls for her; friend notices, he denies. Name سلمة at 250.9 and لمياء at 264.8 (after 8 s).",
+  "made": "2026-12-12T03:59:02Z"
  }
 }
