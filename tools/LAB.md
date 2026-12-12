@@ -1,3 +1,10 @@
+> SAFETY FREEZE (12 Dec 2026, Hilal: "thats my livelihood on line... do whats best for us"). Research: no official trial-reel
+> cap; Mosseri (Oct 2026) "several a day totally fine"; creators report 24 h–30 day TRIAL-FEATURE blocks after heavy days
+> (one at 25/day); 2026 "account integrity" bans hit unofficial automation, fake engagement, reposting others' work, sudden
+> volume spikes, and can spread across LINKED accounts. So: lab cap fixed at 12 (lab_state "ramp_frozen"), NO ramp, NO
+> probing of limits; @_ilal_ stays at 9 and is never raised from lab data. Keep the volume steady day to day (no spikes).
+> Any "limit"/trial-block error on EITHER account: stop that account for the day and tell Hilal at once. Rule 4 below is OFF.
+
 # @ilalstories = the LAB for @_ilal_ (Hilal, 26 Nov 2026: "use this account to help the main account — testing, approving,
 # posting the rest, pushing limits — with a self-learning loop on both, connected").
 

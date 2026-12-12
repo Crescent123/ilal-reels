@@ -1,5 +1,7 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 12 Dec — SAFETY FREEZE after ban research (Hilal: do what's best). Lab cap 14 → 12, ramp off; @_ilal_ stays 9. Upload-Post = official Meta API (lowest-risk route). Risks found: trial-feature blocks after heavy days, integrity bans spreading across linked accounts, sudden spikes.
+
 ## 12 Dec — @_ilal_ Account Status all green (Hilal's screenshot): no removals, no feature limits, recommendation-eligible. The reach/follower dip is not a penalty.
 
 ## 11 Dec — daily loop (10 Dec at 24 h; 11 Dec at 3 h)

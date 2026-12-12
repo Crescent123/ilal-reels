@@ -1,5 +1,5 @@
 {
- "cap": 14,
+ "cap": 12,
  "clean_days": 16,
  "last_block": null,
  "history": [
@@ -101,5 +101,7 @@
    "posted": 13,
    "block": false
   }
- ]
+ ],
+ "ramp_frozen": true,
+ "frozen_note": "12 Dec, Hilal 'do whats best for us' after ban research: lab capped at 12, no ramp, @_ilal_ stays 9 (never raised from lab data)."
 }
