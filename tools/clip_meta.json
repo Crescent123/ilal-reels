@@ -12676,5 +12676,43 @@
   ],
   "note": "maker A 12 Dec: rich farm kid (Settat/Had Soualem) brings 3 girls to his dad's farm while dad is away, they go up to dad's office, open drawers, one freezes in shock - cut before the money is named. No name spoken. For lab fill (ws 2).",
   "made": "2026-12-12T00:05:15Z"
+ },
+ "1797033920_story_s10_L37vV-d5j7A_m2.mp4": {
+  "story": "L37vV-d5j7A",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.72,
+  "ws": 2,
+  "ws_why": "+1 question, +1 secret; father/son, no woman",
+  "title": "شنو اكتشف الأب فالفيرما؟",
+  "pieces": [
+   [
+    499.86,
+    525.36
+   ]
+  ],
+  "note": "maker A 12 Dec: two months on, the guard keeps calling the father; he knows his son is spoiled, counts the money in the farm safe, it is short - 100% sure his son steals from him; cut on \"he got angry\" before what he does.",
+  "made": "2026-12-12T00:06:17Z"
  }
 }
