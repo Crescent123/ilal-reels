@@ -8847,6 +8847,69 @@
  },
  "tlTmakqzmjY": {
   "reserved": "2026-12-12T19:42:30Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-12",
+  "note": "maker A 12 Dec: Faisal (named 26 s, 548 s) tells his story: top student at a Moroccan university; 237-285 he beats a drunk guy bothering his girlfriend; 314-361 the guy is the professor's son, admin meeting, threat; 361-400 zero in the subject he taught classmates, redoes a year (first clip Oct, location unknown, assume 0-90 s); 424-475 humiliation/revenge thoughts; 482+ moves to France, works at the consulate abroad where the professor comes for help -> revenge (set abroad, hard reject); 740+ take/outro.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 314.3,
+    "end": 361.4,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش هددني الأستاذ فالإدارة؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797105373_story_s8_tlTmakqzmjY_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 361.76,
+    "end": 383.1,
+    "type": "secret",
+    "score": 7,
+    "hook": "علاش عطاني الأستاذ زيرو؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 237.3,
+    "end": 285.1,
+    "type": "conflict",
+    "score": 8,
+    "hook": "شكون هاد الدري اللي ضربت؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 545.0,
+    "end": 600.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "set abroad (consulate in France)"
+   },
+   {
+    "k": 5,
+    "start": 600.0,
+    "end": 740.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "set abroad + name"
+   },
+   {
+    "k": 6,
+    "start": 740.0,
+    "end": 830.0,
+    "type": "take",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "take/outro"
+   }
+  ]
  }
 }

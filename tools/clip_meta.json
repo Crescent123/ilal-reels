@@ -13146,5 +13146,43 @@
   ],
   "note": "maker B 12 Dec: right after m2 - the old cleaning lady tells him the new girl's situation: orphan, parents dead, only an aunt she visits; ends on 'she tells me who this girl is' (before he meets her, m1 548+). No name in the cut.",
   "made": "2026-12-12T17:27:30Z"
+ },
+ "1797105373_story_s8_tlTmakqzmjY_m1.mp4": {
+  "story": "tlTmakqzmjY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.18,
+  "ws": 2,
+  "ws_why": "+1 question, +1 علاش motive; male teacher, no woman of the house",
+  "title": "علاش هددني الأستاذ فالإدارة؟",
+  "pieces": [
+   [
+    314.3,
+    361.4
+   ]
+  ],
+  "note": "maker A 12 Dec: next morning he learns the guy he beat is the professor's son; at the administration the professor crushes his hand, 'I'll teach you', 1.5 h meeting; ends on 'I felt something was waiting for me - what?' No name in the cut.",
+  "made": "2026-12-12T19:57:17Z"
  }
 }
