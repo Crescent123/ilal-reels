@@ -13068,5 +13068,45 @@
   ],
   "note": "maker A 12 Dec: one day leaving work a guy in a car picks up the colleague he likes, she waves bye bye, he is crushed - is it her boyfriend? he keeps trying to take her out. Third person, no name in the cut.",
   "made": "2026-12-12T15:59:05Z"
+ },
+ "1797091226_story_s9_OG43eyvuYw4_m3_f.mp4": {
+  "story": "OG43eyvuYw4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 50.29,
+  "ws": 5,
+  "ws_why": "+1 question, +1 secret (she lied to her boyfriend), +2 visible act (posted selfies with him), +1 علاش motive; workplace colleague, not family",
+  "title": "علاش كذبات زميلتو على صاحبها؟",
+  "pieces": [
+   [
+    596.24,
+    646.36
+   ]
+  ],
+  "note": "maker A 12 Dec: the boyfriend checks her last Instagram post - three selfies with the colleague; she had said it was a work outing / just friendship; he gets angry, looks up the colleague and confronts him: why are you going out with my girlfriend? Names Amine 594 (before cut), Tarek 627.8 (after 8 s). Lab clip with follow slide.",
+  "made": "2026-12-12T16:01:53Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }

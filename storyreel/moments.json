@@ -8751,7 +8751,6 @@
   ]
  },
  "OG43eyvuYw4": {
-  "reserved": "2026-12-12T15:41:51Z",
   "maker": "A",
   "mined": "2026-12-12",
   "note": "maker A 12 Dec: Hilal tells (3rd person) the story of Tarek (named at 0/29.6/90.6/404/628/722 s), content moderator at a big Casablanca call center (nearshore). A new girl joins (Sofia, named 586/663/963; her boyfriend 'Amine' 561/594/694); she befriends Tarek, they go out weekly, she posts their selfies on Instagram while a guy in a car picks her up after work; the boyfriend sees the selfies, she lied that it was a work outing; next day he waits at the exit in his car, confronts Tarek ('you're Tarek right?' 722), humiliates him in front of the crowd (755-906, filmed), Tarek quits. Workplace woman (T1=1), not family. Whisper badly garbled throughout. Plugs/digression 79-89, 174-209.",
@@ -8787,7 +8786,10 @@
     "type": "secret",
     "score": 10,
     "hook": "علاش كذبات زميلتو على صاحبها؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797091226_story_s9_OG43eyvuYw4_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
