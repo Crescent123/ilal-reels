@@ -8917,6 +8917,83 @@
  },
  "9_A4zlXUZM0": {
   "reserved": "2026-12-12T21:16:55Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-12",
+  "note": "maker B 12 Dec: listener Amine (Rabat), only child; soldier dad killed in the Sahara (~100-125, heavy); mom rents the shop + upstairs flat to newlyweds Yousra & Mohamed, Yousra becomes like a daughter to mom. He becomes an insurance agency director; bar scene with his girlfriend (304-357, gf), friendship with Driss (state employee) who pushes backdated-insurance fraud (470-600, narrator's wrongdoing); a biker he covered turns out to have killed someone (606-660). Mom's illness (tumour, 697-790); one night she confesses he is adopted (813-880; 833-843 untranscribed speech). Yousra notices, café, hugs him (939-990); mom dies (1056-1072). Names: Yousra 158/168/792/805/941/966/981, Driss 413/607/670, Amine 954/987. Patreon/Discord 1219+.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 813.0,
+    "end": 833.32,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو خبات عليا ماما سنين؟",
+    "status": "queued",
+    "why": "short 20.3 s: one night mom in pain asks to talk: 'I hid something from you for years, can't take it to the grave, me and your dad promised...' cut before the adoption reveal",
+    "date": "2026-12-12",
+    "file": "1797111084_story_s11_9_A4zlXUZM0_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 942.25,
+    "end": 987.05,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بغات الجارة تهضر معايا بوحدنا؟",
+    "status": "todo",
+    "why": "long 44.8 s: neighbour Yousra stops him at the door, offers to tidy, whispers 'call me when she sleeps', sees his face changed; café, he cries, she hugs him; ends as she starts answering. Yousra named at 966 (after 8 s)"
+   },
+   {
+    "k": 3,
+    "start": 607.7,
+    "end": 654.75,
+    "type": "twist",
+    "score": 9,
+    "hook": "شكون كان مول الموطور؟",
+    "status": "todo",
+    "why": "long 47 s lab: biker with no insurance, he backdates it for cash; 2 days later Facebook: a biker killed a man and fled, turned himself in - 'as you guessed...' cut before 'the same man'. Driss name ends 607.5 (before cut)"
+   },
+   {
+    "k": 4,
+    "start": 83.6,
+    "end": 125.3,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "dad's death news - heavy"
+   },
+   {
+    "k": 5,
+    "start": 301.9,
+    "end": 357.2,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend actor (c0)"
+   },
+   {
+    "k": 6,
+    "start": 697.5,
+    "end": 790.4,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "mom's tumour - heavy illness"
+   },
+   {
+    "k": 7,
+    "start": 1056.8,
+    "end": 1080.0,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "mom dies - heavy"
+   }
+  ]
  }
 }
