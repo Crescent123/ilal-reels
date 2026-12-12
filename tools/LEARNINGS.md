@@ -1,5 +1,7 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 12 Dec — @_ilal_ Account Status all green (Hilal's screenshot): no removals, no feature limits, recommendation-eligible. The reach/follower dip is not a penalty.
+
 ## 11 Dec — daily loop (10 Dec at 24 h; 11 Dec at 3 h)
 - @_ilal_ 10 Dec at 24 h: fresh 12.2K (1Fl8wlAp0sA m2), then 2.4K and below; Hilal's Drive videos 1.6K and 182.
   11 Dec at 3 h: 8.7K, 5.7K, 5.5K, 5.3K, 4.4K top — a better start than recent days. 9/9 posted.
