@@ -36,7 +36,7 @@ narrated by a woman; a new topic or title style the ledger lists) and set "test"
 those go to @ilalstories first. Approved lab stories (≥15K at 24 h there) join the winner list.
 
 ## H17 FOLLOW END SLIDE — WON IN THE LAB (12 Dec)
-EVERY clip you make that is NOT for @_ilal_ (lab-bound) gets "cta":"follow" in its build json → build.py swaps the YouTube end
+SPLIT PER RUN (12 Dec fix): of your 3 clips, the first 2 are PLAIN clips for @_ilal_ (no follow slide, normal file name); the 3rd is lab-bound and gets "cta":"follow" in its build json → build.py swaps the YouTube end
 slide for "كل نهار قصة جديدة / دير فولو باش ما تفوتكش" + avatar + @ilalstories. Set clip_meta "cta":"follow" (and "test":"H17")
 and name the file ..._f.mp4. Never put a follow slide on a clip for @_ilal_ unless Hilal says yes (asked 12 Dec).
 
