@@ -12952,5 +12952,45 @@
   "test": "H17",
   "note": "maker A 12 Dec: his female friend starts bringing a new girl (met at the book fair) to their park meetups; he falls for her; friend notices, he denies. Name سلمة at 250.9 and لمياء at 264.8 (after 8 s).",
   "made": "2026-12-12T03:59:02Z"
+ },
+ "1797047944_story_s8_9zwrbtV9dMY_m3_f.mp4": {
+  "story": "9zwrbtV9dMY",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.18,
+  "ws": 1,
+  "ws_why": "+1 question; male stranger mocking him at the gym, no woman's act",
+  "title": "علاش كان كيتفلا عليا فالصالة؟",
+  "pieces": [
+   [
+    785.75,
+    813.39
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "maker A 12 Dec: a strong regular at the mixed gym comes with his girl and mocks the narrator's struggles instead of helping - cut on 'one day' (insult + beating follow, 813-915; plug 822-861).",
+  "made": "2026-12-12T04:00:18Z"
  }
 }

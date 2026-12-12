@@ -8681,7 +8681,6 @@
   ]
  },
  "9zwrbtV9dMY": {
-  "reserved": "2026-12-12T03:41:27Z",
   "maker": "A",
   "mined": "2026-12-12",
   "note": "maker A 12 Dec: narrator (named Younes at 4.9 s, Casablanca, 26) - female friend (named لمياء, 213+) brings a girl (Salma, 250+) to their park meetups, he dates Salma for years (gf, c0), she ghosts and blocks him (570-653); he joins a gym, a strong regular mocks him in front of his girl, beats him (813-940, plug 822-861); the friend comes to his home and comforts him (958-991); reveal: he married the friend (1023+). Oct first clip location unknown, assume 0-90 s.",
@@ -8707,6 +8706,47 @@
     "status": "queued",
     "date": "2026-12-12",
     "file": "1797047868_story_s11_9zwrbtV9dMY_m2_f.mp4"
+   },
+   {
+    "k": 3,
+    "start": 785.75,
+    "end": 813.39,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش كان كيتفلا عليا فالصالة؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797047944_story_s8_9zwrbtV9dMY_m3_f.mp4"
+   },
+   {
+    "k": 4,
+    "start": 569.0,
+    "end": 653.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "girlfriend Salma ghosts/blocks him - gf actor (c0)"
+   },
+   {
+    "k": 5,
+    "start": 676.5,
+    "end": 745.0,
+    "type": "advice",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "friend's advice; name in first 8 s"
+   },
+   {
+    "k": 6,
+    "start": 861.6,
+    "end": 940.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "gym beating, blood - violence"
    }
   ]
  }
