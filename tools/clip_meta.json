@@ -13964,5 +13964,43 @@
   "made": "2026-12-13T17:34:35Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797191939_story_s10_Hjo56eFMkyw_m1.mp4": {
+  "story": "Hjo56eFMkyw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.49,
+  "ws": -1,
+  "ws_why": "+3 house woman (co-wife), +1 question; -2 family-conflict, -3 woman-narrated",
+  "title": "شنو كيدير راجلي وضرتي فالبيت؟",
+  "pieces": [
+   [
+    1303.52,
+    1328.94
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 1303.52-1328.94: woman-narrated (Hilal reads her); she lets her husband marry his ex, he brings her home - two women in a tiny house, he tries to divorce her, she refuses ('you won't get off easy'), only fights, he always defends the new wife and gives her all his time; ends before what she overhears in their room (1329-1336). No names (Rayan only at 332/644/822/1179).",
+  "made": "2026-12-13T20:00:05Z"
  }
 }
