@@ -13570,5 +13570,45 @@
   ],
   "note": "maker B 13 Dec: the bedroom door opens, he freezes, the woman freezes, her daughter walks in, pale; worse: the daughter works with him at the office (ends before 'she knows me and my girlfriend', name Inas 762.6 after cut).",
   "made": "2026-12-13T01:34:27Z"
+ },
+ "1797125943_story_s8_3PiEn9Pg8tU_m3_f.mp4": {
+  "story": "3PiEn9Pg8tU",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.43,
+  "ws": 4,
+  "ws_why": "+1 question, +1 secret (she hides who is home), +2 aimed at him; narrator in the wrong",
+  "title": "شكون حل الباب فالفيلا؟",
+  "pieces": [
+   [
+    705.96,
+    731.0
+   ]
+  ],
+  "note": "maker B 13 Dec: in her bedroom he hears a door open, she says it's nothing, only her daughter and the maid; he is scared, she stays calm (712-731 partly garbled). Ends right before the bedroom door opens (m2). Lab clip with follow slide.",
+  "made": "2026-12-13T01:40:04Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
