@@ -721,7 +721,7 @@
  },
  "lCzehIOldVQ": {
   "mined": "2026-11-17",
-  "note": "earlier clip 343.95-393.85 (pajamas in kitchen) | B 25 Nov re-mined 400-938: knock/mom at door, Hilal's digressions (series, rooms, comments plug ~600-630), then the narrator's own affair with the cousin (sexual, T2=0) — nothing usable. | A 29 Nov re-read 150-292, 1092-1225, 1266-1480: Hilal comments/plug, room handed to cousin (name at 210/240), uncle's plan, confession, mom's apology, take - fully mined.",
+  "note": "earlier clip 343.95-393.85 (pajamas in kitchen) | B 25 Nov re-mined 400-938: knock/mom at door, Hilal's digressions (series, rooms, comments plug ~600-630), then the narrator's own affair with the cousin (sexual, T2=0) — nothing usable. | A 29 Nov re-read 150-292, 1092-1225, 1266-1480: Hilal comments/plug, room handed to cousin (name at 210/240), uncle's plan, confession, mom's apology, take - fully mined. | A 13 Dec: re-cut old skips m4/m5 into m14 (938.7-966), m15 (990.3-1039), m16_f (1056.8-1101.7). 1102-1298 uncle/plan (m6 queued), 1298+ confession = reveal. Fully mined.",
   "moments": [
    {
     "k": 1,
@@ -887,10 +887,21 @@
     "date": "2026-12-13",
     "file": "1797120888_story_s14_lCzehIOldVQ_m15.mp4",
     "maker": "A"
+   },
+   {
+    "start": 1056.82,
+    "end": 1101.66,
+    "type": "conflict",
+    "score": 13,
+    "hook": "علاش ضربني بابا على بنت خالتي؟",
+    "k": 16,
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797120950_story_s12_lCzehIOldVQ_m16_f.mp4",
+    "maker": "A"
    }
   ],
-  "remined": "8 Dec B: new H18 moments m11-m13 (214-292, 397-423); m3 (541-644) and 483+ are sexual (cousin seduces him) - never cut; 416-483 roof-room digression",
-  "reserved": "2026-12-12T23:58:24Z"
+  "remined": "8 Dec B: new H18 moments m11-m13 (214-292, 397-423); m3 (541-644) and 483+ are sexual (cousin seduces him) - never cut; 416-483 roof-room digression"
  },
  "fetOcS0fBSg": {
   "mined": "2026-11-17",
