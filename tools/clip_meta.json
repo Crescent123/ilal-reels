@@ -14118,5 +14118,43 @@
   ],
   "note": "maker B 13 Dec: one piece 604.5-650.84 (gap moment of the 1.26M story): sister tells mom everything, mom furious and insults her, cuts ties with the friend who never comes back, he starts watching his sister; ends on 'I understood later my sister was like a victim' before the explanation.",
   "made": "2026-12-13T21:35:14Z"
+ },
+ "1797197721_story_s15_t_11yIcRc8M_m14.mp4": {
+  "story": "t_11yIcRc8M",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 14,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 15,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.5,
+  "ws": 12,
+  "ws_why": "+3 house woman (sister's friend sleeping over, H18), +2 winner story, +1 question, +1 secret, +2 she flees avoiding his eyes, +1 علاش, +2 visible act (packs and runs)",
+  "title": "علاش هربات صاحبة ختي من الدار؟",
+  "pieces": [
+   [
+    538.85,
+    564.2
+   ]
+  ],
+  "note": "maker B 13 Dec: one piece 538.85-564.2: the sister's friend packs in a hurry with the sister's help and leaves without looking at him; the sister then eats with the brothers as if nothing happened; mom calls - ends before what mom says. Post-discovery passage, cause not named.",
+  "made": "2026-12-13T21:36:05Z"
  }
 }
