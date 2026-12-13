@@ -9138,7 +9138,6 @@
   ]
  },
  "xmtHS7HDTis": {
-  "reserved": "2026-12-13T15:42:59Z",
   "maker": "A",
   "mined": "2026-12-13",
   "note": "maker A 13 Dec: woman-narrated (Hilal reads Nahila/Ikram, 31): spoiled by her dad, idle after her licence, works at a make-up shop then a bank, meets Imad (named 532+), son of retired general Si Said (named 760+); they live 2 years in the general's villa under military house rules; mother-in-law kind; earlier clip 1355.4-1406.1 (couscous). 0-260 childhood (she hits a boy, mom beats her - skip), 260-470 idle years/dad talk, 470-750 work + meeting Imad (romance, low). Light comic, no secret.",
@@ -9195,6 +9194,18 @@
     "status": "queued",
     "date": "2026-12-13",
     "file": "1797177510_story_s14_xmtHS7HDTis_m2.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 3,
+    "start": 1209.08,
+    "end": 1257.7,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو قالت ليا حماتي فالبيت؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797177557_story_s13_xmtHS7HDTis_m3_f.mp4",
     "maker": "A"
    }
   ]

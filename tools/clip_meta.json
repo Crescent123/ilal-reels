@@ -13808,5 +13808,45 @@
   ],
   "note": "maker A 13 Dec: one piece 802.6-827.2 (24.7 s voice): Imad tells her about a summer beach trip with his general father, always frowning, wants the beach run like a barracks, stops at the entrance, yells line-up orders, people stare; ends before what happened next. No names.",
   "made": "2026-12-13T15:59:15Z"
+ },
+ "1797177557_story_s13_xmtHS7HDTis_m3_f.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 52.73,
+  "ws": 3,
+  "ws_why": "+3 house woman (mother-in-law), +1 question, +2 aimed at narrator, +2 visible (takes her to the room, holds her hand), -2 wholesome, -3 woman-narrated",
+  "title": "شنو قالت ليا حماتي فالبيت؟",
+  "pieces": [
+   [
+    1209.08,
+    1257.7
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 1209.08-1257.7 (48.9 s voice): after the general reads his house rules, the mother-in-law sees her shocked, takes her to the bedroom, holds her hand (you will be my third daughter, do not fear the Haj, 50 years married), laughs at the rules, starts to explain how she copes; ends before her trick (1258.98). Lab clip with follow slide.",
+  "made": "2026-12-13T16:00:32Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
