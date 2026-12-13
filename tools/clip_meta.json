@@ -14040,5 +14040,45 @@
   ],
   "note": "maker A 13 Dec: one piece 1121.40-1167.90: husband leaves her talking alone, she suspects him, one day says bye then follows him in her mom's djellaba, he enters an empty cafe, she sits near with a lemon juice to see who comes in; ends before the reveal (1176+: him holding hands with his ex).",
   "made": "2026-12-13T20:01:01Z"
+ },
+ "1797192063_story_s10_Hjo56eFMkyw_m3_f.mp4": {
+  "story": "Hjo56eFMkyw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 0,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.75,
+  "ws": 4,
+  "ws_why": "+3 house woman (co-wife), +1 question, +1 secret, +2 aimed at narrator; -3 woman-narrated",
+  "title": "شنو بغات ضرتي تحط فكاسي؟",
+  "pieces": [
+   [
+    1364.86,
+    1389.54
+   ]
+  ],
+  "note": "maker A 13 Dec, lab (H17 follow slide): one piece 1364.86-1389.54: living with the co-wife she breaks down (laughs, cries, thinks of revenge, awake till 3 a.m.), overhears the co-wife tell the husband she will put a drug in the glass she drinks from; ends before she screams and runs to her mom's (1394+; later revealed as imagined). Mental-illness context = T3 0.",
+  "made": "2026-12-13T20:01:58Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }

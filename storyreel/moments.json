@@ -9281,7 +9281,6 @@
   ]
  },
  "Hjo56eFMkyw": {
-  "reserved": "2026-12-13T19:42:07Z",
   "maker": "A",
   "mined": "2026-12-13",
   "note": "maker A 13 Dec: WOMAN-NARRATED (Hilal reads her, Casablanca, 30): spoiled youngest daughter with a deep voice (0-200 childhood), Hilal membership plug 253-296, falls for classmate Rayan (named 332/644/822/1179) 326-670, marriage + long Hilal digressions (680-1116, cafe prices etc.), husband grows distant, she follows him to a cafe and finds him with his ex (1117-1260), lets him marry her, the two wives in one small house (1298-1347), breakdown and paranoia (1347-1430: she 'hears' them plan to poison her, later says it was imagined), divorce, recovery, advice (1430+). First clip (Oct) location unknown: assume first 90 s.",
@@ -9309,6 +9308,48 @@
     "date": "2026-12-13",
     "file": "1797192013_story_s12_Hjo56eFMkyw_m2.mp4",
     "maker": "A"
+   },
+   {
+    "k": 3,
+    "start": 1364.86,
+    "end": 1389.54,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو بغات ضرتي تحط فكاسي؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797192063_story_s10_Hjo56eFMkyw_m3_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 4,
+    "start": 1226.3,
+    "end": 1257.98,
+    "type": "conflict",
+    "score": 7,
+    "hook": "شنو قال راجلي على الإكس ديالو؟",
+    "status": "todo",
+    "why": "short ~32 s (trim to fit): she confronts him at home, he admits the woman is his ex he loved before his mom died, coldly says he only waited for the right moment to tell her he wants to marry her; reveal of m2; woman-narrated, husband actor"
+   },
+   {
+    "k": 5,
+    "start": 1390.0,
+    "end": 1430.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "she screams, runs 6 km to her mom's at night, paranoia/mental illness - heavy; reveals m3"
+   },
+   {
+    "k": 6,
+    "start": 326.0,
+    "end": 670.0,
+    "type": "take",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "courtship of Rayan (named) + Hilal digressions - romance, names"
    }
   ]
  }
