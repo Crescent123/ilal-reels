@@ -13416,5 +13416,43 @@
   ],
   "note": "maker A 13 Dec: re-cut of the old m4 skip (938-1014 was too long). Cousin pulls him into her room, stays talking, hears mom key, grabs his arm and starts screaming; mom walks in. Ends before her accusation (990+). No names.",
   "made": "2026-12-13T00:14:40Z"
+ },
+ "1797120888_story_s14_lCzehIOldVQ_m15.mp4": {
+  "story": "lCzehIOldVQ",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 15,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 48.88,
+  "ws": 11,
+  "ws_why": "+3 cousin living in the house (H18), +2 winner story, +1 question, +1 secret (her false accusation), +2 aimed at him, +2 visible act (screams and points at him in front of mom)",
+  "title": "شنو قالت بنت خالتي لماما عليا؟",
+  "pieces": [
+   [
+    990.3,
+    1038.96
+   ]
+  ],
+  "note": "maker A 13 Dec: cousin keeps screaming: your son came into my room, not the first time, he threatens me; he swears, mom does not believe him; he smashes the vase, flees on his bike, mom chases him to the street; ends: mom was my refuge, now I run from her. No names.",
+  "made": "2026-12-13T00:15:40Z"
  }
 }
