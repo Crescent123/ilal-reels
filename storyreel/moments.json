@@ -9184,6 +9184,18 @@
     "hook": "علاش ما بغاش حمايا نخرجو من الدار؟",
     "status": "todo",
     "why": "they tell the general they will move out; he answers without looking up from his tea; ~35 s, check names"
+   },
+   {
+    "k": 2,
+    "start": 802.6,
+    "end": 827.2,
+    "type": "twist",
+    "score": 14,
+    "hook": "شنو دار الجنرال فالبحر؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797177510_story_s14_xmtHS7HDTis_m2.mp4",
+    "maker": "A"
    }
   ]
  }

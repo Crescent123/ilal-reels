@@ -13770,5 +13770,43 @@
   ],
   "note": "maker A 13 Dec: one piece 988.72-1030.75 (42.2 s voice): at the engagement visit the retired-general father-in-law interrogates her parents (does your daughter know responsibility?), her dad answers back (marriage is sharing, not the army), the general is shocked; dad asks Imad if there is time for laughing in their house or it needs prior permission; ends before the general reacts. Names (Si Said 1008.8, Imad 1018.5) after 8 s.",
   "made": "2026-12-13T15:58:24Z"
+ },
+ "1797177510_story_s14_xmtHS7HDTis_m2.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.46,
+  "ws": -2,
+  "ws_why": "+1 question, -3 woman-narrated story; actor is the father-in-law (man)",
+  "title": "شنو دار الجنرال فالبحر؟",
+  "pieces": [
+   [
+    802.6,
+    827.2
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 802.6-827.2 (24.7 s voice): Imad tells her about a summer beach trip with his general father, always frowning, wants the beach run like a barracks, stops at the entrance, yells line-up orders, people stare; ends before what happened next. No names.",
+  "made": "2026-12-13T15:59:15Z"
  }
 }
