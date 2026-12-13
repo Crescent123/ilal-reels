@@ -9139,6 +9139,52 @@
  },
  "xmtHS7HDTis": {
   "reserved": "2026-12-13T15:42:59Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-13",
+  "note": "maker A 13 Dec: woman-narrated (Hilal reads Nahila/Ikram, 31): spoiled by her dad, idle after her licence, works at a make-up shop then a bank, meets Imad (named 532+), son of retired general Si Said (named 760+); they live 2 years in the general's villa under military house rules; mother-in-law kind; earlier clip 1355.4-1406.1 (couscous). 0-260 childhood (she hits a boy, mom beats her - skip), 260-470 idle years/dad talk, 470-750 work + meeting Imad (romance, low). Light comic, no secret.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 988.72,
+    "end": 1030.75,
+    "type": "conflict",
+    "score": 15,
+    "hook": "شنو سول بابا الجنرال؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797177449_story_s15_xmtHS7HDTis_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 4,
+    "start": 1311.0,
+    "end": 1354.5,
+    "type": "twist",
+    "score": 8,
+    "hook": "شنو فطرنا عند الجنرال؟",
+    "status": "todo",
+    "why": "first breakfast under the general (boiled eggs, no coffee), mother-in-law hides coffee for her; 43.5 s voice = needs >=1311.0 start w/o name (Si Said ends ~1310.9) - long slot borderline"
+   },
+   {
+    "k": 5,
+    "start": 1152.18,
+    "end": 1180.04,
+    "type": "twist",
+    "score": 8,
+    "hook": "شنو هي قوانين حمايا الجنرال؟",
+    "status": "todo",
+    "why": "short: the general reads the house rules like a drill (order, wake early, meals on time, no staying up); Si Said at 1150 (start after it)"
+   },
+   {
+    "k": 6,
+    "start": 1456.56,
+    "end": 1491.22,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش ما بغاش حمايا نخرجو من الدار؟",
+    "status": "todo",
+    "why": "they tell the general they will move out; he answers without looking up from his tea; ~35 s, check names"
+   }
+  ]
  }
 }

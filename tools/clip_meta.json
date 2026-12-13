@@ -13732,5 +13732,43 @@
   "made": "2026-12-13T04:04:02Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797177449_story_s15_xmtHS7HDTis_m1.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 15,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.04,
+  "ws": -2,
+  "ws_why": "+1 question, -3 woman-narrated story (Hilal reads Nahila/Ikram); actor is the father-in-law (man)",
+  "title": "شنو سول بابا الجنرال؟",
+  "pieces": [
+   [
+    988.72,
+    1030.75
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 988.72-1030.75 (42.2 s voice): at the engagement visit the retired-general father-in-law interrogates her parents (does your daughter know responsibility?), her dad answers back (marriage is sharing, not the army), the general is shocked; dad asks Imad if there is time for laughing in their house or it needs prior permission; ends before the general reacts. Names (Si Said 1008.8, Imad 1018.5) after 8 s.",
+  "made": "2026-12-13T15:58:24Z"
  }
 }
