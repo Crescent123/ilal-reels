@@ -14156,5 +14156,45 @@
   ],
   "note": "maker B 13 Dec: one piece 538.85-564.2: the sister's friend packs in a hurry with the sister's help and leaves without looking at him; the sister then eats with the brothers as if nothing happened; mom calls - ends before what mom says. Post-discovery passage, cause not named.",
   "made": "2026-12-13T21:36:05Z"
+ },
+ "1797197773_story_s11_t_11yIcRc8M_m15_f.mp4": {
+  "story": "t_11yIcRc8M",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 15,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.9,
+  "ws": 8,
+  "ws_why": "+3 house woman (friend sleeping over, H18), +2 winner story, +1 question, +1 secret, +1 علاش; vague act 0",
+  "title": "علاش ختي وصاحبتها كيضحكو فالبيت؟",
+  "pieces": [
+   [
+    185.05,
+    227.95
+   ]
+  ],
+  "note": "maker B 13 Dec, lab (H17 follow slide): one piece 185.05-227.95: mom flies away, he drives back alone, the sister's friend is sleeping over, he comes home and finds the two girls giggling in their room; ends before what happens that night. Name (Hamza, his friend) at 16.7 s only.",
+  "made": "2026-12-13T21:36:59Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
