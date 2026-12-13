@@ -14080,5 +14080,43 @@
   "made": "2026-12-13T20:01:58Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797197673_story_s12_t_11yIcRc8M_m13.mp4": {
+  "story": "t_11yIcRc8M",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 13,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 50.4,
+  "ws": 5,
+  "ws_why": "+3 house woman (mom/sister), +2 winner story, +1 question, +1 علاش; -2 family-conflict",
+  "title": "علاش تعصبات ماما على ختي؟",
+  "pieces": [
+   [
+    604.5,
+    650.84
+   ]
+  ],
+  "note": "maker B 13 Dec: one piece 604.5-650.84 (gap moment of the 1.26M story): sister tells mom everything, mom furious and insults her, cuts ties with the friend who never comes back, he starts watching his sister; ends on 'I understood later my sister was like a victim' before the explanation.",
+  "made": "2026-12-13T21:35:14Z"
  }
 }
