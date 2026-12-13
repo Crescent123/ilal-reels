@@ -14196,5 +14196,43 @@
   "made": "2026-12-13T21:36:59Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797206299_story_s9_B4gI60tE8M4_m1.mp4": {
+  "story": "B4gI60tE8M4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 0,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.9,
+  "ws": 7,
+  "ws_why": "+3 family woman (mom comes alone to the prison), +2 winner story (first clip 42K), +1 question, +1 علاش; not a secret, heavy tone",
+  "title": "علاش جات ماما بوحدها للحبس؟",
+  "pieces": [
+   [
+    504.84,
+    529.62
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 504.84-529.62: in prison a guard calls his number (his name inside), 'you have a visit', who could it be, he finds his mom came alone, both cry, 'forgive me for bringing you here'. Name Soufiane only at ~541 (cut).",
+  "made": "2026-12-13T23:59:26Z"
  }
 }
