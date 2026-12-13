@@ -13616,5 +13616,43 @@
   "made": "2026-12-13T01:40:04Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797134407_story_s12_h3bWhPkoMs4_m9.mp4": {
+  "story": "h3bWhPkoMs4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.1,
+  "ws": 10,
+  "ws_why": "+3 house woman (maid), +2 winner story, +1 question, +1 secret, +1 asks her motive, +2 visible act (pours water on his cat)",
+  "title": "علاش الخدامة كتكب الما على القط؟",
+  "pieces": [
+   [
+    868.4,
+    893.3
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 868.40-893.30 (25.3 s voice): his cat goes missing, maid says she hasn't seen it, next day he finds it by the door, it was her pouring water on it and chasing it; ends before 'and the chickens, she killed them'.",
+  "made": "2026-12-13T04:01:28Z"
  }
 }
