@@ -9212,6 +9212,69 @@
  },
  "qXGc5bUb1OU": {
   "reserved": "2026-12-13T17:16:57Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-13",
+  "note": "maker B 13 Dec: narrator (named Mohamed at 25 s, Agadir) supports his family after dad's accident (66-230: jobs, Hilal digressions); known for dating older women ('mimat'). First clip (Oct, 19.6K on @_ilal_) = ~397-449 (old lady hands him a tissue at the café; located by audio cross-correlation). 264-320 he beats a painter who cheated an older lady (violence); 483-640 chats/night with her (sexual, beer) skip; 656-741 she wants marriage, buys him things, marry-or-jail; 813-960 after the marriage she is his WIFE (c0) - skip; 960+ take/outro. Whisper lost 230-240, 347-377, 466-475, 534-545, 588-597.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 320.96,
+    "end": 346.42,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش عطاتني السيدة 2000 درهم؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797183130_story_s12_qXGc5bUb1OU_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 656.7,
+    "end": 705.16,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بغات السيدة تزوج بيا؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 713.4,
+    "end": 734.8,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش بغات السيدة تحبسني؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 264.6,
+    "end": 320.9,
+    "type": "conflict",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "beats the painter - violence"
+   },
+   {
+    "k": 5,
+    "start": 545.4,
+    "end": 640.5,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "sexual (night chats, beer, bedroom)"
+   },
+   {
+    "k": 6,
+    "start": 813.2,
+    "end": 920.3,
+    "type": "conflict",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "after the wedding she is his wife (c0)"
+   }
+  ]
  }
 }

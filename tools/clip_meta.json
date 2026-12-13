@@ -13848,5 +13848,43 @@
   "made": "2026-12-13T16:00:32Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797183130_story_s12_qXGc5bUb1OU_m1.mp4": {
+  "story": "qXGc5bUb1OU",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.47,
+  "ws": 6,
+  "ws_why": "+2 older woman's act aimed at narrator, +2 visible act, +1 question, +1 علاش; not a family woman (stranger older lady), not winner list",
+  "title": "علاش عطاتني السيدة 2000 درهم؟",
+  "pieces": [
+   [
+    320.96,
+    346.42
+   ]
+  ],
+  "note": "maker B 13 Dec: one piece 320.96-346.42: the older lady liked how he dealt with the car painter; at night she takes him to a café, offers dinner, gives him 2000 DH; he asks to be dropped home, she insists 'come to my house, I have toys to show you'; ends before the house. No names (Mohamed at 25 s, outside).",
+  "made": "2026-12-13T17:32:55Z"
  }
 }
