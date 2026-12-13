@@ -1,5 +1,14 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 12 Dec — daily loop (11 Dec at 24 h; 12 Dec at 3 h)
+- @_ilal_ 11 Dec at 24 h: best main day in a week — 27.5K (fill, QKC5nn4s9f0 m2), 18.5K, 13.6K, 12.2K, 11.4K; fill beat fresh
+  this day (4 of the top 5). 12 Dec at 3 h: 3.4K top. 9/9.
+  Since 24 Nov: median 5.1K (n=158), 31 over 20K, 8 over 100K. Since 5 Dec: 3.7K (n=61), 4 over 20K, 1 over 100K.
+- LAB 11 Dec at 24 h: 42.8K (QKC5nn4s9f0 m1_f), 25.9K and 16.4K (ecYEBfBqL6E m3_f, m1_f) → all 3 APPROVED; QKC5nn4s9f0 and
+  ecYEBfBqL6E → winner list. 12 Dec at 3 h: TAj4X_mPBLw m3 already 25.5K (plain cut). Lab 12/12 under the safety freeze, no block.
+- Followers: lab 61,561 (+998, best day yet); main 379,702 (−13). The lab is now the growth engine.
+- Makers: 16 clips in 24 h (one run made 1 — two approved stories mined out). Split 2 plain + 1 _f works. Queue 110.
+
 ## 12 Dec — SAFETY FREEZE after ban research (Hilal: do what's best). Lab cap 14 → 12, ramp off; @_ilal_ stays 9. Upload-Post = official Meta API (lowest-risk route). Risks found: trial-feature blocks after heavy days, integrity bans spreading across linked accounts, sudden spikes.
 
 ## 12 Dec — @_ilal_ Account Status all green (Hilal's screenshot): no removals, no feature limits, recommendation-eligible. The reach/follower dip is not a penalty.
