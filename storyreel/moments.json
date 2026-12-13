@@ -9040,6 +9040,60 @@
  },
  "3PiEn9Pg8tU": {
   "reserved": "2026-12-13T01:16:41Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-12",
+  "note": "maker B 13 Dec: narrator (named Amar at 8.9 s) dates older women ('mimat') he picks up at a Hay Riad café; gets a logistics job, falls for colleague Inas (named 414, 492, 547, 763), promises to marry her; an older woman from the café ('الشارفة') texts him about a 'project' (516-545), invites him to her villa, takes him upstairs and jumps on him (683-705, sexual); her daughter walks in - she works with him and knows Inas; he loses Inas and the job. Narrator cheats (T2 low), no family woman. 0-230 = picking up older women (sexual/womanising), 285-375 dad lecture + Hilal digressions, 787+ regret, take, outro. Whisper lost 526-533, 712-731 rough.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 630.42,
+    "end": 683.72,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش طلعاتني الشارفة للفوق؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797125554_story_s13_3PiEn9Pg8tU_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 731.04,
+    "end": 759.52,
+    "type": "secret",
+    "score": 8,
+    "hook": "شكون دخلات علينا للبيت؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 705.96,
+    "end": 731.0,
+    "type": "secret",
+    "score": 8,
+    "hook": "شكون حل الباب فالفيلا؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 516.62,
+    "end": 545.16,
+    "type": "secret",
+    "score": 8,
+    "hook": "شنو بغات مني الشارفة؟",
+    "status": "todo",
+    "why": "short 28.5 s: the older woman texts him about a project; Whisper lost 526-533 (check for names)"
+   },
+   {
+    "k": 5,
+    "start": 683.72,
+    "end": 705.96,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "she jumps on him - sexual"
+   }
+  ]
  }
 }

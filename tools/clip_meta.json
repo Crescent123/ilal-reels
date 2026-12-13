@@ -13494,5 +13494,43 @@
   "cta": "follow",
   "test": "H17",
   "made": "2026-12-13T00:16:43Z"
+ },
+ "1797125554_story_s13_3PiEn9Pg8tU_m1.mp4": {
+  "story": "3PiEn9Pg8tU",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 53.5,
+  "ws": 7,
+  "ws_why": "+1 question, +1 secret (her hidden intention), +2 aimed at him, +1 علاش motive, +2 visible act (opens the door in a robe, takes him upstairs); not family, not a winner story",
+  "title": "علاش طلعاتني الشارفة للفوق؟",
+  "pieces": [
+   [
+    630.42,
+    683.72
+   ]
+  ],
+  "note": "maker B 13 Dec: older woman he met at a café invites him to her villa for a 'project', opens in a robe, sits him in the salon, takes him upstairs, explains she lives alone with her daughter, divorced; ends 'we reached upstairs' (before she jumps on him 687+). No names (Hilal named 685.3, after cut).",
+  "made": "2026-12-13T01:33:29Z"
  }
 }
