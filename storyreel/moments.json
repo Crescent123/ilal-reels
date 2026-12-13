@@ -2533,7 +2533,7 @@
  "h3bWhPkoMs4": {
   "maker": "A",
   "mined": "2026-11-23",
-  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on. | A 30 Nov re-read 470-560 (decides to install the camera = lead-in of the first clip, Whisper lost 505-513), 630-760 (fqih visit; names at 698/703/713, 'her' unexplained) - no other standalone moment; m6 window 785-847 still holds the confession (reveal).",
+  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on. | A 30 Nov re-read 470-560 (decides to install the camera = lead-in of the first clip, Whisper lost 505-513), 630-760 (fqih visit; names at 698/703/713, 'her' unexplained) - no other standalone moment; m6 window 785-847 still holds the confession (reveal). | A 13 Dec: re-read 330-920 with a fresh transcript; added m9 (cat, 868.4-893.3), m10 (guard, 727.56-776.72), m11_f (fqih reads on her, 704.46-725.36). Left: 353-393 door (name at 360), 656-704 (names at 663/699/704) - nothing clean left.",
   "moments": [
    {
     "k": 1,
@@ -2647,9 +2647,20 @@
     "date": "2026-12-12",
     "file": "1797134494_story_s11_h3bWhPkoMs4_m10.mp4",
     "note": "maker A 13 Dec: one piece 727.56-776.72 (49.4 s voice, starts after the narrator's name at 727.2): fqih finds nothing in the house, 'you're just paranoid'; he walks him out and asks the old guard who supposedly told the maid the ghost story; guard is puzzled; he comes home angry and walks in on her - ends right before m8 (776.7, 'he never knew a woman works for me'). Whisper lost 748-753."
+   },
+   {
+    "k": 11,
+    "start": 704.46,
+    "end": 725.36,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو لقا الفقيه فالخدامة؟",
+    "status": "queued",
+    "date": "2026-12-12",
+    "file": "1797134571_story_s11_h3bWhPkoMs4_m11_f.mp4",
+    "note": "maker A 13 Dec: one piece 704.46-725.36 (21.2 s voice): fqih calls the maid in, reads over the house, then reads over her (name at 10.5 s), finds nothing and asks her what all this talk about the house is; ends before the narrator's name (726.9). Lab clip with follow slide."
    }
-  ],
-  "reserved": "2026-12-13T03:46:06Z"
+  ]
  },
  "Dguqml2SLtg": {
   "mined": "2026-11-24",

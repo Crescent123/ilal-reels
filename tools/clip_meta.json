@@ -13692,5 +13692,45 @@
   ],
   "note": "maker A 13 Dec: one piece 727.56-776.72 (49.4 s voice, starts after the narrator's name at 727.2): fqih finds nothing in the house, 'you're just paranoid'; he walks him out and asks the old guard who supposedly told the maid the ghost story; guard is puzzled; he comes home angry and walks in on her - ends right before m8 (776.7, 'he never knew a woman works for me'). Whisper lost 748-753.",
   "made": "2026-12-13T04:02:43Z"
+ },
+ "1797134571_story_s11_h3bWhPkoMs4_m11_f.mp4": {
+  "story": "h3bWhPkoMs4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 11,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.03,
+  "ws": 7,
+  "ws_why": "+3 house woman (maid), +2 winner story, +1 question, +1 secret",
+  "title": "شنو لقا الفقيه فالخدامة؟",
+  "pieces": [
+   [
+    704.46,
+    725.36
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 704.46-725.36 (21.2 s voice): fqih calls the maid in, reads over the house, then reads over her (name at 10.5 s), finds nothing and asks her what all this talk about the house is; ends before the narrator's name (726.9). Lab clip with follow slide.",
+  "made": "2026-12-13T04:04:02Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
