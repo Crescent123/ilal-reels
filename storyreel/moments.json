@@ -9582,6 +9582,62 @@
  },
  "AWl9h8TlV4A": {
   "reserved": "2026-12-14T17:17:04Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-14",
+  "note": "maker B 14 Dec: Hilal reads a 27-y-o from a douar near Casa/Settat; studies French lit, shares a flat with jealous friend Marwan (named 69 s+, often); kicks him out after a party (235-300); gets a call-center job, borrows big brother's car, posts it on Instagram, Marwan jealous (385-420); has a girlfriend (424-505, c0) but a new girl messages him on WhatsApp (512+), pushes to go out in the car (619), drives it, hides the keys (658-665), texts in the café, car stolen (669-760), police; reveal 855-925: the thief in the jacket was Marwan; village confrontation, his family (980-1070), recovering the car in a barn, fight with villagers (1100-1180), revenge beating (1217-1245), gf finds out (1252+, c0). Narrator cheats on his gf (T2 low). Whisper garbled; lost 515-522, 570-575, 702-713. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 618.5,
+    "end": 665.44,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش بغات البنت تسوق طوموبيلتي؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 669.62,
+    "end": 697.26,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش كانت البنت كتصيفط ميساجات؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 732.16,
+    "end": 755.2,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش خلات البنت السوارت عندها؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 385.3,
+    "end": 421.0,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش صاحبي حسدني على الطوموبيل؟",
+    "status": "skip"
+   },
+   {
+    "k": 5,
+    "start": 855.0,
+    "end": 925.0,
+    "type": "twist",
+    "score": 5,
+    "status": "skip"
+   },
+   {
+    "k": 6,
+    "start": 1100.0,
+    "end": 1180.0,
+    "type": "conflict",
+    "score": 4,
+    "status": "skip"
+   }
+  ]
  }
 }
