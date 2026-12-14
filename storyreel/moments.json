@@ -9662,7 +9662,32 @@
   ]
  },
  "CXfmeD6PJ6g": {
-  "reserved": "2026-12-14T19:47:54Z",
+  "maker": "A",
+  "mined": "2026-12-14",
+  "note": "maker A 14 Dec: listener (named Abderrazak at 0 s) from Had Soualem: generous dad hosts relatives (30-200), dad dies, uncles take half the family land (240-270), he stabs an uncle at 17, gendarmes (270-300); family sells up, moves to the city (300-360); he beats a man hitting a woman outside a bar - the man is a policeman (360-450); later he and a friend find a girl beaten in a forest, they become suspects, 3 months until she wakes (540-720); back to the countryside. No family/house woman, violence/crime throughout (T3 0), uncles = men. Nothing usable - mined out.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 240.0,
+    "end": 300.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip"
+   },
+   {
+    "k": 2,
+    "start": 540.0,
+    "end": 720.0,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
+ },
+ "BnfQCSRPRMI": {
+  "reserved": "2026-12-14T19:52:32Z",
   "maker": "A"
  }
 }
