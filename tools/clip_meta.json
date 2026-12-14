@@ -14312,5 +14312,43 @@
   "made": "2026-12-14T00:01:35Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797211540_story_s14_xmtHS7HDTis_m4.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 4,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.43,
+  "ws": 1,
+  "ws_why": "+1 question, +3 house woman (mother-in-law secretly hides coffee for her), +2 aimed at narrator, -2 wholesome, -3 woman-narrated story",
+  "title": "شنو فطرنا عند الجنرال؟",
+  "pieces": [
+   [
+    1311.14,
+    1354.48
+   ]
+  ],
+  "made": "2026-12-14T01:26:42Z",
+  "note": "maker B 14 Dec: one piece 1311.14-1354.48 (43.6 s voice): first breakfast in the general father-in-law villa, she dreams of honey and coffee, finds only boiled eggs and milk, he lectures (healthy meal, coffee useless, easy on you today as a new guest); mother-in-law winks and hides coffee for her, they share it in the kitchen until he stands over them. No names."
  }
 }
