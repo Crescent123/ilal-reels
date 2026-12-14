@@ -9646,7 +9646,23 @@
   ]
  },
  "X0jKenbN928": {
-  "reserved": "2026-12-14T19:42:15Z",
+  "maker": "A",
+  "mined": "2026-12-14",
+  "note": "maker A 14 Dec: Hilal reads (3rd person) a story about three female friends in Casablanca call centres (Safa, Hiba, Hind - named from 43 s on, all through) and a rich guy Adil (named 450+); Hiba gets the guy, jealous Safa slips a laxative into Hiba's sweets before her night at his place (660-760), she soils herself there; friendship ends. Friends only (T1=0), no family/house woman toward a male narrator, names in nearly every sentence, Whisper badly garbled (MSA). ws<5. Nothing usable - story mined out.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 660.0,
+    "end": 760.0,
+    "type": "secret",
+    "score": 4,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
+ },
+ "CXfmeD6PJ6g": {
+  "reserved": "2026-12-14T19:47:54Z",
   "maker": "A"
  }
 }
