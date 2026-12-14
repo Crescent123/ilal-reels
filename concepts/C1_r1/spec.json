@@ -1,0 +1,53 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C1_r1/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "أكادير: خمستاش ثانية",
+ "pieces": [
+  [
+   0,
+   42.7
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n1.png",
+   "caption": "تسعة وعشرين فبراير"
+  },
+  {
+   "at": 12.42,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n2.png",
+   "caption": "الأرض بدات كتهز"
+  },
+  {
+   "at": 17.08,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n3.png",
+   "caption": "القصبة طاحت"
+  },
+  {
+   "at": 21.2,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n4.png",
+   "caption": "ما نجاوش حتى عشرة"
+  },
+  {
+   "at": 26.24,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n7.png",
+   "caption": "ثلث المدينة"
+  },
+  {
+   "at": 31.4,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n5.png",
+   "caption": "كيقلبو تحت الحجر"
+  },
+  {
+   "at": 36.52,
+   "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n6.png",
+   "caption": "أكادير ما بقاتش"
+  }
+ ],
+ "music": "music/suspense_2.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C1_r1/work/reel.mp4"
+}
