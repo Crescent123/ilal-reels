@@ -14934,5 +14934,43 @@
   ],
   "made": "2026-12-14T21:30:39Z",
   "note": "maker B 14 Dec: one piece 228.0-273.2 (45.7 s voice): he keeps bringing the poor client girl pizza paid from his pocket, she is shocked and comes to thank him, he gets the courage to ask her to the sea; ends before her answer. No names."
+ },
+ "1797283841_story_s10_qJVw2HpFKxs_m1.mp4": {
+  "story": "qJVw2HpFKxs",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.55,
+  "ws": 1,
+  "ws_why": "+1 question; the act is his, client girl not family",
+  "title": "شنو كتب ليفرور فبواطة البيتزا؟",
+  "pieces": [
+   [
+    174.2,
+    199.42
+   ]
+  ],
+  "made": "2026-12-14T21:31:39Z",
+  "note": "maker B 14 Dec: one piece 174.2-199.42 (25.6 s voice): he finds the client's photo on WhatsApp from the order number, can't message her, writes on the pizza box; ends before what she does. Name (وائل) only at 17.5 s."
  }
 }
