@@ -14856,5 +14856,45 @@
   ],
   "note": "maker A 14 Dec: one piece 518.90-545.20 (26.5 s voice): three days after his girlfriend talks marriage, the older woman from the cafe (الشارفة) calls him, flirts, asks what he really wants, says she is alone today, then offers him a project that will make real money in two years; ends before he goes to her villa. No names in the clip.",
   "made": "2026-12-14T20:21:19Z"
+ },
+ "1797280629_story_s10_OG43eyvuYw4_m4_f.mp4": {
+  "story": "OG43eyvuYw4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 4,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.97,
+  "ws": 2,
+  "ws_why": "+1 question; the odd act is the colleague boyfriend (a man) waiting at the exit; workplace, no family woman; conflict moment",
+  "title": "شكون كان كيتسناني فباب الخدمة؟",
+  "pieces": [
+   [
+    694.66,
+    740.5
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "maker A 14 Dec, lab (H17 follow slide): one piece 694.66-740.50 (46.0 s voice), starts right after the boyfriend name (Amine, 694.06): he comes by car for the first time and waits outside the call centre, stares at the narrator, the colleague goes quiet, he calls out \"are you the one from yesterday\" (narrator name Tarek at 721.7 = 27 s in, not in first 8 s), stares him down, asks if he went out with her, she wants the earth to swallow her; ends before the public humiliation (755+). Whisper garbled; timings from word stamps.",
+  "made": "2026-12-14T20:40:20Z"
  }
 }
