@@ -14506,5 +14506,45 @@
   ],
   "note": "maker A 14 Dec: one piece 596.32-637.90 (41.9 s voice): mom cleans houses and gets sick, nobody lends him, he can't face going home, sees the neighbourhood dealers flaunting new clothes, 24 and working since he left school, comes home empty-handed while mom coughs, can't even buy her syrup - ends right before the cafe dealer (m2 starts 638). No names.",
   "made": "2026-12-14T03:58:59Z"
+ },
+ "1797220740_story_s7_TAj4X_mPBLw_m10_f.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 10,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 49.4,
+  "ws": 3,
+  "ws_why": "+2 winner story, +1 question; narrator's own scam (fake Instagram shops), no woman",
+  "title": "شنو كنت كنبيع فإنستغرام؟",
+  "pieces": [
+   [
+    813.2,
+    858.6
+   ]
+  ],
+  "note": "maker A 14 Dec, lab (H17 follow slide): one piece 813.20-858.60 (45.6 s voice): he learns the trade, works alone, small hits then big, wants to stay unknown, fake pages on Instagram/Facebook selling products, takes the money then shuts everything, dropshipping, fake brand 90% sales - ends on 'I'm not proud of it', before the donation plan (m8). No names.",
+  "made": "2026-12-14T04:00:17Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
