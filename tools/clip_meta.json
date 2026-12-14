@@ -14659,5 +14659,43 @@
   "made": "2026-12-14T16:02:43Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797269549_story_s10_AWl9h8TlV4A_m1.mp4": {
+  "story": "AWl9h8TlV4A",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.13,
+  "ws": 7,
+  "ws_why": "+1 question, +1 secret, +2 her act aimed at him (pushes to drive his car, takes it far), +1 علاش, +2 visible (hides his car key in her jacket); not family (a new date), narrator cheats on his gf",
+  "title": "علاش بغات البنت تسوق طوموبيلتي؟",
+  "pieces": [
+   [
+    618.5,
+    665.44
+   ]
+  ],
+  "made": "2026-12-14T17:34:08Z",
+  "note": "maker B 14 Dec: one piece 618.50-665.44 (47.1 s voice): the new girl keeps asking when they go out in his car; he mentions his girlfriend; they meet by the sea, she asks to drive, drives them around, stops far from a café and slips the key into her jacket; ends on \"let us go up to the café\" (before the theft). No names."
  }
 }
