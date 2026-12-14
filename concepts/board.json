@@ -10,8 +10,11 @@
     {
      "k": 1,
      "subject": "Agadir earthquake 1960",
-     "status": "making",
-     "date": "2026-12-14"
+     "status": "queued",
+     "date": "2026-12-14",
+     "file": "1797272786_concept_C1_r1_agadir1960.mp4",
+     "seconds": 46.9,
+     "credits": 306
     }
    ]
   },
