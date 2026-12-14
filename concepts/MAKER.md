@@ -25,7 +25,11 @@ Before generating anything for a reel, add {"k": k, "subject": "...", "status": 
 - script.json = {"cid","k","slug" (latin, short),"title" (top title, Darija, ≤6 words),"phrases":[{"t":...}],"sources":[...]}.
 
 ## 3. Voice
-ElevenLabs creative_generate_speech with voice_id VZa0K5GwwOGE09GqMDa9, model_id eleven_v4, generations_count 1,
+VOICE SETTING (Hilal, 14 Dec: default take "sounds a bit far from you"; multilingual v2 test "is shit"): use eleven_v4 with
+voice_settings {"similarity": 0.95, "stability": 0.5}. creative_generate_speech can't set this, so: creative_create_flow →
+creative_add_flow_node (node_type "tts", model_id eleven_v4, voice_id VZa0K5GwwOGE09GqMDa9, prompt = script,
+model_parameters {"voice_settings": {"similarity": 0.95, "stability": 0.5}}) → creative_run_flow_nodes with
+generations_count 1 (ONCE — never re-run to retry). Never multilingual v2, never tags, never effects.
 prompt = the phrases' "t" joined with newlines. Keep the flow_id/generation_id in script.json. Wait ~30 s, then
 creative_get_flow_run_status / creative_get_generations (never generate again) until you have the audio URL.
 `bash explainer/engine/fetch.sh concepts/<CID>_r<k> '<audio url>'` → work/voice.mp3 + work/tr.json (Whisper times;
