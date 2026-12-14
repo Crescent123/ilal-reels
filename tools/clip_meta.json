@@ -14272,5 +14272,45 @@
   ],
   "note": "maker A 13 Dec: one piece 430.10-475.94: a madman in court for hitting a policeman's wife, judge gives 1 year, he insults the judge, courtroom laughs, judge makes it 5 years, his brother a colonel, acquitted; back to cell 6, 'the strangest thing happened in the morning' (cliffhanger).",
   "made": "2026-12-14T00:00:30Z"
+ },
+ "1797206431_story_s9_B4gI60tE8M4_m3_f.mp4": {
+  "story": "B4gI60tE8M4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.8,
+  "ws": 3,
+  "ws_why": "+2 winner story, +1 question; stranger inmate, tense",
+  "title": "علاش جا عندي هاد الحباس؟",
+  "pieces": [
+   [
+    725.16,
+    750.85
+   ]
+  ],
+  "note": "maker A 13 Dec, lab (H17 follow slide): one piece 725.16-750.85: transferred, he enters cell 9 (4x3 m, kitchen by the toilet, 34 men), sits in a corner, a huge scarred inmate comes to him, 'this one will kill me' - ends before what he wants.",
+  "made": "2026-12-14T00:01:35Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }

@@ -9387,7 +9387,6 @@
   ]
  },
  "B4gI60tE8M4": {
-  "reserved": "2026-12-13T23:42:01Z",
   "mined": "2026-12-13",
   "note": "maker A 13 Dec: PART 2 of the Facebook-post prison story (narrator Soufiane, named often: 39.5, 247, 397, 541, 577...). Whisper output is mostly MSA. Prison life: 0-90 toilet-washed eggs (assumed covered by the Oct clip, 42K), 112-191 night violence/slashing (skip), 236-300 court + sentence 1.5 yrs, 325-410 asks to drop his nationality, 430-476 madman in court (comic), 504-550 mom visits, 574-630 transfer with gendarme, 718-760 cell 9 with 34 men + scarred inmate, 883-943 sister visits + strip search (humiliation). Heavy story (T3 low), no family-woman secret.",
   "moments": [
@@ -9422,7 +9421,10 @@
     "type": "conflict",
     "score": 9,
     "hook": "علاش جا عندي هاد الحباس؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "1797206431_story_s9_B4gI60tE8M4_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,
