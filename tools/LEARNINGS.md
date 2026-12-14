@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 13 Dec — daily loop (12 Dec at 24 h; 13 Dec at 3 h)
+- @_ilal_ 12 Dec at 24 h: 10.4K (fill L37vV-d5j7A m1), 8.4K, 5.7K; rest ≤3.3K. 13 Dec at 3 h: 7.4K (lCzehIOldVQ m15), 5.8K.
+  Since 24 Nov: median 5.0K (n=167), 31 over 20K, 8 over 100K. Since 5 Dec: 3.4K (n=70), 4 over 20K, 1 over 100K. 9/9.
+- LAB 12 Dec at 24 h: TAj4X_mPBLw m3 74.8K (plain cut) → APPROVED, winner list; main only got its m1 (1.7K) → makers mine it.
+  Then 10.6K, 10.6K, 10.0K. 13 Dec at 3 h: lCzehIOldVQ m16_f 16.2K. Lab 12/12, no block.
+- Followers: lab 62,263 (+702); main 379,631 (−71; −224 over 3 days).
+- Makers: 18 clips in 24 h; maker A 19:37Z run left no trace (one-off; 23:42Z ran fine). Queue 110.
+
 ## 12 Dec — daily loop (11 Dec at 24 h; 12 Dec at 3 h)
 - @_ilal_ 11 Dec at 24 h: best main day in a week — 27.5K (fill, QKC5nn4s9f0 m2), 18.5K, 13.6K, 12.2K, 11.4K; fill beat fresh
   this day (4 of the top 5). 12 Dec at 3 h: 3.4K top. 9/9.
