@@ -14896,5 +14896,43 @@
   "test": "H17",
   "note": "maker A 14 Dec, lab (H17 follow slide): one piece 694.66-740.50 (46.0 s voice), starts right after the boyfriend name (Amine, 694.06): he comes by car for the first time and waits outside the call centre, stares at the narrator, the colleague goes quiet, he calls out \"are you the one from yesterday\" (narrator name Tarek at 721.7 = 27 s in, not in first 8 s), stares him down, asks if he went out with her, she wants the earth to swallow her; ends before the public humiliation (755+). Whisper garbled; timings from word stamps.",
   "made": "2026-12-14T20:40:20Z"
+ },
+ "1797283779_story_s10_qJVw2HpFKxs_m2.mp4": {
+  "story": "qJVw2HpFKxs",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.72,
+  "ws": 4,
+  "ws_why": "+1 question, +2 her act aimed at him (comes to the pizzeria to thank him), +1 علاش; client girl, not family",
+  "title": "علاش جات البنت عند ليفرور؟",
+  "pieces": [
+   [
+    228.0,
+    273.2
+   ]
+  ],
+  "made": "2026-12-14T21:30:39Z",
+  "note": "maker B 14 Dec: one piece 228.0-273.2 (45.7 s voice): he keeps bringing the poor client girl pizza paid from his pocket, she is shocked and comes to thank him, he gets the courage to ask her to the sea; ends before her answer. No names."
  }
 }

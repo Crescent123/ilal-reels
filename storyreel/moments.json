@@ -9710,6 +9710,57 @@
  },
  "qJVw2HpFKxs": {
   "reserved": "2026-12-14T21:17:16Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-14",
+  "note": "maker B 14 Dec: Hilal reads a Switcher story: a 22-y-o pizza delivery guy (named Wael at ~191, 200, 340, 419, 440) falls for a poor client girl; finds her photo on WhatsApp, writes on the pizza box, pays her pizzas from his pocket, asks her to the sea, she gives him an expensive watch; they date, she has to leave to finish her studies (gf = c0, 349-422), he quits; the commenter is their son (444). Whisper (garbled, translated to MSA) dropped 106-118, 137-148, 214.6-228, 294-307, 367-377, 395-405, 422-436 (speech, content unknown). First clip (Oct, winner) location unknown: assume first 90 s; 0-137 is intro/setup.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 174.2,
+    "end": 199.42,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو كتب ليفرور فبواطة البيتزا؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 228.0,
+    "end": 273.2,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش جات البنت عند ليفرور؟",
+    "status": "queued",
+    "date": "2026-12-14",
+    "file": "1797283779_story_s10_qJVw2HpFKxs_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 307.2,
+    "end": 331.95,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش جابت ليه البنت كادو غالي؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 349.7,
+    "end": 422.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip"
+   },
+   {
+    "k": 5,
+    "start": 436.0,
+    "end": 481.0,
+    "type": "take",
+    "score": 2,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
  }
 }
