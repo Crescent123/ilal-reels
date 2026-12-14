@@ -9709,7 +9709,6 @@
   ]
  },
  "qJVw2HpFKxs": {
-  "reserved": "2026-12-14T21:17:16Z",
   "maker": "B",
   "mined": "2026-12-14",
   "note": "maker B 14 Dec: Hilal reads a Switcher story: a 22-y-o pizza delivery guy (named Wael at ~191, 200, 340, 419, 440) falls for a poor client girl; finds her photo on WhatsApp, writes on the pizza box, pays her pizzas from his pocket, asks her to the sea, she gives him an expensive watch; they date, she has to leave to finish her studies (gf = c0, 349-422), he quits; the commenter is their son (444). Whisper (garbled, translated to MSA) dropped 106-118, 137-148, 214.6-228, 294-307, 367-377, 395-405, 422-436 (speech, content unknown). First clip (Oct, winner) location unknown: assume first 90 s; 0-137 is intro/setup.",
@@ -9743,7 +9742,9 @@
     "type": "secret",
     "score": 10,
     "hook": "علاش جابت ليه البنت كادو غالي؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-14",
+    "file": "1797283901_story_s10_qJVw2HpFKxs_m3_f.mp4"
    },
    {
     "k": 4,

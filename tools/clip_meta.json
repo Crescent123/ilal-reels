@@ -14972,5 +14972,45 @@
   ],
   "made": "2026-12-14T21:31:39Z",
   "note": "maker B 14 Dec: one piece 174.2-199.42 (25.6 s voice): he finds the client's photo on WhatsApp from the order number, can't message her, writes on the pizza box; ends before what she does. Name (وائل) only at 17.5 s."
+ },
+ "1797283901_story_s10_qJVw2HpFKxs_m3_f.mp4": {
+  "story": "qJVw2HpFKxs",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.27,
+  "ws": 6,
+  "ws_why": "+1 question, +2 aimed at him, +1 علاش, +2 visible (gives him an expensive watch); client girl, not family",
+  "title": "علاش جابت ليه البنت كادو غالي؟",
+  "pieces": [
+   [
+    307.2,
+    331.95
+   ]
+  ],
+  "made": "2026-12-14T21:32:51Z",
+  "note": "maker B 14 Dec, lab (H17 follow slide): one piece 307.2-331.95 (25.3 s voice): he tells his friend she brought him an expensive brand gift, he refused, she insisted; friend teases. No names (وائل at 340, outside).",
+  "cta": "follow",
+  "test": "H17"
  }
 }
