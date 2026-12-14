@@ -14620,5 +14620,44 @@
    ]
   ],
   "made": "2026-12-14T16:00:00Z"
+ },
+ "1797264055_story_s13_iZLyjeURoIA_m3_f.mp4": {
+  "story": "iZLyjeURoIA",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.37,
+  "ws": 9,
+  "ws_why": "+3 neighbour girl, +1 question, +1 secret, +2 aimed at him, +2 visible (sends a photo, asks him to come out with her); title not علاش",
+  "title": "فين بغات تديه بنت الجيران؟",
+  "pieces": [
+   [
+    381.9,
+    407.95
+   ]
+  ],
+  "made": "2026-12-14T16:02:43Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
