@@ -9192,8 +9192,10 @@
     "type": "secret",
     "score": 8,
     "hook": "شنو بغات مني الشارفة؟",
-    "status": "todo",
-    "why": "short 28.5 s: the older woman texts him about a project; Whisper lost 526-533 (check for names)"
+    "status": "queued",
+    "why": "short 28.5 s: the older woman texts him about a project; Whisper lost 526-533 (check for names)",
+    "date": "2026-12-14",
+    "file": "1797279483_story_s12_3PiEn9Pg8tU_m4.mp4"
    },
    {
     "k": 5,
@@ -9205,8 +9207,7 @@
     "status": "skip",
     "why": "she jumps on him - sexual"
    }
-  ],
-  "reserved": "2026-12-14T19:57:56Z"
+  ]
  },
  "xmtHS7HDTis": {
   "maker": "A",

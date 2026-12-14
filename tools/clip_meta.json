@@ -14818,5 +14818,43 @@
   ],
   "note": "maker A 14 Dec: one piece 596.00-619.95 (24.2 s voice): the gendarme who transfers him reads his file, is shocked it is only for a Facebook post, stops at a shop and buys him food, then asks for his Facebook account; ends on \"take my advice or leave it\" before the advice. No names (Soufiane at 576 is outside).",
   "made": "2026-12-14T20:13:27Z"
+ },
+ "1797279483_story_s12_3PiEn9Pg8tU_m4.mp4": {
+  "story": "3PiEn9Pg8tU",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 4,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.51,
+  "ws": 5,
+  "ws_why": "+1 question, +1 secret, +2 her call/offer is aimed at him, +1 علاش; phone call is vague (0); not family (older woman from the cafe)",
+  "title": "علاش عيطات ليا الشارفة؟",
+  "pieces": [
+   [
+    518.9,
+    545.2
+   ]
+  ],
+  "note": "maker A 14 Dec: one piece 518.90-545.20 (26.5 s voice): three days after his girlfriend talks marriage, the older woman from the cafe (الشارفة) calls him, flirts, asks what he really wants, says she is alone today, then offers him a project that will make real money in two years; ends before he goes to her villa. No names in the clip.",
+  "made": "2026-12-14T20:21:19Z"
  }
 }
