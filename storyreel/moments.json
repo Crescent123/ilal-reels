@@ -8985,7 +8985,8 @@
     "status": "skip",
     "why": "public humiliation / filmed beating - heavy, garbled"
    }
-  ]
+  ],
+  "reserved": "2026-12-14T19:57:56Z"
  },
  "tlTmakqzmjY": {
   "maker": "A",
@@ -9204,7 +9205,8 @@
     "status": "skip",
     "why": "she jumps on him - sexual"
    }
-  ]
+  ],
+  "reserved": "2026-12-14T19:57:56Z"
  },
  "xmtHS7HDTis": {
   "maker": "A",
@@ -9520,7 +9522,8 @@
     "status": "skip",
     "why": "court + sentence; name Soufiane at 247"
    }
-  ]
+  ],
+  "reserved": "2026-12-14T19:57:56Z"
  },
  "iZLyjeURoIA": {
   "maker": "A",
@@ -9687,7 +9690,19 @@
   ]
  },
  "BnfQCSRPRMI": {
-  "reserved": "2026-12-14T19:52:32Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-14",
+  "note": "maker A 14 Dec: Hilal reads the story of Achraf (named from ~10 s), 27, studying and working in AMERICA; a girl he knew from Morocco comes on a visa and moves in with him, won't work or pay her share, fights over rent (240-540), they go to a bar, she kisses another man and disappears (630-800), police come next day (810-900). Set ABROAD (hard reject) - whole story unusable. Mined out.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 240.0,
+    "end": 540.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
  }
 }
