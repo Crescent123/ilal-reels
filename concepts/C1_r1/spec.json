@@ -1,12 +1,12 @@
 {
- "audio": "/home/claude/ilal-reels/concepts/C1_r1/work/voice.mp3",
+ "audio": "/home/claude/ilal-reels/concepts/C1_r1/v3/work/voice.mp3",
  "video_id": "",
  "video_title": "",
  "title": "أكادير: خمستاش ثانية",
  "pieces": [
   [
    0,
-   42.7
+   41.6
   ]
  ],
  "scenes": [
@@ -21,62 +21,62 @@
    "caption": "آخر نهار…"
   },
   {
-   "at": 4.72,
+   "at": 4.64,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/i3.png",
    "caption": "أكادير، عام ستين"
   },
   {
-   "at": 8.64,
+   "at": 8.5,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/i4.png",
    "caption": "حداش وأربعين ديال الليل"
   },
   {
-   "at": 10.94,
+   "at": 10.5,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n1.png",
    "caption": "الناس ناعسين"
   },
   {
-   "at": 12.42,
+   "at": 11.92,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n2.png",
    "caption": "الأرض بدات كتهز"
   },
   {
-   "at": 14.34,
+   "at": 14.02,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/i5.png",
    "caption": "أقل من خمستاش ثانية"
   },
   {
-   "at": 17.08,
+   "at": 16.74,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n3.png",
    "caption": "القصبة طاحت"
   },
   {
-   "at": 21.2,
+   "at": 21.04,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n4.png",
    "caption": "خمسة آلاف ساكن"
   },
   {
-   "at": 24.54,
+   "at": 24.12,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/i6.png",
    "caption": "ما نجاوش حتى عشرة"
   },
   {
-   "at": 26.24,
+   "at": 25.72,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n7.png",
    "caption": "ثلث المدينة"
   },
   {
-   "at": 31.4,
+   "at": 30.5,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n5.png",
    "caption": "كيقلبو تحت الحجر"
   },
   {
-   "at": 36.52,
+   "at": 35.66,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/n6.png",
    "caption": "أكادير ما بقاتش"
   },
   {
-   "at": 40.04,
+   "at": 38.02,
    "image": "/home/claude/ilal-reels/concepts/C1_r1/work/i2.png",
    "caption": "كنتي كتعرف هاد القصة؟"
   }
@@ -84,5 +84,5 @@
  "music": "music/suspense_2.mp3",
  "cta": "follow",
  "fast_open": true,
- "out": "/home/claude/ilal-reels/concepts/C1_r1/work/reel.mp4"
+ "out": "/home/claude/ilal-reels/concepts/C1_r1/work/reel_v3.mp4"
 }
