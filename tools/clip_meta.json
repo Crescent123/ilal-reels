@@ -14735,5 +14735,45 @@
   ],
   "made": "2026-12-14T17:36:03Z",
   "note": "maker B 14 Dec: one piece 669.62-697.26 (27.9 s voice): in the rooftop café she picks a hidden corner, texts secretly, goes to the toilet, comes back close and laughing; a coworker messages him that someone is driving his car around town; ends before he reacts. No names."
+ },
+ "1797269772_story_s10_AWl9h8TlV4A_m3_f.mp4": {
+  "story": "AWl9h8TlV4A",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 23.34,
+  "ws": 7,
+  "ws_why": "+1 question, +1 secret, +2 aimed at him, +1 علاش, +2 visible (kept his car key, car gone); not family",
+  "title": "علاش خلات البنت السوارت عندها؟",
+  "pieces": [
+   [
+    732.16,
+    755.2
+   ]
+  ],
+  "made": "2026-12-14T17:38:01Z",
+  "note": "maker B 14 Dec, lab (H17 follow slide): one piece 732.16-755.20 (23.3 s voice): he drags her down, the car is gone, he realises she kept the key, she makes excuses, he takes her to the police station; ends before the police answer (thief reveal later). No names.",
+  "cta": "follow",
+  "test": "H17"
  }
 }
