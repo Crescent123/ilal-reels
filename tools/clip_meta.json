@@ -14388,5 +14388,45 @@
   ],
   "made": "2026-12-14T01:27:51Z",
   "note": "maker B 14 Dec: one piece 1152.18-1176.80 (24.9 s voice), starts right after the name (Si Said 1150.4): the general says whoever lives in the family house follows order and rules, reads them like a drill (everything in its place, wake early, meals on time, fourth: no staying up); ends before the rest."
+ },
+ "1797211678_story_s13_xmtHS7HDTis_m7_f.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 7,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 0,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 50.64,
+  "ws": -2,
+  "ws_why": "+1 question, -3 woman-narrated story; actor is the father-in-law (man)",
+  "title": "شنو دار الجنرال فالخطبة؟",
+  "pieces": [
+   [
+    1062.44,
+    1108.96
+   ]
+  ],
+  "made": "2026-12-14T01:29:06Z",
+  "note": "maker B 14 Dec, lab (H17 follow slide): one piece 1062.44-1108.96 (46.8 s voice): at the engagement the general enters with a heavy silent presence, inspects the salon like a barracks, Imad salutes him (yes general), at the wedding he keeps shouting orders; her mom pulls her aside: learn to cook, wake up, you will live the army life these two years, let us see what you do. Names Imad 1077.5, Si Said 1082 (after 8 s).",
+  "cta": "follow",
+  "test": "H17"
  }
 }
