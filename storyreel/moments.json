@@ -9489,8 +9489,10 @@
     "type": "twist",
     "score": 6,
     "hook": "علاش طلب مني الدركي الفيسبوك ديالي؟",
-    "status": "todo",
-    "why": "gendarme drives him to the new prison, asks for his Facebook account; check names"
+    "status": "queued",
+    "why": "gendarme drives him to the new prison, asks for his Facebook account; check names",
+    "date": "2026-12-14",
+    "file": "1797279119_story_s12_B4gI60tE8M4_m4.mp4"
    },
    {
     "k": 5,
@@ -9522,8 +9524,7 @@
     "status": "skip",
     "why": "court + sentence; name Soufiane at 247"
    }
-  ],
-  "reserved": "2026-12-14T19:57:56Z"
+  ]
  },
  "iZLyjeURoIA": {
   "maker": "A",
