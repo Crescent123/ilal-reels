@@ -9220,8 +9220,8 @@
     "type": "conflict",
     "score": 8,
     "hook": "علاش ما بغاش حمايا نخرجو من الدار؟",
-    "status": "todo",
-    "why": "they tell the general they will move out; he answers without looking up from his tea; ~35 s, check names"
+    "status": "skip",
+    "why": "they tell the general they will move out; he answers without looking up from his tea; ~35 s, check names | B 14 Dec: Imad 1459.9 + Si Said 1460.3 inside the first 8 s from 1456.56; later starts run too short/long - hard reject"
    },
    {
     "k": 2,
