@@ -9524,6 +9524,57 @@
  },
  "iZLyjeURoIA": {
   "reserved": "2026-12-14T15:42:52Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-14",
+  "note": "maker A 14 Dec: short story (530 s), garbled Whisper (MSA-ish). Hilal retells Hicham (named 5 s, often), a karian mechanic's son in Casablanca who leaves school to work with his dad; a well-off neighbour (Si Aziz, named) has him check used cars for his daughter (named Marwa, often). She rejects car after car to keep going out with him (257-288), picks a Fiat 500; months later she shows up at his garage (351-368), he texts her, she sends a car-part photo and invites him out (382-410); they meet, marry (418+, reveal). 0-240 school/backstory with names, 289-330 names; 410+ reveal and Hilal's take. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 261.45,
+    "end": 288.1,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش بنت الجيران رفضات كل طوموبيل؟",
+    "status": "queued",
+    "date": "2026-12-14",
+    "file": "1797263702_story_s13_iZLyjeURoIA_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 330.9,
+    "end": 381.95,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش جات بنت الجيران للكاراج؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 381.9,
+    "end": 407.95,
+    "type": "secret",
+    "score": 12,
+    "hook": "فين بغات تديه بنت الجيران؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 240.36,
+    "end": 268.0,
+    "type": "secret",
+    "score": 0,
+    "status": "skip",
+    "note": "names (Marwa, Hicham) in first 8 s"
+   },
+   {
+    "k": 5,
+    "start": 410.0,
+    "end": 530.0,
+    "type": "take",
+    "score": 3,
+    "status": "skip",
+    "note": "reveal (married) + Hilal advice"
+   }
+  ]
  }
 }

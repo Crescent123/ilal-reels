@@ -14546,5 +14546,42 @@
   "made": "2026-12-14T04:00:17Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797263702_story_s13_iZLyjeURoIA_m1.mp4": {
+  "story": "iZLyjeURoIA",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.05,
+  "ws": 8,
+  "ws_why": "+3 neighbour girl, +1 question, +1 secret, +2 her act aimed at him (rejects every car to keep going out with him), +1 علاش; vague act 0",
+  "title": "علاش بنت الجيران رفضات كل طوموبيل؟",
+  "pieces": [
+   [
+    261.45,
+    288.1
+   ]
+  ],
+  "made": "2026-12-14T15:56:49Z"
  }
 }
