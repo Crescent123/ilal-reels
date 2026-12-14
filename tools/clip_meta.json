@@ -14350,5 +14350,43 @@
   ],
   "made": "2026-12-14T01:26:42Z",
   "note": "maker B 14 Dec: one piece 1311.14-1354.48 (43.6 s voice): first breakfast in the general father-in-law villa, she dreams of honey and coffee, finds only boiled eggs and milk, he lectures (healthy meal, coffee useless, easy on you today as a new guest); mother-in-law winks and hides coffee for her, they share it in the kitchen until he stands over them. No names."
+ },
+ "1797211609_story_s13_xmtHS7HDTis_m5.mp4": {
+  "story": "xmtHS7HDTis",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.67,
+  "ws": -2,
+  "ws_why": "+1 question, -3 woman-narrated story; actor is the father-in-law (man)",
+  "title": "شنو هي قوانين حمايا الجنرال؟",
+  "pieces": [
+   [
+    1152.18,
+    1176.8
+   ]
+  ],
+  "made": "2026-12-14T01:27:51Z",
+  "note": "maker B 14 Dec: one piece 1152.18-1176.80 (24.9 s voice), starts right after the name (Si Said 1150.4): the general says whoever lives in the family house follows order and rules, reads them like a drill (everything in its place, wake early, meals on time, fourth: no staying up); ends before the rest."
  }
 }
