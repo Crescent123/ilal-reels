@@ -10,12 +10,12 @@
     {
      "k": 1,
      "subject": "Agadir earthquake 1960",
-     "status": "voice_redo",
+     "status": "queued",
      "date": "2026-12-14",
-     "file": "1797273607_concept_C1_r1_agadir1960.mp4",
-     "seconds": 46.9,
-     "credits": 306,
-     "note": "pulled 14 Dec: Hilal says the voice sounds far/not like him; A/B voice test running, maker paused until he picks"
+     "file": "1797275097_concept_C1_r1_agadir1960.mp4",
+     "seconds": 45.8,
+     "credits": 612,
+     "note": "v3: fast intro + voice A (similarity 0.95), Hilal OK 14 Dec"
     }
    ]
   },
