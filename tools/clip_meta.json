@@ -14697,5 +14697,43 @@
   ],
   "made": "2026-12-14T17:34:08Z",
   "note": "maker B 14 Dec: one piece 618.50-665.44 (47.1 s voice): the new girl keeps asking when they go out in his car; he mentions his girlfriend; they meet by the sea, she asks to drive, drives them around, stops far from a café and slips the key into her jacket; ends on \"let us go up to the café\" (before the theft). No names."
+ },
+ "1797269655_story_s11_AWl9h8TlV4A_m2.mp4": {
+  "story": "AWl9h8TlV4A",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "B",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.93,
+  "ws": 5,
+  "ws_why": "+1 question, +1 secret, +2 aimed at him (sets him up in the café), +1 علاش; texting is vague (0); not family",
+  "title": "علاش كانت البنت كتصيفط ميساجات؟",
+  "pieces": [
+   [
+    669.62,
+    697.26
+   ]
+  ],
+  "made": "2026-12-14T17:36:03Z",
+  "note": "maker B 14 Dec: one piece 669.62-697.26 (27.9 s voice): in the rooftop café she picks a hidden corner, texts secretly, goes to the toilet, comes back close and laughing; a coworker messages him that someone is driving his car around town; ends before he reacts. No names."
  }
 }
