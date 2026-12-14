@@ -32,7 +32,11 @@ creative_get_flow_run_status / creative_get_generations (never generate again) u
 text comes back in MSA — use only the times). Duration must be 25–55 s; otherwise keep it if ≥ 22 s and fix the next script.
 
 ## 4. Scenes + images
-6–9 scenes, one per phrase group, each ≥ 2.5 s; "at" = segment start time from work/tr.json (first = 0). Short Darija
+FAST INTRO (Hilal, 14 Dec: "in the intro at least have a lil more images so it's dynamic — this example is a horrible start"):
+the first ~12 s get a NEW image every 1.5–2.5 s (5–6 images: the hook line alone gets 1–2 images, the strongest, most
+dramatic picture FIRST — never a calm establishing shot as frame 1). After the intro, a new image every 3–4 s, never one
+image held > 5 s. So a 40 s reel = 12–15 scenes. Every image shows ACTION or a striking detail, not people standing still.
+Scenes: one per phrase or half-phrase; "at" = segment start time from work/tr.json (first = 0). Short Darija
 caption per scene (2–5 words). Characters and settings like storyreel/RUNBOOK.md step 7 (2–4 recurring characters with
 distinctive outfits; for C4/C6 Hilal himself = "HILAL: a Moroccan man in his thirties with a short dark beard, black
 hoodie" drawn in the same cartoon style; for C3 show the people/places of the business story; no logos, no text in images).
