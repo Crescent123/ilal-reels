@@ -14234,5 +14234,43 @@
   ],
   "note": "maker A 13 Dec: one piece 504.84-529.62: in prison a guard calls his number (his name inside), 'you have a visit', who could it be, he finds his mom came alone, both cry, 'forgive me for bringing you here'. Name Soufiane only at ~541 (cut).",
   "made": "2026-12-13T23:59:26Z"
+ },
+ "1797206372_story_s12_B4gI60tE8M4_m2.mp4": {
+  "story": "B4gI60tE8M4",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 49.9,
+  "ws": 3,
+  "ws_why": "+2 winner story, +1 question; stranger (madman), comic court scene",
+  "title": "شنو قال الحمق للقاضي؟",
+  "pieces": [
+   [
+    430.1,
+    475.94
+   ]
+  ],
+  "note": "maker A 13 Dec: one piece 430.10-475.94: a madman in court for hitting a policeman's wife, judge gives 1 year, he insults the judge, courtroom laughs, judge makes it 5 years, his brother a colonel, acquitted; back to cell 6, 'the strangest thing happened in the morning' (cliffhanger).",
+  "made": "2026-12-14T00:00:30Z"
  }
 }
