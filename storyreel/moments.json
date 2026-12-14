@@ -8805,6 +8805,18 @@
     "hook": "",
     "status": "skip",
     "why": "mom's illness and death"
+   },
+   {
+    "k": 8,
+    "start": 908.56,
+    "end": 933.31,
+    "type": "secret",
+    "score": 7,
+    "hook": "شنو دار بتصاور الدراري المراض؟",
+    "status": "queued",
+    "date": "2026-12-13",
+    "file": "",
+    "maker": "A"
    }
   ],
   "reserved": "2026-12-14T03:41:34Z"

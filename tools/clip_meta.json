@@ -14430,5 +14430,43 @@
   "note": "maker B 14 Dec, lab (H17 follow slide): one piece 1062.44-1108.96 (46.8 s voice): at the engagement the general enters with a heavy silent presence, inspects the salon like a barracks, Imad salutes him (yes general), at the wedding he keeps shouting orders; her mom pulls her aside: learn to cook, wake up, you will live the army life these two years, let us see what you do. Names Imad 1077.5, Si Said 1082 (after 8 s).",
   "cta": "follow",
   "test": "H17"
+ },
+ "": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 8,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.74,
+  "ws": 3,
+  "ws_why": "+2 winner story, +1 question about what he did; narrator's own scam (donation page with photos of sick kids), no woman",
+  "title": "شنو دار بتصاور الدراري المراض؟",
+  "pieces": [
+   [
+    908.56,
+    933.31
+   ]
+  ],
+  "note": "maker A 14 Dec: one piece 908.56-933.31 (24.9 s voice): 'the plan I'll never forget, I hate myself for it': he made a patient-aid page, used photos of kids with cancer, wrote 'poor so-and-so is suffering', people felt for them, donations started coming - ends before how much / the arrest. Story's main (title) hook. No names.",
+  "made": "2026-12-14T03:56:13Z"
  }
 }
