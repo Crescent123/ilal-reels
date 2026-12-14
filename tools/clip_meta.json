@@ -14468,5 +14468,43 @@
   ],
   "note": "maker A 14 Dec: one piece 908.56-933.31 (24.9 s voice): 'the plan I'll never forget, I hate myself for it': he made a patient-aid page, used photos of kids with cancer, wrote 'poor so-and-so is suffering', people felt for them, donations started coming - ends before how much / the arrest. Story's main (title) hook. No names.",
   "made": "2026-12-14T03:57:34Z"
+ },
+ "1797220667_story_s13_TAj4X_mPBLw_m9.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.71,
+  "ws": 1,
+  "ws_why": "+2 winner story, +1 question; mom hardship (wholesome, -2), not a secret, no odd act",
+  "title": "علاش ما قدرتش نشري لماما السيرو؟",
+  "pieces": [
+   [
+    596.32,
+    637.9
+   ]
+  ],
+  "note": "maker A 14 Dec: one piece 596.32-637.90 (41.9 s voice): mom cleans houses and gets sick, nobody lends him, he can't face going home, sees the neighbourhood dealers flaunting new clothes, 24 and working since he left school, comes home empty-handed while mom coughs, can't even buy her syrup - ends right before the cafe dealer (m2 starts 638). No names.",
+  "made": "2026-12-14T03:58:59Z"
  }
 }
