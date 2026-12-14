@@ -1,0 +1,38 @@
+# Concept tests — test YouTube concepts cheaply as lab trial reels (Hilal, 14 Dec 2026)
+
+Hilal: "Test concepts in reels trials… take concepts already working in the West that fit the Moroccan market (YouTube pays)
+and that also work in short form… set a list and go through them one by one; a clear winner moves to YouTube."
+Hilal: "if it's in the lab you can go even half of the 12" → up to 6 concept reels a day on @ilalstories.
+Hilal: "use ElevenLabs for my voice, I'm not recording for this test side" (he records only once a concept is approved).
+
+## Rules
+- Lab only (@ilalstories). Never on @_ilal_. Trial reels, no caption, never shared to followers (same as every lab post).
+- Max 6 concept reels a day, inside the lab cap of 12 (safety freeze — never above 12 in total).
+- 3 reels per concept, each on a DIFFERENT subject. Concepts go in the order below, one at a time; the next concept starts
+  only when the current one has 3 reels queued.
+- Voice: ElevenLabs clone, exactly per the ilal-voice skill (voice_id VZa0K5GwwOGE09GqMDa9, eleven_v4, ONE generation of the
+  whole script, no tags, no effects, never retry a generation). Images: OpenAI only, via tools/ai.sh images (cartoon STY).
+- Every concept reel ends with the follow slide ("cta":"follow"), like all lab clips, so the baseline is the lab follow-slide
+  clips (median ~4.1K at 24 h, 14 Dec).
+- Nothing fake presented as real: no invented people "interviewed", no fake guests, no fake news. True stories only from
+  sources reported by major outlets. No politics/monarchy/religion fights. No accusing a named private person.
+  Children in tragic stories: respectful, no graphic detail. No romance involving minors, no sexual content (hard never).
+
+## Verdict (daily loop, 72 h after the concept's 3rd reel posted)
+- PASS: 2 of 3 reels beat the lab follow-slide median at 24 h AND skip rate is not worse than lab normal (~34%).
+- CLEAR WINNER: any reel ≥15K at 24 h, or 2 of 3 ≥ 2× the median → 3 more reels to confirm → tell Hilal: candidate for YouTube.
+- FAIL: otherwise. Note saves/shares and watch time in the verdict. Never retest a failed concept unless Hilal asks.
+
+## The list (order = test order)
+| # | Concept | Western model | Morocco fit | Status |
+|---|---|---|---|---|
+| C1 | True stories / mini-docs ("القصة الحقيقية ديال…") — documented real events, Moroccan or Arab link first | Real Stories, true-crime/doc channels | Hilal's storytelling strength; mini-docs cut into many shorts | todo |
+| C2 | Micro-drama series — Darija family drama in 45–60 s episodes, "الجزء 1/2/3" of ONE story (the 3 reels = 3 parts) | Vertical micro-drama (fastest-growing drama format) | Family drama = ilal's best format; parts stitch into a long "full story" | todo |
+| C3 | Money & business stories ("كيفاش هاد الماركة المغربية ولات…", "شحال كيربح…") | Magnates Media / business breakdowns | Finance pays the most in Morocco | todo |
+| C4 | MRE / diaspora life (Canada vs Morocco: salaries, rent, real costs, culture shocks) — Hilal speaking from Toronto | Cost-of-living / salary content | Hilal lives it; diaspora audiences pay more | todo |
+| C5 | Curiosity explainers ("علاش المغاربة…؟", "شنو غادي يوقع إلا…؟") | Explainer channels | Arabic knowledge channels at tens of millions of views a month | todo |
+| C6 | Relationship & life advice — Hilal answering ONE follower-style question (no fake guest; "واحد سولني…") | Advice podcasts grown by clips | Thmanyah relationship episode 113M; huge topic in Morocco | todo |
+| C7 | Reaction / commentary | Reaction channels | Moroccan reaction channel ~77M views/month | NEEDS HILAL (his face + other people's clips) — not AI-testable |
+| C8 | Street interviews / 1 vs 20 debates | Salary street interviews, Jubilee | Very viral | NEEDS FILMING — not AI-testable |
+
+Status values: todo → making → testing (3 queued) → pass / winner / fail. Details per reel in concepts/board.json.

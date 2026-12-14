@@ -1,3 +1,5 @@
+> 14 Dec: NEVER post a queue file named concept_* on @_ilal_ (lab-only concept tests, concepts/CONCEPTS.md). Skip them in every step, fill included.
+
 > **1 Dec 2026: what goes in today's slate (order, reposts, crossings, fill) is defined in tools/SLOTS.md — read it first; it wins over anything below about picking.**
 
 # Trial-reel poster runbook (one run = at most one post from the day's slate; runs at :04/:24/:44)

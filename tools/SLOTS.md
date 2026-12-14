@@ -1,3 +1,5 @@
+> 14 Dec: LAB slate takes concept_* queue files first (max 6/day, never on @_ilal_) — details in tools/POSTER_STORIES.md header + concepts/CONCEPTS.md.
+
 > **8 Dec — ROLES (Hilal):** @_ilal_ is the account we bet on: it only gets proven concepts/ideas/templates (winner-list
 > stories, approved formats). The lab tests stories and formats; when one hits there, the makers cut NEW moments of it for
 > @_ilal_ (never the same video). Makers: 3 clips per run (~21/day).

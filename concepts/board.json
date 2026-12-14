@@ -1,0 +1,14 @@
+{
+ "updated": "2026-12-14",
+ "max_per_day": 6,
+ "concepts": [
+  {"id": "C1", "name": "True stories / mini-docs", "status": "todo", "reels": []},
+  {"id": "C2", "name": "Micro-drama series", "status": "todo", "reels": []},
+  {"id": "C3", "name": "Money & business stories", "status": "todo", "reels": []},
+  {"id": "C4", "name": "MRE / diaspora life", "status": "todo", "reels": []},
+  {"id": "C5", "name": "Curiosity explainers", "status": "todo", "reels": []},
+  {"id": "C6", "name": "Relationship & life advice", "status": "todo", "reels": []},
+  {"id": "C7", "name": "Reaction / commentary", "status": "needs_hilal", "reels": []},
+  {"id": "C8", "name": "Street interviews / debates", "status": "needs_filming", "reels": []}
+ ]
+}

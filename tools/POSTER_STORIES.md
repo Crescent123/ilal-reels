@@ -1,3 +1,8 @@
+> **14 Dec 2026 — CONCEPT TESTS (concepts/CONCEPTS.md, Hilal: up to half of the 12): queue files named concept_* go FIRST in
+> the lab slate, max 6 a day (oldest first), spaced through the day (slots 1,3,5,7,9,11 when there are 6). They bypass the ws / v4 /
+> T1 filters (they have no score) but c0 and every safety rule still apply. Archive + queue_rm as usual; log pick "concept" and
+> "concept": "<CID>" in post_log. Never post a concept_ file on @_ilal_. Total lab posts stay ≤ the cap (12).**
+
 > **1 Dec 2026: what goes in today's slate (order, reposts, crossings, fill) is defined in tools/SLOTS.md — read it first; it wins over anything below about picking.**
 
 # Poster for @ilalstories (second account, Hilal approved 26 Nov 2026)
