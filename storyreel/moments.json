@@ -9887,6 +9887,59 @@
  },
  "Rmdapp9G2Ns": {
   "reserved": "2026-12-15T15:42:21Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-15",
+  "note": "maker A 15 Dec: narrator (named Salim at 8 s and 947 s, Hay Riad Rabat, rich only child) pays for school friends who use him; parents travel, he throws a big pre-bac party at the villa (330-445); a classmate girl gives him a pill (467-560, drugs - skip); the neighbour screams at the door (563-594); police raid, two under-18 girls, everyone taken (692-747); neighbour had called police and his mom, uncle scolds him in the car (772-825); parents' reaction (825-850); friends block him (850-875); outro/take 875+. Whisper lost 297-327, 594-624. First clip (Nov) = 411-457 (party start).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 563.5,
+    "end": 592.52,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش جارتنا كتغوت فالباب فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 692.14,
+    "end": 739.34,
+    "type": "conflict",
+    "score": 8,
+    "hook": "شكون عيط على البوليس لدارنا؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 772.36,
+    "end": 825.24,
+    "type": "conflict",
+    "score": 14,
+    "hook": "علاش عيطات جارتنا على ماما؟",
+    "status": "queued",
+    "date": "2026-12-15",
+    "file": "1797351603_story_s14_Rmdapp9G2Ns_m3.mp4"
+   },
+   {
+    "k": 4,
+    "start": 467.0,
+    "end": 560.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "girl gives him a pill (drugs, possibly minor) - never"
+   },
+   {
+    "k": 5,
+    "start": 825.24,
+    "end": 850.1,
+    "type": "conflict",
+    "score": 5,
+    "hook": "علاش ما بغاش بابا يهضر معايا؟",
+    "status": "skip",
+    "why": "wholesome family conflict, dad/mom reaction, reveal of aftermath"
+   }
+  ]
  }
 }
