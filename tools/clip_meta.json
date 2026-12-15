@@ -15422,5 +15422,44 @@
     938.7
    ]
   ]
+ },
+ "1797356579_story_s14_lCzehIOldVQ_m19_f.mp4": {
+  "story": "lCzehIOldVQ",
+  "moment": 19,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+3 cousin comes to stay in the house (H18 setup), +2 winner story, +1 question, +1 علاش; not aimed at narrator, no visible act",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 48.13,
+  "made": "2026-12-15T17:45:01Z",
+  "maker": "B",
+  "title": "علاش جات بنت خالتي تسكن معانا؟",
+  "pieces": [
+   [
+    82.45,
+    130.5
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17"
  }
 }
