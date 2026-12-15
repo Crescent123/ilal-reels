@@ -9886,7 +9886,6 @@
   ]
  },
  "Rmdapp9G2Ns": {
-  "reserved": "2026-12-15T15:42:21Z",
   "maker": "A",
   "mined": "2026-12-15",
   "note": "maker A 15 Dec: narrator (named Salim at 8 s and 947 s, Hay Riad Rabat, rich only child) pays for school friends who use him; parents travel, he throws a big pre-bac party at the villa (330-445); a classmate girl gives him a pill (467-560, drugs - skip); the neighbour screams at the door (563-594); police raid, two under-18 girls, everyone taken (692-747); neighbour had called police and his mom, uncle scolds him in the car (772-825); parents' reaction (825-850); friends block him (850-875); outro/take 875+. Whisper lost 297-327, 594-624. First clip (Nov) = 411-457 (party start).",
@@ -9909,7 +9908,9 @@
     "type": "conflict",
     "score": 8,
     "hook": "شكون عيط على البوليس لدارنا؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-15",
+    "file": "1797351846_story_s8_Rmdapp9G2Ns_m2_f.mp4"
    },
    {
     "k": 3,

@@ -15309,5 +15309,44 @@
     592.52
    ]
   ]
+ },
+ "1797351846_story_s8_Rmdapp9G2Ns_m2_f.mp4": {
+  "story": "Rmdapp9G2Ns",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 1,
+  "ws_why": "+1 question title; police raid, caller (the neighbour) not revealed in the clip",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 47.2,
+  "made": "2026-12-15T16:25:49Z",
+  "maker": "A",
+  "title": "شكون عيط على البوليس لدارنا؟",
+  "pieces": [
+   [
+    692.14,
+    739.34
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17"
  }
 }
