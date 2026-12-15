@@ -9987,7 +9987,69 @@
   "moments": []
  },
  "QsFt2jlcuHs": {
-  "reserved": "2026-12-15T21:22:35Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-15",
+  "note": "maker B 15 Dec: Hilal tells a third-person story (couple named Hind & Adam, spoken at 0-4 s, 103, 135-147, 199, 237, 265; Morocco). After the wedding the bride starts acting strangely: hides in corners and jumps out to scare him, creepy laughs, stares, winks (106-155); he plays Quran, buys her baby chicks (155-199); comes home to feathers and blood, finds her in the bathroom with a chick (202-214); her family says be patient; she throws him out (228-237); he sleeps at a married friend's (237-262); they find smoke under her door, she locked herself in screaming (263-285), hospital, divorce (286-327); outro/take 341+. Not the narrator's wife (c0 ok).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 106.15,
+    "end": 128.62,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش العروسة كتخلع راجلها فالدار؟",
+    "status": "queued",
+    "date": "2026-12-15",
+    "file": "1797371056_story_s14_QsFt2jlcuHs_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 155.15,
+    "end": 205.8,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش العروسة كتغمز لراجلها بعين وحدة؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 228.15,
+    "end": 250.05,
+    "type": "conflict",
+    "score": 13,
+    "hook": "علاش طردات العروسة راجلها من الدار؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 205.84,
+    "end": 228.2,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو دارت العروسة فالحمام؟",
+    "status": "todo",
+    "note": "starts 'again he can't find her' (needs context); bathroom + chick, blood (tense)"
+   },
+   {
+    "k": 5,
+    "start": 263.62,
+    "end": 285.2,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "name Adam at 265.6 (first 8 s)"
+   },
+   {
+    "k": 6,
+    "start": 286.0,
+    "end": 327.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "hospital/divorce = reveal, heavy"
+   }
+  ]
  }
 }
