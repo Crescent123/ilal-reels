@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 14 Dec — daily loop (13 Dec at 24 h; 14 Dec at 3 h)
+- @_ilal_ 13 Dec at 24 h: best day since 7 Dec — 28.3K + 21.9K (qXGc5bUb1OU m1/m2), 26.3K (lCzehIOldVQ m15), then 7.7K, 6.0K.
+  Since 24 Nov: median 5.0K (n=176), 34 over 20K, 8 over 100K. Since 5 Dec: 3.7K (n=79), 7 over 20K, 1 over 100K. 9/9.
+  14 Dec at 3 h: weak, top 2.8K.
+- LAB 13 Dec at 24 h: 29.8K (lCzehIOldVQ m16_f), 15.7K (qXGc5bUb1OU m3_f) → APPROVED, both stories → winner list (each
+  also hit 20K+ on main the same day). 14.7K (9zwrbtV9dMY m3_f) just under. 14 Dec at 3 h: B4gI60tE8M4 m3_f 11.3K. Lab 12/12.
+- CONCEPT TESTS started: C1 r1 Agadir 1960 posted 14 Dec 19:21Z — 1.3K at 3 h, skip 37.8%, watch 11.6 s (weak start; lab 3 h
+  median ~1.6K). Maker's first run queued C1 r2 (Prosperi, Sahara 1994) and r3 (Ibn Battuta). C1 verdict 72 h after r3 posts.
+- Followers: main 379,687 (+56, back to positive); lab 63,034 (+771).
+
 ## 13 Dec — daily loop (12 Dec at 24 h; 13 Dec at 3 h)
 - @_ilal_ 12 Dec at 24 h: 10.4K (fill L37vV-d5j7A m1), 8.4K, 5.7K; rest ≤3.3K. 13 Dec at 3 h: 7.4K (lCzehIOldVQ m15), 5.8K.
   Since 24 Nov: median 5.0K (n=167), 31 over 20K, 8 over 100K. Since 5 Dec: 3.4K (n=70), 4 over 20K, 1 over 100K. 9/9.
