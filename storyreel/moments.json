@@ -9824,6 +9824,57 @@
  },
  "REZDGMQeWGA": {
   "reserved": "2026-12-15T03:46:34Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-15",
+  "note": "maker A 15 Dec: narrator (named Mustapha at ~20 s, Errachidia, 24, master's, jobless) gets into football betting with derb guys; first clip (Oct) = 874.1-922.7 (8000 DH bet). 604-672 he searches the house, finds mom's 2000 DH and her gold, takes the money; 712-754 takes the 2000 again, loses; 754-830 pawns mom's gold at a derb jeweler (mom suspicious); 923-965 loses; 970-1007 dad calls, mom screaming outside about her gold, jeweler at the house; 1007-1090 dad/mom confront him, mom cries, they pay back (reveal/aftermath); 1091+ take/outro. Narrator's own wrongdoing (gambling) throughout: T2=0.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 781.68,
+    "end": 806.82,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش كانت ماما كتشوف فيا هكاك؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 610.7,
+    "end": 658.26,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو لقيت مخبي عند ماما؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 970.22,
+    "end": 997.62,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش كانت ماما كتغوت برا الدار؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 712.0,
+    "end": 754.0,
+    "type": "twist",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "repeats m2 (takes the money again, loses) - gambling only"
+   },
+   {
+    "k": 5,
+    "start": 1007.0,
+    "end": 1060.0,
+    "type": "conflict",
+    "score": 7,
+    "hook": "علاش بكات ماما قدامي؟",
+    "status": "todo",
+    "why": "dad/mom confront him, mom cries: \"never steal from your mother for haram\" - reveal of m3, family conflict; could be a long cut later"
+   }
+  ]
  }
 }
