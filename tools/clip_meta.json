@@ -15180,5 +15180,45 @@
   ],
   "note": "maker A 15 Dec: one piece 610.70-658.26 (47.8 s voice): after a lost bet he waits for his parents to go out, searches the whole house, finds 2000 DH mom put aside and her gold, plans to pawn it and win it back, takes the money to bet - cut before win/loss. No names. 9 scenes, fast open, suspense_3.",
   "made": "2026-12-15T04:02:59Z"
+ },
+ "1797307382_story_s10_REZDGMQeWGA_m3_f.mp4": {
+  "story": "REZDGMQeWGA",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.81,
+  "ws": 8,
+  "ws_why": "+3 mom's act, +1 question, +1 secret, +1 علاش, +2 visible (screams outside)",
+  "title": "علاش كانت ماما كتغوت برا الدار؟",
+  "pieces": [
+   [
+    970.22,
+    997.62
+   ]
+  ],
+  "note": "maker A 15 Dec, lab (H17 follow slide): one piece 970.22-997.62 (27.8 s voice): dad calls 'come home', he knows he lost mom's gold, runs home, mom screaming outside about her gold, dad with the jeweler - cut before the confrontation. No names. 6 scenes, fast open, suspense_4.",
+  "made": "2026-12-15T04:04:21Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
