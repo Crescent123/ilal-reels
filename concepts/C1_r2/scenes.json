@@ -1,0 +1,189 @@
+{
+ "chars": {
+  "MAURO": "a fit Italian man in his late thirties with short dark hair and stubble, wearing a white running cap with a neck flap, an orange sleeveless running top, black shorts and a small red backpack.",
+  "GIRL": "a Tuareg girl about ten years old in a long indigo dress and an indigo headscarf.",
+  "GRAN": "an elderly Tuareg woman in dark indigo robes and a headscarf, silver jewellery."
+ },
+ "scenes": [
+  {
+   "out": "concepts/C1_r2/work/n1.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "A sunburnt exhausted runner crawling on his hands and knees up a huge Sahara sand dune under a blazing white sun, his shadow short, cracked dry ground, desperation on his face.",
+   "at": 0,
+   "caption": "تسعيام تالف"
+  },
+  {
+   "out": "concepts/C1_r2/work/n2.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "Extreme close-up: the runner, face burnt and lips cracked, grimacing with disgust as he forces himself to sip from a dirty plastic water bottle, desert behind him.",
+   "at": 2.72,
+   "caption": "وباش يعيش…"
+  },
+  {
+   "out": "concepts/C1_r2/work/n3.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "1994: the start line of a desert ultramarathon in southern Morocco, hundreds of runners with backpacks surging forward, dust flying, a camel and old jeeps on the side.",
+   "at": 5.16,
+   "caption": "عام أربعة وتسعين"
+  },
+  {
+   "out": "concepts/C1_r2/work/n4.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner sprinting confidently among other racers over rocky desert ground, focused face, sweat flying.",
+   "at": 7.0,
+   "caption": "بوليسي طالياني"
+  },
+  {
+   "out": "concepts/C1_r2/work/n5.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner kneeling to tighten his running shoes before the race, sand gaiters, a compass hanging from his backpack, determined look.",
+   "at": 8.92,
+   "caption": "ثمنية وثلاثين عام"
+  },
+  {
+   "out": "concepts/C1_r2/work/n6.png",
+   "chars": [],
+   "scene": "A long line of tiny runners crossing gigantic orange sand dunes seen from above, endless Sahara.",
+   "at": 10.36,
+   "caption": "ماراطون الرمال"
+  },
+  {
+   "out": "concepts/C1_r2/work/n7.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner alone on a high dune crest, scorching heat haze, a thermometer-hot sun, the line of runners far behind.",
+   "at": 11.92,
+   "caption": "ميتين وخمسين كيلومتر"
+  },
+  {
+   "out": "concepts/C1_r2/work/n8.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "A gigantic brown wall of sandstorm rolling toward the small runner across the desert, he turns back in shock.",
+   "at": 14.4,
+   "caption": "عاصفة ديال الرملة"
+  },
+  {
+   "out": "concepts/C1_r2/work/n9.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "Inside a violent sandstorm: the runner bent over, covering his face with his arm, sand whipping everywhere, almost no visibility.",
+   "at": 17.16,
+   "caption": "ما بقا كيشوف والو"
+  },
+  {
+   "out": "concepts/C1_r2/work/n10.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "After the storm: the runner standing alone in a completely smooth desert with no tracks, no people, turning around confused and scared.",
+   "at": 18.48,
+   "caption": "الطريق ما بقاتش"
+  },
+  {
+   "out": "concepts/C1_r2/work/n11.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner shaking an empty water bottle upside down, the last drop falling onto the hot sand.",
+   "at": 20.64,
+   "caption": "الما سالا"
+  },
+  {
+   "out": "concepts/C1_r2/work/n12.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "A small lonely Moroccan marabout tomb: a cube of whitewashed mud brick with a plain rounded white dome and nothing on top, in the middle of an empty rocky desert, the tiny runner staggering toward it.",
+   "at": 23.52,
+   "caption": "ضريح وسط الخلا"
+  },
+  {
+   "out": "concepts/C1_r2/work/n13.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "Inside a bare dark mud-brick room with plain walls and nothing on them, bats hanging from the wooden ceiling beams, the runner reaching up quietly to grab one.",
+   "at": 27.08,
+   "caption": "الطوبات الطايرين"
+  },
+  {
+   "out": "concepts/C1_r2/work/n14.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner lunging to catch a lizard between desert rocks, desperate and hungry.",
+   "at": 30.92,
+   "caption": "الحناش والسحالي"
+  },
+  {
+   "out": "concepts/C1_r2/work/n15.png",
+   "chars": [
+    "MAURO",
+    "GIRL"
+   ],
+   "scene": "A young Tuareg girl herding goats near a small oasis stops, surprised, as she finds the exhausted runner lying on the sand.",
+   "at": 34.8,
+   "caption": "فالنهار الثامن"
+  },
+  {
+   "out": "concepts/C1_r2/work/n16.png",
+   "chars": [
+    "MAURO",
+    "GRAN"
+   ],
+   "scene": "Inside a Tuareg tent camp, an elderly Tuareg woman pours mint tea from a teapot for the weak, sunburnt runner, goat milk in a bowl.",
+   "at": 38.08,
+   "caption": "أتاي وحليب الماعز"
+  },
+  {
+   "out": "concepts/C1_r2/work/n17.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The weak runner carried on a camel across the desert toward a small village of mud houses, guided by nomads.",
+   "at": 41.24,
+   "caption": "دخل للدزاير"
+  },
+  {
+   "out": "concepts/C1_r2/work/n18.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "In a simple military hospital room, the runner very thin and bony lying in bed with a drip, a doctor examining him.",
+   "at": 43.44,
+   "caption": "نقص خمستاش كيلو"
+  },
+  {
+   "out": "concepts/C1_r2/work/n19.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "Years later, the same runner running again in the desert race, strong and determined, dunes and other racers behind him.",
+   "at": 47.32,
+   "caption": "رجع يجري"
+  },
+  {
+   "out": "concepts/C1_r2/work/n20.png",
+   "chars": [
+    "MAURO"
+   ],
+   "scene": "The runner standing on top of a dune at sunset, looking straight at the viewer, calm and proud.",
+   "at": 50.52,
+   "caption": "واش كنتي ترجع؟"
+  }
+ ]
+}

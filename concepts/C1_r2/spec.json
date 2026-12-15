@@ -1,0 +1,118 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C1_r2/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "تسعيام تالف فالصحرا",
+ "pieces": [
+  [
+   0,
+   52.27
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n1.png",
+   "caption": "تسعيام تالف"
+  },
+  {
+   "at": 2.72,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n2.png",
+   "caption": "وباش يعيش…"
+  },
+  {
+   "at": 5.16,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n3.png",
+   "caption": "عام أربعة وتسعين"
+  },
+  {
+   "at": 7.0,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n4.png",
+   "caption": "بوليسي طالياني"
+  },
+  {
+   "at": 8.92,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n5.png",
+   "caption": "ثمنية وثلاثين عام"
+  },
+  {
+   "at": 10.36,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n6.png",
+   "caption": "ماراطون الرمال"
+  },
+  {
+   "at": 11.92,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n7.png",
+   "caption": "ميتين وخمسين كيلومتر"
+  },
+  {
+   "at": 14.4,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n8.png",
+   "caption": "عاصفة ديال الرملة"
+  },
+  {
+   "at": 17.16,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n9.png",
+   "caption": "ما بقا كيشوف والو"
+  },
+  {
+   "at": 18.48,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n10.png",
+   "caption": "الطريق ما بقاتش"
+  },
+  {
+   "at": 20.64,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n11.png",
+   "caption": "الما سالا"
+  },
+  {
+   "at": 23.52,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n12.png",
+   "caption": "ضريح وسط الخلا"
+  },
+  {
+   "at": 27.08,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n13.png",
+   "caption": "الطوبات الطايرين"
+  },
+  {
+   "at": 30.92,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n14.png",
+   "caption": "الحناش والسحالي"
+  },
+  {
+   "at": 34.8,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n15.png",
+   "caption": "فالنهار الثامن"
+  },
+  {
+   "at": 38.08,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n16.png",
+   "caption": "أتاي وحليب الماعز"
+  },
+  {
+   "at": 41.24,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n17.png",
+   "caption": "دخل للدزاير"
+  },
+  {
+   "at": 43.44,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n18.png",
+   "caption": "نقص خمستاش كيلو"
+  },
+  {
+   "at": 47.32,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n19.png",
+   "caption": "رجع يجري"
+  },
+  {
+   "at": 50.52,
+   "image": "/home/claude/ilal-reels/concepts/C1_r2/work/n20.png",
+   "caption": "واش كنتي ترجع؟"
+  }
+ ],
+ "music": "music/suspense_3.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C1_r2/work/reel.mp4"
+}

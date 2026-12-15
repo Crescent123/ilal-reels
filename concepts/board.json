@@ -5,7 +5,7 @@
   {
    "id": "C1",
    "name": "True stories / mini-docs",
-   "status": "making",
+   "status": "testing",
    "reels": [
     {
      "k": 1,
@@ -22,8 +22,11 @@
     {
      "k": 2,
      "subject": "Mauro Prosperi lost 9 days in the Moroccan Sahara (Marathon des Sables 1994)",
-     "status": "making",
-     "date": "2026-12-14T23:45Z"
+     "status": "queued",
+     "date": "2026-12-14T23:45Z",
+     "file": "1797293024_concept_C1_r2_prosperi.mp4",
+     "seconds": 56.3,
+     "credits": 373
     },
     {
      "k": 3,
