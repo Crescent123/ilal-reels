@@ -15104,5 +15104,43 @@
   "concept": "C1",
   "test": "concept",
   "made": "2026-12-15"
+ },
+ "1797307238_story_s10_REZDGMQeWGA_m1.mp4": {
+  "story": "REZDGMQeWGA",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.27,
+  "ws": 8,
+  "ws_why": "+3 mom's odd act (suspicious stare), +1 question, +1 secret, +2 aimed at him, +1 علاش; look = vague (0)",
+  "title": "علاش كانت ماما كتشوف فيا هكاك؟",
+  "pieces": [
+   [
+    781.68,
+    806.82
+   ]
+  ],
+  "note": "maker A 15 Dec: one piece 781.68-806.82 (25.3 s voice): he decides to pawn mom's gold at the derb jeweler to bet, sneaks it from the room, mom asks 'why in a hurry?', keeps staring, he feels she knows - cut before the jeweler. No names. 7 scenes, fast open, suspense_2.",
+  "made": "2026-12-15T04:01:44Z"
  }
 }
