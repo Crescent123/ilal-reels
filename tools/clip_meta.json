@@ -15055,5 +15055,45 @@
   "concept": "C1",
   "test": "concept",
   "made": "2026-12-15"
+ },
+ "1797292889_story_s7_TAj4X_mPBLw_m4_f.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 4,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.9,
+  "ws": 9,
+  "ws_why": "+3 mom's act, +2 winner story, +1 question, +2 aimed at him (beats him again), +1 علاش, +2 visible (slipper); -2 family conflict",
+  "title": "علاش ضربتني ماما مرة تانية؟",
+  "pieces": [
+   [
+    520.02,
+    545.92
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "maker A 15 Dec, lab (H17 follow slide): one piece 520.02-545.92 (25.9 s voice), follows m11: the buyer already sold the phone that morning, he goes home, says no, mom beats him again; the phone was expensive, mom wanted to buy a new one to return to its owner but they couldn't. Ends before how they paid it back. No names. Was a skipped conflict moment (k4), now made.",
+  "made": "2026-12-15T00:04:02Z"
  }
 }

@@ -8768,13 +8768,15 @@
    },
    {
     "k": 4,
-    "start": 520.0,
-    "end": 548.8,
+    "start": 520.02,
+    "end": 545.92,
     "type": "conflict",
     "score": 7,
-    "hook": "",
-    "status": "skip",
-    "why": "follows the first clip directly (needs it: the sold phone)"
+    "hook": "علاش ضربتني ماما مرة تانية؟",
+    "status": "queued",
+    "why": "follows the first clip directly (needs it: the sold phone)",
+    "date": "2026-12-15",
+    "file": "1797292889_story_s7_TAj4X_mPBLw_m4_f.mp4"
    },
    {
     "k": 5,
@@ -8853,8 +8855,7 @@
     "date": "2026-12-15",
     "file": "1797292758_story_s11_TAj4X_mPBLw_m11.mp4"
    }
-  ],
-  "reserved": "2026-12-14T23:45:58Z"
+  ]
  },
  "9zwrbtV9dMY": {
   "maker": "A",
