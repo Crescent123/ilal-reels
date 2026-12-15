@@ -42,8 +42,27 @@
   {
    "id": "C2",
    "name": "Micro-drama series",
-   "status": "todo",
-   "reels": []
+   "status": "making",
+   "reels": [
+    {
+     "k": 1,
+     "subject": "Micro-drama 'Hmat' — Mother-in-law sneaks out at 3am (part 1: Salma follows her)",
+     "status": "making",
+     "date": "2026-12-15T11:50Z"
+    },
+    {
+     "k": 2,
+     "subject": "Micro-drama 'Hmat' — part 2: the young man calls her mama, Karim sees him",
+     "status": "making",
+     "date": "2026-12-15T11:50Z"
+    },
+    {
+     "k": 3,
+     "subject": "Micro-drama 'Hmat' — part 3: the hidden son Youssef, 30-year secret",
+     "status": "making",
+     "date": "2026-12-15T11:50Z"
+    }
+   ]
   },
   {
    "id": "C3",
