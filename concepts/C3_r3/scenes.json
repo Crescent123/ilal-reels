@@ -1,0 +1,163 @@
+{
+ "chars": {
+  "WORKER": "a Moroccan factory worker in his twenties with short curly black hair wearing a dark blue work uniform with orange reflective stripes and safety glasses on his forehead"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C3_r3/work/n1.png",
+   "chars": [],
+   "scene": "Dramatic: a shiny new compact family car bursting out of a giant factory gate in a cloud of light, a Moroccan flag-red and green sunset sky behind, no logos.",
+   "ph": 0,
+   "frac": 0,
+   "caption": "كتصنع فالمغرب",
+   "at": 0
+  },
+  {
+   "out": "concepts/C3_r3/work/n2.png",
+   "chars": [],
+   "scene": "A busy European city street full of identical small compact hatchback cars, rain and lights, no logos or readable plates.",
+   "ph": 0,
+   "frac": 0.5,
+   "caption": "الأكثر مبيعا",
+   "at": 1.48
+  },
+  {
+   "out": "concepts/C3_r3/work/n3.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "Inside a huge modern car assembly line: orange robots welding car bodies with sparks flying, the worker inspecting a car door.",
+   "ph": 1,
+   "frac": 0,
+   "caption": "معمل حدا طنجة",
+   "at": 3.72
+  },
+  {
+   "out": "concepts/C3_r3/work/n4.png",
+   "chars": [],
+   "scene": "An empty dry field near the sea with only goats and a dirt road, Tangier hills in the background, before any factory.",
+   "ph": 2,
+   "frac": 0,
+   "caption": "كانت والو",
+   "at": 7.16
+  },
+  {
+   "out": "concepts/C3_r3/work/n13.png",
+   "chars": [],
+   "scene": "An old small Moroccan workshop with a single mechanic fixing an old car by hand, dusty tools, nothing industrial.",
+   "ph": 2,
+   "frac": 0.5,
+   "caption": "قبل عشرين عام",
+   "at": 9.12
+  },
+  {
+   "out": "concepts/C3_r3/work/n5.png",
+   "chars": [],
+   "scene": "The opening day of a gigantic new factory near Tangier, rows of new cars lined up, workers in blue uniforms cheering, flags waving, no text.",
+   "ph": 3,
+   "frac": 0,
+   "caption": "ألفين وطناش",
+   "at": 11.76
+  },
+  {
+   "out": "concepts/C3_r3/work/n14.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The worker on his first day walking through the gigantic entrance hall of a brand new car factory, looking up amazed at the robots and conveyor belts.",
+   "ph": 3,
+   "frac": 0.5,
+   "caption": "تحل المعمل",
+   "at": 13.52
+  },
+  {
+   "out": "concepts/C3_r3/work/n6.png",
+   "chars": [],
+   "scene": "A map of Africa drawn as a glowing illustration with a huge stack of cars rising from Morocco's north, like a trophy, no text on map.",
+   "ph": 4,
+   "frac": 0,
+   "caption": "الأولى فإفريقيا",
+   "at": 15.16
+  },
+  {
+   "out": "concepts/C3_r3/work/n7.png",
+   "chars": [],
+   "scene": "An endless parking lot of thousands of new cars seen from above, in neat colorful rows to the horizon.",
+   "ph": 5,
+   "frac": 0,
+   "caption": "سبعمية ألف",
+   "at": 19.68
+  },
+  {
+   "out": "concepts/C3_r3/work/n8.png",
+   "chars": [],
+   "scene": "Giant car carrier ship at a Mediterranean port, cars driving up the ramp, while far away smaller ships sail, cranes everywhere, no text.",
+   "ph": 6,
+   "frac": 0,
+   "caption": "كثر من الصين",
+   "at": 22.44
+  },
+  {
+   "out": "concepts/C3_r3/work/n9.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "A huge crowd of factory workers in blue uniforms coming out of a factory gate at shift change, the worker in front smiling with his lunchbox.",
+   "ph": 7,
+   "frac": 0,
+   "caption": "ميتين وعشرين ألف",
+   "at": 26.48
+  },
+  {
+   "out": "concepts/C3_r3/work/n10.png",
+   "chars": [],
+   "scene": "A long freight train loaded with two-level wagons full of new cars racing along the coast toward a giant port with cranes, motion blur.",
+   "ph": 8,
+   "frac": 0,
+   "caption": "قطار السلعة",
+   "at": 31.48
+  },
+  {
+   "out": "concepts/C3_r3/work/n15.png",
+   "chars": [],
+   "scene": "Close-up of rows of new cars being driven one by one onto a huge ship at night at Tanger Med port, bright floodlights, workers waving them in.",
+   "ph": 8,
+   "frac": 0.5,
+   "caption": "من المعمل للمرسى",
+   "at": 33.84
+  },
+  {
+   "out": "concepts/C3_r3/work/n11.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The worker sitting on a bench outside the factory at night, counting a few banknotes in his hand, a worried thoughtful face.",
+   "ph": 9,
+   "frac": 0,
+   "caption": "ربع السميك",
+   "at": 36.44
+  },
+  {
+   "out": "concepts/C3_r3/work/n16.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The worker in a small rented room looking at his phone and bills on a table, his wife next to him, a calculator, modest home.",
+   "ph": 9,
+   "frac": 0.5,
+   "caption": "الخلصة قليلة",
+   "at": 38.32
+  },
+  {
+   "out": "concepts/C3_r3/work/n12.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "Split image: on one side the worker proudly next to a shiny new car, on the other side tired worker under factory lights, a balance scale in the middle.",
+   "ph": 10,
+   "frac": 0,
+   "caption": "نجاح ولا خدمة رخيصة؟",
+   "at": 40.44
+  }
+ ]
+}

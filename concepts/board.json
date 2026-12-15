@@ -102,8 +102,12 @@
     {
      "k": 3,
      "subject": "How Morocco became Africa's biggest car industry (Renault Tangier)",
-     "status": "making",
-     "date": "2026-12-15T23:55Z"
+     "status": "queued",
+     "date": "2026-12-15T23:55Z",
+     "file": "1797379165_concept_C3_r3_tanger_cars.mp4",
+     "seconds": 44.59,
+     "credits": 316,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json"
     }
    ]
   },

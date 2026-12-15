@@ -1,0 +1,98 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C3_r3/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "المغرب كيصنع الطوموبيلات؟",
+ "pieces": [
+  [
+   0,
+   44.59
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n1.png",
+   "caption": "كتصنع فالمغرب"
+  },
+  {
+   "at": 1.48,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n2.png",
+   "caption": "الأكثر مبيعا"
+  },
+  {
+   "at": 3.72,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n3.png",
+   "caption": "معمل حدا طنجة"
+  },
+  {
+   "at": 7.16,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n4.png",
+   "caption": "كانت والو"
+  },
+  {
+   "at": 9.12,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n13.png",
+   "caption": "قبل عشرين عام"
+  },
+  {
+   "at": 11.76,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n5.png",
+   "caption": "ألفين وطناش"
+  },
+  {
+   "at": 13.52,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n14.png",
+   "caption": "تحل المعمل"
+  },
+  {
+   "at": 15.16,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n6.png",
+   "caption": "الأولى فإفريقيا"
+  },
+  {
+   "at": 19.68,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n7.png",
+   "caption": "سبعمية ألف"
+  },
+  {
+   "at": 22.44,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n8.png",
+   "caption": "كثر من الصين"
+  },
+  {
+   "at": 26.48,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n9.png",
+   "caption": "ميتين وعشرين ألف"
+  },
+  {
+   "at": 31.48,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n10.png",
+   "caption": "قطار السلعة"
+  },
+  {
+   "at": 33.84,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n15.png",
+   "caption": "من المعمل للمرسى"
+  },
+  {
+   "at": 36.44,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n11.png",
+   "caption": "ربع السميك"
+  },
+  {
+   "at": 38.32,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n16.png",
+   "caption": "الخلصة قليلة"
+  },
+  {
+   "at": 40.44,
+   "image": "/home/claude/ilal-reels/concepts/C3_r3/work/n12.png",
+   "caption": "نجاح ولا خدمة رخيصة؟"
+  }
+ ],
+ "music": "music/suspense_1.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C3_r3/work/reel.mp4"
+}
