@@ -81,8 +81,27 @@
   {
    "id": "C3",
    "name": "Money & business stories",
-   "status": "todo",
-   "reels": []
+   "status": "making",
+   "reels": [
+    {
+     "k": 1,
+     "subject": "Miloud Chaabi: runaway shepherd boy to Ynna Holding billionaire",
+     "status": "making",
+     "date": "2026-12-15T23:55Z"
+    },
+    {
+     "k": 2,
+     "subject": "Amancio Ortega: tailor's shop boy at 14 to Zara founder",
+     "status": "making",
+     "date": "2026-12-15T23:55Z"
+    },
+    {
+     "k": 3,
+     "subject": "How Morocco became Africa's biggest car industry (Renault Tangier)",
+     "status": "making",
+     "date": "2026-12-15T23:55Z"
+    }
+   ]
   },
   {
    "id": "C4",
