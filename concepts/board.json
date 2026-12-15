@@ -42,7 +42,7 @@
   {
    "id": "C2",
    "name": "Micro-drama series",
-   "status": "making",
+   "status": "testing",
    "reels": [
     {
      "k": 1,
@@ -67,8 +67,12 @@
     {
      "k": 3,
      "subject": "Micro-drama 'Hmat' — part 3: the hidden son Youssef, 30-year secret",
-     "status": "making",
-     "date": "2026-12-15T11:50Z"
+     "status": "queued",
+     "date": "2026-12-15T11:50Z",
+     "file": "1797336102_concept_C2_r3_hmat_p3.mp4",
+     "seconds": 48.26,
+     "credits": 297,
+     "note": "original fiction; same flow NPSTGxb4XMLne2iajpEo"
     }
    ]
   },

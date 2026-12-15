@@ -1,0 +1,99 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C2_r3/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "السر اللي خبات ثلاثين عام",
+ "pieces": [
+  [
+   0,
+   44.28
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n1.png",
+   "caption": "كيعيط ليها ماما"
+  },
+  {
+   "at": 2.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n2.png",
+   "caption": "كيشبه ليه"
+  },
+  {
+   "at": 5.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n3.png",
+   "caption": "بكات…"
+  },
+  {
+   "at": 7.5,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n4.png",
+   "caption": "هادا خوك… يوسف"
+  },
+  {
+   "at": 9.6,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n5.png",
+   "caption": "كنت صغيرة"
+  },
+  {
+   "at": 11.36,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n6.png",
+   "caption": "طلقوني"
+  },
+  {
+   "at": 13.76,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n7.png",
+   "caption": "داو مني الولد"
+  },
+  {
+   "at": 17.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n8.png",
+   "caption": "ثلاثين عام"
+  },
+  {
+   "at": 20.32,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n9.png",
+   "caption": "مريض… وبوحدو"
+  },
+  {
+   "at": 24.36,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n10.png",
+   "caption": "الماكلة فالليل"
+  },
+  {
+   "at": 27.12,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n11.png",
+   "caption": "بعت الذهب"
+  },
+  {
+   "at": 30.08,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n12.png",
+   "caption": "كريم ساكت"
+  },
+  {
+   "at": 32.8,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n13.png",
+   "caption": "عنقو"
+  },
+  {
+   "at": 35.52,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n14.png",
+   "caption": "ما بقيتيش بوحدك"
+  },
+  {
+   "at": 39.04,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n15.png",
+   "caption": "واش عندها الحق؟"
+  },
+  {
+   "at": 41.5,
+   "image": "/home/claude/ilal-reels/concepts/C2_r3/work/n16.png",
+   "caption": "قولو لينا"
+  }
+ ],
+ "music": "music/suspense_2.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "badge": "الجزء 3",
+ "out": "/home/claude/ilal-reels/concepts/C2_r3/work/reel.mp4"
+}
