@@ -1,0 +1,179 @@
+{
+ "chars": {
+  "HMAT": "a plump Moroccan woman in her late fifties with a round kind face, a maroon velvet jellaba, a white headscarf and gold bangles on her wrists",
+  "KARIM": "a Moroccan man in his early thirties with short black hair and a neat short beard, a navy blue tracksuit jacket with two white stripes on the sleeves",
+  "SALMA": "a Moroccan woman in her late twenties with long wavy dark brown hair, a mustard-yellow knit cardigan over a white top, small gold hoop earrings",
+  "YOUSSEF": "a thin, slightly pale Moroccan man in his early thirties with short black hair and a short beard, the same face as KARIM, wearing a worn grey wool sweater"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C2_r1/work/n1.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "Night, 3 a.m. in a dark Casablanca apartment: the older woman, lit only by moonlight, slowly turning the key of the front door with one hand, a big heavy straw basket on her other arm, looking back over her shoulder with a nervous secretive expression.",
+   "at": 0,
+   "caption": "الثلاثة ديال الصباح"
+  },
+  {
+   "out": "concepts/C2_r1/work/n2.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman tiptoeing out of an apartment building door into a dark empty street at night, holding a big covered straw basket, streetlight casting long shadows.",
+   "at": 2.5,
+   "caption": "كتخرج بشوية"
+  },
+  {
+   "out": "concepts/C2_r1/work/n3.png",
+   "chars": [
+    "SALMA",
+    "KARIM"
+   ],
+   "scene": "A happy young couple laughing together on a sofa in a modest Moroccan living room with patterned cushions, a framed wedding photo on the wall behind them.",
+   "at": 5.0,
+   "caption": "عام مزوجين"
+  },
+  {
+   "out": "concepts/C2_r1/work/n4.png",
+   "chars": [
+    "SALMA",
+    "KARIM",
+    "HMAT"
+   ],
+   "scene": "A Moroccan family dinner around a low round table: the young couple and the older woman sharing a tagine, the older woman serving bread with a warm smile.",
+   "at": 7.0,
+   "caption": "فدار وحدة فكازا"
+  },
+  {
+   "out": "concepts/C2_r1/work/n5.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Close-up: the young woman lying in bed in the dark, eyes suddenly wide open, lifting her head from the pillow, listening to a sound; a glowing digital clock nearby.",
+   "at": 9.1,
+   "caption": "سمعات الباب…"
+  },
+  {
+   "out": "concepts/C2_r1/work/n6.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman peeking through a half-open curtain at the dark street below at night, curious and puzzled.",
+   "at": 10.7,
+   "caption": "خرجات تشم الهوا؟"
+  },
+  {
+   "out": "concepts/C2_r1/work/n7.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman standing in a dark hallway at night staring at the front door, an old wall clock with hands at three o'clock in the foreground.",
+   "at": 12.6,
+   "caption": "ديما نفس الساعة"
+  },
+  {
+   "out": "concepts/C2_r1/work/n8.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman struggling to carry a big heavy straw basket covered with a cloth down a dark staircase at night, bread loaves sticking out.",
+   "at": 16.4,
+   "caption": "قفة كبيرة"
+  },
+  {
+   "out": "concepts/C2_r1/work/n9.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "Blue dawn light: the older woman quietly coming back through the front door, empty-handed, no basket, glancing around to check nobody saw her.",
+   "at": 18.2,
+   "caption": "ترجع بلا بيها"
+  },
+  {
+   "out": "concepts/C2_r1/work/n10.png",
+   "chars": [
+    "SALMA",
+    "KARIM"
+   ],
+   "scene": "In bed at night, the husband laughing and waving his hand dismissively while his wife sits up worried, gesturing towards the door.",
+   "at": 20.1,
+   "caption": "راكي كتحلمي"
+  },
+  {
+   "out": "concepts/C2_r1/work/n11.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman lying fully awake in the dark bedroom, eyes wide open, fully dressed under the blanket, waiting tensely, her husband asleep beside her.",
+   "at": 24.6,
+   "caption": "ما نعساتش"
+  },
+  {
+   "out": "concepts/C2_r1/work/n12.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman, wearing a dark green hooded jellaba over her clothes, sneaking out of the building at night and following someone from a distance.",
+   "at": 26.7,
+   "caption": "تبعاتها"
+  },
+  {
+   "out": "concepts/C2_r1/work/n13.png",
+   "chars": [
+    "SALMA",
+    "HMAT"
+   ],
+   "scene": "Empty narrow old Casablanca alleys at night: the older woman far ahead walking fast with her basket, the young woman in a dark green hooded jellaba hiding behind a wall corner, watching.",
+   "at": 29.9,
+   "caption": "زناقي خاويين"
+  },
+  {
+   "out": "concepts/C2_r1/work/n14.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman knocking on a weathered blue wooden door of an old house in a narrow lane at night, a single bare bulb above the door.",
+   "at": 34.6,
+   "caption": "جوج دقات"
+  },
+  {
+   "out": "concepts/C2_r1/work/n15.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "Warm yellow light from an open doorway at night: a young man, face half in shadow, tenderly kissing the older woman's forehead and taking the heavy basket from her hands.",
+   "at": 36.9,
+   "caption": "باس ليها راسها"
+  },
+  {
+   "out": "concepts/C2_r1/work/n16.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "The young man in the doorway, face half in shadow, speaking softly to the older woman as he starts to close the blue door.",
+   "at": 40.3,
+   "caption": "كلمة وحدة…"
+  },
+  {
+   "out": "concepts/C2_r1/work/n17.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman in a dark green hooded jellaba hiding behind a corner at night, both hands over her mouth, frozen in shock.",
+   "at": 43.4,
+   "caption": "تجمدات فبلاصتها"
+  },
+  {
+   "out": "concepts/C2_r1/work/n18.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Extreme close-up of the young woman's shocked face in the dark under her green hood, eyes wide, a tear forming.",
+   "at": 45.4,
+   "caption": "شنو قال ليها؟"
+  }
+ ]
+}

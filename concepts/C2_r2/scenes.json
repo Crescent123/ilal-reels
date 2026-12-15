@@ -1,0 +1,174 @@
+{
+ "chars": {
+  "HMAT": "a plump Moroccan woman in her late fifties with a round kind face, a maroon velvet jellaba, a white headscarf and gold bangles on her wrists",
+  "KARIM": "a Moroccan man in his early thirties with short black hair and a neat short beard, a navy blue tracksuit jacket with two white stripes on the sleeves",
+  "SALMA": "a Moroccan woman in her late twenties with long wavy dark brown hair, a mustard-yellow knit cardigan over a white top, small gold hoop earrings",
+  "YOUSSEF": "a thin, slightly pale Moroccan man in his early thirties with short black hair and a short beard, the same face as KARIM, wearing a worn grey wool sweater"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C2_r2/work/n1.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Night, a narrow old alley: the young woman in a dark green hooded jellaba pressed against a wall, both hands over her mouth in shock, staring at something across the lane.",
+   "at": 0,
+   "caption": "الثلاثة ديال الليل"
+  },
+  {
+   "out": "concepts/C2_r2/work/n2.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "Warm yellow light from a blue wooden doorway at night: a young man tenderly kissing the older woman's forehead, she holds his face lovingly.",
+   "at": 2.48,
+   "caption": "شاب كيبوس راسها"
+  },
+  {
+   "out": "concepts/C2_r2/work/n3.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "The young man in the doorway smiling warmly and waving goodnight to the older woman as she walks away into the dark alley.",
+   "at": 4.36,
+   "caption": "تصبحي على خير…"
+  },
+  {
+   "out": "concepts/C2_r2/work/n4.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Extreme close-up of the young woman's face, eyes wide with disbelief, mouth open, under her green hood at night.",
+   "at": 7.52,
+   "caption": "ماما؟!"
+  },
+  {
+   "out": "concepts/C2_r2/work/n5.png",
+   "chars": [
+    "HMAT",
+    "KARIM"
+   ],
+   "scene": "An old framed family photo on a shelf: the older woman, younger, holding a single little boy on her lap, lit by a dim lamp.",
+   "at": 9.12,
+   "caption": "الولد الوحيد"
+  },
+  {
+   "out": "concepts/C2_r2/work/n6.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "The young woman in a dark green hooded jellaba running fast through an empty alley at night, panicked, her jellaba flying.",
+   "at": 10.84,
+   "caption": "رجعات جارية"
+  },
+  {
+   "out": "concepts/C2_r2/work/n7.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "Bright morning in a Moroccan kitchen: the older woman smiling innocently, pouring mint tea from high and setting out msemen on a tray, as if nothing happened.",
+   "at": 14.0,
+   "caption": "بحال يلا والو"
+  },
+  {
+   "out": "concepts/C2_r2/work/n8.png",
+   "chars": [
+    "SALMA",
+    "KARIM"
+   ],
+   "scene": "In a bedroom, the husband angry, pointing a finger at his wife and shouting, she stands with her arms out pleading.",
+   "at": 17.28,
+   "caption": "تفرقيني مع مي؟"
+  },
+  {
+   "out": "concepts/C2_r2/work/n9.png",
+   "chars": [
+    "SALMA",
+    "KARIM"
+   ],
+   "scene": "The young woman firmly grabbing her husband's arm, looking straight into his eyes with determination.",
+   "at": 21.92,
+   "caption": "شوف بعينيك"
+  },
+  {
+   "out": "concepts/C2_r2/work/n10.png",
+   "chars": [
+    "SALMA",
+    "KARIM",
+    "HMAT"
+   ],
+   "scene": "3 a.m.: the couple hiding in a dark hallway watching the older woman slip out of the front door with her big straw basket.",
+   "at": 25.76,
+   "caption": "مع الثلاثة…"
+  },
+  {
+   "out": "concepts/C2_r2/work/n11.png",
+   "chars": [
+    "SALMA",
+    "KARIM"
+   ],
+   "scene": "The couple sneaking through empty narrow alleys at night, the husband in front, the wife in a dark green hooded jellaba behind him.",
+   "at": 29.12,
+   "caption": "تبعوها"
+  },
+  {
+   "out": "concepts/C2_r2/work/n12.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "A young man opening a weathered blue wooden door, warm light spilling out onto the dark lane, his face now fully visible.",
+   "at": 31.52,
+   "caption": "خرج الشاب"
+  },
+  {
+   "out": "concepts/C2_r2/work/n13.png",
+   "chars": [
+    "KARIM"
+   ],
+   "scene": "Close-up of the husband's face hiding behind a wall at night, eyes wide, completely stunned.",
+   "at": 33.84,
+   "caption": "كريم تصدم"
+  },
+  {
+   "out": "concepts/C2_r2/work/n14.png",
+   "chars": [
+    "KARIM",
+    "YOUSSEF"
+   ],
+   "scene": "Two men's faces side by side in dramatic night light, the same eyes and the same face, like mirror images, one in a navy tracksuit jacket, one in a grey sweater.",
+   "at": 35.96,
+   "caption": "نفس الوجه"
+  },
+  {
+   "out": "concepts/C2_r2/work/n15.png",
+   "chars": [
+    "KARIM",
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "The husband stepping out of the shadows into the light of the doorway, angry and hurt, confronting his mother and the young man.",
+   "at": 37.84,
+   "caption": "شكون هادا؟"
+  },
+  {
+   "out": "concepts/C2_r2/work/n16.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The big straw basket falling from the older woman's hands, bread, oranges and a pot spilling on the ground, her hands trembling.",
+   "at": 41.8,
+   "caption": "طاحت القفة"
+  },
+  {
+   "out": "concepts/C2_r2/work/n17.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "Close-up of the older woman's face at night in the doorway light, tears running down, about to confess.",
+   "at": 43.88,
+   "caption": "جملة وحدة…"
+  }
+ ]
+}

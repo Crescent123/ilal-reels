@@ -1,0 +1,160 @@
+{
+ "chars": {
+  "HMAT": "a plump Moroccan woman in her late fifties with a round kind face, a maroon velvet jellaba, a white headscarf and gold bangles on her wrists",
+  "KARIM": "a Moroccan man in his early thirties with short black hair and a neat short beard, a navy blue tracksuit jacket with two white stripes on the sleeves",
+  "SALMA": "a Moroccan woman in her late twenties with long wavy dark brown hair, a mustard-yellow knit cardigan over a white top, small gold hoop earrings",
+  "YOUSSEF": "a thin, slightly pale Moroccan man in his early thirties with short black hair and a short beard, the same face as KARIM, wearing a worn grey wool sweater"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C2_r3/work/n1.png",
+   "chars": [
+    "HMAT",
+    "KARIM",
+    "YOUSSEF"
+   ],
+   "scene": "Night at a blue wooden doorway: the older woman crying between two young men who look exactly alike, one angry in a navy tracksuit jacket, one pale in a grey sweater.",
+   "at": 0,
+   "caption": "كيعيط ليها ماما"
+  },
+  {
+   "out": "concepts/C2_r3/work/n2.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "Close-up of the pale young man in the doorway light, looking down sadly, the same face as his brother.",
+   "at": 2.4,
+   "caption": "كيشبه ليه"
+  },
+  {
+   "out": "concepts/C2_r3/work/n3.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman breaking into tears, hand on her chest, looking at her son at night.",
+   "at": 5.4,
+   "caption": "بكات…"
+  },
+  {
+   "out": "concepts/C2_r3/work/n4.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF",
+    "KARIM"
+   ],
+   "scene": "The older woman holding the pale young man's shoulders and presenting him to her other son, crying.",
+   "at": 7.5,
+   "caption": "هادا خوك… يوسف"
+  },
+  {
+   "out": "concepts/C2_r3/work/n5.png",
+   "chars": [],
+   "scene": "Sepia-toned flashback: a very young Moroccan bride in a traditional caftan sitting alone in an old house, looking sad and lost.",
+   "at": 9.6,
+   "caption": "كنت صغيرة"
+  },
+  {
+   "out": "concepts/C2_r3/work/n6.png",
+   "chars": [],
+   "scene": "Sepia-toned flashback: the young woman in a simple dress crying, holding a baby tightly, an old suitcase at her feet in a doorway.",
+   "at": 11.36,
+   "caption": "طلقوني"
+  },
+  {
+   "out": "concepts/C2_r3/work/n7.png",
+   "chars": [],
+   "scene": "Sepia-toned flashback: stern older men and a woman taking a crying baby out of the arms of a sobbing young mother who reaches out desperately.",
+   "at": 13.76,
+   "caption": "داو مني الولد"
+  },
+  {
+   "out": "concepts/C2_r3/work/n8.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman over the years, holding an old faded baby photo, asking people in a busy street, tired and hopeful.",
+   "at": 17.4,
+   "caption": "ثلاثين عام"
+  },
+  {
+   "out": "concepts/C2_r3/work/n9.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "The pale young man sitting alone in a hospital dialysis chair, tubes connected to his arm, staring at the empty chair beside him.",
+   "at": 20.32,
+   "caption": "مريض… وبوحدو"
+  },
+  {
+   "out": "concepts/C2_r3/work/n10.png",
+   "chars": [
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "At night in a small bare room, the older woman unpacking a warm tagine and bread from her basket for the pale young man sitting on a bed.",
+   "at": 24.36,
+   "caption": "الماكلة فالليل"
+  },
+  {
+   "out": "concepts/C2_r3/work/n11.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman at a jeweller's counter, sliding off her gold bangles one by one and handing them over, her eyes sad but determined.",
+   "at": 27.12,
+   "caption": "بعت الذهب"
+  },
+  {
+   "out": "concepts/C2_r3/work/n12.png",
+   "chars": [
+    "KARIM",
+    "SALMA"
+   ],
+   "scene": "The husband standing silent and frozen in the night lane, jaw clenched, his wife in a dark green hooded jellaba watching his face anxiously.",
+   "at": 30.08,
+   "caption": "كريم ساكت"
+  },
+  {
+   "out": "concepts/C2_r3/work/n13.png",
+   "chars": [
+    "KARIM",
+    "YOUSSEF"
+   ],
+   "scene": "The husband suddenly hugging the pale young man tightly in the doorway light, both men emotional.",
+   "at": 32.8,
+   "caption": "عنقو"
+  },
+  {
+   "out": "concepts/C2_r3/work/n14.png",
+   "chars": [
+    "KARIM",
+    "YOUSSEF",
+    "HMAT"
+   ],
+   "scene": "The two brothers side by side, the husband's hand on his brother's shoulder, smiling through tears, their mother crying with joy behind them.",
+   "at": 35.52,
+   "caption": "ما بقيتيش بوحدك"
+  },
+  {
+   "out": "concepts/C2_r3/work/n15.png",
+   "chars": [
+    "HMAT"
+   ],
+   "scene": "The older woman sitting alone at home holding her empty straw basket in her lap, thoughtful and torn, lit by a single lamp.",
+   "at": 39.04,
+   "caption": "واش عندها الحق؟"
+  },
+  {
+   "out": "concepts/C2_r3/work/n16.png",
+   "chars": [
+    "SALMA",
+    "KARIM",
+    "HMAT",
+    "YOUSSEF"
+   ],
+   "scene": "The whole family sitting together around a low table drinking mint tea in a modest Moroccan living room, the pale young man now among them.",
+   "at": 41.5,
+   "caption": "قولو لينا"
+  }
+ ]
+}
