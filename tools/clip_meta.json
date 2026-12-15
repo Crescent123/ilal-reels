@@ -15385,5 +15385,42 @@
     565.55
    ]
   ]
+ },
+ "1797356436_story_s10_lCzehIOldVQ_m18.mp4": {
+  "story": "lCzehIOldVQ",
+  "moment": 18,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 9,
+  "ws_why": "+3 cousin staying in the house (H18), +2 winner story, +1 question, +1 secret, +2 hides something from the narrator when they are alone; act vague 0",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 45.49,
+  "made": "2026-12-15T17:42:52Z",
+  "maker": "B",
+  "title": "شنو خبات عليا بنت خالتي؟",
+  "pieces": [
+   [
+    893.55,
+    938.7
+   ]
+  ]
  }
 }
