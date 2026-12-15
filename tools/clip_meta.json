@@ -15572,5 +15572,44 @@
     205.8
    ]
   ]
+ },
+ "1797371226_story_s13_QsFt2jlcuHs_m3_f.mp4": {
+  "story": "QsFt2jlcuHs",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 5,
+  "ws_why": "+3 the bride (house woman), +1 question, +2 visible (grabs his collar, throws him out), +1 علاش, -2 marital conflict; aimed at her husband, not the narrator",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 22.08,
+  "made": "2026-12-15T21:48:13Z",
+  "maker": "B",
+  "title": "علاش طردات العروسة راجلها من الدار؟",
+  "pieces": [
+   [
+    228.15,
+    250.05
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17"
  }
 }
