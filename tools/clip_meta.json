@@ -15461,5 +15461,42 @@
   ],
   "cta": "follow",
   "test": "H17"
+ },
+ "1797364290_story_s11_REZDGMQeWGA_m5.mp4": {
+  "story": "REZDGMQeWGA",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+3 mom (family woman), +1 question, +1 علاش, +2 visible act (cries in front of him), +2 aimed at narrator, -2 family-conflict; narrator's own gambling (T2=0)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 52.35,
+  "made": "2026-12-15T19:54:59Z",
+  "maker": "A",
+  "title": "علاش بكات ماما قدامي؟",
+  "pieces": [
+   [
+    1006.85,
+    1058.95
+   ]
+  ]
  }
 }

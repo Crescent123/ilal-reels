@@ -9908,13 +9908,15 @@
    },
    {
     "k": 5,
-    "start": 1007.0,
-    "end": 1060.0,
+    "start": 1006.85,
+    "end": 1058.95,
     "type": "conflict",
     "score": 7,
     "hook": "علاش بكات ماما قدامي؟",
-    "status": "todo",
-    "why": "dad/mom confront him, mom cries: \"never steal from your mother for haram\" - reveal of m3, family conflict; could be a long cut later"
+    "status": "queued",
+    "why": "dad/mom confront him, mom cries: \"never steal from your mother for haram\" - reveal of m3, family conflict; could be a long cut later",
+    "date": "2026-12-15",
+    "file": "1797364290_story_s11_REZDGMQeWGA_m5.mp4"
    }
   ],
   "reserved": "2026-12-15T19:42:44Z",
