@@ -15535,5 +15535,42 @@
     128.62
    ]
   ]
+ },
+ "1797371151_story_s14_QsFt2jlcuHs_m2.mp4": {
+  "story": "QsFt2jlcuHs",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 8,
+  "ws_why": "+3 the bride (house woman) acting strangely, +1 question, +1 secret, +2 visible (winks with one eye, jumps out of the wardrobe), +1 علاش; aimed at her husband, not the narrator",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 50.96,
+  "made": "2026-12-15T21:46:59Z",
+  "maker": "B",
+  "title": "علاش العروسة كتغمز لراجلها بعين وحدة؟",
+  "pieces": [
+   [
+    155.15,
+    205.8
+   ]
+  ]
  }
 }
