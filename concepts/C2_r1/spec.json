@@ -1,0 +1,109 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C2_r1/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "فين كتمشي حماتها فالليل؟",
+ "pieces": [
+  [
+   0,
+   47.57
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n1.png",
+   "caption": "الثلاثة ديال الصباح"
+  },
+  {
+   "at": 2.5,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n2.png",
+   "caption": "كتخرج بشوية"
+  },
+  {
+   "at": 5.0,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n3.png",
+   "caption": "عام مزوجين"
+  },
+  {
+   "at": 7.0,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n4.png",
+   "caption": "فدار وحدة فكازا"
+  },
+  {
+   "at": 9.1,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n5.png",
+   "caption": "سمعات الباب…"
+  },
+  {
+   "at": 10.7,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n6.png",
+   "caption": "خرجات تشم الهوا؟"
+  },
+  {
+   "at": 12.6,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n7.png",
+   "caption": "ديما نفس الساعة"
+  },
+  {
+   "at": 16.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n8.png",
+   "caption": "قفة كبيرة"
+  },
+  {
+   "at": 18.2,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n9.png",
+   "caption": "ترجع بلا بيها"
+  },
+  {
+   "at": 20.1,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n10.png",
+   "caption": "راكي كتحلمي"
+  },
+  {
+   "at": 24.6,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n11.png",
+   "caption": "ما نعساتش"
+  },
+  {
+   "at": 26.7,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n12.png",
+   "caption": "تبعاتها"
+  },
+  {
+   "at": 29.9,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n13.png",
+   "caption": "زناقي خاويين"
+  },
+  {
+   "at": 34.6,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n14.png",
+   "caption": "جوج دقات"
+  },
+  {
+   "at": 36.9,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n15.png",
+   "caption": "باس ليها راسها"
+  },
+  {
+   "at": 40.3,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n16.png",
+   "caption": "كلمة وحدة…"
+  },
+  {
+   "at": 43.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n17.png",
+   "caption": "تجمدات فبلاصتها"
+  },
+  {
+   "at": 45.4,
+   "image": "/home/claude/ilal-reels/concepts/C2_r1/work/n18.png",
+   "caption": "شنو قال ليها؟"
+  }
+ ],
+ "music": "music/suspense_4.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "badge": "الجزء 1",
+ "out": "/home/claude/ilal-reels/concepts/C2_r1/work/reel.mp4"
+}
