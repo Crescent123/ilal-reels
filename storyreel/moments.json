@@ -9780,6 +9780,40 @@
   ]
  },
  "r5ZdFsKDRCo": {
-  "reserved": "2026-12-15T01:17:47Z"
+  "mined": "2026-12-15",
+  "maker": "B",
+  "note": "B 15 Dec: coffee-shop coworker girl who is 17 when they start dating (minor), later his girlfriend who threatens suicide and frames him for 'encouraging suicide'; trading digression 497-740. Actor = minor/girlfriend, heavy (suicide) -> no usable moment (c0, T3 0, child-safety). Do not mine.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 123,
+    "end": 186,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "note": "wholesome: she asks him to cover her shift"
+   },
+   {
+    "k": 2,
+    "start": 742,
+    "end": 803,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "note": "girlfriend suicide threats"
+   },
+   {
+    "k": 3,
+    "start": 834,
+    "end": 1019,
+    "type": "secret",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "note": "girlfriend sends messages from his phone to frame him; suicide topic, gf actor"
+   }
+  ]
  }
 }
