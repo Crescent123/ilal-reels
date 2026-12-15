@@ -15348,5 +15348,42 @@
   ],
   "cta": "follow",
   "test": "H17"
+ },
+ "1797356262_story_s13_lCzehIOldVQ_m17.mp4": {
+  "story": "lCzehIOldVQ",
+  "moment": 17,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 12,
+  "ws_why": "+3 cousin staying in the house (H18), +2 winner story, +1 question, +1 secret, +2 aimed at narrator (alone with him), +1 علاش, +2 visible (short pyjama + makeup)",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 24.73,
+  "made": "2026-12-15T17:40:29Z",
+  "maker": "B",
+  "title": "علاش تزوقات بنت خالتي فالدار؟",
+  "pieces": [
+   [
+    541.0,
+    565.55
+   ]
+  ]
  }
 }
