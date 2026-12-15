@@ -15142,5 +15142,43 @@
   ],
   "note": "maker A 15 Dec: one piece 781.68-806.82 (25.3 s voice): he decides to pawn mom's gold at the derb jeweler to bet, sneaks it from the room, mom asks 'why in a hurry?', keeps staring, he feels she knows - cut before the jeweler. No names. 7 scenes, fast open, suspense_2.",
   "made": "2026-12-15T04:01:44Z"
+ },
+ "1797307306_story_s10_REZDGMQeWGA_m2.mp4": {
+  "story": "REZDGMQeWGA",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.81,
+  "ws": 5,
+  "ws_why": "+3 mom's hidden stash (family woman secret), +1 question, +1 secret",
+  "title": "شنو لقيت مخبي عند ماما؟",
+  "pieces": [
+   [
+    610.7,
+    658.26
+   ]
+  ],
+  "note": "maker A 15 Dec: one piece 610.70-658.26 (47.8 s voice): after a lost bet he waits for his parents to go out, searches the whole house, finds 2000 DH mom put aside and her gold, plans to pawn it and win it back, takes the money to bet - cut before win/loss. No names. 9 scenes, fast open, suspense_3.",
+  "made": "2026-12-15T04:02:59Z"
  }
 }
