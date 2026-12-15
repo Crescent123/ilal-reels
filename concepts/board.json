@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "max_per_day": 6,
  "concepts": [
   {
@@ -28,8 +28,11 @@
     {
      "k": 3,
      "subject": "Ibn Battuta leaves Tangier at 21, comes back 24 years later",
-     "status": "making",
-     "date": "2026-12-14T23:45Z"
+     "status": "queued",
+     "date": "2026-12-14T23:45Z",
+     "file": "1797292850_concept_C1_r3_ibnbattuta.mp4",
+     "seconds": 57.1,
+     "credits": 354
     }
    ]
   },

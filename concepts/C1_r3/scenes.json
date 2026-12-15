@@ -1,0 +1,195 @@
+{
+ "chars": {
+  "IBN": "a young Moroccan man aged 21 with a short black beard, a white turban, a cream djellaba and a brown leather satchel.",
+  "IBNOLD": "the same Moroccan man aged 45, grey-streaked beard, weathered tanned face, a faded worn cream djellaba and a white turban.",
+  "PAR": "his parents, an old Moroccan father with a white beard in a brown djellaba and a mother in a green caftan with a white headscarf."
+ },
+ "scenes": [
+  {
+   "out": "concepts/C1_r3/work/n1.png",
+   "chars": [
+    "IBN",
+    "PAR"
+   ],
+   "scene": "Dawn in the old medina of Tangier, 14th century: a young man on a donkey leaving through the city gate, looking back, his crying mother and father reaching out from a doorway.",
+   "at": 0,
+   "caption": "خرج وعندو واحد وعشرين"
+  },
+  {
+   "out": "concepts/C1_r3/work/n2.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "The same man years later, now with a grey beard and worn clothes, arriving exhausted at the old gate of Tangier, staring at it with emotion.",
+   "at": 3.92,
+   "caption": "رجع وعندو خمسة وأربعين"
+  },
+  {
+   "out": "concepts/C1_r3/work/n3.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The 14th-century port city of Tangier seen from a hill, white walls and the sea, a young traveller on a donkey on the road out.",
+   "at": 6.52,
+   "caption": "عام ألف وثلاثمية وخمسة وعشرين"
+  },
+  {
+   "out": "concepts/C1_r3/work/n4.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The young traveller riding his donkey alone on a dusty road through the North African countryside, bag on his back.",
+   "at": 8.44,
+   "caption": "خرج بوحدو"
+  },
+  {
+   "out": "concepts/C1_r3/work/n5.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "A long caravan of travellers on camels and donkeys heading east in the desert, the young man joining it.",
+   "at": 10.28,
+   "caption": "باغي يمشي للحج"
+  },
+  {
+   "out": "concepts/C1_r3/work/n6.png",
+   "chars": [
+    "PAR"
+   ],
+   "scene": "The old father and mother standing in the doorway of their Tangier house, watching the empty street where their son left.",
+   "at": 11.6,
+   "caption": "خلا باه ومو"
+  },
+  {
+   "out": "concepts/C1_r3/work/n7.png",
+   "chars": [
+    "PAR"
+   ],
+   "scene": "The mother crying, holding her son's old scarf against her chest, the father with his hand on her shoulder.",
+   "at": 13.32,
+   "caption": "ما غاديش يشوفهم"
+  },
+  {
+   "out": "concepts/C1_r3/work/n8.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The young traveller on a sailboat on the Nile with the pyramids of Egypt in the background, amazed.",
+   "at": 16.04,
+   "caption": "مصر"
+  },
+  {
+   "out": "concepts/C1_r3/work/n9.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "A huge pilgrim caravan crossing the Arabian desert at sunset, the young man on a camel.",
+   "at": 17.76,
+   "caption": "الشام ومكة"
+  },
+  {
+   "out": "concepts/C1_r3/work/n10.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The traveller in rich robes standing in the golden court of the Sultan of Delhi, elephants and guards around, being named judge.",
+   "at": 20.24,
+   "caption": "دارو قاضي"
+  },
+  {
+   "out": "concepts/C1_r3/work/n11.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "Palace guards in India grabbing the traveller by the arms and dragging him away, his face terrified.",
+   "at": 23.16,
+   "caption": "كان غادي يقتلو"
+  },
+  {
+   "out": "concepts/C1_r3/work/n12.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "Bandits on horses with swords attacking a caravan on a mountain road, the traveller thrown to the ground.",
+   "at": 24.84,
+   "caption": "شفروه وتخطف"
+  },
+  {
+   "out": "concepts/C1_r3/work/n13.png",
+   "chars": [],
+   "scene": "Two big wooden ships sinking in a violent storm in an Indian harbour at night, waves crashing, masts breaking.",
+   "at": 27.96,
+   "caption": "غرقو فالبحر"
+  },
+  {
+   "out": "concepts/C1_r3/work/n14.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The traveller on a camel crossing an endless desert, tiny under a huge sky.",
+   "at": 30.8,
+   "caption": "مية وعشرين ألف كيلومتر"
+  },
+  {
+   "out": "concepts/C1_r3/work/n15.png",
+   "chars": [
+    "IBN"
+   ],
+   "scene": "The traveller standing on the deck of an old wooden ship on a stormy sea, holding the rope.",
+   "at": 33.12,
+   "caption": "والبابور"
+  },
+  {
+   "out": "concepts/C1_r3/work/n16.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "In a Damascus market, merchants tell the grey-bearded traveller news; he freezes in shock, his hand on his chest.",
+   "at": 35.36,
+   "caption": "باه مات"
+  },
+  {
+   "out": "concepts/C1_r3/work/n17.png",
+   "chars": [],
+   "scene": "A medieval city during a plague, empty streets, people in mourning carrying wrapped bodies at a distance, dark sky, no gore.",
+   "at": 39.68,
+   "caption": "الطاعون"
+  },
+  {
+   "out": "concepts/C1_r3/work/n18.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "The grey-bearded traveller knocking at the old wooden door of his family house in Tangier, the house silent and dusty.",
+   "at": 42.64,
+   "caption": "وصل لطنجة"
+  },
+  {
+   "out": "concepts/C1_r3/work/n19.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "Inside the empty family house, the traveller finds his mother's green caftan folded on an empty bed, tears in his eyes.",
+   "at": 44.48,
+   "caption": "مو ماتت"
+  },
+  {
+   "out": "concepts/C1_r3/work/n20.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "The traveller kneeling alone at a simple grave with a plain stone in a Moroccan cemetery at sunset, head bowed.",
+   "at": 46.36,
+   "caption": "القبر ديالها"
+  },
+  {
+   "out": "concepts/C1_r3/work/n21.png",
+   "chars": [
+    "IBNOLD"
+   ],
+   "scene": "The traveller standing on the walls of Tangier looking out at the sea at dusk, looking toward the viewer.",
+   "at": 49.12,
+   "caption": "كون كنتي بلاصتو؟"
+  }
+ ]
+}

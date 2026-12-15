@@ -1,0 +1,123 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C1_r3/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "خرج من طنجة… ورجع بوحدو",
+ "pieces": [
+  [
+   0,
+   53.08
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n1.png",
+   "caption": "خرج وعندو واحد وعشرين"
+  },
+  {
+   "at": 3.92,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n2.png",
+   "caption": "رجع وعندو خمسة وأربعين"
+  },
+  {
+   "at": 6.52,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n3.png",
+   "caption": "عام ألف وثلاثمية وخمسة وعشرين"
+  },
+  {
+   "at": 8.44,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n4.png",
+   "caption": "خرج بوحدو"
+  },
+  {
+   "at": 10.28,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n5.png",
+   "caption": "باغي يمشي للحج"
+  },
+  {
+   "at": 11.6,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n6.png",
+   "caption": "خلا باه ومو"
+  },
+  {
+   "at": 13.32,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n7.png",
+   "caption": "ما غاديش يشوفهم"
+  },
+  {
+   "at": 16.04,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n8.png",
+   "caption": "مصر"
+  },
+  {
+   "at": 17.76,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n9.png",
+   "caption": "الشام ومكة"
+  },
+  {
+   "at": 20.24,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n10.png",
+   "caption": "دارو قاضي"
+  },
+  {
+   "at": 23.16,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n11.png",
+   "caption": "كان غادي يقتلو"
+  },
+  {
+   "at": 24.84,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n12.png",
+   "caption": "شفروه وتخطف"
+  },
+  {
+   "at": 27.96,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n13.png",
+   "caption": "غرقو فالبحر"
+  },
+  {
+   "at": 30.8,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n14.png",
+   "caption": "مية وعشرين ألف كيلومتر"
+  },
+  {
+   "at": 33.12,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n15.png",
+   "caption": "والبابور"
+  },
+  {
+   "at": 35.36,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n16.png",
+   "caption": "باه مات"
+  },
+  {
+   "at": 39.68,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n17.png",
+   "caption": "الطاعون"
+  },
+  {
+   "at": 42.64,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n18.png",
+   "caption": "وصل لطنجة"
+  },
+  {
+   "at": 44.48,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n19.png",
+   "caption": "مو ماتت"
+  },
+  {
+   "at": 46.36,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n20.png",
+   "caption": "القبر ديالها"
+  },
+  {
+   "at": 49.12,
+   "image": "/home/claude/ilal-reels/concepts/C1_r3/work/n21.png",
+   "caption": "كون كنتي بلاصتو؟"
+  }
+ ],
+ "music": "music/suspense_4.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C1_r3/work/reel.mp4"
+}
