@@ -15012,5 +15012,43 @@
   "note": "maker B 14 Dec, lab (H17 follow slide): one piece 307.2-331.95 (25.3 s voice): he tells his friend she brought him an expensive brand gift, he refused, she insisted; friend teases. No names (وائل at 340, outside).",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797292758_story_s11_TAj4X_mPBLw_m11.mp4": {
+  "story": "TAj4X_mPBLw",
+  "exp2_slot": null,
+  "exp1_slot": null,
+  "maker": "A",
+  "moment": 11,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 49.24,
+  "ws": 10,
+  "ws_why": "+3 mom's act (family woman), +2 winner story, +1 question, +1 secret (she hid money), +2 aimed at him (beats him, gives him her hidden money), +1 علاش, +2 visible (shocked, slipper, crying); -2 family conflict",
+  "title": "علاش تصدمات ماما فبيتي؟",
+  "pieces": [
+   [
+    470.78,
+    520.02
+   ]
+  ],
+  "note": "maker A 15 Dec (winner story, new cut for @_ilal_): one piece 470.78-520.02 (49.2 s voice), right after m3: mom walks in and freezes at the new clothes/phone, asks where the money came from, he confesses, she beats him, 'I work and suffer to feed you halal', orders him to return it, takes out 200 dh she had hidden and borrows more; ends as he walks crying to the buyer, before he learns it was sold. No names.",
+  "made": "2026-12-15T00:00:26Z"
  }
 }
