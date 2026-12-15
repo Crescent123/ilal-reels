@@ -1,0 +1,204 @@
+{
+ "chars": {
+  "CHAABI_BOY": "a skinny 12-year-old Moroccan village boy with short black hair, a patched brown wool djellaba with the hood down, barefoot",
+  "CHAABI": "a Moroccan man with short black hair and a thick moustache wearing a dusty white work shirt with rolled sleeves and grey trousers (young version) or, when older, a dark navy suit, white shirt and a white moustache",
+  "FATHER": "a stern rural Moroccan man in his fifties with a grey beard, a cream djellaba and a yellow turban"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C3_r1/work/n1.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "Dramatic dusk on a rocky hillside: a grey wolf running away with a sheep, the flock scattering in panic, the small boy in the foreground frozen in shock with his shepherd stick raised.",
+   "ph": 0,
+   "frac": 0,
+   "caption": "الذيب كلا حولية",
+   "at": 0
+  },
+  {
+   "out": "concepts/C3_r1/work/n2.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "Close-up of the boy's terrified face, tears in his eyes, a torn bloody wool tuft on the ground near his feet, sheep running behind him.",
+   "ph": 0,
+   "frac": 0.45,
+   "caption": "اثنا عشر عام",
+   "at": 2.16
+  },
+  {
+   "out": "concepts/C3_r1/work/n3.png",
+   "chars": [
+    "FATHER",
+    "CHAABI_BOY"
+   ],
+   "scene": "The angry father storming out of a stone village house holding a stick, shouting, while in the distance the boy runs away down the dirt path.",
+   "ph": 1,
+   "frac": 0,
+   "caption": "خاف من باه",
+   "at": 4.92
+  },
+  {
+   "out": "concepts/C3_r1/work/n4.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "The boy running alone at night along a dusty mountain road with a small cloth bundle on his back, the lights of the poor village behind him.",
+   "ph": 1,
+   "frac": 0.5,
+   "caption": "هرب من الدوار",
+   "at": 6.28
+  },
+  {
+   "out": "concepts/C3_r1/work/n5.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "Wide view of a poor village of stone houses on dry hills above the Atlantic coast near Essaouira, with the boy on a ridge looking out toward the sea and the far horizon.",
+   "ph": 2,
+   "frac": 0,
+   "caption": "ميلود الشعبي",
+   "at": 8.04
+  },
+  {
+   "out": "concepts/C3_r1/work/n18.png",
+   "chars": [
+    "FATHER"
+   ],
+   "scene": "Old sepia-toned 1930s Moroccan mountain village scene: women carrying water jars, children with goats, stone houses, a hard dry life.",
+   "ph": 2,
+   "frac": 0.45,
+   "caption": "عام ألف وتسعمية وثلاثين",
+   "at": 10.0
+  },
+  {
+   "out": "concepts/C3_r1/work/n6.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "A crowded Moroccan rural souk: the young man, now a teenager, carrying heavy sacks on his shoulder between stalls of spices and vegetables, sweating.",
+   "ph": 3,
+   "frac": 0,
+   "caption": "من سوق لسوق",
+   "at": 13.2
+  },
+  {
+   "out": "concepts/C3_r1/work/n7.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "The young man working as a mason on a construction site in a Moroccan town, laying bricks with a trowel under hot sun, cement on his arms.",
+   "ph": 3,
+   "frac": 0.5,
+   "caption": "بناي فالقنيطرة",
+   "at": 15.08
+  },
+  {
+   "out": "concepts/C3_r1/work/n8.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "The young man shaking hands with two workers in front of a small half-built house, a wheelbarrow and a hand-painted wooden sign with no text, proud smile.",
+   "ph": 4,
+   "frac": 0,
+   "caption": "شركة صغيرة",
+   "at": 17.16
+  },
+  {
+   "out": "concepts/C3_r1/work/n9.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "A row of new white houses being built, the man handing a big old-fashioned key to a happy family in front of their new house.",
+   "ph": 5,
+   "frac": 0,
+   "caption": "كيبني الديور",
+   "at": 21.28
+  },
+  {
+   "out": "concepts/C3_r1/work/n10.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "Montage style: the man now in his forties in a suit standing at a desk covered with building plans, tall cranes and new apartment blocks through the big office window.",
+   "ph": 6,
+   "frac": 0,
+   "caption": "بشوية بشوية",
+   "at": 24.92
+  },
+  {
+   "out": "concepts/C3_r1/work/n11.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "Aerial view of a huge industrial zone with factories, chimneys and warehouses at sunrise, the man standing on a balcony looking over it.",
+   "ph": 6,
+   "frac": 0.5,
+   "caption": "مجموعة كبيرة",
+   "at": 27.48
+  },
+  {
+   "out": "concepts/C3_r1/work/n12.png",
+   "chars": [],
+   "scene": "A luxurious Moroccan hotel lobby with zellige fountain, then a factory line stacking cardboard boxes, shown as a split image, busy workers.",
+   "ph": 7,
+   "frac": 0,
+   "caption": "فنادق ومعامل",
+   "at": 30.56
+  },
+  {
+   "out": "concepts/C3_r1/work/n13.png",
+   "chars": [],
+   "scene": "A busy modern Moroccan supermarket with full shelves, shoppers pushing trolleys, bright lights, no readable text or logos.",
+   "ph": 7,
+   "frac": 0.6,
+   "caption": "أسواق السلام",
+   "at": 34.12
+  },
+  {
+   "out": "concepts/C3_r1/work/n14.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "The older man with white moustache in a navy suit in a boardroom, a big chart on the wall going up, executives applauding.",
+   "ph": 8,
+   "frac": 0,
+   "caption": "عشرة مليار درهم",
+   "at": 35.88
+  },
+  {
+   "out": "concepts/C3_r1/work/n15.png",
+   "chars": [
+    "CHAABI"
+   ],
+   "scene": "An empty wooden office chair by a window at golden hour with an old shepherd's stick leaning against the desk, respectful and quiet mood.",
+   "ph": 9,
+   "frac": 0,
+   "caption": "ستة وثمانين عام",
+   "at": 40.12
+  },
+  {
+   "out": "concepts/C3_r1/work/n16.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "The small barefoot shepherd boy standing on a hill, looking up at a giant glowing city skyline of towers and factories rising in the sky in front of him.",
+   "ph": 10,
+   "frac": 0,
+   "caption": "خلا إمبراطورية",
+   "at": 43.08
+  },
+  {
+   "out": "concepts/C3_r1/work/n17.png",
+   "chars": [
+    "CHAABI_BOY"
+   ],
+   "scene": "Split image: on the left the boy holding a school book in a classroom, on the right the boy climbing a steep rocky mountain path with determination.",
+   "ph": 11,
+   "frac": 0,
+   "caption": "القراية ولا الجرأة؟",
+   "at": 46.52
+  }
+ ]
+}
