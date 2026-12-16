@@ -15941,5 +15941,44 @@
     333.1
    ]
   ]
+ },
+ "1797436659_story_s10__-Cv0tlsQsM_m3_f.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 4,
+  "ws_why": "+1 question, +1 علاش, +2 the woman doctor yells at him; not a family woman (lab-bound H17 clip)",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 27.0,
+  "made": "2026-12-16T15:58:55Z",
+  "maker": "A",
+  "title": "علاش غوتات عليا الطبيبة فالحبس؟",
+  "pieces": [
+   [
+    215.85,
+    242.85
+   ]
+  ],
+  "test": "H17",
+  "cta": "follow"
  }
 }
