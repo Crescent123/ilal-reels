@@ -15980,5 +15980,42 @@
   ],
   "test": "H17",
   "cta": "follow"
+ },
+ "1797442611_story_s8_9QOaoZnK2HY_m1.mp4": {
+  "story": "9QOaoZnK2HY",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 2,
+  "ws_why": "+1 question about what the friend did, +1 علاش motive; no family woman (childhood friend pushes him to write against the administration)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 50.7,
+  "made": "2026-12-16T17:38:12Z",
+  "maker": "B",
+  "title": "علاش بغا صاحبي نكتب فالفيسبوك؟",
+  "pieces": [
+   [
+    263.7,
+    314.4
+   ]
+  ]
  }
 }

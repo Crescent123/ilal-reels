@@ -10253,6 +10253,69 @@
  },
  "9QOaoZnK2HY": {
   "reserved": "2026-12-16T17:16:14Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-16",
+  "note": "maker B 16 Dec: PART 1 of the Facebook-post prison story (narrator named Soufiane at 106 s; prison chief Nabil ~756, inmate Zouhair ~965). Whisper mostly MSA/garbled. 0-105 Hilal intro + plug; 106-230 backstory + Hilal digression; 230-258 8 officers at his home warn him to stop posting; 263-315 a friend from relatives pushes him to write on corruption at the Kenitra urban agency, summons (m1); 315-425 Hilal comment, friend later became deputy director (reveal), Italy/now; 425-456 3 a.m. arrest (mom shouts a name ~433); 456-482 prosecutor (m2); 482-612 shock, hunger strike, hospital; 611-657 policeman whispers the sentence (m3), 660 verdict 1.5 yrs (reveal); 660-750 transfer, prison fear; 765-830 prison chief welcomes him (name Nabil before 765); 855-925 strip search (humiliation, skip); 960-1290 cells, inmates, dishes washed in the toilet (overlaps part 2's opening).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 263.7,
+    "end": 314.4,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش بغا صاحبي نكتب فالفيسبوك؟",
+    "status": "queued",
+    "date": "2026-12-16",
+    "file": "1797442611_story_s8_9QOaoZnK2HY_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 456.54,
+    "end": 482.75,
+    "type": "secret",
+    "score": 12,
+    "hook": "شنو سنيت عند وكيل الملك؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 611.4,
+    "end": 657.6,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو قال ليا البوليسي فالمحكمة؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 229.96,
+    "end": 258.0,
+    "type": "conflict",
+    "score": 9,
+    "hook": "علاش جاو 8 ديال البوليس لدارنا؟",
+    "status": "todo",
+    "why": "short: 8 officers at his home warn him off Facebook; check Hilal interjection 241-245"
+   },
+   {
+    "k": 5,
+    "start": 765.0,
+    "end": 830.0,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش رئيس الحبس جاب ليا العشا؟",
+    "status": "todo",
+    "why": "prison chief treats him like a guest; start after the name Nabil (~756)"
+   },
+   {
+    "k": 6,
+    "start": 855.0,
+    "end": 925.0,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "strip search - humiliation"
+   }
+  ]
  }
 }
