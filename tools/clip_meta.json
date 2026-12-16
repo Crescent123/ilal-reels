@@ -15776,5 +15776,42 @@
     368.66
    ]
   ]
+ },
+ "1797393349_story_s11_qXGc5bUb1OU_m8.mp4": {
+  "story": "qXGc5bUb1OU",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+2 winner story, +1 question, +1 secret, +2 aimed at the narrator, +1 علاش; staring is a vague act (0)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 45.75,
+  "made": "2026-12-16T03:56:56Z",
+  "maker": "A",
+  "title": "علاش بقات السيدة كتشوف فيا؟",
+  "pieces": [
+   [
+    457.2,
+    502.64
+   ]
+  ]
  }
 }
