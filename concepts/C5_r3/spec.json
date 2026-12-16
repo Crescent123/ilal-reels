@@ -1,0 +1,98 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C5_r3/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "علاش رجعنا الساعة اللور؟",
+ "pieces": [
+  [
+   0,
+   53.79
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n1.png",
+   "caption": "رجعو الساعة"
+  },
+  {
+   "at": 2.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n2.png",
+   "caption": "فالظلام"
+  },
+  {
+   "at": 4.8,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n3.png",
+   "caption": "2018: ساعة زايدة"
+  },
+  {
+   "at": 6.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/x1.png",
+   "caption": "طول العام"
+  },
+  {
+   "at": 9.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n4.png",
+   "caption": "قراب من أوروبا"
+  },
+  {
+   "at": 13.44,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n5.png",
+   "caption": "كل رمضان"
+  },
+  {
+   "at": 16.36,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n6.png",
+   "caption": "الساعة كتبدل"
+  },
+  {
+   "at": 18.64,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n7.png",
+   "caption": "السياح تلفو"
+  },
+  {
+   "at": 22.32,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n8.png",
+   "caption": "الدراري فالظلام"
+  },
+  {
+   "at": 26.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n9.png",
+   "caption": "الناس كيطالبو"
+  },
+  {
+   "at": 29.64,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n10.png",
+   "caption": "25 يونيو 2026"
+  },
+  {
+   "at": 33.84,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n11.png",
+   "caption": "ستين دقيقة اللور"
+  },
+  {
+   "at": 38.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n12.png",
+   "caption": "الشمس قبل القراية"
+  },
+  {
+   "at": 41.88,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n13.png",
+   "caption": "نعاس مزيان"
+  },
+  {
+   "at": 44.96,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n14.png",
+   "caption": "الفرق مع أوروبا"
+  },
+  {
+   "at": 49.6,
+   "image": "/home/claude/ilal-reels/concepts/C5_r3/work/n15.png",
+   "caption": "حسيتي بالفرق؟"
+  }
+ ],
+ "music": "music/suspense_3.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C5_r3/work/reel.mp4"
+}

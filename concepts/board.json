@@ -184,8 +184,12 @@
     {
      "k": 3,
      "subject": "Why Morocco went back to GMT in Sept 2026 (end of GMT+1)",
-     "status": "making",
-     "date": "2026-12-16T23:55Z"
+     "status": "queued",
+     "date": "2026-12-16T23:55Z",
+     "file": "1797465383_concept_C5_r3_clock.mp4",
+     "seconds": 53.79,
+     "credits": 376,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json"
     }
    ]
   },

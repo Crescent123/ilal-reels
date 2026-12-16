@@ -1,0 +1,142 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "KID": "a Moroccan schoolboy of about nine with a red backpack and a blue school smock",
+  "MOM": "a Moroccan mother in a mustard-yellow djellaba",
+  "WORKER": "a Moroccan office worker in his thirties in a navy suit with a green lanyard"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C5_r3/work/n1.png",
+   "chars": [],
+   "scene": "Dramatic close-up: the hands of a giant old clock spinning backward violently, gears bursting, sparks flying.",
+   "caption": "رجعو الساعة",
+   "at": 0
+  },
+  {
+   "out": "concepts/C5_r3/work/n2.png",
+   "chars": [
+    "KID"
+   ],
+   "scene": "The schoolboy walking alone to school on a pitch-dark street lit only by street lamps, yawning, backpack on.",
+   "caption": "فالظلام",
+   "at": 2.56
+  },
+  {
+   "out": "concepts/C5_r3/work/n3.png",
+   "chars": [],
+   "scene": "Close-up of a hand twisting an alarm clock's knob forward one hour, dramatic side light.",
+   "caption": "2018: ساعة زايدة",
+   "at": 4.8
+  },
+  {
+   "out": "concepts/C5_r3/work/x1.png",
+   "chars": [],
+   "scene": "(extra intro image, see run log)",
+   "caption": "طول العام",
+   "at": 6.28
+  },
+  {
+   "out": "concepts/C5_r3/work/n4.png",
+   "chars": [],
+   "scene": "A busy port: cranes loading containers onto a ship bound for Europe, trucks lined up, workers rushing.",
+   "caption": "قراب من أوروبا",
+   "at": 9.56
+  },
+  {
+   "out": "concepts/C5_r3/work/n5.png",
+   "chars": [
+    "MOM"
+   ],
+   "scene": "Night street lit by hanging Ramadan lanterns, the mother hurrying home carrying bread and a pot.",
+   "caption": "كل رمضان",
+   "at": 13.44
+  },
+  {
+   "out": "concepts/C5_r3/work/n6.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The office worker frozen in confusion between two wall clocks showing different times, papers falling from his hands.",
+   "caption": "الساعة كتبدل",
+   "at": 16.36
+  },
+  {
+   "out": "concepts/C5_r3/work/n7.png",
+   "chars": [],
+   "scene": "Crowded airport hall, tourists running with suitcases toward a gate, a pilot checking his watch.",
+   "caption": "السياح تلفو",
+   "at": 18.64
+  },
+  {
+   "out": "concepts/C5_r3/work/n8.png",
+   "chars": [
+    "MOM",
+    "KID"
+   ],
+   "scene": "In a dark bedroom the mother pulls the blanket off the sleepy schoolboy, an alarm clock ringing, window still black.",
+   "caption": "الدراري فالظلام",
+   "at": 22.32
+  },
+  {
+   "out": "concepts/C5_r3/work/n9.png",
+   "chars": [],
+   "scene": "Men in a crowded Moroccan café arguing and pointing at a wall clock, tea glasses on the tables.",
+   "caption": "الناس كيطالبو",
+   "at": 26.56
+  },
+  {
+   "out": "concepts/C5_r3/work/n10.png",
+   "chars": [
+    "MOM",
+    "KID"
+   ],
+   "scene": "A family in a living room leaning toward the TV, surprised, the mother covering her mouth.",
+   "caption": "25 يونيو 2026",
+   "at": 29.64
+  },
+  {
+   "out": "concepts/C5_r3/work/n11.png",
+   "chars": [],
+   "scene": "A big hand pushing the minute hand of a huge tower clock backward, city rooftops below at night.",
+   "caption": "ستين دقيقة اللور",
+   "at": 33.84
+  },
+  {
+   "out": "concepts/C5_r3/work/n12.png",
+   "chars": [
+    "KID"
+   ],
+   "scene": "The schoolboy running to school in golden sunrise light, smiling, birds flying, other kids behind him.",
+   "caption": "الشمس قبل القراية",
+   "at": 38.56
+  },
+  {
+   "out": "concepts/C5_r3/work/n13.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The office worker sleeping deeply in bed, morning light on his face, alarm clock calm on the nightstand.",
+   "caption": "نعاس مزيان",
+   "at": 41.88
+  },
+  {
+   "out": "concepts/C5_r3/work/n14.png",
+   "chars": [
+    "WORKER"
+   ],
+   "scene": "The office worker on a laptop video call with European colleagues who look impatient, two clocks behind him one hour apart.",
+   "caption": "الفرق مع أوروبا",
+   "at": 44.96
+  },
+  {
+   "out": "concepts/C5_r3/work/n15.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal holding a big vintage alarm clock up next to his face, one eyebrow raised, looking straight at the viewer.",
+   "caption": "حسيتي بالفرق؟",
+   "at": 49.6
+  }
+ ]
+}
