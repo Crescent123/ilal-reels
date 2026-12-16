@@ -2337,7 +2337,7 @@
  },
  "t_11yIcRc8M": {
   "mined": "2026-11-23",
-  "note": "Meknes: narrator (20) lives with mom, sister and little brother after dad died; sister's friend sleeps over while mom travels; he slowly finds out the two girls are together. First clip (Oct, 430K) assumed to cover 0-90 s. | B 25 Nov: re-read whole transcript, no unposted standalone secret left (185-286 = airport trip + Hilal digression with names; rest posted or take/conflict).",
+  "note": "Meknes: narrator (20) lives with mom, sister and little brother after dad died; sister's friend sleeps over while mom travels; he slowly finds out the two girls are together. First clip (Oct, 430K) assumed to cover 0-90 s. | B 25 Nov: re-read whole transcript, no unposted standalone secret left (185-286 = airport trip + Hilal digression with names; rest posted or take/conflict). | A 16 Dec: re-read whole transcript; m16 (46-68, setup up to the first night) was the last unposted usable passage - story fully mined.",
   "moments": [
    {
     "k": 1,
@@ -2516,11 +2516,61 @@
     "status": "queued",
     "date": "2026-12-13",
     "file": "1797197773_story_s11_t_11yIcRc8M_m15_f.mp4"
+   },
+   {
+    "k": 16,
+    "start": 46.08,
+    "end": 67.98,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش صاحبة ختي ديما فدارنا؟",
+    "status": "queued",
+    "date": "2026-12-16",
+    "file": "1797379399_story_s11_t_11yIcRc8M_m16.mp4"
+   },
+   {
+    "k": 17,
+    "start": 721.38,
+    "end": 771.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "A 16 Dec: mom invites the friend's mom, finds out, cries - friend named at 727/737/742 (first 8 s from any start), post-reveal"
+   },
+   {
+    "k": 18,
+    "start": 94.74,
+    "end": 145.9,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "A 16 Dec: friend named at 98-99 and 107-109 s; rest is about his friend Hamza (weak)"
+   },
+   {
+    "k": 19,
+    "start": 510.94,
+    "end": 538.9,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "A 16 Dec: aftermath of the reveal (m5), garbled, Whisper gap 528-539"
+   },
+   {
+    "k": 20,
+    "start": 803.0,
+    "end": 842.7,
+    "type": "take",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "take (Hilal's opinion) - take moments dropped (H2)"
    }
   ],
   "remined": "2026-11-29 B: re-read 0-290: gaps are intro, mom lecture (name Yasmine) or covered by m12/m2; nothing new",
-  "note_b_8dec": "re-read 8 Dec (maker B): every secret passage queued; remaining gaps are setup (94-143), airport/digression (171-286), reveal/aftermath and take - mined out",
-  "reserved": "2026-12-15T23:46:56Z"
+  "note_b_8dec": "re-read 8 Dec (maker B): every secret passage queued; remaining gaps are setup (94-143), airport/digression (171-286), reveal/aftermath and take - mined out"
  },
  "fpnlHglfEPU": {
   "maker": "A",

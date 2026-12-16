@@ -15621,5 +15621,42 @@
   "concept": "C3",
   "test": "concept",
   "made": "2026-12-15"
+ },
+ "1797379399_story_s11_t_11yIcRc8M_m16.mp4": {
+  "story": "t_11yIcRc8M",
+  "moment": 16,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 8,
+  "ws_why": "+3 sister's friend (house woman), +2 winner story, +1 question, +1 علاش, +1 secret; not aimed at narrator yet, no visible act",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 22.22,
+  "made": "2026-12-16T00:04:02Z",
+  "maker": "A",
+  "title": "علاش صاحبة ختي ديما فدارنا؟",
+  "pieces": [
+   [
+    46.08,
+    67.98
+   ]
+  ]
  }
 }
