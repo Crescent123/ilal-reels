@@ -16324,5 +16324,42 @@
   "concept": "C5",
   "test": "concept",
   "made": "2026-12-17"
+ },
+ "1797465491_story_s9_J5JLjLFhhdU_m1.mp4": {
+  "story": "J5JLjLFhhdU",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret moment (family hid dad's condition); no woman's odd act (prison visit, dad in a wheelchair)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 45.39,
+  "made": "2026-12-16T23:59:14Z",
+  "maker": "A",
+  "title": "علاش بابا فكرسي متحرك؟",
+  "pieces": [
+   [
+    1367.8,
+    1413.02
+   ]
+  ]
  }
 }

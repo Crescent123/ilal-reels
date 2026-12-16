@@ -10343,6 +10343,23 @@
   ]
  },
  "J5JLjLFhhdU": {
-  "reserved": "2026-12-16T23:41:33Z"
+  "reserved": "2026-12-16T23:41:33Z",
+  "mined": "2026-12-16",
+  "maker": "A",
+  "note": "maker A 16 Dec: PART 4 of the Facebook-post prison story (series of winner B4gI60tE8M4; narrator Soufiane named ~1144 and 1895). Whisper mostly MSA/garbled. 0-120 intro/Hilal prison talk; 120-207 prison food; 207-258 80 DH missing at the shop (tense); 258-330 writes requests for inmates, prison types, doctors; 330-532 theft/rules/advice + drug-dealer recruiting; 532-710 the 'rat' spreads a rumour he is gay, fight (sexual slur, skip); 713-790 inmates torture a guy, he nearly slashes him with a razor at night (violence, skip); 790-1020 Ismail, books from FB group; 1020-1080 scabies, no doctor; 1082-1112 = m2 (chief watches him drink fruit smoothie); 1112-1218 war with chief, commission visit, transfer; 1218-1366 back with Ismail, clothes burnt, mental patients cell (comic, possible short 1252-1275); 1367-1413 = m1 (visit, dad in a wheelchair); 1416-1423 Whisper lost; 1423-1660 guilt, talk with dad, psych doctor; 1667-1718 = m3_f (speech to the judge); 1724-1748 verdict = reveal; 1750+ release, take, plug. First clip (Oct, 53.7 s) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1367.8,
+    "end": 1413.02,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش بابا فكرسي متحرك؟",
+    "status": "queued",
+    "date": "2026-12-16",
+    "file": "1797465491_story_s9_J5JLjLFhhdU_m1.mp4",
+    "maker": "A"
+   }
+  ]
  }
 }
