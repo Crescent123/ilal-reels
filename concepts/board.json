@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "max_per_day": 6,
  "concepts": [
   {
@@ -128,8 +128,27 @@
   {
    "id": "C4",
    "name": "MRE / diaspora life",
-   "status": "todo",
-   "reels": []
+   "status": "making",
+   "reels": [
+    {
+     "k": 1,
+     "subject": "Toronto minimum wage vs one-bedroom rent (vs Morocco SMIG)",
+     "status": "making",
+     "date": "2026-12-16T12:00Z"
+    },
+    {
+     "k": 2,
+     "subject": "Canada price shock: 13% HST added at the till + tipping prompts",
+     "status": "making",
+     "date": "2026-12-16T12:00Z"
+    },
+    {
+     "k": 3,
+     "subject": "Where Moroccans live in Canada: ~100K, 4 in 5 in Quebec",
+     "status": "making",
+     "date": "2026-12-16T12:00Z"
+    }
+   ]
   },
   {
    "id": "C5",
