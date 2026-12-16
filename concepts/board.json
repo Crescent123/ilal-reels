@@ -133,8 +133,12 @@
     {
      "k": 1,
      "subject": "Toronto minimum wage vs one-bedroom rent (vs Morocco SMIG)",
-     "status": "making",
-     "date": "2026-12-16T12:00Z"
+     "status": "queued",
+     "date": "2026-12-16T12:00Z",
+     "file": "1797422787_concept_C4_r1_wage_rent.mp4",
+     "seconds": 49.71,
+     "credits": 362,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
     },
     {
      "k": 2,
@@ -148,7 +152,7 @@
      "status": "queued",
      "date": "2026-12-16T12:00Z",
      "file": "1797422502_concept_C4_r3_mre_quebec.mp4",
-     "seconds": 50.75,
+     "seconds": 46.76,
      "credits": 331,
      "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
     }

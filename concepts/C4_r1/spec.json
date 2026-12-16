@@ -1,0 +1,108 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C4_r1/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "السميك فكندا… فين كيمشي؟",
+ "pieces": [
+  [
+   0,
+   49.71
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n1.png",
+   "caption": "شحال كيبقا ليك؟"
+  },
+  {
+   "at": 1.76,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n2.png",
+   "caption": "خدام بالسميك"
+  },
+  {
+   "at": 3.52,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n3.png",
+   "caption": "ومن بعد الكرا؟"
+  },
+  {
+   "at": 4.84,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n4.png",
+   "caption": "أنا فتورونتو"
+  },
+  {
+   "at": 6.9,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n5.png",
+   "caption": "نحسبوها بالأرقام"
+  },
+  {
+   "at": 9.36,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n6.png",
+   "caption": "السميك فأونطاريو"
+  },
+  {
+   "at": 11.36,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n7.png",
+   "caption": "17.95$ فالساعة"
+  },
+  {
+   "at": 13.56,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n8.png",
+   "caption": "40 ساعة فالسيمانة"
+  },
+  {
+   "at": 15.48,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n9.png",
+   "caption": "قريب 2870$"
+  },
+  {
+   "at": 19.65,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n10.png",
+   "caption": "الكرا…"
+  },
+  {
+   "at": 22.2,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n11.png",
+   "caption": "2228$ فالشهر"
+  },
+  {
+   "at": 26.08,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n12.png",
+   "caption": "80% مشات فالكرا"
+  },
+  {
+   "at": 29.4,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n13.png",
+   "caption": "الماكلة، الضو، الطرانسبور"
+  },
+  {
+   "at": 33.44,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n14.png",
+   "caption": "السميك فالمغرب"
+  },
+  {
+   "at": 35.52,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n15.png",
+   "caption": "3422 درهم"
+  },
+  {
+   "at": 37.72,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n16.png",
+   "caption": "الرقم كبير… ولكن"
+  },
+  {
+   "at": 41.48,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n17.png",
+   "caption": "شحال كيبقا ليك؟"
+  },
+  {
+   "at": 45.0,
+   "image": "/home/claude/ilal-reels/concepts/C4_r1/work/n18.png",
+   "caption": "كندا ولا المغرب؟"
+  }
+ ],
+ "music": "music/suspense_2.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C4_r1/work/reel.mp4"
+}

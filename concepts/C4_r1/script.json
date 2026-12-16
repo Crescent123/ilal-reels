@@ -1,0 +1,51 @@
+{
+ "cid": "C4",
+ "k": 1,
+ "slug": "wage_rent",
+ "title": "السميك فكندا… فين كيمشي؟",
+ "phrases": [
+  {
+   "t": "واش عرفتي شحال كيبقا لواحد خدام بالسميك فتورونتو… من بعد ما يخلص الكرا؟"
+  },
+  {
+   "t": "أنا ساكن فتورونتو… وغادي نحسبها معاك بالأرقام."
+  },
+  {
+   "t": "من الفاتح د أكتوبر… السميك فأونطاريو ولا سبعطاش دولار وخمسة وتسعين سنتيم فالساعة."
+  },
+  {
+   "t": "إلا خدمتي أربعين ساعة فالسيمانة… كتجيك تقريبا ألفين وثمنمية وسبعين دولار فالشهر، قبل الضريبة."
+  },
+  {
+   "t": "دابا الكرا… شقة ببيت وحدة فتورونتو، المعدل ديالها كان ألفين ومتين وثمنية وعشرين دولار فالشهر."
+  },
+  {
+   "t": "يعني قريب ثمانين فالمية من الخلصة… مشات غير فالكرا."
+  },
+  {
+   "t": "وباقي الماكلة، الضو، التيليفون، الطرانسبور… والضريبة."
+  },
+  {
+   "t": "وفالمغرب، السميك… ثلاثة آلاف وربعمية واثنين وعشرين درهم فالشهر."
+  },
+  {
+   "t": "الرقم ديال كندا كيبان كبير… ولكن الكرا كيبلع جلو."
+  },
+  {
+   "t": "ماشي شحال كتربح اللي مهم… المهم شحال كيبقا ليك."
+  },
+  {
+   "t": "ونتا… واش تختار السميك فكندا، ولا خدمة مزيانة فالمغرب؟ كتب ليا رأيك."
+  }
+ ],
+ "sources": [
+  "https://www.cp24.com/politics/queens-park/2026/04/01/ontario-minimum-wage-to-rise-to-1795-on-oct-1/",
+  "https://www.cp24.com/local/toronto/2026/01/12/average-rent-in-toronto-is-at-its-lowest-since-early-2022-a-new-report-finds/",
+  "https://www.moroccoworldnews.com/2026/05/289494/morocco-labor-day-2026-minimum-wage-rises-but-1-6-million-still-out-of-work/"
+ ],
+ "facts": "Ontario min wage $17.95 from 1 Oct 2026 (CP24); x40h x4 weeks = $2,872 gross; Toronto avg asking rent 1-bed $2,228 Dec 2025 (Rentals.ca/Urbanation via CP24) = 78%; Morocco SMIG 3,422 MAD/month 2026 (MWN)",
+ "flow_id": "dpXm5jaZDgnGIyaSYcwp",
+ "generation_id": "jI8kA8b97RMSmkGwtz17",
+ "voice_secs": 49.71,
+ "credits": 362
+}
