@@ -10041,7 +10041,7 @@
  "QsFt2jlcuHs": {
   "maker": "B",
   "mined": "2026-12-15",
-  "note": "maker B 15 Dec: Hilal tells a third-person story (couple named Hind & Adam, spoken at 0-4 s, 103, 135-147, 199, 237, 265; Morocco). After the wedding the bride starts acting strangely: hides in corners and jumps out to scare him, creepy laughs, stares, winks (106-155); he plays Quran, buys her baby chicks (155-199); comes home to feathers and blood, finds her in the bathroom with a chick (202-214); her family says be patient; she throws him out (228-237); he sleeps at a married friend's (237-262); they find smoke under her door, she locked herself in screaming (263-285), hospital, divorce (286-327); outro/take 341+. Not the narrator's wife (c0 ok).",
+  "note": "maker B 15 Dec: Hilal tells a third-person story (couple named Hind & Adam, spoken at 0-4 s, 103, 135-147, 199, 237, 265; Morocco). After the wedding the bride starts acting strangely: hides in corners and jumps out to scare him, creepy laughs, stares, winks (106-155); he plays Quran, buys her baby chicks (155-199); comes home to feathers and blood, finds her in the bathroom with a chick (202-214); her family says be patient; she throws him out (228-237); he sleeps at a married friend's (237-262); they find smoke under her door, she locked herself in screaming (263-285), hospital, divorce (286-327); outro/take 341+. Not the narrator's wife (c0 ok). | B 16 Dec: made m4 and m7 (267.2-289.2, m5 without the name). Left: 128.6-155 (brother names Adam at ~136, first 8 s), 250-267 (name 255/258/265), 286+ hospital/divorce = reveal. Story mined out.",
   "moments": [
    {
     "k": 1,
@@ -10111,14 +10111,15 @@
    {
     "k": 7,
     "start": 267.2,
-    "end": 289.26,
+    "end": 289.2,
     "type": "secret",
     "score": 11,
     "hook": "علاش سدات العروسة على راسها فالبيت؟",
-    "status": "todo",
-    "note": "B 16 Dec: m5 minus the name (Adam at 265.6): friend says we go together in the morning, smoke under the door, they break it, she lit a fire in her room, locked in, screaming, wants to jump out the window; ends before hospital/diagnosis"
+    "status": "queued",
+    "note": "B 16 Dec: m5 minus the name (Adam at 265.6): friend says we go together in the morning, smoke under the door, they break it, she lit a fire in her room, locked in, screaming, wants to jump out the window; ends before hospital/diagnosis",
+    "date": "2026-12-16",
+    "file": "1797384825_story_s12_QsFt2jlcuHs_m7.mp4"
    }
-  ],
-  "reserved": "2026-12-16T01:25:37Z"
+  ]
  }
 }

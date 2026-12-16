@@ -15700,5 +15700,42 @@
     228.2
    ]
   ]
+ },
+ "1797384825_story_s12_QsFt2jlcuHs_m7.mp4": {
+  "story": "QsFt2jlcuHs",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 8,
+  "ws_why": "+3 the bride (house woman) acting strangely, +1 question, +1 secret, +2 visible (locks herself in a smoky room, tries to jump from the window), +1 علاش; aimed at no one/her husband, not the narrator",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 22.37,
+  "made": "2026-12-16T01:34:33Z",
+  "maker": "B",
+  "title": "علاش سدات العروسة على راسها فالبيت؟",
+  "pieces": [
+   [
+    267.2,
+    289.2
+   ]
+  ]
  }
 }
