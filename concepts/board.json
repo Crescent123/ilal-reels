@@ -167,8 +167,27 @@
   {
    "id": "C5",
    "name": "Curiosity explainers",
-   "status": "todo",
-   "reels": []
+   "status": "making",
+   "reels": [
+    {
+     "k": 1,
+     "subject": "Why Casablanca is called Dar el-Beida (Anfa, 1468, white medina)",
+     "status": "making",
+     "date": "2026-12-16T23:55Z"
+    },
+    {
+     "k": 2,
+     "subject": "What if a tunnel linked Tangier and Spain? (Strait of Gibraltar tunnel)",
+     "status": "making",
+     "date": "2026-12-16T23:55Z"
+    },
+    {
+     "k": 3,
+     "subject": "Why Morocco went back to GMT in Sept 2026 (end of GMT+1)",
+     "status": "making",
+     "date": "2026-12-16T23:55Z"
+    }
+   ]
   },
   {
    "id": "C6",
