@@ -1,0 +1,174 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "YASSINE": "a Moroccan father in his forties with a trimmed beard, a long navy wool coat and a grey scarf",
+  "SALMA": "a Moroccan woman in her thirties wearing a burgundy winter coat and a cream hijab"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C4_r3/work/n1.png",
+   "chars": [
+    "YASSINE",
+    "SALMA"
+   ],
+   "scene": "A huge crowd of Moroccan families with suitcases pouring into a snowy Canadian airport arrivals hall, Yassine and Salma in front pushing a luggage cart.",
+   "caption": "100 ألف مغربي",
+   "at": 0
+  },
+  {
+   "out": "concepts/C4_r3/work/n2.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Winter street in Montreal with outdoor spiral staircases, full of Moroccan families walking in the snow, Salma carrying bread and a bag of mint.",
+   "caption": "4 من 5",
+   "at": 1.9
+  },
+  {
+   "out": "concepts/C4_r3/work/n3.png",
+   "chars": [
+    "YASSINE"
+   ],
+   "scene": "Inside a crowded Moroccan café in Montreal, steaming mint tea, men laughing and watching football on a TV.",
+   "caption": "فبلاصة وحدة",
+   "at": 3.4
+  },
+  {
+   "out": "concepts/C4_r3/work/n4.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal alone on a snowy downtown Toronto street with glass skyscrapers, hands in his hoodie pocket.",
+   "caption": "أنا فتورونتو",
+   "at": 4.92
+  },
+  {
+   "out": "concepts/C4_r3/work/n5.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal standing in a packed Toronto subway car, looking around at the crowd, not one Moroccan face in sight.",
+   "caption": "المغاربة قلال",
+   "at": 6.72
+  },
+  {
+   "out": "concepts/C4_r3/work/n6.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal raising an eyebrow and pointing at the viewer with a knowing look.",
+   "caption": "غادي تفهم علاش",
+   "at": 8.32
+  },
+  {
+   "out": "concepts/C4_r3/work/n7.png",
+   "chars": [
+    "YASSINE",
+    "SALMA"
+   ],
+   "scene": "Yassine and Salma filling in a census form together at their kitchen table, their kids drawing beside them.",
+   "caption": "الإحصاء 2021",
+   "at": 9.52
+  },
+  {
+   "out": "concepts/C4_r3/work/n8.png",
+   "chars": [],
+   "scene": "A big summer festival in a Canadian park, crowds of Moroccan-origin families, couscous plates, children running.",
+   "caption": "قريب 100 ألف",
+   "at": 12.4
+  },
+  {
+   "out": "concepts/C4_r3/work/n9.png",
+   "chars": [
+    "YASSINE"
+   ],
+   "scene": "Yassine walking through the old stone streets of Quebec City in winter, horse carriage and snow-covered rooftops.",
+   "caption": "80% فكيبيك",
+   "at": 15.2
+  },
+  {
+   "out": "concepts/C4_r3/work/n10.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Salma climbing an outdoor spiral staircase of a typical Montreal triplex in the snow, groceries in hand.",
+   "caption": "أغلبهم فمونريال",
+   "at": 18.8
+  },
+  {
+   "out": "concepts/C4_r3/work/n11.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Close-up of Hilal thinking hard, hand on chin, snow falling behind him.",
+   "caption": "علاش؟",
+   "at": 22.32
+  },
+  {
+   "out": "concepts/C4_r3/work/n12.png",
+   "chars": [],
+   "scene": "Young Moroccan graduates in gowns throwing their caps in the air in front of a university building.",
+   "caption": "صغار وقاريين",
+   "at": 24.4
+  },
+  {
+   "out": "concepts/C4_r3/work/n13.png",
+   "chars": [
+    "SALMA"
+   ],
+   "scene": "Salma at a job interview in a Montreal office, talking confidently, the interviewer nodding and smiling.",
+   "caption": "كيهضرو بالفرانساوية",
+   "at": 27.64
+  },
+  {
+   "out": "concepts/C4_r3/work/n14.png",
+   "chars": [],
+   "scene": "Vintage 1970s scene in warm sepia tones: two officials in suits shaking hands across a table covered in documents.",
+   "caption": "اتفاقية 1979",
+   "at": 30.64
+  },
+  {
+   "out": "concepts/C4_r3/work/n15.png",
+   "chars": [],
+   "scene": "Vintage 1980s scene: young Moroccan students in winter coats and scarves arriving on a snowy Montreal university campus with suitcases, amazed by the snow.",
+   "caption": "الطلبة المغاربة",
+   "at": 34.0
+  },
+  {
+   "out": "concepts/C4_r3/work/n16.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal working at a laptop in a busy Toronto open office, coworkers around him in a meeting.",
+   "caption": "تورونتو: بالنجليزية",
+   "at": 36.28
+  },
+  {
+   "out": "concepts/C4_r3/work/n17.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal walking alone past a long line of shops on a snowy Toronto avenue at dusk.",
+   "caption": "المغاربة باقين قلال",
+   "at": 38.72
+  },
+  {
+   "out": "concepts/C4_r3/work/n18.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Split image: snowy Montreal with spiral staircases on one side, Toronto skyscrapers on the other, Hilal standing in the middle at a crossroads.",
+   "caption": "مونريال ولا تورونتو؟",
+   "at": 40.52
+  },
+  {
+   "out": "concepts/C4_r3/work/n19.png",
+   "chars": [
+    "YASSINE"
+   ],
+   "scene": "Yassine with a suitcase at a fork in a snowy road, one path toward old stone buildings, one toward glass towers.",
+   "caption": "فين تختار؟",
+   "at": 43.44
+  }
+ ]
+}

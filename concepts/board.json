@@ -145,8 +145,12 @@
     {
      "k": 3,
      "subject": "Where Moroccans live in Canada: ~100K, 4 in 5 in Quebec",
-     "status": "making",
-     "date": "2026-12-16T12:00Z"
+     "status": "queued",
+     "date": "2026-12-16T12:00Z",
+     "file": "1797422502_concept_C4_r3_mre_quebec.mp4",
+     "seconds": 50.75,
+     "credits": 331,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
     }
    ]
   },
