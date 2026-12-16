@@ -10220,7 +10220,9 @@
     "type": "twist",
     "score": 9,
     "hook": "شنو طلبت من الدركي فالطريق؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-16",
+    "file": "1797451136_story_s12__-Cv0tlsQsM_m6_f.mp4"
    },
    {
     "k": 7,
@@ -10253,8 +10255,7 @@
     "status": "skip",
     "why": "reveal of m1 (dad ashamed), heavy"
    }
-  ],
-  "reserved": "2026-12-16T19:41:36Z"
+  ]
  },
  "9QOaoZnK2HY": {
   "maker": "B",
