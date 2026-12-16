@@ -1,0 +1,194 @@
+{
+ "chars": {
+  "ORTEGA": "a Spanish man with short dark hair, as a teen thin in a white shirt with a grey sleeveless knit vest; as an older man grey hair, round glasses, a plain navy blazer over a white shirt with no tie",
+  "MOTHER": "a Spanish woman in her forties in a 1940s dark dress with a grey shawl, hair in a bun"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C3_r2/work/n1.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "Dramatic image: the grey-haired older man walking through a giant glowing modern fashion store, thousands of clothes on racks, his reflection in a mirror showing a poor 14-year-old boy.",
+   "ph": 0,
+   "frac": 0,
+   "caption": "من أغنى الناس",
+   "at": 0
+  },
+  {
+   "out": "concepts/C3_r2/work/n2.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "1950 Spain: the thin 14-year-old boy carrying a tall pile of folded shirts in a narrow old tailor's shop, measuring tape around his neck, the tailor shouting orders.",
+   "ph": 0,
+   "frac": 0.5,
+   "caption": "ربعطاش عام",
+   "at": 2.28
+  },
+  {
+   "out": "concepts/C3_r2/work/n3.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "The boy on a railway platform in 1950 Spain watching an old steam train arrive, a railway worker with a cap waving from the locomotive.",
+   "ph": 1,
+   "frac": 0,
+   "caption": "أمانسيو أورتيغا",
+   "at": 4.88
+  },
+  {
+   "out": "concepts/C3_r2/work/n15.png",
+   "chars": [],
+   "scene": "A tired railway worker in a 1950s cap and overalls oiling the wheels of a big black steam locomotive in a station, steam everywhere.",
+   "ph": 1,
+   "frac": 0.4,
+   "caption": "باه خدام فالتران",
+   "at": 6.84
+  },
+  {
+   "out": "concepts/C3_r2/work/n4.png",
+   "chars": [
+    "MOTHER"
+   ],
+   "scene": "A shopkeeper behind a wooden grocery counter coldly pushing back a basket of food toward the humiliated mother, the boy watching from the doorway with clenched fists.",
+   "ph": 2,
+   "frac": 0,
+   "caption": "رفض يكريدي",
+   "at": 8.32
+  },
+  {
+   "out": "concepts/C3_r2/work/n16.png",
+   "chars": [
+    "MOTHER"
+   ],
+   "scene": "The mother counting a few coins in her palm in front of a grocery shop counter with an embarrassed face, the boy holding her hand.",
+   "ph": 2,
+   "frac": 0.28,
+   "caption": "مو طلبات الكريدي",
+   "at": 9.4
+  },
+  {
+   "out": "concepts/C3_r2/work/n5.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "The boy closing a school notebook and walking out of a classroom door with determination, other kids looking at him.",
+   "ph": 2,
+   "frac": 0.55,
+   "caption": "خرج من القراية",
+   "at": 11.48
+  },
+  {
+   "out": "concepts/C3_r2/work/n6.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "A small crowded room in the 1960s: the young man in his twenties and family members sewing bathrobes on old sewing machines late at night under a single bulb.",
+   "ph": 3,
+   "frac": 0,
+   "caption": "مشروع صغير",
+   "at": 14.0
+  },
+  {
+   "out": "concepts/C3_r2/work/n7.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "1975, a rainy old stone street in a Spanish coastal city: the young man opening the doors of a small new clothing shop, a crowd of women rushing in.",
+   "ph": 4,
+   "frac": 0,
+   "caption": "أول حانوت",
+   "at": 18.56
+  },
+  {
+   "out": "concepts/C3_r2/work/n8.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "Close-up of the man's eyes with a lightbulb glow, fashion sketches flying around him.",
+   "ph": 5,
+   "frac": 0,
+   "caption": "الفكرة الخطيرة",
+   "at": 23.08
+  },
+  {
+   "out": "concepts/C3_r2/work/n9.png",
+   "chars": [],
+   "scene": "Fast fashion chain: a designer sketching a dress, then a factory sewing it, then a truck, then the dress on a store mannequin, shown as a dynamic sequence in one image with a big calendar showing 15 pages torn.",
+   "ph": 5,
+   "frac": 0.5,
+   "caption": "خمسطاش يوم",
+   "at": 26.4
+  },
+  {
+   "out": "concepts/C3_r2/work/n10.png",
+   "chars": [],
+   "scene": "A bored old-fashioned fashion house with dusty dresses, cobwebs and a calendar with many months, a slow snail on the counter.",
+   "ph": 6,
+   "frac": 0,
+   "caption": "ستة شهور",
+   "at": 29.16
+  },
+  {
+   "out": "concepts/C3_r2/work/n11.png",
+   "chars": [],
+   "scene": "An empty city billboard with no advertisement, while next to it a huge queue of people waits outside a clothing store.",
+   "ph": 7,
+   "frac": 0,
+   "caption": "بلا إشهار",
+   "at": 31.32
+  },
+  {
+   "out": "concepts/C3_r2/work/n12.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "The grey-haired man standing on a podium in third place with two shadowy figures on the other podium steps, gold coins raining around.",
+   "ph": 8,
+   "frac": 0,
+   "caption": "ثالث أغنى راجل",
+   "at": 33.84
+  },
+  {
+   "out": "concepts/C3_r2/work/n17.png",
+   "chars": [],
+   "scene": "A giant vault overflowing with gold coins and dollar banknotes, a tiny figure of an old man in a navy blazer standing in front of it.",
+   "ph": 8,
+   "frac": 0.5,
+   "caption": "أربعة وستين مليار",
+   "at": 36.32
+  },
+  {
+   "out": "concepts/C3_r2/work/n13.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "A crowd of journalists with microphones and flashing cameras outside a glass office building, the grey-haired man walking away quickly covering his face with a folder.",
+   "ph": 9,
+   "frac": 0,
+   "caption": "ما كيدير لقاء",
+   "at": 39.52
+  },
+  {
+   "out": "concepts/C3_r2/work/n18.png",
+   "chars": [
+    "ORTEGA"
+   ],
+   "scene": "The grey-haired man eating alone in a simple company canteen among ordinary workers, nobody noticing him, a single camera lens peeking through a window.",
+   "ph": 9,
+   "frac": 0.5,
+   "caption": "كيتهرب من الكاميرات",
+   "at": 41.84
+  },
+  {
+   "out": "concepts/C3_r2/work/n14.png",
+   "chars": [],
+   "scene": "A young Moroccan woman and man in a clothing store holding up a shirt, looking shocked at the price tag, the tag shown blank.",
+   "ph": 10,
+   "frac": 0,
+   "caption": "غالية ولا معقولة؟",
+   "at": 44.92
+  }
+ ]
+}

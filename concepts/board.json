@@ -81,7 +81,7 @@
   {
    "id": "C3",
    "name": "Money & business stories",
-   "status": "making",
+   "status": "testing",
    "reels": [
     {
      "k": 1,
@@ -96,8 +96,12 @@
     {
      "k": 2,
      "subject": "Amancio Ortega: tailor's shop boy at 14 to Zara founder",
-     "status": "making",
-     "date": "2026-12-15T23:55Z"
+     "status": "queued",
+     "date": "2026-12-15T23:55Z",
+     "file": "1797379545_concept_C3_r2_zara.mp4",
+     "seconds": 48.93,
+     "credits": 357,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json"
     },
     {
      "k": 3,
