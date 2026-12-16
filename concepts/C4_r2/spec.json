@@ -1,0 +1,113 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C4_r2/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "الثمن اللي كتشوف… ماشي هو",
+ "pieces": [
+  [
+   0,
+   48.35
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n1.png",
+   "caption": "الثمن ماشي هو!"
+  },
+  {
+   "at": 1.76,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n2.png",
+   "caption": "اللي مكتوب…"
+  },
+  {
+   "at": 3.24,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n3.png",
+   "caption": "ماشي اللي غادي تخلص"
+  },
+  {
+   "at": 4.32,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n4.png",
+   "caption": "تخيل…"
+  },
+  {
+   "at": 6.4,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n5.png",
+   "caption": "البلاطة: 20$"
+  },
+  {
+   "at": 8.76,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n6.png",
+   "caption": "الضريبة فالكيس"
+  },
+  {
+   "at": 11.08,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n7.png",
+   "caption": "+13%"
+  },
+  {
+   "at": 12.88,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n8.png",
+   "caption": "22.60$"
+  },
+  {
+   "at": 16.24,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n9.png",
+   "caption": "جات الماكينة"
+  },
+  {
+   "at": 18.6,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n10.png",
+   "caption": "البوربوار؟"
+  },
+  {
+   "at": 21.44,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n11.png",
+   "caption": "15، 18 ولا 20%"
+  },
+  {
+   "at": 24.04,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n12.png",
+   "caption": "حسب سونداج"
+  },
+  {
+   "at": 27.4,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n13.png",
+   "caption": "بين 15 و 19%"
+  },
+  {
+   "at": 30.08,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n14.png",
+   "caption": "قريب 26$"
+  },
+  {
+   "at": 33.84,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n15.png",
+   "caption": "83%: بزاف ديال البلايص"
+  },
+  {
+   "at": 36.88,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n16.png",
+   "caption": "كلشي بغا البوربوار"
+  },
+  {
+   "at": 38.96,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n17.png",
+   "caption": "فالمغرب: بخاطرك"
+  },
+  {
+   "at": 41.04,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n18.png",
+   "caption": "هنا: بحال الواجب"
+  },
+  {
+   "at": 44.12,
+   "image": "/home/claude/ilal-reels/concepts/C4_r2/work/n19.png",
+   "caption": "واجب ولا بخاطر؟"
+  }
+ ],
+ "music": "music/suspense_3.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C4_r2/work/reel.mp4"
+}

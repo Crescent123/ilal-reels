@@ -128,7 +128,7 @@
   {
    "id": "C4",
    "name": "MRE / diaspora life",
-   "status": "making",
+   "status": "testing",
    "reels": [
     {
      "k": 1,
@@ -143,8 +143,12 @@
     {
      "k": 2,
      "subject": "Canada price shock: 13% HST added at the till + tipping prompts",
-     "status": "making",
-     "date": "2026-12-16T12:00Z"
+     "status": "queued",
+     "date": "2026-12-16T12:00Z",
+     "file": "1797422851_concept_C4_r2_tax_tip.mp4",
+     "seconds": 48.35,
+     "credits": 345,
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
     },
     {
      "k": 3,
