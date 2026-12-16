@@ -1,5 +1,16 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 15 Dec — daily loop (14 Dec at 24 h; 15 Dec at 3 h)
+- @_ilal_ 14 Dec at 24 h: 13.6K (AWl9h8TlV4A m1), 5.1K; rest 2–3K. 15 Dec at 3 h: B4gI60tE8M4 m4 46.9K (!) — best 3 h start in weeks
+  (fill pick, story already proven in the lab), lCzehIOldVQ m18 13.0K, TAj4X_mPBLw m11 6.6K.
+  Since 24 Nov: median 4.8K (n=185), 34 over 20K, 8 over 100K. Since 5 Dec: 3.4K (n=88), 7 over 20K, 1 over 100K. 9/9.
+- LAB 14 Dec at 24 h: B4gI60tE8M4 m3_f 15.7K → APPROVED, winner list (mine every moment); iZLyjeURoIA m3_f 10.2K. Lab 12/12.
+  The approved-in-lab → new cuts on @_ilal_ loop works: lCzehIOldVQ, TAj4X_mPBLw, B4gI60tE8M4 cuts all top-3 on main.
+- CONCEPTS: C1 Agadir 1.4K at 24 h (skip 38.6%, watch 11.7 s) vs lab _f median 4.1K / skip 34.6% → weak. C1 r2 Prosperi 2.0K
+  at 3 h, r3 Ibn Battuta 1.4K at 3 h. C2 micro-drama: p2 3.8K at 3 h (8 saves), but p1 208 and p3 167 at 3 h (skip 43–45%).
+  C3 money stories made (3 queued). Verdicts: C1 + C2 in the 19 Dec loop (72 h after their 3rd reel).
+- Followers: main 379,701 (+14); lab 63,538 (+504).
+
 ## 14 Dec — daily loop (13 Dec at 24 h; 14 Dec at 3 h)
 - @_ilal_ 13 Dec at 24 h: best day since 7 Dec — 28.3K + 21.9K (qXGc5bUb1OU m1/m2), 26.3K (lCzehIOldVQ m15), then 7.7K, 6.0K.
   Since 24 Nov: median 5.0K (n=176), 34 over 20K, 8 over 100K. Since 5 Dec: 3.7K (n=79), 7 over 20K, 1 over 100K. 9/9.
