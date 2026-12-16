@@ -8636,7 +8636,7 @@
     "why": "US consulate / visa / leaving for America - leads abroad, wholesome"
    }
   ],
-  "reserved": "2026-12-16T01:17:59Z"
+  "note": "B 16 Dec: re-transcribed, read 380-1000: uncle's wife only in 520-560 (m2) and 741-794 (m1); 560-610 = m2 reveal, 610-740 burned-house roof nights/school (no woman), 794-850 uncle brings bread/neighbours help (wholesome), 850+ skate. Mined out."
  },
  "7z4kl3bh64k": {
   "maker": "B",
@@ -10105,7 +10105,18 @@
     "hook": "",
     "status": "skip",
     "note": "hospital/divorce = reveal, heavy"
+   },
+   {
+    "k": 7,
+    "start": 267.2,
+    "end": 289.26,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش سدات العروسة على راسها فالبيت؟",
+    "status": "todo",
+    "note": "B 16 Dec: m5 minus the name (Adam at 265.6): friend says we go together in the morning, smoke under the door, they break it, she lit a fire in her room, locked in, screaming, wants to jump out the window; ends before hospital/diagnosis"
    }
-  ]
+  ],
+  "reserved": "2026-12-16T01:25:37Z"
  }
 }
