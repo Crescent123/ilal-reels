@@ -15739,5 +15739,42 @@
     289.2
    ]
   ]
+ },
+ "1797393298_story_s10_qXGc5bUb1OU_m7.mp4": {
+  "story": "qXGc5bUb1OU",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 9,
+  "ws_why": "+2 winner story, +1 question, +1 secret (her hidden intention), +2 aimed at the narrator, +1 علاش, +2 visible (comes close, holds his hands); older lady is not family",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 22.57,
+  "made": "2026-12-16T03:55:47Z",
+  "maker": "A",
+  "title": "علاش بغات السيدة نجي لدارها؟",
+  "pieces": [
+   [
+    346.42,
+    368.66
+   ]
+  ]
  }
 }
