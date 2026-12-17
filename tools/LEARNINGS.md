@@ -1,5 +1,17 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 16 Dec — daily loop (15 Dec at 24 h; 16 Dec at 3 h)
+- @_ilal_ 15 Dec at 24 h: B4gI60tE8M4 m4 86.8K (fill, lab-proven story) — biggest main clip since 7 Dec; lCzehIOldVQ m18 26.4K,
+  m17 11.6K, TAj4X m11 8.5K. All top 4 = cuts of lab-approved stories. 16 Dec at 3 h: QsFt2jlcuHs m1 13.3K.
+  Since 24 Nov: median 4.8K (n=194), 36 over 20K, 8 over 100K. Since 5 Dec: 3.5K (n=97), 9 over 20K, 1 over 100K. 9/9.
+- LAB 15 Dec at 24 h: no clip ≥15K (top lCzehIOldVQ m19_f 9.7K). Lab 12/12, no block.
+- Followers: main 379,896 (+195, best since 9 Dec); lab 63,769 (+231 — down from 500–1,000/day: 6 of 12 lab slots were
+  concept reels on 16 Dec, fewer proven story clips → watch this cost).
+- CONCEPTS at 24 h (lab _f median 4.1K, skip ~34.6%): C1 true stories 1.4K / 2.6K / 1.5K → heading to FAIL.
+  C2 micro-drama: p2 9.3K (24 shares, 20 saves) but p1 212 and p3 175 (skip 43–45%) — parts 1 and 3 barely distributed.
+  At 3 h: C3 money — Chaabi 2.8K (skip 27.9%, 13 saves), Zara 1.3K, Tanger cars 1.3K. C4 MRE/diaspora — 3.7K, 2.9K, 2.3K,
+  watch 21–25 s, skip 29–38% → best concept start so far. C5 curiosity explainers made (3 queued).
+
 ## 15 Dec — daily loop (14 Dec at 24 h; 15 Dec at 3 h)
 - @_ilal_ 14 Dec at 24 h: 13.6K (AWl9h8TlV4A m1), 5.1K; rest 2–3K. 15 Dec at 3 h: B4gI60tE8M4 m4 46.9K (!) — best 3 h start in weeks
   (fill pick, story already proven in the lab), lCzehIOldVQ m18 13.0K, TAj4X_mPBLw m11 6.6K.

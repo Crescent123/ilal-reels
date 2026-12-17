@@ -17,7 +17,9 @@
      "credits": 612,
      "note": "v3: fast intro + voice A (similarity 0.95), Hilal OK 14 Dec",
      "permalink": "https://www.instagram.com/reel/Dg8MTWAso6e/",
-     "posted_t": "2026-12-14T19:21:59Z"
+     "posted_t": "2026-12-14T19:21:59Z",
+     "posted": "2026-12-14T19:21:59Z",
+     "shortcode": "Dg8MTWAso6e"
     },
     {
      "k": 2,
@@ -39,7 +41,9 @@
      "seconds": 57.1,
      "credits": 354,
      "permalink": "https://www.instagram.com/reel/Dg-p6BNul20/",
-     "posted_t": "2026-12-15T18:19:15Z"
+     "posted_t": "2026-12-15T18:19:15Z",
+     "posted": "2026-12-15T18:19:15Z",
+     "shortcode": "Dg-p6BNul20"
     }
    ],
    "verdict_due": "2026-12-15T19Z +72h"
@@ -103,29 +107,36 @@
      "credits": 349,
      "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json",
      "permalink": "https://www.instagram.com/reel/DhBO0bDI5Rn/",
-     "posted_t": "2026-12-16T18:20:13Z"
+     "posted_t": "2026-12-16T18:20:13Z",
+     "posted": "2026-12-16T18:20:13Z",
+     "shortcode": "DhBO0bDI5Rn"
     },
     {
      "k": 2,
      "subject": "Amancio Ortega: tailor's shop boy at 14 to Zara founder",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-15T23:55Z",
      "file": "1797379545_concept_C3_r2_zara.mp4",
      "seconds": 48.93,
      "credits": 357,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json",
+     "posted": "2026-12-16T19:40:11Z",
+     "shortcode": "DhBX-fCs6rY"
     },
     {
      "k": 3,
      "subject": "How Morocco became Africa's biggest car industry (Renault Tangier)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-15T23:55Z",
      "file": "1797379165_concept_C3_r3_tanger_cars.mp4",
      "seconds": 44.59,
      "credits": 316,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5; facts from sources in script.json",
+     "posted": "2026-12-16T18:58:29Z",
+     "shortcode": "DhBTOGwz0Qk"
     }
-   ]
+   ],
+   "verdict_due": "2026-12-16T19Z +72h"
   },
   {
    "id": "C4",
@@ -135,34 +146,41 @@
     {
      "k": 1,
      "subject": "Toronto minimum wage vs one-bedroom rent (vs Morocco SMIG)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T12:00Z",
      "file": "1797422787_concept_C4_r1_wage_rent.mp4",
      "seconds": 49.71,
      "credits": 362,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json",
+     "posted": "2026-12-16T20:59:36Z",
+     "shortcode": "DhBhCKRgp-i"
     },
     {
      "k": 2,
      "subject": "Canada price shock: 13% HST added at the till + tipping prompts",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T12:00Z",
      "file": "1797422851_concept_C4_r2_tax_tip.mp4",
      "seconds": 48.35,
      "credits": 345,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json",
+     "posted": "2026-12-16T21:45:33Z",
+     "shortcode": "DhBmPUKxmjZ"
     },
     {
      "k": 3,
      "subject": "Where Moroccans live in Canada: ~100K, 4 in 5 in Quebec",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T12:00Z",
      "file": "1797422502_concept_C4_r3_mre_quebec.mp4",
      "seconds": 46.76,
      "credits": 331,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow dpXm5jaZDgnGIyaSYcwp); facts from sources in script.json",
+     "posted": "2026-12-16T20:20:47Z",
+     "shortcode": "DhBcn9qACva"
     }
-   ]
+   ],
+   "verdict_due": "2026-12-16T21Z +72h"
   },
   {
    "id": "C5",
