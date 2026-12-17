@@ -1,0 +1,167 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "NADIA": "a Moroccan woman in her late twenties with shoulder-length black hair, wearing a mustard turtleneck and a denim jacket",
+  "AMINE": "a Moroccan man around thirty with a neat short beard, wearing a navy quilted vest over a light blue shirt",
+  "MOTHER": "an elderly Moroccan woman in a lilac djellaba and white headscarf, with reading glasses on a chain"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C6_r2/work/n1.png",
+   "chars": [
+    "NADIA",
+    "MOTHER"
+   ],
+   "scene": "Dramatic: Nadia in a white wedding dress drags a big suitcase into a crowded old Moroccan house while the mother-in-law blocks the hallway with arms crossed and a stern look.",
+   "caption": "نسكنو مع الواليدين؟",
+   "at": 0
+  },
+  {
+   "out": "concepts/C6_r2/work/n2.png",
+   "chars": [
+    "NADIA",
+    "MOTHER"
+   ],
+   "scene": "At a family dinner table, Nadia and the mother-in-law both grab the same tajine lid at once, staring at each other with tense eyes.",
+   "caption": "نعمة ولا مشكل؟",
+   "at": 2.24
+  },
+  {
+   "out": "concepts/C6_r2/work/n3.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal on his sofa at night reading a long message on his phone, eyebrows raised, phone light on his face.",
+   "caption": "وحدة سولاتني",
+   "at": 3.88
+  },
+  {
+   "out": "concepts/C6_r2/work/n4.png",
+   "chars": [
+    "NADIA",
+    "AMINE"
+   ],
+   "scene": "Amine happily dangles the keys of his mother's house in front of Nadia, who freezes in shock.",
+   "caption": "نسكنو مع مو",
+   "at": 6.04
+  },
+  {
+   "out": "concepts/C6_r2/work/n5.png",
+   "chars": [
+    "NADIA"
+   ],
+   "scene": "Nadia awake at night in bed, biting her nails, worried, moonlight through the window.",
+   "caption": "وأنا خايفة",
+   "at": 8.44
+  },
+  {
+   "out": "concepts/C6_r2/work/n6.png",
+   "chars": [
+    "AMINE",
+    "MOTHER"
+   ],
+   "scene": "Amine hugs his old mother who sits alone at the window of a big empty house, a single cup of tea beside her.",
+   "caption": "ماما بوحدها",
+   "at": 10.6
+  },
+  {
+   "out": "concepts/C6_r2/work/n7.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal holding both hands out like balancing scales, thoughtful face.",
+   "caption": "بجوج عندهم الحق",
+   "at": 12.76
+  },
+  {
+   "out": "concepts/C6_r2/work/n8.png",
+   "chars": [
+    "NADIA",
+    "AMINE",
+    "MOTHER"
+   ],
+   "scene": "Amine pulled in two directions: his mother tugs one arm and Nadia tugs the other, he looks torn.",
+   "caption": "هو وهي",
+   "at": 15.52
+  },
+  {
+   "out": "concepts/C6_r2/work/n9.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal leaning toward the viewer pointing his finger firmly, giving advice.",
+   "caption": "هضرو دابا",
+   "at": 18.76
+  },
+  {
+   "out": "concepts/C6_r2/work/n10.png",
+   "chars": [
+    "NADIA",
+    "AMINE",
+    "MOTHER"
+   ],
+   "scene": "Amine and Nadia receive the keys of a small apartment across the street while the mother waves happily from her balcony opposite.",
+   "caption": "شقة قريبة",
+   "at": 22.6
+  },
+  {
+   "out": "concepts/C6_r2/work/n11.png",
+   "chars": [
+    "AMINE",
+    "MOTHER"
+   ],
+   "scene": "Amine at his mother's door with fresh bread and a bunch of mint, she hugs him smiling.",
+   "caption": "كيزورها كل نهار",
+   "at": 25.36
+  },
+  {
+   "out": "concepts/C6_r2/work/n12.png",
+   "chars": [
+    "NADIA",
+    "AMINE"
+   ],
+   "scene": "Inside the family house, Nadia and Amine fit a new lock on the door of their own private room, Nadia smiling with relief.",
+   "caption": "بيت ديالكم",
+   "at": 27.88
+  },
+  {
+   "out": "concepts/C6_r2/work/n13.png",
+   "chars": [
+    "NADIA",
+    "AMINE",
+    "MOTHER"
+   ],
+   "scene": "In the kitchen, Amine stands between his wife and his mother with arms out, calming a heated argument.",
+   "caption": "الراجل فالوسط",
+   "at": 32.4
+  },
+  {
+   "out": "concepts/C6_r2/work/n14.png",
+   "chars": [
+    "NADIA",
+    "MOTHER"
+   ],
+   "scene": "Nadia respectfully pours mint tea for her mother-in-law, both smiling warmly in the salon.",
+   "caption": "احترام مولات الدار",
+   "at": 36.84
+  },
+  {
+   "out": "concepts/C6_r2/work/n15.png",
+   "chars": [
+    "NADIA"
+   ],
+   "scene": "Years later: an older grey-haired Nadia opens her front door to welcome a young bride with a suitcase.",
+   "caption": "حتى هي غادي تولي حماة",
+   "at": 38.72
+  },
+  {
+   "out": "concepts/C6_r2/work/n16.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal facing the viewer with both hands open, asking a question, curious expression, warm room light.",
+   "caption": "وأنتوما؟",
+   "at": 41.24
+  }
+ ]
+}

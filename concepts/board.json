@@ -222,7 +222,7 @@
   {
    "id": "C6",
    "name": "Relationship & life advice",
-   "status": "making",
+   "status": "testing",
    "reels": [
     {
      "k": 1,
@@ -237,8 +237,12 @@
     {
      "k": 2,
      "subject": "Advice: fiancé wants to live with his mother after the wedding — what to do?",
-     "status": "making",
-     "date": "2026-12-17T11:45Z"
+     "status": "queued",
+     "date": "2026-12-17T11:45Z",
+     "file": "1797508927_concept_C6_r2_inlaws_house.mp4",
+     "seconds": 45.4,
+     "credits": 324,
+     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee"
     },
     {
      "k": 3,
