@@ -1,0 +1,113 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C5_r1/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "علاش كازا سميتها الدار البيضا؟",
+ "pieces": [
+  [
+   0,
+   51.64
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n1.png",
+   "caption": "علاش الدار البيضا؟"
+  },
+  {
+   "at": 2.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n2.png",
+   "caption": "حرب… وزلزال"
+  },
+  {
+   "at": 4.8,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n3.png",
+   "caption": "وثلاث لغات"
+  },
+  {
+   "at": 6.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n4.png",
+   "caption": "سميتها أنفا"
+  },
+  {
+   "at": 8.84,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/x1.png",
+   "caption": "سميتها أنفا"
+  },
+  {
+   "at": 10.6,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n5.png",
+   "caption": "مدينة أمازيغية"
+  },
+  {
+   "at": 13.52,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n6.png",
+   "caption": "جاو البرتغاليين"
+  },
+  {
+   "at": 15.6,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n7.png",
+   "caption": "هدموها"
+  },
+  {
+   "at": 17.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n8.png",
+   "caption": "رجعو بناوها"
+  },
+  {
+   "at": 19.64,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n9.png",
+   "caption": "كازا برانكا"
+  },
+  {
+   "at": 22.84,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n10.png",
+   "caption": "الزلزال الكبير"
+  },
+  {
+   "at": 26.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n11.png",
+   "caption": "بناو من جديد"
+  },
+  {
+   "at": 28.24,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n12.png",
+   "caption": "حيوط بيضين"
+  },
+  {
+   "at": 31.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n13.png",
+   "caption": "الدار البيضا"
+  },
+  {
+   "at": 33.76,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n14.png",
+   "caption": "كازابلانكا"
+  },
+  {
+   "at": 37.84,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n15.png",
+   "caption": "1907: الفرانساويين"
+  },
+  {
+   "at": 40.72,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n16.png",
+   "caption": "مدينة البيزنس"
+  },
+  {
+   "at": 42.64,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n17.png",
+   "caption": "سمية بثلاث لغات"
+  },
+  {
+   "at": 46.96,
+   "image": "/home/claude/ilal-reels/concepts/C5_r1/work/n18.png",
+   "caption": "كتب ليا"
+  }
+ ],
+ "music": "music/suspense_1.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C5_r1/work/reel.mp4"
+}

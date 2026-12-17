@@ -1,0 +1,157 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "SOLDIER": "a 15th-century Portuguese soldier with a steel morion helmet, red-and-white tabard, holding a flaming torch",
+  "MASON": "a Moroccan mason in a brown djellaba and white turban, forearms white with lime",
+  "TRADER": "a 19th-century Spanish merchant with a black bowler hat, thick mustache and dark green waistcoat"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C5_r1/work/n1.png",
+   "chars": [
+    "SOLDIER"
+   ],
+   "scene": "Dramatic: wooden warships firing cannons at a small walled coastal town, explosions and flames on the walls, Portuguese soldier on deck pointing his torch.",
+   "caption": "علاش الدار البيضا؟",
+   "at": 0
+  },
+  {
+   "out": "concepts/C5_r1/work/n2.png",
+   "chars": [],
+   "scene": "Close-up of the ground cracking open between old white houses, dust exploding upward, a wall collapsing.",
+   "caption": "حرب… وزلزال",
+   "at": 2.56
+  },
+  {
+   "out": "concepts/C5_r1/work/n3.png",
+   "chars": [
+    "TRADER"
+   ],
+   "scene": "The Spanish merchant shouting and waving at a busy 19th-century port, sailors throwing heavy crates onto a ship.",
+   "caption": "وثلاث لغات",
+   "at": 4.8
+  },
+  {
+   "out": "concepts/C5_r1/work/n4.png",
+   "chars": [],
+   "scene": "Old Amazigh coastal village on the Atlantic at sunset, fishermen hauling heavy nets out of crashing waves.",
+   "caption": "سميتها أنفا",
+   "at": 6.28
+  },
+  {
+   "out": "concepts/C5_r1/work/x1.png",
+   "chars": [],
+   "scene": "(extra intro image, see run log)",
+   "caption": "سميتها أنفا",
+   "at": 8.84
+  },
+  {
+   "out": "concepts/C5_r1/work/n5.png",
+   "chars": [],
+   "scene": "An Amazigh woman with silver jewelry and an orange striped shawl running down a rocky shore toward fishing boats, wind in her shawl.",
+   "caption": "مدينة أمازيغية",
+   "at": 10.6
+  },
+  {
+   "out": "concepts/C5_r1/work/n6.png",
+   "chars": [
+    "SOLDIER"
+   ],
+   "scene": "The Portuguese soldier charging through a burning town gate with his torch raised, other soldiers behind, smoke everywhere.",
+   "caption": "جاو البرتغاليين",
+   "at": 13.52
+  },
+  {
+   "out": "concepts/C5_r1/work/n7.png",
+   "chars": [],
+   "scene": "A stone watchtower collapsing in flames, smoking ruins of the coastal town at night.",
+   "caption": "هدموها",
+   "at": 15.6
+  },
+  {
+   "out": "concepts/C5_r1/work/n8.png",
+   "chars": [],
+   "scene": "Portuguese builders in 16th-century clothes hammering and raising a small white house on blackened ruins by the sea.",
+   "caption": "رجعو بناوها",
+   "at": 17.28
+  },
+  {
+   "out": "concepts/C5_r1/work/n9.png",
+   "chars": [],
+   "scene": "Close-up of a bucket of white paint splashed across a stone wall, bright white house shining in the sun by the ocean.",
+   "caption": "كازا برانكا",
+   "at": 19.64
+  },
+  {
+   "out": "concepts/C5_r1/work/n10.png",
+   "chars": [],
+   "scene": "Violent earthquake: old houses shaking and cracking, roof tiles falling, people running in panic through a narrow street.",
+   "caption": "الزلزال الكبير",
+   "at": 22.84
+  },
+  {
+   "out": "concepts/C5_r1/work/n11.png",
+   "chars": [
+    "MASON"
+   ],
+   "scene": "The mason swinging a big brush of white lime onto tall new medina walls on a wooden scaffold, workers carrying stones below.",
+   "caption": "بناو من جديد",
+   "at": 26.28
+  },
+  {
+   "out": "concepts/C5_r1/work/n12.png",
+   "chars": [
+    "MASON"
+   ],
+   "scene": "Workers pushing a huge wooden city gate into place in a freshly whitewashed wall, sunlight bursting through.",
+   "caption": "حيوط بيضين",
+   "at": 28.24
+  },
+  {
+   "out": "concepts/C5_r1/work/n13.png",
+   "chars": [],
+   "scene": "Aerial view at dawn of a gleaming white walled medina on the Atlantic coast, waves hitting the rocks.",
+   "caption": "الدار البيضا",
+   "at": 31.28
+  },
+  {
+   "out": "concepts/C5_r1/work/n14.png",
+   "chars": [
+    "TRADER"
+   ],
+   "scene": "The Spanish merchant bargaining loudly with a Moroccan wool seller at the port, sacks of grain and wool around them.",
+   "caption": "كازابلانكا",
+   "at": 33.76
+  },
+  {
+   "out": "concepts/C5_r1/work/n15.png",
+   "chars": [],
+   "scene": "Early 1900s steamships arriving in a busy harbor, cranes swinging cargo, black smoke from the funnels.",
+   "caption": "1907: الفرانساويين",
+   "at": 37.84
+  },
+  {
+   "out": "concepts/C5_r1/work/n16.png",
+   "chars": [],
+   "scene": "Early 20th-century boulevard being built: white art deco buildings rising, workers on scaffolds, a tram passing.",
+   "caption": "مدينة البيزنس",
+   "at": 40.72
+  },
+  {
+   "out": "concepts/C5_r1/work/n17.png",
+   "chars": [],
+   "scene": "Modern Casablanca at night from above: glowing towers, light trails of traffic, the ocean beside the city.",
+   "caption": "سمية بثلاث لغات",
+   "at": 42.64
+  },
+  {
+   "out": "concepts/C5_r1/work/n18.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal on a Casablanca rooftop at night leaning toward the camera, pointing at the viewer with a curious grin.",
+   "caption": "كتب ليا",
+   "at": 46.96
+  }
+ ]
+}
