@@ -16951,5 +16951,44 @@
     168.9
    ]
   ]
+ },
+ "1797543591_story_s11_kdpygd9ZiGs_m9.mp4": {
+  "story": "kdpygd9ZiGs",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 23.9,
+  "made": "2026-12-17T21:42:32Z",
+  "ws": 4,
+  "maker": "B",
+  "test": null,
+  "cta": null,
+  "title": "علاش ختي ما بقاتش كتعطي لبابا؟",
+  "pieces": [
+   [
+    790.98,
+    814.88
+   ]
+  ],
+  "ws_why": "+3 sister (family woman), +1 question title, +1 secret, +1 علاش, -2 family money secret; not aimed at narrator, not visible; not winner list"
  }
 }
