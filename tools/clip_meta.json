@@ -16632,5 +16632,44 @@
     856.62
    ]
   ]
+ },
+ "1797479924_story_s11__-Cv0tlsQsM_m12_f.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 12,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 1,
+  "ws_why": "+1 question title; no family woman (gendarme lends him his phone, he cries, court wait, neighbours turn their faces away; lab-bound H17 clip)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 52.53,
+  "made": "2026-12-17T04:00:09Z",
+  "maker": "A",
+  "title": "علاش بكيت قدام الدركي؟",
+  "pieces": [
+   [
+    775.7,
+    827.96
+   ]
+  ],
+  "test": "H17",
+  "cta": "follow"
  }
 }
