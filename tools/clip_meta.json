@@ -16877,5 +16877,79 @@
     826.1
    ]
   ]
+ },
+ "1797538152_story_s11_jhwZm1vMqwg_m7.mp4": {
+  "story": "jhwZm1vMqwg",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 5,
+  "ws_why": "+1 question title, +1 secret (her hidden plan), +2 aimed at narrator, +1 علاش; workplace accountant (pre-marriage), not family; not winner list",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 49.42,
+  "made": "2026-12-17T20:12:40Z",
+  "maker": "A",
+  "title": "علاش بغات المحاسبة تزوج بيا؟",
+  "pieces": [
+   [
+    421.5,
+    470.62
+   ]
+  ]
+ },
+ "1797538254_story_s11_jhwZm1vMqwg_m8.mp4": {
+  "story": "jhwZm1vMqwg",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+1 question title, +1 secret, +2 aimed at narrator, +1 علاش, +2 visible (enters his office unannounced, closes door, sits close); colleague, not family; not winner list",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 25.71,
+  "made": "2026-12-17T20:12:40Z",
+  "maker": "A",
+  "title": "علاش دخلات زميلتي للبيرو بلا ما تدق؟",
+  "pieces": [
+   [
+    143.48,
+    168.9
+   ]
+  ]
  }
 }

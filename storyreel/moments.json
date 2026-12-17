@@ -6857,8 +6857,9 @@
     "type": "secret",
     "score": 6,
     "hook": "شنو كانت كدير بنت مراتي؟",
-    "status": "todo",
-    "why": "living with the older wife and her daughter; wife asks where the stolen money went, he hides it in another account. Stepdaughter mentioned; 'my wife' centred (-2)."
+    "status": "skip",
+    "why": "living with the older wife and her daughter; wife asks where the stolen money went, he hides it in another account. Stepdaughter mentioned; 'my wife' centred (-2).",
+    "skip_why": "A 17 Dec: 553-611 is the wife hiding/asking about the money - wife actor (c0)"
    },
    {
     "k": 5,
@@ -6889,10 +6890,31 @@
      ]
     ],
     "note": "short 24.1 s voice: 2 yrs no kids, she wants a baby, he decides to divorce, she threatens to take them both to prison, threatens to expose everything; ends 'honestly she scared me a bit' before she gives in (858-865)."
+   },
+   {
+    "k": 7,
+    "start": 421.5,
+    "end": 470.62,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش بغات المحاسبة تزوج بيا؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797538152_story_s11_jhwZm1vMqwg_m7.mp4"
+   },
+   {
+    "k": 8,
+    "start": 143.48,
+    "end": 168.9,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش دخلات زميلتي للبيرو بلا ما تدق؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797538254_story_s11_jhwZm1vMqwg_m8.mp4"
    }
   ],
-  "remined": "B 9 Dec: re-read full transcript: m4 553-605 is mostly money talk (stepdaughter barely shown); 699-822 = Salma (name 704/747) affair with the narrator (T2=0) and her mother beating her (heavy); only 141.5-165 (accountant closes his office door, sits by him) is a possible short (workplace, T1=1). Released.",
-  "reserved": "2026-12-17T19:53:32Z"
+  "remined": "2026-12-17 A: 0-140 intro (name 5 s)/job setup, 175-320 his own theft scheme, 553-660 wife (c0), 700-770 affair with stepdaughter (narrator's wrongdoing), 776-918 abuse/abroad - mined out"
  },
  "iK2cmT4V44Y": {
   "mined": "2026-12-06",
