@@ -10550,6 +10550,58 @@
   ]
  },
  "JWbq7hn9FyA": {
-  "reserved": "2026-12-17T17:17:55Z"
+  "reserved": "2026-12-17T17:17:55Z",
+  "mined": "2026-12-17",
+  "maker": "B",
+  "note": "maker B 17 Dec: narrator (Casablanca, son of a hammam owner; many Hilal/membership digressions 0-75, 130-240, 340-700). Actors: (1) the girl dad hired at the family hammam (named Amina ~951, outside clips) who chases him once she learns he's the owner's son (711-830); (2) Rajae, a hammam customer who becomes his GIRLFRIEND (1099+) and steals 500 DH from his wallet, caught on camera (1262-1500) = c0, skip; 846-945 sexual talk involving his 15-y-o brother = skip.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 711.94,
+    "end": 744.56,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش ولات خدامة بابا لاصقة فيا؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797528885_story_s12_JWbq7hn9FyA_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 774.34,
+    "end": 826.1,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بقات خدامة بابا تابعاني؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1262.38,
+    "end": 1343.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "girlfriend steals 500 DH (c0)",
+    "status": "skip"
+   },
+   {
+    "k": 4,
+    "start": 1409.9,
+    "end": 1470.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "girlfriend begs at the house (c0)",
+    "status": "skip"
+   },
+   {
+    "k": 5,
+    "start": 846.0,
+    "end": 945.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "minor brother sexual talk",
+    "status": "skip"
+   }
+  ]
  }
 }
