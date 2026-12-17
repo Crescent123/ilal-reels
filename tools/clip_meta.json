@@ -16482,5 +16482,42 @@
     651.06
    ]
   ]
+ },
+ "1797471096_story_s10_t0ebChQePeA_m2.mp4": {
+  "story": "t0ebChQePeA",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret moment (friend hides where his money comes from); no family woman; ends on the knife (cliffhanger, no violence shown)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 53.27,
+  "made": "2026-12-17T01:32:55Z",
+  "maker": "B",
+  "title": "منين كيجيب صاحبي الفلوس؟",
+  "pieces": [
+   [
+    388.3,
+    441.26
+   ]
+  ]
  }
 }
