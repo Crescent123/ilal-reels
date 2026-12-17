@@ -1,0 +1,98 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C6_r3/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "واش تعرف شحال كتخلص؟",
+ "pieces": [
+  [
+   0,
+   42.68
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n1.png",
+   "caption": "شحال كتخلص؟"
+  },
+  {
+   "at": 1.48,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n2.png",
+   "caption": "سر؟"
+  },
+  {
+   "at": 3.56,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n3.png",
+   "caption": "واحد سولني"
+  },
+  {
+   "at": 5.04,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n4.png",
+   "caption": "كتسولني على الخلصة"
+  },
+  {
+   "at": 7.08,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n5.png",
+   "caption": "ما بغيتش نقول"
+  },
+  {
+   "at": 8.56,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n6.png",
+   "caption": "غادي تبدا تطلب"
+  },
+  {
+   "at": 11.4,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n7.png",
+   "caption": "ماشي بالأسرار"
+  },
+  {
+   "at": 13.64,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n8.png",
+   "caption": "كيفاش تنظم؟"
+  },
+  {
+   "at": 17.28,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n9.png",
+   "caption": "كتبدا تشك"
+  },
+  {
+   "at": 19.44,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n10.png",
+   "caption": "الشك كيخرب"
+  },
+  {
+   "at": 21.64,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n11.png",
+   "caption": "جلسو مرة فالشهر"
+  },
+  {
+   "at": 26.28,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n12.png",
+   "caption": "للدار وللتوفير"
+  },
+  {
+   "at": 28.56,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n13.png",
+   "caption": "وكل واحد كيصرف"
+  },
+  {
+   "at": 31.36,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n14.png",
+   "caption": "حتى إلا خدامة"
+  },
+  {
+   "at": 35.08,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n15.png",
+   "caption": "تكونو فريق"
+  },
+  {
+   "at": 37.88,
+   "image": "/home/claude/ilal-reels/concepts/C6_r3/work/n16.png",
+   "caption": "وأنتوما؟"
+  }
+ ],
+ "music": "music/suspense_2.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C6_r3/work/reel.mp4"
+}
