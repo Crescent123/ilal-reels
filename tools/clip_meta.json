@@ -16686,5 +16686,42 @@
   "concept": "C6",
   "test": "concept",
   "made": "2026-12-17"
+ },
+ "1797522999_story_s10_kSOJ7Q3zfXk_m5.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 5,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 9,
+  "ws_why": "+2 winner-list story, +1 question title, +1 secret, +2 aimed at narrator, +1 علاش, +2 visible (asks if the shop is empty, comes alone by taxi); married client, not family; cut before what happens inside",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 21.95,
+  "made": "2026-12-17T15:58:28Z",
+  "maker": "A",
+  "title": "علاش بغات الزبونة المحل خاوي؟",
+  "pieces": [
+   [
+    515.0,
+    536.5
+   ]
+  ]
  }
 }
