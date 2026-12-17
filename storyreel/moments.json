@@ -938,7 +938,7 @@
  },
  "fetOcS0fBSg": {
   "mined": "2026-11-17",
-  "note": "Whisper lost 1384-1634 (unknown audio); earlier clip location unknown; 19 Nov re-transcribe: Whisper looped/garbled 900-1440 too (m2 needs a clean transcript of that span)",
+  "note": "Whisper lost 1384-1634 (unknown audio); earlier clip location unknown; 19 Nov re-transcribe: Whisper looped/garbled 900-1440 too (m2 needs a clean transcript of that span) | A 17 Dec 23:5x: re-transcribed, read 444-1270, 1314-1620, 1730-1850: 444-700 school/bullying + Hilal digressions + plug 630-640, 700-1084 studies/job/salary rant, 1084-1380 meets Hajar (named 1091, becomes his wife = c0), 1380-1507 still garbled, 1507-1594 her family background (wife-centred), 1594-1616 setup of m9 (would overlap), 1734-1845 Hilal talisman digression. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -1043,8 +1043,7 @@
     "note": "B 28 Nov: re-transcribed (ai job 1795824920); mother-in-law's visit, mom stares at her strangely; sets up m4. Gaps left: 1314-1594 is the romance/meeting + take (weak), 1734-1845 plug/membership + talisman photo digression."
    }
   ],
-  "maker": "A",
-  "reserved": "2026-12-17T23:42:01Z"
+  "maker": "A"
  },
  "n1Y5rhFeQ9s": {
   "maker": "A",
@@ -10663,5 +10662,9 @@
     "status": "skip"
    }
   ]
+ },
+ "kZqtekNd-K4": {
+  "reserved": "2026-12-17T23:52:43Z",
+  "maker": "A"
  }
 }
