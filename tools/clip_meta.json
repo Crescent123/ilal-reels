@@ -16723,5 +16723,42 @@
     536.5
    ]
   ]
+ },
+ "1797523114_story_s12_kSOJ7Q3zfXk_m6.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 6,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+2 winner-list story, +1 question title, +1 secret, +2 aimed at narrator (she messages him, asks him to keep a sandal for her), +1 علاش; married client, not family; she shows up with her huge scarred husband, cut before she comes back alone",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 47.55,
+  "made": "2026-12-17T15:59:57Z",
+  "maker": "A",
+  "title": "علاش جابت الزبونة راجلها للمحل؟",
+  "pieces": [
+   [
+    195.3,
+    242.56
+   ]
+  ]
  }
 }
