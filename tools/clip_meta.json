@@ -16760,5 +16760,44 @@
     242.56
    ]
   ]
+ },
+ "1797523205_story_s11_kSOJ7Q3zfXk_m7_f.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 9,
+  "ws_why": "+2 winner-list story, +1 question title, +1 secret, +2 aimed at narrator, +1 علاش, +2 visible (first visit: flirts, asks him to fit the sandal on her foot); married client, not family; lab-bound H17 clip",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 51.89,
+  "made": "2026-12-17T16:01:50Z",
+  "maker": "A",
+  "title": "علاش جات الزبونة بوحدها للمحل؟",
+  "pieces": [
+   [
+    128.6,
+    180.02
+   ]
+  ],
+  "test": "H17",
+  "cta": "follow"
  }
 }

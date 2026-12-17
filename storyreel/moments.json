@@ -7505,7 +7505,7 @@
  "kSOJ7Q3zfXk": {
   "mined": "2026-12-09",
   "maker": "B",
-  "note": "Hilal reads Mourad's story (25, sells women's/kids' sandals, Instagram ads; Derb Omar mentioned). A married client keeps coming to his shop, flirts (asks him to put sandals on her foot), says her husband travels and 'let her come'; affair implied/sexual 477-505 + 530-542 (skip); husband finds out via Instagram, walks into the shop and shuts the door (576-603); he only warns him, ends with Hilal's take (690+). First clip (Oct 18) location unknown: assume first 90 s. Whisper partly garbled.",
+  "note": "Hilal reads Mourad's story (25, sells women's/kids' sandals, Instagram ads; Derb Omar mentioned). A married client keeps coming to his shop, flirts (asks him to put sandals on her foot), says her husband travels and 'let her come'; affair implied/sexual 477-505 + 530-542 (skip); husband finds out via Instagram, walks into the shop and shuts the door (576-603); he only warns him, ends with Hilal's take (690+). First clip (Oct 18) location unknown: assume first 90 s. Whisper partly garbled. | A 17 Dec: re-transcribed, read whole: made m5 (515-536 asks if shop empty, comes by taxi; cut before the sexual part), m6 (195-242.5 she returns with her scarred husband), m7_f (128.6-180 first visit, flirting). Left: 386-447 WhatsApp/Instagram (mixed with Hilal digressions, garbled), 643+ aftermath/take. Nearly mined out.",
   "moments": [
    {
     "k": 1,
@@ -7577,9 +7577,19 @@
     "status": "queued",
     "date": "2026-12-17",
     "file": "1797523114_story_s12_kSOJ7Q3zfXk_m6.mp4"
+   },
+   {
+    "k": 7,
+    "start": 128.6,
+    "end": 180.02,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش جات الزبونة بوحدها للمحل؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797523205_story_s11_kSOJ7Q3zfXk_m7_f.mp4"
    }
-  ],
-  "reserved": "2026-12-17T15:41:03Z"
+  ]
  },
  "e32f3RjDbbs": {
   "maker": "A",
