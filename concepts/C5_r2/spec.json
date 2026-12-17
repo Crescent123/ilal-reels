@@ -1,0 +1,103 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C5_r2/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "نفق من طنجة لإسبانيا؟",
+ "pieces": [
+  [
+   0,
+   52.04
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n1.png",
+   "caption": "من طنجة لإسبانيا"
+  },
+  {
+   "at": 2.32,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n2.png",
+   "caption": "من تحت البحر"
+  },
+  {
+   "at": 4.88,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n3.png",
+   "caption": "مشروع قديم"
+  },
+  {
+   "at": 6.52,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/x1.png",
+   "caption": "من 1979"
+  },
+  {
+   "at": 9.16,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n4.png",
+   "caption": "38 كيلومتر"
+  },
+  {
+   "at": 12.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n5.png",
+   "caption": "28 تحت البحر"
+  },
+  {
+   "at": 14.76,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n6.png",
+   "caption": "حدا طنجة"
+  },
+  {
+   "at": 17.12,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n7.png",
+   "caption": "بونطا بالوما"
+  },
+  {
+   "at": 19.2,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n8.png",
+   "caption": "475 متر"
+  },
+  {
+   "at": 22.72,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n9.png",
+   "caption": "إفريقيا وأوروبا"
+  },
+  {
+   "at": 27.09,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n10.png",
+   "caption": "صخر وطين"
+  },
+  {
+   "at": 31.28,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n11.png",
+   "caption": "ماكاينش بحالو"
+  },
+  {
+   "at": 36.16,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n12.png",
+   "caption": "كاس العالم 2030"
+  },
+  {
+   "at": 38.72,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n13.png",
+   "caption": "حتى 2040؟"
+  },
+  {
+   "at": 41.56,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n14.png",
+   "caption": "15 مليار دولار"
+  },
+  {
+   "at": 44.64,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n15.png",
+   "caption": "12 مليون مسافر"
+  },
+  {
+   "at": 48.32,
+   "image": "/home/claude/ilal-reels/concepts/C5_r2/work/n16.png",
+   "caption": "واش تدوز فيه؟"
+  }
+ ],
+ "music": "music/suspense_2.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C5_r2/work/reel.mp4"
+}

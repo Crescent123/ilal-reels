@@ -1,0 +1,140 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "TRAVELER": "a young Moroccan woman with a yellow backpack, denim jacket and white sneakers",
+  "ENGINEER": "a Moroccan tunnel engineer in an orange hard hat and orange high-visibility vest, holding a tablet"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C5_r2/work/n1.png",
+   "chars": [],
+   "scene": "Dramatic: a sleek high-speed train bursting out of a glowing tunnel mouth, sparks and wind, the sea and a cliff above it.",
+   "caption": "من طنجة لإسبانيا",
+   "at": 0
+  },
+  {
+   "out": "concepts/C5_r2/work/n2.png",
+   "chars": [
+    "TRAVELER"
+   ],
+   "scene": "The traveler pressing her hands to a train window, amazed, a deep blue underwater world with fish visible outside the tunnel glass.",
+   "caption": "من تحت البحر",
+   "at": 2.32
+  },
+  {
+   "out": "concepts/C5_r2/work/n3.png",
+   "chars": [],
+   "scene": "1970s engineers in shirts and ties leaning over huge paper blueprints of a coastline on a table, cigarette smoke and desk lamps.",
+   "caption": "مشروع قديم",
+   "at": 4.88
+  },
+  {
+   "out": "concepts/C5_r2/work/x1.png",
+   "chars": [],
+   "scene": "extra intro image (separate job)",
+   "caption": "من 1979",
+   "at": 6.52
+  },
+  {
+   "out": "concepts/C5_r2/work/n4.png",
+   "chars": [
+    "ENGINEER"
+   ],
+   "scene": "A gigantic tunnel boring machine grinding through rock, sparks flying, the engineer shouting instructions beside it.",
+   "caption": "38 كيلومتر",
+   "at": 9.16
+  },
+  {
+   "out": "concepts/C5_r2/work/n5.png",
+   "chars": [],
+   "scene": "Cross-section view of the sea: ships on the surface, fish, and a long tunnel deep under the seabed.",
+   "caption": "28 تحت البحر",
+   "at": 12.56
+  },
+  {
+   "out": "concepts/C5_r2/work/n6.png",
+   "chars": [],
+   "scene": "A rocky cape with a white lighthouse near Tangier at sunset, big waves crashing, ferries on the strait.",
+   "caption": "حدا طنجة",
+   "at": 14.76
+  },
+  {
+   "out": "concepts/C5_r2/work/n7.png",
+   "chars": [],
+   "scene": "A wild Spanish beach with huge sand dunes and wind turbines on the hills, strong wind blowing sand.",
+   "caption": "بونطا بالوما",
+   "at": 17.12
+  },
+  {
+   "out": "concepts/C5_r2/work/n8.png",
+   "chars": [],
+   "scene": "A diver's flashlight sinking into very deep dark blue water, the light fading into darkness, tiny bubbles.",
+   "caption": "475 متر",
+   "at": 19.2
+  },
+  {
+   "out": "concepts/C5_r2/work/n9.png",
+   "chars": [],
+   "scene": "Under the ocean floor: two massive rock plates grinding against each other, glowing cracks and dust clouds.",
+   "caption": "إفريقيا وأوروبا",
+   "at": 22.72
+  },
+  {
+   "out": "concepts/C5_r2/work/n10.png",
+   "chars": [
+    "ENGINEER"
+   ],
+   "scene": "Close-up of the engineer squeezing wet crumbling clay in his gloved hand, a cracked rock wall behind him, worried face.",
+   "caption": "صخر وطين",
+   "at": 27.09
+  },
+  {
+   "out": "concepts/C5_r2/work/n11.png",
+   "chars": [
+    "ENGINEER"
+   ],
+   "scene": "The engineer in a dark control room staring at screens flashing red warnings, hand on his helmet, tense.",
+   "caption": "ماكاينش بحالو",
+   "at": 31.28
+  },
+  {
+   "out": "concepts/C5_r2/work/n12.png",
+   "chars": [],
+   "scene": "A packed football stadium at night with fireworks exploding over the pitch, fans jumping with scarves.",
+   "caption": "كاس العالم 2030",
+   "at": 36.16
+  },
+  {
+   "out": "concepts/C5_r2/work/n13.png",
+   "chars": [],
+   "scene": "Calendar pages tearing off and flying in a strong wind around a big hourglass running out of sand.",
+   "caption": "حتى 2040؟",
+   "at": 38.72
+  },
+  {
+   "out": "concepts/C5_r2/work/n14.png",
+   "chars": [],
+   "scene": "Huge stacks of banknotes piled on a long table, a hand dropping another bundle on top, dramatic light.",
+   "caption": "15 مليار دولار",
+   "at": 41.56
+  },
+  {
+   "out": "concepts/C5_r2/work/n15.png",
+   "chars": [
+    "TRAVELER"
+   ],
+   "scene": "The traveler walking fast on a crowded modern train platform full of people with suitcases, a sleek train arriving.",
+   "caption": "12 مليون مسافر",
+   "at": 44.64
+  },
+  {
+   "out": "concepts/C5_r2/work/n16.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal on a windy ferry deck crossing the strait, grabbing the rail and looking down at the dark sea with a nervous grin.",
+   "caption": "واش تدوز فيه؟",
+   "at": 48.32
+  }
+ ]
+}
