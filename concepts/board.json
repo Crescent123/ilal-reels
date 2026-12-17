@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "max_per_day": 6,
  "concepts": [
   {
@@ -222,8 +222,27 @@
   {
    "id": "C6",
    "name": "Relationship & life advice",
-   "status": "todo",
-   "reels": []
+   "status": "making",
+   "reels": [
+    {
+     "k": 1,
+     "subject": "Advice: fiancée's family wants a big wedding — take a bank loan for it?",
+     "status": "making",
+     "date": "2026-12-17T11:45Z"
+    },
+    {
+     "k": 2,
+     "subject": "Advice: fiancé wants to live with his mother after the wedding — what to do?",
+     "status": "making",
+     "date": "2026-12-17T11:45Z"
+    },
+    {
+     "k": 3,
+     "subject": "Advice: should your wife know how much you earn? (money transparency in the couple)",
+     "status": "making",
+     "date": "2026-12-17T11:45Z"
+    }
+   ]
   },
   {
    "id": "C7",
