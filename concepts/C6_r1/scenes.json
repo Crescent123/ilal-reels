@@ -1,0 +1,181 @@
+{
+ "chars": {
+  "HILAL": "a Moroccan man in his thirties with a short dark beard, black hoodie",
+  "YOUSSEF": "a Moroccan man in his late twenties with short curly hair and a thin mustache, wearing a mustard-yellow bomber jacket over a white t-shirt and dark jeans",
+  "SALMA": "a Moroccan woman in her mid-twenties with a long wavy dark ponytail, wearing an emerald green blazer and gold hoop earrings",
+  "MOTHER": "a Moroccan woman in her fifties in a burgundy embroidered kaftan and a cream headscarf, with gold bangles"
+ },
+ "scenes": [
+  {
+   "out": "concepts/C6_r1/work/n1.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "Dramatic: Youssef in a cream wedding jabador is crushed under a falling avalanche of bank bills and loan papers while a glittering Moroccan wedding party with golden lights dances behind him.",
+   "caption": "عرس كبير؟",
+   "at": 0
+  },
+  {
+   "out": "concepts/C6_r1/work/n2.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "Close-up: a bank clerk's hand slams a heavy stamp on a loan contract while Youssef signs it with a shaking hand, sweat on his forehead.",
+   "caption": "بالكريدي؟",
+   "at": 1.48
+  },
+  {
+   "out": "concepts/C6_r1/work/n3.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal on his sofa at night staring at his phone screen, eyebrows raised in surprise, the phone light on his face.",
+   "caption": "واحد سولني",
+   "at": 3.28
+  },
+  {
+   "out": "concepts/C6_r1/work/n4.png",
+   "chars": [
+    "YOUSSEF",
+    "MOTHER"
+   ],
+   "scene": "In a Moroccan salon, the fiancée's mother excitedly points at a thick luxury wedding catalog while Youssef swallows hard, sweating.",
+   "caption": "العائلة باغية عرس كبير",
+   "at": 5.28
+  },
+  {
+   "out": "concepts/C6_r1/work/n5.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "Youssef pulling out his empty trouser pockets, only a moth and a few coins falling out, embarrassed face.",
+   "caption": "وأنا ما عنديش",
+   "at": 7.52
+  },
+  {
+   "out": "concepts/C6_r1/work/n6.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "At a bank counter, Youssef grabs a thick envelope of cash from the clerk, eyes wide.",
+   "caption": "كريدي من البنكة",
+   "at": 8.64
+  },
+  {
+   "out": "concepts/C6_r1/work/n7.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "A lavish wedding hall: Youssef and Salma lifted high on golden amariya chairs, banknotes flying in the air, crowd dancing, fireworks of light.",
+   "caption": "كلشي فالعرس",
+   "at": 10.96
+  },
+  {
+   "out": "concepts/C6_r1/work/n8.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal leaning toward the viewer pointing one finger, serious face, a party light fading behind him.",
+   "caption": "ليلة وحدة",
+   "at": 12.16
+  },
+  {
+   "out": "concepts/C6_r1/work/n9.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "Youssef dragging a heavy iron ball and chain down a long street while calendar pages fly past him in the wind, years passing.",
+   "caption": "والكريدي سنين",
+   "at": 14.4
+  },
+  {
+   "out": "concepts/C6_r1/work/n10.png",
+   "chars": [
+    "YOUSSEF"
+   ],
+   "scene": "At an ATM at night, the machine swallows Youssef's whole salary, he stares at an empty wallet.",
+   "caption": "كل شهر كتخلص",
+   "at": 16.48
+  },
+  {
+   "out": "concepts/C6_r1/work/n11.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "In a small kitchen, Youssef and Salma argue loudly across a table covered in unpaid bills, Salma throwing her hands up.",
+   "caption": "المشاكل على الفلوس",
+   "at": 17.92
+  },
+  {
+   "out": "concepts/C6_r1/work/n12.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "Youssef and Salma alone at a quiet café table, leaning in, talking seriously and honestly, two mint teas between them.",
+   "caption": "جلسو بوحدكم",
+   "at": 20.56
+  },
+  {
+   "out": "concepts/C6_r1/work/n13.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "Youssef opens a small notebook showing his savings to Salma; she takes his hand and nods warmly.",
+   "caption": "قول ليها الحقيقة",
+   "at": 24.64
+  },
+  {
+   "out": "concepts/C6_r1/work/n14.png",
+   "chars": [
+    "SALMA",
+    "MOTHER"
+   ],
+   "scene": "In the family salon, Salma stands up firmly in front of her mother with one arm out, defending her fiancé, the mother surprised.",
+   "caption": "هي تدافع عليك",
+   "at": 28.08
+  },
+  {
+   "out": "concepts/C6_r1/work/n15.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "A small cozy rooftop wedding at sunset with string lights, a few relatives clapping, Youssef and Salma laughing and dancing.",
+   "caption": "عرس على قد الجيب",
+   "at": 31.36
+  },
+  {
+   "out": "concepts/C6_r1/work/n16.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "Youssef and Salma painting the walls of their new small apartment, paint rollers in hand, boxes around, both laughing.",
+   "caption": "حطوه فالدار",
+   "at": 33.6
+  },
+  {
+   "out": "concepts/C6_r1/work/n17.png",
+   "chars": [
+    "YOUSSEF",
+    "SALMA"
+   ],
+   "scene": "In a stairwell, two gossiping neighbors whisper behind their hands while Youssef and Salma walk past smiling, carrying groceries.",
+   "caption": "خليهم يهضرو",
+   "at": 36.24
+  },
+  {
+   "out": "concepts/C6_r1/work/n18.png",
+   "chars": [
+    "HILAL"
+   ],
+   "scene": "Hilal facing the viewer with both hands open, asking a question, curious expression, warm room light.",
+   "caption": "وأنتوما؟",
+   "at": 38.44
+  }
+ ]
+}

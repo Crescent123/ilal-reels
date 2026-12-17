@@ -1,0 +1,108 @@
+{
+ "audio": "/home/claude/ilal-reels/concepts/C6_r1/work/voice.mp3",
+ "video_id": "",
+ "video_title": "",
+ "title": "عرس كبير… بالكريدي؟",
+ "pieces": [
+  [
+   0,
+   43.15
+  ]
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n1.png",
+   "caption": "عرس كبير؟"
+  },
+  {
+   "at": 1.48,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n2.png",
+   "caption": "بالكريدي؟"
+  },
+  {
+   "at": 3.28,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n3.png",
+   "caption": "واحد سولني"
+  },
+  {
+   "at": 5.28,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n4.png",
+   "caption": "العائلة باغية عرس كبير"
+  },
+  {
+   "at": 7.52,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n5.png",
+   "caption": "وأنا ما عنديش"
+  },
+  {
+   "at": 8.64,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n6.png",
+   "caption": "كريدي من البنكة"
+  },
+  {
+   "at": 10.96,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n7.png",
+   "caption": "كلشي فالعرس"
+  },
+  {
+   "at": 12.16,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n8.png",
+   "caption": "ليلة وحدة"
+  },
+  {
+   "at": 14.4,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n9.png",
+   "caption": "والكريدي سنين"
+  },
+  {
+   "at": 16.48,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n10.png",
+   "caption": "كل شهر كتخلص"
+  },
+  {
+   "at": 17.92,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n11.png",
+   "caption": "المشاكل على الفلوس"
+  },
+  {
+   "at": 20.56,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n12.png",
+   "caption": "جلسو بوحدكم"
+  },
+  {
+   "at": 24.64,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n13.png",
+   "caption": "قول ليها الحقيقة"
+  },
+  {
+   "at": 28.08,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n14.png",
+   "caption": "هي تدافع عليك"
+  },
+  {
+   "at": 31.36,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n15.png",
+   "caption": "عرس على قد الجيب"
+  },
+  {
+   "at": 33.6,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n16.png",
+   "caption": "حطوه فالدار"
+  },
+  {
+   "at": 36.24,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n17.png",
+   "caption": "خليهم يهضرو"
+  },
+  {
+   "at": 38.44,
+   "image": "/home/claude/ilal-reels/concepts/C6_r1/work/n18.png",
+   "caption": "وأنتوما؟"
+  }
+ ],
+ "music": "music/suspense_4.mp3",
+ "cta": "follow",
+ "fast_open": true,
+ "out": "/home/claude/ilal-reels/concepts/C6_r1/work/reel.mp4"
+}
