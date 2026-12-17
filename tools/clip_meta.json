@@ -17029,5 +17029,44 @@
    ]
   ],
   "ws_why": "+1 question title; the odd act is by the friend fiance (a man), not a family woman; not winner list"
+ },
+ "1797543847_story_s11_kdpygd9ZiGs_m11_f.mp4": {
+  "story": "kdpygd9ZiGs",
+  "moment": 11,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 50.5,
+  "made": "2026-12-17T21:45:27Z",
+  "ws": 3,
+  "maker": "B",
+  "test": "H17",
+  "cta": "follow",
+  "title": "علاش ما بغاتش ختي تطلق؟",
+  "pieces": [
+   [
+    1045.8,
+    1096.28
+   ]
+  ],
+  "ws_why": "+3 sister (family woman) refuses divorce, +1 question title, +1 علاش, -2 family conflict; not aimed at narrator"
  }
 }

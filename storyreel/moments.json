@@ -3540,7 +3540,7 @@
  "kdpygd9ZiGs": {
   "mined": "2026-11-25",
   "maker": "B",
-  "note": "Narrator (29, Casablanca): older sister (named on audio at ~47 s and likely ~816/835 s, transcribed 'سيدة') marries a much older snack cook; she pays the wedding, then secretly buys the land and builds their house on an informal estate while he stops working; he brings her friend into her house; narrator beats him and gets 6 months prison. First clip 912.40-957.25 (used.json).",
+  "note": "Narrator (29, Casablanca): older sister (named on audio at ~47 s and likely ~816/835 s, transcribed 'سيدة') marries a much older snack cook; she pays the wedding, then secretly buys the land and builds their house on an informal estate while he stops working; he brings her friend into her house; narrator beats him and gets 6 months prison. First clip 912.40-957.25 (used.json). | B 17 Dec re-read 0-912 and 957-1100 (fresh transcript): names Mourad 35 s, Safaa 48 s, Rachid 502 s; queued m9 790.98-814.88 (sister stops giving dad money), m10 443.46-496.06 (friend fiance wants to propose to hijabi sister), m11_f 1045.8-1096.28 (sister refuses divorce). Left: 100-443 career/wholesome + Hilal takes, 560-790 wedding-cost rant, 955-1000 repeats the first clip reveal. Fully mined.",
   "moments": [
    {
     "k": 1,
@@ -3648,9 +3648,19 @@
     "status": "queued",
     "date": "2026-12-17",
     "file": "1797543759_story_s12_kdpygd9ZiGs_m10.mp4"
+   },
+   {
+    "k": 11,
+    "start": 1045.8,
+    "end": 1096.28,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش ما بغاتش ختي تطلق؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797543847_story_s11_kdpygd9ZiGs_m11_f.mp4"
    }
-  ],
-  "reserved": "2026-12-17T21:23:17Z"
+  ]
  },
  "j4c--PNL9DE": {
   "mined": "2026-11-25",
