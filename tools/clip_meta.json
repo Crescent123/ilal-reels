@@ -16403,5 +16403,42 @@
     1111.7
    ]
   ]
+ },
+ "1797465817_story_s9_J5JLjLFhhdU_m3_f.mp4": {
+  "story": "J5JLjLFhhdU",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 1,
+  "ws_why": "+1 question title; no family woman (his speech to the judge about his dad, cut before the verdict; lab-bound H17 clip)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 51.27,
+  "made": "2026-12-17T00:04:32Z",
+  "maker": "A",
+  "title": "شنو قلت للقاضي قبل الحكم؟",
+  "pieces": [
+   [
+    1667.08,
+    1718.1
+   ]
+  ]
  }
 }

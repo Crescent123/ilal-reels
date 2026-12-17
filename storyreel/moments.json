@@ -10343,7 +10343,6 @@
   ]
  },
  "J5JLjLFhhdU": {
-  "reserved": "2026-12-16T23:41:33Z",
   "mined": "2026-12-16",
   "maker": "A",
   "note": "maker A 16 Dec: PART 4 of the Facebook-post prison story (series of winner B4gI60tE8M4; narrator Soufiane named ~1144 and 1895). Whisper mostly MSA/garbled. 0-120 intro/Hilal prison talk; 120-207 prison food; 207-258 80 DH missing at the shop (tense); 258-330 writes requests for inmates, prison types, doctors; 330-532 theft/rules/advice + drug-dealer recruiting; 532-710 the 'rat' spreads a rumour he is gay, fight (sexual slur, skip); 713-790 inmates torture a guy, he nearly slashes him with a razor at night (violence, skip); 790-1020 Ismail, books from FB group; 1020-1080 scabies, no doctor; 1082-1112 = m2 (chief watches him drink fruit smoothie); 1112-1218 war with chief, commission visit, transfer; 1218-1366 back with Ismail, clothes burnt, mental patients cell (comic, possible short 1252-1275); 1367-1413 = m1 (visit, dad in a wheelchair); 1416-1423 Whisper lost; 1423-1660 guilt, talk with dad, psych doctor; 1667-1718 = m3_f (speech to the judge); 1724-1748 verdict = reveal; 1750+ release, take, plug. First clip (Oct, 53.7 s) location unknown: assume first 90 s.",
@@ -10371,6 +10370,55 @@
     "date": "2026-12-17",
     "file": "1797465662_story_s10_J5JLjLFhhdU_m2.mp4",
     "maker": "A"
+   },
+   {
+    "k": 3,
+    "start": 1667.08,
+    "end": 1718.1,
+    "type": "conflict",
+    "score": 9,
+    "hook": "شنو قلت للقاضي قبل الحكم؟",
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797465817_story_s9_J5JLjLFhhdU_m3_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 4,
+    "start": 1252.48,
+    "end": 1275.52,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش بغاو يحرقو حوايجي؟",
+    "status": "todo",
+    "why": "short: chief orders him and Ismail to pack, scabies, clothes to be burnt, Ismail whispers 'you drowned me' - comic; check Ismail name (1256, 1259 inside first 8 s -> start after 1259.44 or skip)"
+   },
+   {
+    "k": 5,
+    "start": 532.86,
+    "end": 710.0,
+    "type": "conflict",
+    "score": 4,
+    "status": "skip",
+    "why": "gay-rumour fight, sexual slur"
+   },
+   {
+    "k": 6,
+    "start": 713.48,
+    "end": 790.0,
+    "type": "conflict",
+    "score": 3,
+    "status": "skip",
+    "why": "torture / razor attack at night - violence"
+   },
+   {
+    "k": 7,
+    "start": 1724.3,
+    "end": 1790.0,
+    "type": "twist",
+    "score": 4,
+    "status": "skip",
+    "why": "verdict + release = reveal; dad dies"
    }
   ]
  }
