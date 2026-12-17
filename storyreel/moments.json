@@ -10158,7 +10158,7 @@
  "_-Cv0tlsQsM": {
   "maker": "A",
   "mined": "2026-12-16",
-  "note": "maker A 16 Dec: PART 3 of the Facebook-post prison story (same series as winner B4gI60tE8M4; narrator Soufiane named at 23.5 and 612 s, friend Ismail at 263). Whisper mostly MSA. 0-24 intro/recap; 24-118 cell life + hunger strike start; 119-166 faints on day 3, director dialog; 216-243 = m3; 243-261 director with inmates on knees; 262-284 hash in prison (skip); 287-333 = m2; 333-428 investigation explained (talky); 428-590 toilet rules + gross toilet scene (skip); 593-626 guard yells at his walk (name 612); 644-690 tattooed inmate threat; 690-728 night raid; 729-775 dawn transfer by gendarmes to Sidi Slimane; 775-830 gendarme lends phone, court wait; 830-905 investigating judge; 905-985 kefta with gendarmes (comic); 1011-1040 = m1; 1040-1085 mom's answer: dad ashamed (reveal of m1); 1086+ outro/plug.",
+  "note": "maker A 16 Dec: PART 3 of the Facebook-post prison story (same series as winner B4gI60tE8M4; narrator Soufiane named at 23.5 and 612 s, friend Ismail at 263). Whisper mostly MSA. 0-24 intro/recap; 24-118 cell life + hunger strike start; 119-166 faints on day 3, director dialog; 216-243 = m3; 243-261 director with inmates on knees; 262-284 hash in prison (skip); 287-333 = m2; 333-428 investigation explained (talky); 428-590 toilet rules + gross toilet scene (skip); 593-626 guard yells at his walk (name 612); 644-690 tattooed inmate threat; 690-728 night raid; 729-775 dawn transfer by gendarmes to Sidi Slimane; 775-830 gendarme lends phone, court wait; 830-905 investigating judge; 905-985 kefta with gendarmes (comic); 1011-1040 = m1; 1040-1085 mom's answer: dad ashamed (reveal of m1); 1086+ outro/plug. | A 17 Dec 03:4x: re-read 24-210, 640-905: m10 = 80-131 hunger strike days 1-3 (replaces m4), m11 = 830-857 sits before the investigating judge, m12_f = 776-828 gendarme's phone + neighbours turn away. Left: 24-80 cell life (weak), 333-428 talky, 644-690 tattooed inmate threat, 857-905 judge (reveal).",
   "moments": [
    {
     "k": 1,
@@ -10200,7 +10200,8 @@
     "type": "conflict",
     "score": 8,
     "hook": "علاش طحت فالسيلون؟",
-    "status": "todo"
+    "status": "skip",
+    "why": "overlaps m10 (80-131, A 17 Dec)"
    },
    {
     "k": 5,
@@ -10254,6 +10255,17 @@
     "hook": "",
     "status": "skip",
     "why": "reveal of m1 (dad ashamed), heavy"
+   },
+   {
+    "k": 10,
+    "start": 80.25,
+    "end": 131.25,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش ضربت على الماكلة فالحبس؟",
+    "status": "queued",
+    "date": "2026-12-16",
+    "file": "1797479770_story_s10__-Cv0tlsQsM_m10.mp4"
    }
   ],
   "reserved": "2026-12-17T03:43:05Z"

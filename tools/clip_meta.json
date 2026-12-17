@@ -16558,5 +16558,42 @@
   ],
   "test": "H17",
   "cta": "follow"
+ },
+ "1797479770_story_s10__-Cv0tlsQsM_m10.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 10,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 1,
+  "ws_why": "+1 question title; no family woman (hunger strike in prison, faints on day 3, cut before the director's visit)",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 51.26,
+  "made": "2026-12-17T03:57:22Z",
+  "maker": "A",
+  "title": "علاش ضربت على الماكلة فالحبس؟",
+  "pieces": [
+   [
+    80.25,
+    131.25
+   ]
+  ]
  }
 }
