@@ -10550,10 +10550,9 @@
   ]
  },
  "JWbq7hn9FyA": {
-  "reserved": "2026-12-17T17:17:55Z",
   "mined": "2026-12-17",
   "maker": "B",
-  "note": "maker B 17 Dec: narrator (Casablanca, son of a hammam owner; many Hilal/membership digressions 0-75, 130-240, 340-700). Actors: (1) the girl dad hired at the family hammam (named Amina ~951, outside clips) who chases him once she learns he's the owner's son (711-830); (2) Rajae, a hammam customer who becomes his GIRLFRIEND (1099+) and steals 500 DH from his wallet, caught on camera (1262-1500) = c0, skip; 846-945 sexual talk involving his 15-y-o brother = skip.",
+  "note": "maker B 17 Dec: narrator (Casablanca, son of a hammam owner; many Hilal/membership digressions 0-75, 130-240, 340-700). Actors: (1) the girl dad hired at the family hammam (named Amina ~951, outside clips) who chases him once she learns he's the owner's son (711-830); (2) Rajae, a hammam customer who becomes his GIRLFRIEND (1099+) and steals 500 DH from his wallet, caught on camera (1262-1500) = c0, skip; 846-945 sexual talk involving his 15-y-o brother = skip. Story mined out after m1+m2 (no other non-c0 passage).",
   "moments": [
    {
     "k": 1,
@@ -10573,7 +10572,9 @@
     "type": "secret",
     "score": 12,
     "hook": "علاش بقات خدامة بابا تابعاني؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-17",
+    "file": "1797529002_story_s12_JWbq7hn9FyA_m2.mp4"
    },
    {
     "k": 3,

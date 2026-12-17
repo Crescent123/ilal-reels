@@ -16840,5 +16840,42 @@
     744.56
    ]
   ]
+ },
+ "1797529002_story_s12_JWbq7hn9FyA_m2.mp4": {
+  "story": "JWbq7hn9FyA",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 7,
+  "ws_why": "+1 question title, +1 secret (her intention), +2 aimed at narrator, +1 علاش, +2 visible (keeps following him, comes to his place at night with a bag); dad's hammam worker, not family; not winner list",
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 52.07,
+  "made": "2026-12-17T17:39:14Z",
+  "maker": "B",
+  "title": "علاش بقات خدامة بابا تابعاني؟",
+  "pieces": [
+   [
+    774.34,
+    826.1
+   ]
+  ]
  }
 }
