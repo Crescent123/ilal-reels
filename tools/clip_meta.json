@@ -16595,5 +16595,42 @@
     131.25
    ]
   ]
+ },
+ "1797479855_story_s10__-Cv0tlsQsM_m11.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 11,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "ws": 1,
+  "ws_why": "+1 question title; no family woman (sits before the investigating judge against protocol, ignores the policeman, cut before the judge reacts)",
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 26.47,
+  "made": "2026-12-17T03:58:38Z",
+  "maker": "A",
+  "title": "علاش جلست قدام قاضي التحقيق؟",
+  "pieces": [
+   [
+    830.4,
+    856.62
+   ]
+  ]
  }
 }
