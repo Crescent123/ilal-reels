@@ -17368,5 +17368,42 @@
   "ws_why": "+1 question, +1 secret, +2 aimed at narrator (kept his salary, now says she has nothing), +1 علاش, +2 visible act (cries); older classmate, not family, not winner story",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797609342_story_s11_WTfvXIBEmLM_m2.mp4": {
+  "story": "WTfvXIBEmLM",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 28.21,
+  "made": "2026-12-18T15:56:28Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "شكون خرجات من دار صاحبي؟",
+  "pieces": [
+   [
+    1026.8,
+    1054.7
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; friend's new girl (not family, not aimed at narrator), not winner story"
  }
 }
