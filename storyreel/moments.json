@@ -6110,7 +6110,7 @@
  "XjaWnt08Vu0": {
   "mined": "2026-11-30",
   "maker": "A",
-  "note": "Narrator (27, Casablanca/Derb Sultan; 'Issa' said in the intro at ~15 s) kept indoors as a child; after dad dies (age 5) his uncle takes him 'to see the school', actually to a sorcerer who draws his blood (zouhri child: two-coloured eyes, hand lines) to dig for treasure; mom finds out, flees at night by taxi to her sister in Berrechid; grows up there. First clip (26 Oct) location unknown: assume first 90 s. 529+ = zouhri explanation/digression; 735+ = later life + take/plug. | B 4 Dec: m7 from the 322-371 gap. Left: 395-448 (field digging, uncle over-friendly, lies to mom) possible long; 493-529 = mom explains zouhri.",
+  "note": "Narrator (27, Casablanca/Derb Sultan; 'Issa' said in the intro at ~15 s) kept indoors as a child; after dad dies (age 5) his uncle takes him 'to see the school', actually to a sorcerer who draws his blood (zouhri child: two-coloured eyes, hand lines) to dig for treasure; mom finds out, flees at night by taxi to her sister in Berrechid; grows up there. First clip (26 Oct) location unknown: assume first 90 s. 529+ = zouhri explanation/digression; 735+ = later life + take/plug. | B 4 Dec: m7 from the 322-371 gap. Left: 395-448 (field digging, uncle over-friendly, lies to mom) possible long; 493-529 = mom explains zouhri. | B 18 Dec: re-transcribed; added m8 (224-276), m9 (502-530), m10 (394-448). Left: 530-610 zouhri/heterochromia digression, 610-623 (overlaps m4 setup), 669-735 life at the aunt's (weak). Mined out after these.",
   "moments": [
    {
     "k": 1,
@@ -6192,6 +6192,41 @@
     "file": "1796405234_story_s12_XjaWnt08Vu0_m7.mp4",
     "maker": "B",
     "note": "B, overflow long (48.9 s voice): re-transcribed; gap after m1 — he screams at the blood, uncle holds him, the man fills a little bottle, uncle hides the hand under the coat, 'stays between us, tell mom you fell at school', the man rides with them; ends on 'now we'll see if his blood is the right one' (before the dark 'kill him' line = m2 skip)."
+   },
+   {
+    "k": 8,
+    "start": 224.48,
+    "end": 275.74,
+    "type": "secret",
+    "score": 11,
+    "hook": "فين داني عمي فالطوموبيل؟",
+    "status": "queued",
+    "date": "2026-12-18",
+    "file": "1797615251_story_s11_XjaWnt08Vu0_m8.mp4",
+    "maker": "B",
+    "note": "B long 51.5 s: uncle visits every 2 days, one morning 'want to go out?', boy thinks it's the school, long drive past unfamiliar houses, 'don't be afraid... we arrived' (right before m1)."
+   },
+   {
+    "k": 9,
+    "start": 502.0,
+    "end": 529.76,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو كانت كتخبي عليا ماما؟",
+    "status": "todo",
+    "maker": "B",
+    "note": "short 27.8 s: mom explains why dad kept him indoors / no visitors = he is zouhri, hand lines; ends 'you don't know what else I have'."
+   },
+   {
+    "k": 10,
+    "start": 394.35,
+    "end": 448.1,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش كذب عمي على ماما؟",
+    "status": "todo",
+    "maker": "B",
+    "note": "long 53.8 s: field digging seen from the car, uncle returns overjoyed, man stays in car, uncle tells mom they went for lunch and the hand wound was a fall in the garden (lie); right before m3."
    }
   ],
   "remined": "8 Dec A: re-read 385-630: 492-623 = mom explaining 'zouhri' (exposition); only new cut is 426.46-448.46 (uncle brings him home, lies to mom about the hand wound, short, uncle actor, ws<5) - images job 1796761136 hung in Actions, not made; free for a later run.",
