@@ -17631,5 +17631,42 @@
    ]
   ],
   "ws_why": "+1 question, +1 asks motive (علاش); narrator's own drinking, parents confront him - not a family-woman secret, not winner story"
+ },
+ "1797624796_story_s8_Xr0yLXlG5U0_m2.mp4": {
+  "story": "Xr0yLXlG5U0",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 25.51,
+  "made": "2026-12-18T20:14:33Z",
+  "ws": 1,
+  "maker": "A",
+  "title": "شنو وقع ليا نهار الزلزال؟",
+  "pieces": [
+   [
+    650.58,
+    675.86
+   ]
+  ],
+  "ws_why": "+1 question; comic earthquake moment, no woman actor, not winner story"
  }
 }
