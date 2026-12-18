@@ -10811,6 +10811,47 @@
  },
  "WTfvXIBEmLM": {
   "reserved": "2026-12-18T15:40:50Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-18",
+  "note": "maker A 18 Dec: narrator (named Redouane at 31 s, Casablanca) moves to El Jadida with friends Ayoub (named often) and Akram (963+, 1077+); Ayoub gets a job and drifts (440-660, fights over rent 780-850, plug 700-760); narrator and Akram move to a cheap flat (865-950). Akram's dealer introduces him to Noura (named 1147), a girl from a big Jadida gang (970-1035); narrator warns him (1054-1076); she 'bewitches' him, he cheats, she swears revenge, he goes to Casa alone (1077-1127); 5 men with swords beat the narrator thinking he is Akram (1127-1250, violence, skip); aftermath/take 1262+. Girlfriend of a friend = T1 0, ws low. First clip (Nov 11, B skipped as weak hook) - no clip posted.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 970.76,
+    "end": 1000.22,
+    "type": "secret",
+    "score": 9,
+    "hook": "منين جات البنت ديال صاحبي؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 1026.8,
+    "end": 1054.7,
+    "type": "secret",
+    "score": 10,
+    "hook": "شكون خرجات من دار صاحبي؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1078.22,
+    "end": 1127.2,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو دارت هاد البنت لصاحبي؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 1127.2,
+    "end": 1250,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "men with swords beat him, blood (violence)"
+   }
+  ]
  }
 }
