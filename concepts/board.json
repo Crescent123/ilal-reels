@@ -190,34 +190,41 @@
     {
      "k": 1,
      "subject": "Why Casablanca is called Dar el-Beida (Anfa, 1468, white medina)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T23:55Z",
      "file": "1797465576_concept_C5_r1_casa_name.mp4",
      "seconds": 51.64,
      "credits": 375,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json",
+     "posted": "2026-12-17T19:07:27Z",
+     "shortcode": "DhD47bvhD_6"
     },
     {
      "k": 2,
      "subject": "What if a tunnel linked Tangier and Spain? (Strait of Gibraltar tunnel)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T23:55Z",
      "file": "1797465811_concept_C5_r2_tunnel.mp4",
      "seconds": 52.04,
      "credits": 368,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json",
+     "posted": "2026-12-17T19:58:33Z",
+     "shortcode": "DhD-3xrhDHs"
     },
     {
      "k": 3,
      "subject": "Why Morocco went back to GMT in Sept 2026 (end of GMT+1)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-16T23:55Z",
      "file": "1797465383_concept_C5_r3_clock.mp4",
      "seconds": 53.79,
      "credits": 376,
-     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json"
+     "note": "AI voice eleven_v4 sim 0.95/stab 0.5 (flow kYgagaGrB2JdwrLhd00L); facts from sources in script.json",
+     "posted": "2026-12-17T18:28:35Z",
+     "shortcode": "DhD0ljdoHQn"
     }
-   ]
+   ],
+   "verdict_due": "2026-12-17T19Z +72h"
   },
   {
    "id": "C6",
@@ -227,34 +234,41 @@
     {
      "k": 1,
      "subject": "Advice: fiancée's family wants a big wedding — take a bank loan for it?",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-17T11:45Z",
      "file": "1797508619_concept_C6_r1_wedding_debt.mp4",
      "seconds": 43.15,
      "credits": 309,
-     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee"
+     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee",
+     "posted": "2026-12-17T20:47:24Z",
+     "shortcode": "DhEEeStvCmb"
     },
     {
      "k": 2,
      "subject": "Advice: fiancé wants to live with his mother after the wedding — what to do?",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-17T11:45Z",
      "file": "1797508927_concept_C6_r2_inlaws_house.mp4",
      "seconds": 45.4,
      "credits": 324,
-     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee"
+     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee",
+     "posted": "2026-12-17T22:01:47Z",
+     "shortcode": "DhEM-XquRZ3"
     },
     {
      "k": 3,
      "subject": "Advice: should your wife know how much you earn? (money transparency in the couple)",
-     "status": "queued",
+     "status": "posted",
      "date": "2026-12-17T11:45Z",
      "file": "1797508783_concept_C6_r3_salary_secret.mp4",
      "seconds": 42.68,
      "credits": 307,
-     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee"
+     "note": "advice in Hilal first person (no facts claimed); flow JyW5cSl2IKRHek6lF1ee",
+     "posted": "2026-12-17T21:28:42Z",
+     "shortcode": "DhEJL8qTohW"
     }
-   ]
+   ],
+   "verdict_due": "2026-12-17T22Z +72h"
   },
   {
    "id": "C7",
