@@ -17292,5 +17292,42 @@
    ]
   ],
   "ws_why": "+1 question, +1 secret, +1 علاش; parents suspect him (not a woman's secret act aimed at him), not winner story"
+ },
+ "1797567592_story_s10_oT9pkL6frcE_m2.mp4": {
+  "story": "oT9pkL6frcE",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 27.07,
+  "made": "2026-12-18T04:20:26Z",
+  "ws": 5,
+  "maker": "A",
+  "title": "علاش بغات تخبي ليا الصالير؟",
+  "pieces": [
+   [
+    712.36,
+    739.16
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator (asks to hold 75% of his salary), +1 علاش; older classmate (not family, not yet his girlfriend), not winner story"
  }
 }
