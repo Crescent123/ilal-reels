@@ -17555,5 +17555,44 @@
    ]
   ],
   "ws_why": "+3 mom (family woman) secret, +1 question, +1 secret, +2 about/aimed at narrator, -2 protective/wholesome secret"
+ },
+ "1797615606_story_s12_XjaWnt08Vu0_m10_f.mp4": {
+  "story": "XjaWnt08Vu0",
+  "moment": 10,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 50.88,
+  "made": "2026-12-18T17:42:12Z",
+  "ws": 3,
+  "maker": "B",
+  "title": "علاش كذب عمي على ماما؟",
+  "pieces": [
+   [
+    394.35,
+    444.86
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +1 asks motive (علاش); uncle (man) is the actor, not winner story",
+  "test": "H17",
+  "cta": "follow"
  }
 }
