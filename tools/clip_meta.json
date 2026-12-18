@@ -17405,5 +17405,42 @@
    ]
   ],
   "ws_why": "+1 question, +1 secret; friend's new girl (not family, not aimed at narrator), not winner story"
+ },
+ "1797609472_story_s10_WTfvXIBEmLM_m3.mp4": {
+  "story": "WTfvXIBEmLM",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 49.33,
+  "made": "2026-12-18T15:58:42Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "شنو دارت هاد البنت لصاحبي؟",
+  "pieces": [
+   [
+    1078.22,
+    1127.2
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; friend's girlfriend bewitches him (not family, not aimed at narrator), not winner story"
  }
 }
