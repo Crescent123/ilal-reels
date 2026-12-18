@@ -17742,5 +17742,48 @@
    ]
   ],
   "ws_why": "+1 question, +2 her act aimed at narrator, +1 asks motive (علاش); school supervisor (workplace), vague act, not winner story"
+ },
+ "1797629626_story_s11_w3dJo1Q8CP0_m3_f.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 45.46,
+  "made": "2026-12-18T21:34:34Z",
+  "ws": 5,
+  "maker": "B",
+  "title": "شنو بغات مني مرات المافيوزي؟",
+  "pieces": [
+   [
+    754.62,
+    783.85
+   ],
+   [
+    814.2,
+    830.12
+   ]
+  ],
+  "ws_why": "+1 question, +2 aimed at narrator, +2 visible act (invites him to her private bungalow, opens the door); stranger's wife, narrator involved",
+  "test": "H17",
+  "cta": "follow"
  }
 }
