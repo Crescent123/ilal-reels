@@ -5965,6 +5965,17 @@
     "hook": "علاش ما بغاتش السيدة تنساني؟",
     "status": "skip",
     "why": "overlaps m7 / short build-up only"
+   },
+   {
+    "k": 9,
+    "start": 705.3,
+    "end": 731.84,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش بدات السيدة كتعتذر مني؟",
+    "status": "queued",
+    "date": "2026-12-18",
+    "file": "1797557502_story_s11_qJ3CAp6BljQ_m9.mp4"
    }
   ],
   "mined2": "2026-12-02",
