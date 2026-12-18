@@ -17255,5 +17255,42 @@
   "ws_why": "+2 winner story, +1 question, +1 secret, +2 aimed at narrator (sends him 10,000 DH), +1 علاش; not a family woman, money not physical",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797567550_story_s12_oT9pkL6frcE_m1.mp4": {
+  "story": "oT9pkL6frcE",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 52.92,
+  "made": "2026-12-18T04:19:45Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "علاش شكو فيا الواليدين؟",
+  "pieces": [
+   [
+    779.68,
+    832.3
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +1 علاش; parents suspect him (not a woman's secret act aimed at him), not winner story"
  }
 }
