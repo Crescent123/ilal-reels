@@ -17329,5 +17329,44 @@
    ]
   ],
   "ws_why": "+1 question, +1 secret, +2 aimed at narrator (asks to hold 75% of his salary), +1 علاش; older classmate (not family, not yet his girlfriend), not winner story"
+ },
+ "1797567700_story_s8_oT9pkL6frcE_m3_f.mp4": {
+  "story": "oT9pkL6frcE",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 47.27,
+  "made": "2026-12-18T04:22:31Z",
+  "ws": 7,
+  "maker": "A",
+  "title": "علاش بكات ملي طلبت فلوسي؟",
+  "pieces": [
+   [
+    855.92,
+    903.02
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator (kept his salary, now says she has nothing), +1 علاش, +2 visible act (cries); older classmate, not family, not winner story",
+  "test": "H17",
+  "cta": "follow"
  }
 }
