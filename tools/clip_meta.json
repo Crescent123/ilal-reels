@@ -17179,5 +17179,42 @@
    ]
   ],
   "ws_why": "+2 winner story, +1 question, +1 secret (her hidden reason), +2 aimed at narrator (apologises to him), +1 علاش; not a family woman, act not physical"
+ },
+ "1797557580_story_s12_qJ3CAp6BljQ_m10.mp4": {
+  "story": "qJ3CAp6BljQ",
+  "moment": 10,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 47.13,
+  "made": "2026-12-18T01:35:04Z",
+  "ws": 9,
+  "maker": "B",
+  "title": "علاش عنقاتني السيدة وبكات؟",
+  "pieces": [
+   [
+    946.3,
+    993.06
+   ]
+  ],
+  "ws_why": "+2 winner story, +1 question, +1 secret, +2 aimed at narrator, +1 علاش, +2 visible physical act (hugs him and cries); not a family woman"
  }
 }
