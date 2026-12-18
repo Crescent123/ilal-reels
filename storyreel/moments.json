@@ -10903,6 +10903,70 @@
  },
  "Xr0yLXlG5U0": {
   "reserved": "2026-12-18T19:42:03Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-18",
+  "note": "maker A 18 Dec: narrator (named Amine at 36 s, big city) and childhood sweetheart Mariam (gf = c0, named 177+). 0-500 intro/childhood/Hilal advice, 380-500 teen depression; 499-547 bac year, Mariam supports him (gf); 583-631 = m1 comes home drunk, family confronts him; 650-678 = m2 earthquake/IBS comic; 685-1000 drinking, cyber job, apology call to Mariam (gf); 1001-1037 Mariam's Instagram story with another guy (gf, c0); 1047-1093 he kisses another girl and sends Mariam photos (own wrongdoing); 1097-1143 Mariam married a neighbour (gf); 1143+ take/outro. Whisper quality poor. Nothing family-woman; mined out after m1/m2.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 583.24,
+    "end": 631.04,
+    "type": "conflict",
+    "score": 9,
+    "hook": "علاش تجمعو الواليدين عليا فالصباح؟",
+    "status": "queued",
+    "date": "2026-12-18",
+    "file": "1797623700_story_s9_Xr0yLXlG5U0_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 650.58,
+    "end": 675.86,
+    "type": "twist",
+    "score": 8,
+    "hook": "شنو وقع ليا نهار الزلزال؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1001.72,
+    "end": 1037.16,
+    "type": "secret",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend Mariam is the actor (c0)"
+   },
+   {
+    "k": 4,
+    "start": 1047.36,
+    "end": 1093.14,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator's own cheating + drinking"
+   },
+   {
+    "k": 5,
+    "start": 1097.04,
+    "end": 1143.14,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "ex-girlfriend married a neighbour (c0)"
+   },
+   {
+    "k": 6,
+    "start": 499.12,
+    "end": 547.04,
+    "type": "take",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "bac year, girlfriend supports him (c0, wholesome)"
+   }
+  ]
  }
 }

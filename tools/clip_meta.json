@@ -17594,5 +17594,42 @@
   "ws_why": "+1 question, +1 secret, +1 asks motive (علاش); uncle (man) is the actor, not winner story",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797623700_story_s9_Xr0yLXlG5U0_m1.mp4": {
+  "story": "Xr0yLXlG5U0",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 48.07,
+  "made": "2026-12-18T19:56:18Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "علاش تجمعو الواليدين عليا فالصباح؟",
+  "pieces": [
+   [
+    583.24,
+    631.04
+   ]
+  ],
+  "ws_why": "+1 question, +1 asks motive (علاش); narrator's own drinking, parents confront him - not a family-woman secret, not winner story"
  }
 }
