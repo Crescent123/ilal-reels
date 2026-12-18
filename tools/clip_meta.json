@@ -17668,5 +17668,42 @@
    ]
   ],
   "ws_why": "+1 question; comic earthquake moment, no woman actor, not winner story"
+ },
+ "1797629536_story_s11_w3dJo1Q8CP0_m1.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 27.87,
+  "made": "2026-12-18T21:32:58Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "علاش خلصت دري يتعرض للحارسة؟",
+  "pieces": [
+   [
+    307.06,
+    334.56
+   ]
+  ],
+  "ws_why": "+1 question; staged-rescue prank on the lycee supervisor, no family woman, not winner story"
  }
 }

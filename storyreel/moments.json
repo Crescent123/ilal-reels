@@ -10972,6 +10972,51 @@
  },
  "w3dJo1Q8CP0": {
   "reserved": "2026-12-18T21:16:42Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-18",
+  "note": "maker B 18 Dec: narrator (named Younes at 2 s, Skhirat), bodybuilder repeating the bac, falls for the lycee's female supervisor (hijab, 104-148); pays a neighbourhood kid to harass her outside a bar so he can rescue her, the kid turns out to be a taekwondo champion and beats him (307-345, Hilal advice 346-363, names Abdelkabir 303/397); 15 days later she asks how he is (405-428), affair (429-456 sexual, skip); later gigolo life, a Dutch mafia widow takes him to La Mamounia (499-693, hotel/price digressions); alone, he meets a mafioso's wife who invites him to a private bungalow, husband walks in (694-830); Whisper lost 846+. Hilal rant on the poor 784-814 (cut out of m3).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 307.06,
+    "end": 334.56,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش خلصت دري يتعرض للحارسة؟",
+    "status": "queued",
+    "date": "2026-12-18",
+    "file": "1797629536_story_s11_w3dJo1Q8CP0_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 4,
+    "start": 104.2,
+    "end": 148.1,
+    "type": "secret",
+    "score": 7,
+    "hook": "علاش كانت الحارسة كتشوف فيا؟",
+    "status": "todo",
+    "note": "setup: description of the supervisor, few beats"
+   },
+   {
+    "k": 5,
+    "start": 429.0,
+    "end": 456.9,
+    "type": "secret",
+    "score": 3,
+    "status": "skip",
+    "why": "sexual / affair with the supervisor"
+   },
+   {
+    "k": 6,
+    "start": 694.0,
+    "end": 750.0,
+    "type": "twist",
+    "score": 6,
+    "hook": "شكون هاد السيدة لي كتشوف فيا؟",
+    "status": "todo",
+    "note": "notices the young lady and her mafioso husband at Mamounia; overlaps nothing; language digression 738-754"
+   }
+  ]
  }
 }
