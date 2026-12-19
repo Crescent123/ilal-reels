@@ -1,5 +1,7 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 19 Dec — LOW-PROFILE MODE (Hilal): controversy around storyteller Bilal Fraiha drags him a bit; keep the system as is, no new tests, no pushing for public posts / follow slide. Re-edit test of top winners cancelled.
+
 ## 18 Dec — daily loop (17 Dec at 24 h; 18 Dec at 3 h)
 - @_ilal_ 17 Dec at 24 h: 10.8K + 10.5K (_-Cv0tlsQsM m7/m5, fill), 9.9K (JWbq7hn9FyA m1). 18 Dec at 3 h: top 4.1K. 9/9.
   Since 24 Nov: median 4.2K (n=212), 37 over 20K, 8 over 100K. Since 5 Dec: 3.2K (n=115), 10 over 20K, 1 over 100K.

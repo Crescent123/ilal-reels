@@ -11,3 +11,5 @@ DAILY LEARNING LOOP (ilal reels — @_ilal_ main + @ilalstories lab). Repo /home
 4. DECIDE + APPLY. Change what the data supports (SLOTS.md, POSTER*.md, RUNBOOK.md). Update tools/HYPOTHESES.md. Dated entry at the top of tools/LEARNINGS.md. Never circle back to something dropped or parked. Commit and push.
 
 5. Tell Hilal in a short, straight message (SendUserMessage): numbers, approvals, changes and why, your opinion. Then schedule tomorrow's run (send_later, 21:45 Toronto) with this same text (update the dated notes) and keep tools/LOOP_PROMPT.md in sync.
+
+LOW-PROFILE MODE (Hilal, 19 Dec: a propaganda campaign against storyteller Bilal Fraiha is lightly dragging him in — "maybe staying low with just what we doing aint bad now"): keep the current system running exactly as is (trial reels only, steady volume). NO new experiments, NO repost/re-edit tests, NO new concept tests, do NOT push Hilal on the follow slide or making clips public — only report. If a clip or story could be linked to the controversy, skip it.
