@@ -17822,5 +17822,42 @@
    ]
   ],
   "ws_why": "+3 mom, +1 question, +2 aimed at narrator, +2 visible act (slaps him in the café in front of people), +1 asks motive (علاش)"
+ },
+ "1797638566_story_s15_bCONXeLVmeY_m8.mp4": {
+  "story": "bCONXeLVmeY",
+  "moment": 8,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 15,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 50.82,
+  "made": "2026-12-19T00:03:44Z",
+  "ws": 8,
+  "maker": "A",
+  "title": "علاش ماما كتصيفطني مع صاحبتها؟",
+  "pieces": [
+   [
+    263.35,
+    313.9
+   ]
+  ],
+  "ws_why": "+3 mom, +1 question, +1 secret, +2 aimed at narrator (sends him off with her friend so she can go out), +1 asks motive (علاش)"
  }
 }
