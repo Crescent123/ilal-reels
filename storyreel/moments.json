@@ -11206,6 +11206,63 @@
   ]
  },
  "qVj7Np0g3TY": {
-  "reserved": "2026-12-19T17:29:20Z"
+  "maker": "B",
+  "mined": "2026-12-19",
+  "reserved": "2026-12-19T17:29:20Z",
+  "note": "maker B 19 Dec: narrator (named Yassine at 26 s and 701/706 s; rich Rabat family) studied at Columbia, American girlfriend Olivia (140-206, abroad/gf); dad refuses her (Jewish, 206-252 - sensitive, skip); dad arranges marriage to a known politician's daughter (260-316, Hilal aside 264-284 on powerful families); wife goes out a lot with his best friend (335-386, wife c0); Olivia messages him (386-404, ex); wife pregnant (420-512, wife); birth + dad's apology (m1); 558-641 Hilal advice; doctor: infertile (m2, reveal 706+); child not his (719-760, wife c0); farm grave threat + confession wife/friend (795-858, wife c0, violence); confronts dad, court, leaves for America (860+). First clip (Oct) location unknown: assume first 90 s. Mined out after m1/m2.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 512.3,
+    "end": 558.24,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش طلب مني بابا السماح؟",
+    "status": "queued",
+    "date": "2026-12-19",
+    "file": "1797701883_story_s12_qVj7Np0g3TY_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 680.96,
+    "end": 705.72,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش تصدم طبيب العائلة؟",
+    "status": "todo",
+    "note": "short: family doctor shocked by his tests; ends before 'you can't have children' (706)"
+   },
+   {
+    "k": 3,
+    "start": 335.84,
+    "end": 386.0,
+    "type": "secret",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "wife goes out with his best friend - wife actor (c0)"
+   },
+   {
+    "k": 4,
+    "start": 719.34,
+    "end": 760.66,
+    "type": "secret",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "child not his - reveal, wife's secret (c0)"
+   },
+   {
+    "k": 5,
+    "start": 795.46,
+    "end": 858.56,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "grave/shroud threat to the wife + confession - violence, wife c0"
+   }
+  ]
  }
 }
