@@ -10683,8 +10683,9 @@
     "type": "twist",
     "score": 8,
     "hook": "علاش بغاو يحرقو حوايجي؟",
-    "status": "todo",
-    "why": "short: chief orders him and Ismail to pack, scabies, clothes to be burnt, Ismail whispers 'you drowned me' - comic; check Ismail name (1256, 1259 inside first 8 s -> start after 1259.44 or skip)"
+    "status": "skip",
+    "why": "short: chief orders him and Ismail to pack, scabies, clothes to be burnt, Ismail whispers 'you drowned me' - comic; check Ismail name (1256, 1259 inside first 8 s -> start after 1259.44 or skip)",
+    "skip": "friend Ismail named at 1253.4 and 1258 s (first 8 s) - hard reject (maker A 19 Dec)"
    },
    {
     "k": 5,
@@ -10712,6 +10713,17 @@
     "score": 4,
     "status": "skip",
     "why": "verdict + release = reveal; dad dies"
+   },
+   {
+    "k": 8,
+    "start": 1114.0,
+    "end": 1162.45,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش بغا رئيس الحبس يهضر معايا؟",
+    "status": "queued",
+    "date": "2026-12-18",
+    "file": "1797652626_story_s11_J5JLjLFhhdU_m8.mp4"
    }
   ],
   "reserved": "2026-12-19T03:41:11Z"

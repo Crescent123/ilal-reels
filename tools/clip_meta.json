@@ -18015,5 +18015,42 @@
   "ws_why": "+1 question; uncle brings an older suitor (cousin about to be married off), no woman act on screen",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797652626_story_s11_J5JLjLFhhdU_m8.mp4": {
+  "story": "J5JLjLFhhdU",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 48.71,
+  "made": "2026-12-19T03:58:13Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "علاش بغا رئيس الحبس يهضر معايا؟",
+  "pieces": [
+   [
+    1114.0,
+    1162.45
+   ]
+  ],
+  "ws_why": "+2 winner-list series (prison Facebook-post story, B4gI60tE8M4/_-Cv0tlsQsM), +1 question title; no family-woman act"
  }
 }
