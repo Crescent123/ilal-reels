@@ -4179,9 +4179,63 @@
     "hook": "",
     "status": "skip",
     "why": "regret / asks the audience for advice: take"
+   },
+   {
+    "k": 8,
+    "start": 632.9,
+    "end": 661.0,
+    "type": "secret",
+    "score": 14,
+    "hook": "شنو كانت كتخبي بنت عمي فعنقها؟",
+    "status": "queued",
+    "why": "peeks through door: she checks a mark on her neck at the mirror, hides it when he walks in; name 647 (14 s in)",
+    "date": "2026-12-19",
+    "file": "1797644167_story_s14_5qfbg1tlgLo_m8.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 9,
+    "start": 1016.7,
+    "end": 1066.4,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو عاودات بنت عمي لخطيبها عليا؟",
+    "status": "todo",
+    "why": "engagement party: fiance sits by him, she told him everything, warns him off; names Ahmed 1031 (14 s in), Asmaa 1040"
+   },
+   {
+    "k": 10,
+    "start": 1293.65,
+    "end": 1314.85,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش جاب عمي هاد الراجل للدار؟",
+    "status": "todo",
+    "why": "uncle brings an older man with sugar + flowers, wants the contract fast; cut before reveal (1316 he came to marry her)"
+   },
+   {
+    "k": 11,
+    "start": 705.5,
+    "end": 746.0,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش غوتات عليا بنت عمي؟",
+    "status": "skip",
+    "why": "he sneaks into her room to read her PC, she catches him and yells: narrator snooping (T2=0), 40 s fits neither length"
+   },
+   {
+    "k": 12,
+    "start": 416.5,
+    "end": 460.0,
+    "type": "secret",
+    "score": 7,
+    "hook": "",
+    "status": "skip",
+    "why": "continues m1 (car picks her up, he waits for her return); opens on unexplained she, Asmaa at 452"
    }
   ],
-  "reserved": "2026-12-19T01:18:47Z"
+  "reserved": "2026-12-19T01:18:47Z",
+  "remined": "B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these."
  },
  "nrVKL_UkW4w": {
   "mined": "2026-11-26",

@@ -17898,5 +17898,42 @@
   "ws_why": "+3 mom, +1 question, -2 wholesome (son tells mom he accepts her man)",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797644167_story_s14_5qfbg1tlgLo_m8.mp4": {
+  "story": "5qfbg1tlgLo",
+  "moment": 8,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 28.58,
+  "made": "2026-12-19T01:37:32Z",
+  "ws": 7,
+  "maker": "B",
+  "title": "شنو كانت كتخبي بنت عمي فعنقها؟",
+  "pieces": [
+   [
+    632.9,
+    661.0
+   ]
+  ],
+  "ws_why": "+3 cousin living in the same house, +1 question, +1 secret, +2 visible act (hides a mark on her neck)"
  }
 }
