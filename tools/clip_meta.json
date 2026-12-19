@@ -18551,5 +18551,44 @@
   "test": "H17",
   "cta": "follow",
   "ws_why": "+3 house woman (boss s wife), +1 question; act is the boss s, wife only at the end"
+ },
+ "1797724211_story_s7_B4gI60tE8M4_m8.mp4": {
+  "story": "B4gI60tE8M4",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.4,
+  "made": "2026-12-19T23:51:13Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "شنو شفت فالدخلة ديال الحبس؟",
+  "pieces": [
+   [
+    643.0,
+    669.15
+   ]
+  ],
+  "note": "short 26.4 s, entry into Oukacha after the officer: superficial questions, search, the worst was waiting - iron doors both sides, inmates shouting like Mexican prisons; no name",
+  "ws_why": "+2 winner story, +1 question; no woman, prison entry"
  }
 }
