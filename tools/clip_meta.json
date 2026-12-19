@@ -17785,5 +17785,42 @@
   "ws_why": "+1 question, +2 aimed at narrator, +2 visible act (invites him to her private bungalow, opens the door); stranger's wife, narrator involved",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797638499_story_s13_bCONXeLVmeY_m7.mp4": {
+  "story": "bCONXeLVmeY",
+  "moment": 7,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 49.76,
+  "made": "2026-12-19T00:02:44Z",
+  "ws": 9,
+  "maker": "A",
+  "title": "علاش ضرباتني ماما فالقهوة؟",
+  "pieces": [
+   [
+    449.4,
+    498.85
+   ]
+  ],
+  "ws_why": "+3 mom, +1 question, +2 aimed at narrator, +2 visible act (slaps him in the café in front of people), +1 asks motive (علاش)"
  }
 }
