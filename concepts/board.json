@@ -5,7 +5,7 @@
   {
    "id": "C1",
    "name": "True stories / mini-docs",
-   "status": "testing",
+   "status": "fail",
    "reels": [
     {
      "k": 1,
@@ -46,12 +46,14 @@
      "shortcode": "Dg-p6BNul20"
     }
    ],
-   "verdict_due": "2026-12-15T19Z +72h"
+   "verdict_due": "2026-12-15T19Z +72h",
+   "verdict": "72 h: 1.4K / 2.7K / 1.5K vs lab _f median ~4.1K — 0 of 3 above; skip 33–39%.",
+   "verdict_date": "2026-12-19"
   },
   {
    "id": "C2",
    "name": "Micro-drama series",
-   "status": "testing",
+   "status": "fail",
    "reels": [
     {
      "k": 1,
@@ -90,7 +92,9 @@
      "shortcode": "Dg_BF6bpCYY"
     }
    ],
-   "verdict_due": "2026-12-15T21Z +72h"
+   "verdict_due": "2026-12-15T21Z +72h",
+   "verdict": "72 h: p1 212 / p2 10.6K (29 shares, 26 saves) / p3 176 — 1 of 3 above. p1+p3 were dead-started (~200 views). Part 2 alone shows the drama format can work; the series format (parts) is what failed.",
+   "verdict_date": "2026-12-19"
   },
   {
    "id": "C3",

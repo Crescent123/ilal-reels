@@ -1,5 +1,15 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 18 Dec — daily loop (17 Dec at 24 h; 18 Dec at 3 h)
+- @_ilal_ 17 Dec at 24 h: 10.8K + 10.5K (_-Cv0tlsQsM m7/m5, fill), 9.9K (JWbq7hn9FyA m1). 18 Dec at 3 h: top 4.1K. 9/9.
+  Since 24 Nov: median 4.2K (n=212), 37 over 20K, 8 over 100K. Since 5 Dec: 3.2K (n=115), 10 over 20K, 1 over 100K.
+- LAB 17 Dec at 24 h: _-Cv0tlsQsM m12_f 38.8K, m6_f 18.6K → APPROVED, winner list. 18 Dec at 3 h: _-Cv0tlsQsM m10 9.3K.
+  Lab 12/12 (back to all story clips), no block.
+- Followers: main 379,871 (−35); lab 64,386 (+370, recovering now concepts are done).
+- CONCEPT VERDICTS: C1 true stories FAIL. C2 micro-drama FAIL (1/3; part 2 alone 10.6K — drama works, the parts format
+  doesn't). C3/C4 72 h tomorrow (C4 MRE likely WINNER). C5 explainers 178 / 1.4K / 2.8K and C6 advice 144 / 1.7K / 129 at 24 h
+  → heading to FAIL. Dead-starts: 5 of 18 concept reels (~28%) vs ~4% of story clips — likely the AI voice.
+
 ## 17 Dec — daily loop (16 Dec at 24 h; 17 Dec at 3 h)
 - @_ilal_ 16 Dec at 24 h: QsFt2jlcuHs m1 26.2K; rest ≤3.8K. 17 Dec at 3 h: top 2.9K (weak start). 9/9.
   Since 24 Nov: median 4.2K (n=203), 37 over 20K, 8 over 100K. Since 5 Dec: 3.3K (n=106), 10 over 20K, 1 over 100K.

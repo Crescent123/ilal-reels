@@ -26,8 +26,8 @@ Hilal: "use ElevenLabs for my voice, I'm not recording for this test side" (he r
 ## The list (order = test order)
 | # | Concept | Western model | Morocco fit | Status |
 |---|---|---|---|---|
-| C1 | True stories / mini-docs ("القصة الحقيقية ديال…") — documented real events, Moroccan or Arab link first | Real Stories, true-crime/doc channels | Hilal's storytelling strength; mini-docs cut into many shorts | todo |
-| C2 | Micro-drama series — Darija family drama in 45–60 s episodes, "الجزء 1/2/3" of ONE story (the 3 reels = 3 parts) | Vertical micro-drama (fastest-growing drama format) | Family drama = ilal's best format; parts stitch into a long "full story" | todo |
+| C1 | True stories / mini-docs ("القصة الحقيقية ديال…") — documented real events, Moroccan or Arab link first | Real Stories, true-crime/doc channels | Hilal's storytelling strength; mini-docs cut into many shorts | FAIL 19 Dec (1.4K/2.7K/1.5K) |
+| C2 | Micro-drama series — Darija family drama in 45–60 s episodes, "الجزء 1/2/3" of ONE story (the 3 reels = 3 parts) | Vertical micro-drama (fastest-growing drama format) | Family drama = ilal's best format; parts stitch into a long "full story" | FAIL 19 Dec (p2 10.6K, p1/p3 dead-started ~200) |
 | C3 | Money & business stories ("كيفاش هاد الماركة المغربية ولات…", "شحال كيربح…") | Magnates Media / business breakdowns | Finance pays the most in Morocco | todo |
 | C4 | MRE / diaspora life (Canada vs Morocco: salaries, rent, real costs, culture shocks) — Hilal speaking from Toronto | Cost-of-living / salary content | Hilal lives it; diaspora audiences pay more | todo |
 | C5 | Curiosity explainers ("علاش المغاربة…؟", "شنو غادي يوقع إلا…؟") | Explainer channels | Arabic knowledge channels at tens of millions of views a month | todo |
@@ -36,3 +36,9 @@ Hilal: "use ElevenLabs for my voice, I'm not recording for this test side" (he r
 | C8 | Street interviews / 1 vs 20 debates | Salary street interviews, Jubilee | Very viral | NEEDS FILMING — not AI-testable |
 
 Status values: todo → making → testing (3 queued) → pass / winner / fail. Details per reel in concepts/board.json.
+
+## Dead-starts (19 Dec)
+5 of 18 concept reels got ~130–210 views and stopped (C2 p1, C2 p3, C5 r1, C6 r1, C6 r3; skip 36–51%). Story clips: 2 of 113
+on the lab and 4 of 92 on @_ilal_ since 8 Dec. So concept reels (AI voice) dead-start ~7× more often. No structural difference
+found (length 43–52 s, 16–19 scenes). Possible cause: Instagram's Dec 2026 limit on unlabeled realistic AI audio. Keep in
+mind for any future AI-voice content; the real fix for a winner is Hilal's own voice.
