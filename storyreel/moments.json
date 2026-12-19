@@ -11208,7 +11208,6 @@
  "qVj7Np0g3TY": {
   "maker": "B",
   "mined": "2026-12-19",
-  "reserved": "2026-12-19T17:29:20Z",
   "note": "maker B 19 Dec: narrator (named Yassine at 26 s and 701/706 s; rich Rabat family) studied at Columbia, American girlfriend Olivia (140-206, abroad/gf); dad refuses her (Jewish, 206-252 - sensitive, skip); dad arranges marriage to a known politician's daughter (260-316, Hilal aside 264-284 on powerful families); wife goes out a lot with his best friend (335-386, wife c0); Olivia messages him (386-404, ex); wife pregnant (420-512, wife); birth + dad's apology (m1); 558-641 Hilal advice; doctor: infertile (m2, reveal 706+); child not his (719-760, wife c0); farm grave threat + confession wife/friend (795-858, wife c0, violence); confronts dad, court, leaves for America (860+). First clip (Oct) location unknown: assume first 90 s. Mined out after m1/m2.",
   "moments": [
    {
@@ -11230,8 +11229,10 @@
     "type": "secret",
     "score": 12,
     "hook": "علاش تصدم طبيب العائلة؟",
-    "status": "todo",
-    "note": "short: family doctor shocked by his tests; ends before 'you can't have children' (706)"
+    "status": "queued",
+    "date": "2026-12-19",
+    "file": "1797701987_story_s12_qVj7Np0g3TY_m2.mp4",
+    "maker": "B"
    },
    {
     "k": 3,
