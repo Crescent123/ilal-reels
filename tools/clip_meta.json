@@ -17972,5 +17972,44 @@
    ]
   ],
   "ws_why": "+3 cousin, +1 question, +2 her act aimed at the narrator (she told her fiance about him), +1 secret"
+ },
+ "1797644472_story_s10_5qfbg1tlgLo_m10_f.mp4": {
+  "story": "5qfbg1tlgLo",
+  "moment": 10,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 21.57,
+  "made": "2026-12-19T01:42:28Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "علاش جاب عمي هاد الراجل للدار؟",
+  "pieces": [
+   [
+    1293.65,
+    1314.85
+   ]
+  ],
+  "ws_why": "+1 question; uncle brings an older suitor (cousin about to be married off), no woman act on screen",
+  "test": "H17",
+  "cta": "follow"
  }
 }
