@@ -11176,13 +11176,15 @@
    },
    {
     "k": 4,
-    "start": 104.2,
-    "end": 148.1,
+    "start": 104.15,
+    "end": 151.9,
     "type": "secret",
-    "score": 7,
+    "score": 12,
     "hook": "علاش كانت الحارسة كتشوف فيا؟",
-    "status": "todo",
-    "note": "setup: description of the supervisor, few beats"
+    "status": "queued",
+    "note": "setup: description of the supervisor, few beats",
+    "date": "2026-12-19",
+    "file": ""
    },
    {
     "k": 5,
