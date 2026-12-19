@@ -18471,5 +18471,44 @@
   ],
   "note": "short 28.4 s, Mohammedia, no name in cut (wife named ~521, outside): worst day besides Saturday is when the boss s wife comes to the shop, shouts at him and insults him in front of me; with time I got to know the neighbours, the carpenter told me... (cut before: everything belongs to his wife). Whisper lost 499.7-506.3 (speech kept, voice only cut).",
   "ws_why": "+3 house woman (boss s wife), +1 question, +1 motive, +2 visible act (shouts at him in the shop); not aimed at narrator"
+ },
+ "1797716644_story_s10_NTSe5HOvayw_m9.mp4": {
+  "story": "NTSe5HOvayw",
+  "moment": 9,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.83,
+  "ws": 10,
+  "made": "2026-12-19T21:44:51Z",
+  "maker": "B",
+  "title": "علاش خلصاتني مرات المعلم؟",
+  "pieces": [
+   [
+    874.8,
+    927.24
+   ]
+  ],
+  "note": "long 52.8 s, Mohammedia, no name in cut: right after she slipped him 200 DH (end of m5) - she is married to him and pays for everything, he earns nothing and cheats, she puts up with him for her daughter; Monday he watches the boss all day, nothing; at night she calls her husband, he feels he lost; next week she repeats the same instruction; that day from morning he feels something will happen - cut before the boss leaves (police reveal 930+).",
+  "ws_why": "+3 house woman (boss s wife), +1 question, +1 secret, +1 motive, +2 aimed at narrator (pays him to watch her husband), +2 visible (slips him money)"
  }
 }
