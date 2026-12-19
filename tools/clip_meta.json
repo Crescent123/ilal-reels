@@ -18432,5 +18432,44 @@
   "ws_why": "+1 question, +2 her invite aimed at narrator; rich widow (lover), vague act, not winner story",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797716598_story_s13_NTSe5HOvayw_m8.mp4": {
+  "story": "NTSe5HOvayw",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.44,
+  "ws": 7,
+  "made": "2026-12-19T21:43:58Z",
+  "maker": "B",
+  "title": "علاش غوتات مرات المعلم فالمحل؟",
+  "pieces": [
+   [
+    492.26,
+    520.3
+   ]
+  ],
+  "note": "short 28.4 s, Mohammedia, no name in cut (wife named ~521, outside): worst day besides Saturday is when the boss s wife comes to the shop, shouts at him and insults him in front of me; with time I got to know the neighbours, the carpenter told me... (cut before: everything belongs to his wife). Whisper lost 499.7-506.3 (speech kept, voice only cut).",
+  "ws_why": "+3 house woman (boss s wife), +1 question, +1 motive, +2 visible act (shouts at him in the shop); not aimed at narrator"
  }
 }
