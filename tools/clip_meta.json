@@ -18389,5 +18389,48 @@
    ]
   ],
   "ws_why": "+1 question, +2 her stare aimed at narrator; stranger, twist moment, vague act, not winner story"
+ },
+ "1797710333_story_s7_w3dJo1Q8CP0_m7_f.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 7,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 48.96,
+  "made": "2026-12-19T19:59:32Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "شنو بغات مني الهولندية فمراكش؟",
+  "pieces": [
+   [
+    499.75,
+    534.8
+   ],
+   [
+    594.9,
+    608.5
+   ]
+  ],
+  "ws_why": "+1 question, +2 her invite aimed at narrator; rich widow (lover), vague act, not winner story",
+  "test": "H17",
+  "cta": "follow"
  }
 }
