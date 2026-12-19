@@ -11303,7 +11303,13 @@
   "skip": "woman narrator (Khadija, named at 22 s) - skip"
  },
  "z9IZlaKQAHU": {
-  "reserved": "2026-12-19T21:19:49Z",
+  "mined": "2026-12-19",
+  "maker": "B",
+  "skip": "B 19 Dec: Whisper transcript hallucinated (repeated filler 117-530 s, MSA garble); London older-woman romance, no family/house woman - skipped",
+  "moments": []
+ },
+ "eBJQiB03T1Q": {
+  "reserved": "2026-12-19T21:23:11Z",
   "maker": "B"
  }
 }
