@@ -17859,5 +17859,44 @@
    ]
   ],
   "ws_why": "+3 mom, +1 question, +1 secret, +2 aimed at narrator (sends him off with her friend so she can go out), +1 asks motive (علاش)"
+ },
+ "1797638625_story_s11_bCONXeLVmeY_m9_f.mp4": {
+  "story": "bCONXeLVmeY",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 24.12,
+  "made": "2026-12-19T00:05:27Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "شنو قلت لماما على صاحبها؟",
+  "pieces": [
+   [
+    653.75,
+    677.55
+   ]
+  ],
+  "ws_why": "+3 mom, +1 question, -2 wholesome (son tells mom he accepts her man)",
+  "test": "H17",
+  "cta": "follow"
  }
 }
