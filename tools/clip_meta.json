@@ -18352,5 +18352,42 @@
    ]
   ],
   "ws_why": "+1 question, +1 secret, +2 her looks aimed at narrator, +1 asks motive (علاش); school supervisor (workplace), vague act, not winner story"
+ },
+ "1797710291_story_s10_w3dJo1Q8CP0_m6.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 6,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "length": 26.71,
+  "made": "2026-12-19T19:58:51Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "شكون هاد السيدة لي كتشوف فيا؟",
+  "pieces": [
+   [
+    701.7,
+    728.1
+   ]
+  ],
+  "ws_why": "+1 question, +2 her stare aimed at narrator; stranger, twist moment, vague act, not winner story"
  }
 }
