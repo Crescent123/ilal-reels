@@ -9908,7 +9908,7 @@
  },
  "B4gI60tE8M4": {
   "mined": "2026-12-13",
-  "note": "maker A 13 Dec: PART 2 of the Facebook-post prison story (narrator Soufiane, named often: 39.5, 247, 397, 541, 577...). Whisper output is mostly MSA. Prison life: 0-90 toilet-washed eggs (assumed covered by the Oct clip, 42K), 112-191 night violence/slashing (skip), 236-300 court + sentence 1.5 yrs, 325-410 asks to drop his nationality, 430-476 madman in court (comic), 504-550 mom visits, 574-630 transfer with gendarme, 718-760 cell 9 with 34 men + scarred inmate, 883-943 sister visits + strip search (humiliation). Heavy story (T3 low), no family-woman secret.",
+  "note": "maker A 13 Dec: PART 2 of the Facebook-post prison story (narrator Soufiane, named often: 39.5, 247, 397, 541, 577...). Whisper output is mostly MSA. Prison life: 0-90 toilet-washed eggs (assumed covered by the Oct clip, 42K), 112-191 night violence/slashing (skip), 236-300 court + sentence 1.5 yrs, 325-410 asks to drop his nationality, 430-476 madman in court (comic), 504-550 mom visits, 574-630 transfer with gendarme, 718-760 cell 9 with 34 men + scarred inmate, 883-943 sister visits + strip search (humiliation). Heavy story (T3 low), no family-woman secret. | A 19 Dec 23:5x: re-transcribed, read 300-420 (nationality-drop request, names Nabil/Soufiane throughout), 625-720 (entry = m8), 752-885 (m10_f, m9), 940-1047 (cell 3 night, then outro). Mined out.",
   "moments": [
    {
     "k": 1,
@@ -9999,10 +9999,32 @@
     "date": "2026-12-19",
     "file": "1797724211_story_s7_B4gI60tE8M4_m8.mp4",
     "note": "maker A 19 Dec re-transcribe: short 26.4 s, entry into Oukacha after the officer: superficial questions, search, the worst was waiting - iron doors both sides, inmates shouting like Mexican prisons; no name"
+   },
+   {
+    "k": 9,
+    "start": 835.9,
+    "end": 885.4,
+    "type": "hook",
+    "score": 10,
+    "hook": "فين غنعس فالزنزانة؟",
+    "status": "queued",
+    "date": "2026-12-19",
+    "file": "1797724411_story_s10_B4gI60tE8M4_m9.mp4",
+    "note": "maker A 19 Dec re-transcribe: long 49.7 s, cell rule 'a span and four fingers': 8 bunks, the rest sleep on the floor, his spot; the cell boss: today you are a guest, sleep next to me; no moving, no snoring; morning: you have a visit - cut before the visit (m5 skip). Hamid named at ~15 s only"
+   },
+   {
+    "k": 10,
+    "start": 782.7,
+    "end": 834.22,
+    "type": "hook",
+    "score": 11,
+    "hook": "علاش ضحكو عليا الحباسة؟",
+    "status": "queued",
+    "date": "2026-12-19",
+    "file": "1797724466_story_s11_B4gI60tE8M4_m10_f.mp4",
+    "note": "maker A 19 Dec re-transcribe: long 51.9 s lab (H17 follow slide): cellmates question him, 'Facebook posts' - they laugh; a man with a plaster calls him up, gives the starving newcomer onion+tomato+oil, better than pizza; ends: where will all these men sleep? (leads into m9); no name"
    }
-  ],
-  "reserved": "2026-12-19T23:40:11Z",
-  "reserved_by": "A"
+  ]
  },
  "iZLyjeURoIA": {
   "maker": "A",
