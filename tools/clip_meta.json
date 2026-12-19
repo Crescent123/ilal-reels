@@ -18510,5 +18510,46 @@
   ],
   "note": "long 52.8 s, Mohammedia, no name in cut: right after she slipped him 200 DH (end of m5) - she is married to him and pays for everything, he earns nothing and cheats, she puts up with him for her daughter; Monday he watches the boss all day, nothing; at night she calls her husband, he feels he lost; next week she repeats the same instruction; that day from morning he feels something will happen - cut before the boss leaves (police reveal 930+).",
   "ws_why": "+3 house woman (boss s wife), +1 question, +1 secret, +1 motive, +2 aimed at narrator (pays him to watch her husband), +2 visible (slips him money)"
+ },
+ "1797716698_story_s10_NTSe5HOvayw_m10_f.mp4": {
+  "story": "NTSe5HOvayw",
+  "moment": 10,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.28,
+  "ws": 4,
+  "made": "2026-12-19T21:45:48Z",
+  "maker": "B",
+  "title": "شنو غنقول لمرات المعلم؟",
+  "pieces": [
+   [
+    767.12,
+    819.16
+   ]
+  ],
+  "note": "long 52.3 s lab (H17 follow slide), Mohammedia, no name in cut (wife named 818.5? spoken as خالتي only): the boss s wife and daughter travel to her mother s; not the first time - he brings someone up to the house, buys food, the narrator knows everything; if the wife knew she d beat him; he decides to tell the wife but has no proof; days later the boss sends him home for his ID card, the wife hands it over and he says: no, wait auntie - cut before he tells her (m5).",
+  "test": "H17",
+  "cta": "follow",
+  "ws_why": "+3 house woman (boss s wife), +1 question; act is the boss s, wife only at the end"
  }
 }

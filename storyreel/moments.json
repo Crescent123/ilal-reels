@@ -5352,7 +5352,7 @@
  },
  "NTSe5HOvayw": {
   "mined": "2026-11-27",
-  "note": "Safouane, Mohammedia, aluminium workshop; boss abusive, cheats on his wife; ends with narrator marrying the boss's daughter. First clip (Oct 29) location unknown, assumed first 90 s.",
+  "note": "Safouane, Mohammedia, aluminium workshop; boss abusive, cheats on his wife; ends with narrator marrying the boss's daughter. First clip (Oct 29) location unknown, assumed first 90 s. | B 19 Dec: re-transcribed, read 90-1000: made m8 (492-520 wife shouts at the boss in the shop), m9 (875-927 wife pays him to watch her husband), m10_f (767-819 decides to tell the wife). Left: 90-320 job start/boss insults, 414-470 daughter description, 620-720 boss insults + dad story (wholesome). Mined out.",
   "moments": [
    {
     "k": 1,
@@ -5457,9 +5457,21 @@
     "file": "1797716644_story_s10_NTSe5HOvayw_m9.mp4",
     "maker": "B",
     "why": "long 52.8 s, Mohammedia, no name in cut: right after she slipped him 200 DH (end of m5) - she is married to him and pays for everything, he earns nothing and cheats, she puts up with him for her daughter; Monday he watches the boss all day, nothing; at night she calls her husband, he feels he lost; next week she repeats the same instruction; that day from morning he feels something will happen - cut before the boss leaves (police reveal 930+)."
+   },
+   {
+    "k": 10,
+    "start": 767.12,
+    "end": 819.16,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو غنقول لمرات المعلم؟",
+    "status": "queued",
+    "date": "2026-12-19",
+    "file": "1797716698_story_s10_NTSe5HOvayw_m10_f.mp4",
+    "maker": "B",
+    "why": "long 52.3 s lab (H17 follow slide), Mohammedia, no name in cut (wife named 818.5? spoken as خالتي only): the boss s wife and daughter travel to her mother s; not the first time - he brings someone up to the house, buys food, the narrator knows everything; if the wife knew she d beat him; he decides to tell the wife but has no proof; days later the boss sends him home for his ID card, the wife hands it over and he says: no, wait auntie - cut before he tells her (m5)."
    }
-  ],
-  "reserved": "2026-12-19T21:29:53Z"
+  ]
  },
  "REUR-jlh7lo": {
   "mined": "2026-11-27",
