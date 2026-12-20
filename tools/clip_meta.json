@@ -18988,5 +18988,44 @@
   ],
   "note": "long 50.7 s @_ilal_: after fainting on hunger-strike day 3 he is rushed to the prison infirmary, the director comes: why strike? prison full, no solution, either the IV comes out or I pull it, I'm a political detainee; ends 'should I continue or break?' (before the next morning). No name. Fresh transcript 20 Dec (job 1797787473).",
   "ws_why": "+2 winner story (lab m12_f 38.8K), +1 question, +1 asks motive; no woman, prison director"
+ },
+ "1797788386_story_s6__-Cv0tlsQsM_m14.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 14,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.47,
+  "made": "2026-12-20T17:41:17Z",
+  "ws": 4,
+  "maker": "B",
+  "title": "علاش دخلو الحراس للزنزانة فالفجر؟",
+  "pieces": [
+   [
+    690.12,
+    714.34
+   ]
+  ],
+  "note": "short 24.5 s @_ilal_: a lively night in the cell (singing, dancing), he forgets the outside, sleeps deeply; 5 am calm before the storm; guards bang on the cell - cut before the dawn transfer (m5 starts 728.8). No name.",
+  "ws_why": "+2 winner story (lab m12_f 38.8K), +1 question, +1 asks motive; no woman, guards"
  }
 }
