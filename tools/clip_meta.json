@@ -18791,5 +18791,44 @@
   "ws_why": "+1 question, +1 secret, +2 visible act against him; workplace woman, not family",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797739168_story_s12_J5JLjLFhhdU_m11.mp4": {
+  "story": "J5JLjLFhhdU",
+  "moment": 11,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.36,
+  "made": "2026-12-20T04:00:38Z",
+  "ws": 6,
+  "maker": "A",
+  "title": "علاش عيطات الطبيبة للمدير؟",
+  "pieces": [
+   [
+    1562.72,
+    1590.08
+   ]
+  ],
+  "note": "short 27.4 s: after the dad visit he goes to the infirmary, a woman staff (dentist) huffs 'why do you want the doctor? come back after lunch with an officer', he refuses to move, she shouts for the Hajj (prison chief), the chief comes and sees him: 'what's wrong?' - cut before she helps; nickname Soni at 26.6 s only",
+  "ws_why": "+2 winner series (part 4 of B4gI60tE8M4/_-Cv0tlsQsM), +1 question, +1 asks her motive, +2 visible act aimed at him (she shouts at him and calls the chief on him); prison staff woman, not family"
  }
 }
