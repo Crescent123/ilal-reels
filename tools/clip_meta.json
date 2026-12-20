@@ -19027,5 +19027,46 @@
   ],
   "note": "short 24.5 s @_ilal_: a lively night in the cell (singing, dancing), he forgets the outside, sleeps deeply; 5 am calm before the storm; guards bang on the cell - cut before the dawn transfer (m5 starts 728.8). No name.",
   "ws_why": "+2 winner story (lab m12_f 38.8K), +1 question, +1 asks motive; no woman, guards"
+ },
+ "1797788486_story_s11__-Cv0tlsQsM_m15_f.mp4": {
+  "story": "_-Cv0tlsQsM",
+  "moment": 15,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.43,
+  "made": "2026-12-20T17:42:58Z",
+  "ws": 4,
+  "maker": "B",
+  "title": "علاش جاب ليا الحارس واحد مواشم؟",
+  "pieces": [
+   [
+    625.66,
+    670.78
+   ]
+  ],
+  "note": "long 45.4 s lab (H17 follow slide): the weakest guard, respected only by informers (Hilal aside on the word 9-18 s), he stands over him on the phone and cuts the call over his clothes, stops him in the crowded phone room and brings a tall tattooed inmate: 'lower your face' - cut before his reaction. Name Soufiane at 612 not in cut.",
+  "ws_why": "+2 winner story (lab m12_f 38.8K), +1 question, +1 asks motive; no woman, guard",
+  "test": "H17",
+  "cta": "follow"
  }
 }
