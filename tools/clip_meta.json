@@ -19144,5 +19144,45 @@
    ]
   ],
   "note": "short 25.2 s @_ilal_: the village cousin chats only with his sister on WhatsApp passing news, he liked her since childhood, 'she'd come to me on a golden plate' - cut before the barn night"
+ },
+ "1797797436_story_s11_cH4ajjE3xMw_m11_f.mp4": {
+  "story": "cH4ajjE3xMw",
+  "moment": 11,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 47.74,
+  "made": "2026-12-20T20:13:26Z",
+  "ws": 10,
+  "maker": "A",
+  "title": "علاش فتحات ليا بنت عمي قلبها؟",
+  "pieces": [
+   [
+    539.36,
+    587.1
+   ]
+  ],
+  "note": "long 47.7 s lab (H17 follow slide): night in the village barn, the cousin confides her dreams and her past scandal to him, the village despises her, nobody gave her a shoulder - cut before he takes her side",
+  "cta": "follow",
+  "test": "H17"
  }
 }
