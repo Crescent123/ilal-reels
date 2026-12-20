@@ -19068,5 +19068,43 @@
   "ws_why": "+2 winner story (lab m12_f 38.8K), +1 question, +1 asks motive; no woman, guard",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797797174_story_s12_cH4ajjE3xMw_m9.mp4": {
+  "story": "cH4ajjE3xMw",
+  "moment": 9,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 53.22,
+  "made": "2026-12-20T20:07:24Z",
+  "ws": 7,
+  "maker": "A",
+  "title": "شنو كانت كتخبي ختي الصغيرة؟",
+  "pieces": [
+   [
+    112.0,
+    165.22
+   ]
+  ],
+  "note": "long 53.2 s @_ilal_: the little sister is an open book (phone always unlocked, never with a boy, same lycée) -> 'you may ask why I focus on my sister' cliffhanger before the secret"
  }
 }
