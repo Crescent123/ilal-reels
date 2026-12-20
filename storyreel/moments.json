@@ -3030,7 +3030,7 @@
  "5xbZb6He3Ww": {
   "mined": "2026-11-24",
   "maker": "B",
-  "note": "Sale popular derb: narrator secretly brings his girlfriend (named Chaimae at 156 s / 249 s / 411 s) up to the old rooftop room; one morning mom fakes going out, storms in with a stick, locks them in, neighbours had told her; her brothers threaten; mom tells him to tell dad street guys beat him. First clip 232.55-282.48 (Nov 9, 415K). Whisper lost 349-379 (plug) and 493-524. From ~520 s on it's Hilal's English-learning / self-improvement advice.",
+  "note": "Sale popular derb: narrator secretly brings his girlfriend (named Chaimae at 156 s / 249 s / 411 s) up to the old rooftop room; one morning mom fakes going out, storms in with a stick, locks them in, neighbours had told her; her brothers threaten; mom tells him to tell dad street guys beat him. First clip 232.55-282.48 (Nov 9, 415K). Whisper lost 349-379 (plug) and 493-524. From ~520 s on it's Hilal's English-learning / self-improvement advice. | A 20 Dec: re-transcribed (Whisper now covers 332-377: mom's cover-up then membership plug 356-411; 411-437 still lost). Made m7 332.62-356.08. Left: 0-183 intro/backstory (name Mohamed 20 s), 437-482 Hilal's 'tell mom' advice, 482+ advice. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -3099,10 +3099,20 @@
     "file": "1795544748_story_s12_5xbZb6He3Ww_m6.mp4",
     "maker": "B",
     "note": "Exp2 slot 24 short: mom fakes leaving, sends the kids to school, storms the roof room with a stick, beats the girl, narrator takes blows, runs to the door; cut before 'found it locked' (m2). Overlaps the first clip's last 4.6 s (282.48)."
+   },
+   {
+    "k": 7,
+    "start": 332.62,
+    "end": 356.08,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش ماما بغاتني نكذب على بابا؟",
+    "status": "queued",
+    "date": "2026-12-20",
+    "file": "1797782197_story_s10_5xbZb6He3Ww_m7.mp4"
    }
   ],
-  "remined": "2026-11-29 B: re-read 225-415: roof joints with girlfriend + membership plug; nothing new",
-  "reserved": "2026-12-20T15:44:38Z"
+  "remined": "2026-11-29 B: re-read 225-415: roof joints with girlfriend + membership plug; nothing new"
  },
  "rO5a-bkixf0": {
   "maker": "A",

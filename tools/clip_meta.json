@@ -18910,5 +18910,44 @@
   "ws_why": "+2 winner series (part 4), +1 question; no woman, comic prison cell",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797782197_story_s10_5xbZb6He3Ww_m7.mp4": {
+  "story": "5xbZb6He3Ww",
+  "moment": 7,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.46,
+  "made": "2026-12-20T15:56:00Z",
+  "ws": 10,
+  "maker": "A",
+  "title": "علاش ماما بغاتني نكذب على بابا؟",
+  "pieces": [
+   [
+    332.62,
+    356.08
+   ]
+  ],
+  "note": "short 23.5 s @_ilal_: after the rooftop beating mom puts the stick back and tells him to say street guys beat him if dad asks; he realises his mistake; ends 'the gossip spread in the derb' (before the bleeped consequence). Name Mohamed only at 20 s, Chaimae not in cut. Fresh transcript 20 Dec.",
+  "ws_why": "+3 mom (house woman) +2 winner story (415K) +1 question +1 secret +2 aimed at him (tells him to lie) +1 علاش"
  }
 }
