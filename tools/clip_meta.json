@@ -18709,5 +18709,44 @@
   ],
   "note": "short 27.8 s: shop employee; he suspects, watches the shop camera on his phone, she opens the drawer and takes 100-200 DH again and again, smart: doesn't pocket it right away; cut before the trick is explained; no name",
   "ws_why": "+1 question, +1 secret, +2 visible act against him (takes cash from his drawer); workplace woman, not family"
+ },
+ "1797730680_story_s10_nveuKwi14ZY_m3.mp4": {
+  "story": "nveuKwi14ZY",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 49.93,
+  "made": "2026-12-20T01:39:11Z",
+  "ws": 5,
+  "maker": "B",
+  "title": "شنو صيفطات ليا الموظفة القديمة؟",
+  "pieces": [
+   [
+    853.24,
+    902.84
+   ]
+  ],
+  "note": "long 49.9 s: WhatsApp from an unknown woman, his old photos arrive, it is the ex-employee (named at 11.8 s), he insults her, same number sends his wife's number: one week, 3 million or she sends everything to the wife; ends 'the only way is to give her the money' before what he does; wife not an actor",
+  "ws_why": "+1 question, +2 aimed at narrator, +2 visible act (sends his photos, blackmail); narrator at fault (old affair), not family"
  }
 }
