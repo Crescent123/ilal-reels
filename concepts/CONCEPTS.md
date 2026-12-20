@@ -28,8 +28,8 @@ Hilal: "use ElevenLabs for my voice, I'm not recording for this test side" (he r
 |---|---|---|---|---|
 | C1 | True stories / mini-docs ("القصة الحقيقية ديال…") — documented real events, Moroccan or Arab link first | Real Stories, true-crime/doc channels | Hilal's storytelling strength; mini-docs cut into many shorts | FAIL 19 Dec (1.4K/2.7K/1.5K) |
 | C2 | Micro-drama series — Darija family drama in 45–60 s episodes, "الجزء 1/2/3" of ONE story (the 3 reels = 3 parts) | Vertical micro-drama (fastest-growing drama format) | Family drama = ilal's best format; parts stitch into a long "full story" | FAIL 19 Dec (p2 10.6K, p1/p3 dead-started ~200) |
-| C3 | Money & business stories ("كيفاش هاد الماركة المغربية ولات…", "شحال كيربح…") | Magnates Media / business breakdowns | Finance pays the most in Morocco | todo |
-| C4 | MRE / diaspora life (Canada vs Morocco: salaries, rent, real costs, culture shocks) — Hilal speaking from Toronto | Cost-of-living / salary content | Hilal lives it; diaspora audiences pay more | todo |
+| C3 | Money & business stories ("كيفاش هاد الماركة المغربية ولات…", "شحال كيربح…") | Magnates Media / business breakdowns | Finance pays the most in Morocco | FAIL 20 Dec (Chaabi 5.3K, others 1.4K) |
+| C4 | MRE / diaspora life (Canada vs Morocco: salaries, rent, real costs, culture shocks) — Hilal speaking from Toronto | Cost-of-living / salary content | Hilal lives it; diaspora audiences pay more | PASS 20 Dec — 20.0K/8.2K/5.0K at 72 h, 289 shares → YouTube candidate |
 | C5 | Curiosity explainers ("علاش المغاربة…؟", "شنو غادي يوقع إلا…؟") | Explainer channels | Arabic knowledge channels at tens of millions of views a month | todo |
 | C6 | Relationship & life advice — Hilal answering ONE follower-style question (no fake guest; "واحد سولني…") | Advice podcasts grown by clips | Thmanyah relationship episode 113M; huge topic in Morocco | todo |
 | C7 | Reaction / commentary | Reaction channels | Moroccan reaction channel ~77M views/month | NEEDS HILAL (his face + other people's clips) — not AI-testable |

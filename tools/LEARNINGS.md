@@ -1,5 +1,14 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 19 Dec — daily loop (18 Dec at 24 h; 19 Dec at 3 h)
+- @_ilal_ 18 Dec at 24 h: 8.3K, 4.8K, rest ≤2.7K. 19 Dec at 3 h: 7.7K + 5.4K (w3dJo1Q8CP0 m1/m2). 9/9.
+  Since 24 Nov: median 4.1K (n=221), 37 over 20K, 8 over 100K. Since 5 Dec: 2.9K (n=124), 10 over 20K, 1 over 100K.
+- LAB 18 Dec at 24 h: _-Cv0tlsQsM m10 29.8K → APPROVED (story already on the winner list); WTfvXIBEmLM m2 11.2K. Lab 12/12.
+- Followers: main 379,810 (−61); lab 64,829 (+443).
+- CONCEPT VERDICTS: C3 money FAIL (1/3). C4 MRE/diaspora PASS — at 72 h 20.0K (289 shares, 156 saves) / 8.2K / 5.0K, the
+  strongest concept by far → YouTube candidate (real version needs Hilal's voice/face). Confirmation reels on hold
+  (low-profile mode). C5 + C6 verdicts tomorrow (both look like FAIL).
+
 ## 19 Dec — LOW-PROFILE MODE (Hilal): controversy around storyteller Bilal Fraiha drags him a bit; keep the system as is, no new tests, no pushing for public posts / follow slide. Re-edit test of top winners cancelled.
 
 ## 18 Dec — daily loop (17 Dec at 24 h; 18 Dec at 3 h)

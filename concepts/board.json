@@ -99,7 +99,7 @@
   {
    "id": "C3",
    "name": "Money & business stories",
-   "status": "testing",
+   "status": "fail",
    "reels": [
     {
      "k": 1,
@@ -140,12 +140,14 @@
      "shortcode": "DhBTOGwz0Qk"
     }
    ],
-   "verdict_due": "2026-12-16T19Z +72h"
+   "verdict_due": "2026-12-16T19Z +72h",
+   "verdict": "72 h: Chaabi 5.3K (24 saves) / Zara 1.4K / Tanger cars 1.4K — 1 of 3 above the lab median (~4.1K).",
+   "verdict_date": "2026-12-20"
   },
   {
    "id": "C4",
    "name": "MRE / diaspora life",
-   "status": "testing",
+   "status": "pass",
    "reels": [
     {
      "k": 1,
@@ -184,7 +186,9 @@
      "shortcode": "DhBcn9qACva"
     }
    ],
-   "verdict_due": "2026-12-16T21Z +72h"
+   "verdict_due": "2026-12-16T21Z +72h",
+   "verdict": "24 h: 13.9K / 4.7K / 6.2K — 3 of 3 above median, skip 28–33%, watch 23–30 s. 72 h: wage-vs-rent 20.0K (289 shares, 156 saves), Quebec 8.2K (107 shares), tax 5.0K. Strongest concept by far → YouTube candidate; real version needs Hilal's voice/face. Confirmation reels held (low-profile mode).",
+   "verdict_date": "2026-12-20"
   },
   {
    "id": "C5",
