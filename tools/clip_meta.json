@@ -18670,5 +18670,44 @@
   "ws_why": "+2 winner story, +1 question; comic, no woman",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797730617_story_s12_nveuKwi14ZY_m1.mp4": {
+  "story": "nveuKwi14ZY",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.75,
+  "made": "2026-12-20T01:37:59Z",
+  "ws": 4,
+  "maker": "B",
+  "title": "شنو كتدير الموظفة ديالي فالكاسة؟",
+  "pieces": [
+   [
+    304.46,
+    331.94
+   ]
+  ],
+  "note": "short 27.8 s: shop employee; he suspects, watches the shop camera on his phone, she opens the drawer and takes 100-200 DH again and again, smart: doesn't pocket it right away; cut before the trick is explained; no name",
+  "ws_why": "+1 question, +1 secret, +2 visible act against him (takes cash from his drawer); workplace woman, not family"
  }
 }
