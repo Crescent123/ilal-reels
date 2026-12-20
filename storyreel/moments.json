@@ -11396,7 +11396,6 @@
   "moments": []
  },
  "nveuKwi14ZY": {
-  "reserved": "2026-12-20T01:22:44Z",
   "maker": "B",
   "mined": "2026-12-20",
   "note": "maker B 20 Dec: narrator (named Ayoub at 38.7 s, 36, Souira area) runs his late dad's stationery shop with his brother; hires a young woman employee (named Btissam at 209, 520, 793, 829, 865 s); 301-400 she steals from the till (change trick), he catches and fires her; 410-520 she begs, he takes her back with his own plan (blackmail-ish, narrator at fault); 520-700 affair with her in the shop + she films them (sexual, narrator at fault - skip); 696-850 mom pushes him to marry a derb girl (now his wife), he cuts the employee off; 853-903 she blackmails him with the photos (wife's number); 938-1032 second blackmail, his take; 1032+ membership plug. Whisper text rough.",
@@ -11419,7 +11418,9 @@
     "type": "secret",
     "score": 12,
     "hook": "شنو شديت الموظفة ديالي كدير؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-20",
+    "file": "1797730753_story_s12_nveuKwi14ZY_m2_f.mp4"
    },
    {
     "k": 3,

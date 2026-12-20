@@ -18748,5 +18748,46 @@
   ],
   "note": "long 49.9 s: WhatsApp from an unknown woman, his old photos arrive, it is the ex-employee (named at 11.8 s), he insults her, same number sends his wife's number: one week, 3 million or she sends everything to the wife; ends 'the only way is to give her the money' before what he does; wife not an actor",
   "ws_why": "+1 question, +2 aimed at narrator, +2 visible act (sends his photos, blackmail); narrator at fault (old affair), not family"
+ },
+ "1797730753_story_s12_nveuKwi14ZY_m2_f.mp4": {
+  "story": "nveuKwi14ZY",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 25.16,
+  "made": "2026-12-20T01:40:24Z",
+  "ws": 4,
+  "maker": "B",
+  "title": "شنو شديت الموظفة ديالي كدير؟",
+  "pieces": [
+   [
+    369.88,
+    394.74
+   ]
+  ],
+  "note": "short 25.2 s lab (H17 follow slide): he thought she just liked fetching change, until the day he tests her: gives her 200 to change, she puts back only 70 with him beside her, 'where did the rest go?'; cut before he fires her; no name",
+  "ws_why": "+1 question, +1 secret, +2 visible act against him; workplace woman, not family",
+  "test": "H17",
+  "cta": "follow"
  }
 }
