@@ -11594,6 +11594,40 @@
   "moments": []
  },
  "wcDcx9n25R0": {
-  "reserved": "2026-12-21T01:17:01Z"
+  "mined": "2026-12-21",
+  "maker": "B",
+  "note": "B 21 Dec: Ifrane, narrator short (1m67), school bullying with an iron bar 495-660 (violence), kiosk job, girlfriend Leila 765-1230 (engaged elsewhere), friend Mounir with the Audi flirts with her in the shop 1080-1135, Audi guy drives past with her 1230-1290 (likely the first clip), motivation outro. No family/house woman; every passage is gf-centred (T1 0, c0) - not worth images.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1080.0,
+    "end": 1135.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "علاش صاحبي تصور قدام صاحبتي؟",
+    "status": "skip",
+    "why": "girlfriend story T1 0, friend actor - fails fill T1>=1 and ws"
+   },
+   {
+    "k": 2,
+    "start": 1176.0,
+    "end": 1229.5,
+    "type": "secret",
+    "score": 6,
+    "hook": "شنو كانت مخبية عليا صاحبتي؟",
+    "status": "skip",
+    "why": "c0: girlfriend is the actor"
+   },
+   {
+    "k": 3,
+    "start": 495.0,
+    "end": 560.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "violence (iron bar), school bullying"
+   }
+  ]
  }
 }
