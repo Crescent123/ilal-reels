@@ -10753,7 +10753,7 @@
  "9QOaoZnK2HY": {
   "maker": "B",
   "mined": "2026-12-16",
-  "note": "maker B 16 Dec: PART 1 of the Facebook-post prison story (narrator named Soufiane at 106 s; prison chief Nabil ~756, inmate Zouhair ~965). Whisper mostly MSA/garbled. 0-105 Hilal intro + plug; 106-230 backstory + Hilal digression; 230-258 8 officers at his home warn him to stop posting; 263-315 a friend from relatives pushes him to write on corruption at the Kenitra urban agency, summons (m1); 315-425 Hilal comment, friend later became deputy director (reveal), Italy/now; 425-456 3 a.m. arrest (mom shouts a name ~433); 456-482 prosecutor (m2); 482-612 shock, hunger strike, hospital; 611-657 policeman whispers the sentence (m3), 660 verdict 1.5 yrs (reveal); 660-750 transfer, prison fear; 765-830 prison chief welcomes him (name Nabil before 765); 855-925 strip search (humiliation, skip); 960-1290 cells, inmates, dishes washed in the toilet (overlaps part 2's opening).",
+  "note": "maker B 16 Dec: PART 1 of the Facebook-post prison story (narrator named Soufiane at 106 s; prison chief Nabil ~756, inmate Zouhair ~965). Whisper mostly MSA/garbled. 0-105 Hilal intro + plug; 106-230 backstory + Hilal digression; 230-258 8 officers at his home warn him to stop posting; 263-315 a friend from relatives pushes him to write on corruption at the Kenitra urban agency, summons (m1); 315-425 Hilal comment, friend later became deputy director (reveal), Italy/now; 425-456 3 a.m. arrest (mom shouts a name ~433); 456-482 prosecutor (m2); 482-612 shock, hunger strike, hospital; 611-657 policeman whispers the sentence (m3), 660 verdict 1.5 yrs (reveal); 660-750 transfer, prison fear; 765-830 prison chief welcomes him (name Nabil before 765); 855-925 strip search (humiliation, skip); 960-1290 cells, inmates, dishes washed in the toilet (overlaps part 2's opening). | B 21 Dec 21:4x: re-transcribed; added m8 485.5-514.75 (cells, hunger strike), m9 559.78-605.3 (faints, hospital, unknown man), m10_f 663.4-684.3 (prison van); m11 skip (3 a.m. arrest, name in first 8 s). Left: 0-229 intro/Hilal, 314-424 Hilal digressions, 521-559 Hilal advice, 684-727 inmates description, 855-925 strip search (skip), 960-1290 cells (overlaps part 2).",
   "moments": [
    {
     "k": 1,
@@ -10832,6 +10832,45 @@
     "status": "queued",
     "date": "2026-12-16",
     "file": "1797456619_story_s10_9QOaoZnK2HY_m7_f.mp4"
+   },
+   {
+    "k": 8,
+    "start": 485.5,
+    "end": 514.75,
+    "type": "conflict",
+    "score": 8,
+    "hook": "شنو وقع ليا فأول ليلة فالجيور؟",
+    "status": "queued",
+    "date": "2026-12-21",
+    "file": "1797888575_story_s8_9QOaoZnK2HY_m8.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 9,
+    "start": 559.78,
+    "end": 605.3,
+    "type": "secret",
+    "score": 10,
+    "hook": "شكون جا عندي للكوميسارية فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 10,
+    "start": 663.4,
+    "end": 684.3,
+    "type": "conflict",
+    "score": 6,
+    "hook": "شكون لقيت معايا فالطريق للحبس؟",
+    "status": "todo"
+   },
+   {
+    "k": 11,
+    "start": 429.0,
+    "end": 457.0,
+    "type": "secret",
+    "score": 0,
+    "status": "skip",
+    "why": "mom shouts a name (~434 s) inside the first 8 s"
    }
   ],
   "reserved": "2026-12-21T21:40:00Z"

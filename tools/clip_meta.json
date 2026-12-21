@@ -19309,5 +19309,44 @@
   "note": "short 24.2 s lab (H17 follow slide): the Dutch widow pays the Mamounia, a million a night, footballers in the lobby, he makes the most of it - cut before the three days together",
   "test": "H17",
   "cta": "follow"
+ },
+ "1797888575_story_s8_9QOaoZnK2HY_m8.mp4": {
+  "story": "9QOaoZnK2HY",
+  "moment": 8,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.25,
+  "made": "2026-12-21T21:29:59Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "شنو وقع ليا فأول ليلة فالجيور؟",
+  "pieces": [
+   [
+    485.5,
+    514.75
+   ]
+  ],
+  "ws_why": "+1 question; no woman actor (prison series part 1)",
+  "note": "short 29.3 s: taken to the cells, shock/hysteria, hunger strike, first night away from his parents; ends before the officer comes at night"
  }
 }
