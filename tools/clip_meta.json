@@ -19387,5 +19387,46 @@
   ],
   "ws_why": "+1 question; no woman actor",
   "note": "long 45.5 s: officer at night, shouting, faints on day 3, hospital, unknown man with a book questions him; ends before the court (m3)"
+ },
+ "1797888637_story_s6_9QOaoZnK2HY_m10_f.mp4": {
+  "story": "9QOaoZnK2HY",
+  "moment": 10,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 20.9,
+  "made": "2026-12-21T21:31:09Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "شكون لقيت معايا فالطريق للحبس؟",
+  "pieces": [
+   [
+    663.4,
+    684.3
+   ]
+  ],
+  "ws_why": "+1 question; no woman actor",
+  "note": "short 20.9 s lab (H17 follow slide): prison van after the verdict, the road, fear, 28 inmates",
+  "cta": "follow",
+  "test": "H17"
  }
 }

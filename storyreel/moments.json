@@ -10864,7 +10864,10 @@
     "type": "conflict",
     "score": 6,
     "hook": "شكون لقيت معايا فالطريق للحبس؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-21",
+    "file": "1797888637_story_s6_9QOaoZnK2HY_m10_f.mp4",
+    "maker": "B"
    },
    {
     "k": 11,
@@ -10875,8 +10878,7 @@
     "status": "skip",
     "why": "mom shouts a name (~434 s) inside the first 8 s"
    }
-  ],
-  "reserved": "2026-12-21T21:40:00Z"
+  ]
  },
  "J5JLjLFhhdU": {
   "mined": "2026-12-16",
