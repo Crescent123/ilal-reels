@@ -11740,6 +11740,57 @@
  },
  "yobCoKbSNiI": {
   "reserved": "2026-12-21T23:42:20Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-21",
+  "note": "maker A 21 Dec 23:5x: narrator (named Ahmed at 14 s) has a girlfriend (named Sara at 610/823/1060) and secretly dates an Instagram influencer (~80K) who is also seeing a rich Saudi who rented a flat next to hers; she uses the narrator to make the Saudi jealous; the Saudi walks in one Saturday and beats him with a stick (886-935), later beats her too (1000-1010); narrator's revenge plan on the Saudi (1025-1050), she DMs Sara (1135-1170). Narrator cheats on his girlfriend all story (T2 low). Earlier Oct clip: assume first 90 s. 90-560 ego/advice digressions + sponsor plug 249-298 + street fight 300-350 (violence) + Instagram advice. Left after m1-m3: 806-866 (Sara named, studies), 893-1010 beating (violence), 1025-1050 revenge, 1087-1170 she sends pics to Sara (girlfriend centred).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 749.28,
+    "end": 794.8,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش عيطات ليا نجي لدارها؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 678.92,
+    "end": 703.78,
+    "type": "secret",
+    "score": 9,
+    "hook": "شكون هاد السعودي لي معاها؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 867.88,
+    "end": 891.4,
+    "type": "secret",
+    "score": 10,
+    "hook": "شكون دخل علينا فدارها؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 893.0,
+    "end": 935.0,
+    "type": "conflict",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "beating (violence)"
+   },
+   {
+    "k": 5,
+    "start": 1087.0,
+    "end": 1170.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "girlfriend-centred, named Sara"
+   }
+  ]
  }
 }
