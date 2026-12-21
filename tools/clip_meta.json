@@ -19225,5 +19225,48 @@
   ],
   "ws_why": "+2 winner story, +1 question, +1 secret, +1 asks motive (علاش); school supervisor (workplace), her act not aimed at him",
   "note": "short 28.3 s: people say the lycee supervisor drinks, he finds out she goes to a small bar, plans to wait for her there - cut before the staged rescue (m1)"
+ },
+ "1797825637_story_s9_w3dJo1Q8CP0_m9.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 9,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 2,
+   "H1": 0,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 49.8,
+  "made": "2026-12-21T04:01:13Z",
+  "ws": 6,
+  "maker": "A",
+  "title": "علاش وصلاتني الحارسة للدار؟",
+  "pieces": [
+   [
+    336.84,
+    345.0
+   ],
+   [
+    363.36,
+    405.0
+   ]
+  ],
+  "ws_why": "+2 winner story, +1 question, +2 her act aimed at narrator (drives him home), +1 asks motive (علاش); school supervisor (workplace)",
+  "note": "long 49.8 s (one passage, Hilal's self-defence advice 345-363 dropped): staged rescue backfires, the kid is a taekwondo champion, the supervisor recognises him and drives him home, friend admits he forgot to say, blue eye at school - ends before she comes to ask how he is (m2)"
  }
 }
