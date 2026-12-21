@@ -19186,5 +19186,44 @@
   "note": "long 47.7 s lab (H17 follow slide): night in the village barn, the cousin confides her dreams and her past scandal to him, the village despises her, nobody gave her a shoulder - cut before he takes her side",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797825453_story_s12_w3dJo1Q8CP0_m8.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.34,
+  "made": "2026-12-21T03:58:08Z",
+  "ws": 5,
+  "maker": "A",
+  "title": "علاش كانت الحارسة كتمشي للبار؟",
+  "pieces": [
+   [
+    155.98,
+    184.32
+   ]
+  ],
+  "ws_why": "+2 winner story, +1 question, +1 secret, +1 asks motive (علاش); school supervisor (workplace), her act not aimed at him",
+  "note": "short 28.3 s: people say the lycee supervisor drinks, he finds out she goes to a small bar, plans to wait for her there - cut before the staged rescue (m1)"
  }
 }
