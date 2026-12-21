@@ -19268,5 +19268,47 @@
   ],
   "ws_why": "+2 winner story, +1 question, +2 her act aimed at narrator (drives him home), +1 asks motive (علاش); school supervisor (workplace)",
   "note": "long 49.8 s (one passage, Hilal's self-defence advice 345-363 dropped): staged rescue backfires, the kid is a taekwondo champion, the supervisor recognises him and drives him home, friend admits he forgot to say, blue eye at school - ends before she comes to ask how he is (m2)"
+ },
+ "1797825681_story_s10_w3dJo1Q8CP0_m10_f.mp4": {
+  "story": "w3dJo1Q8CP0",
+  "moment": 10,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.24,
+  "made": "2026-12-21T04:02:01Z",
+  "ws": 6,
+  "maker": "A",
+  "title": "علاش خلصات عليا الهولندية؟",
+  "pieces": [
+   [
+    636.1,
+    660.34
+   ]
+  ],
+  "ws_why": "+2 winner story, +1 question, +2 her act aimed at narrator (pays his stay), +1 asks motive (علاش); rich widow (lover), vague act",
+  "note": "short 24.2 s lab (H17 follow slide): the Dutch widow pays the Mamounia, a million a night, footballers in the lobby, he makes the most of it - cut before the three days together",
+  "test": "H17",
+  "cta": "follow",
+  "release": true
  }
 }

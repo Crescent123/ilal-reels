@@ -11337,7 +11337,7 @@
  "w3dJo1Q8CP0": {
   "maker": "B",
   "mined": "2026-12-18",
-  "note": "maker B 18 Dec: narrator (named Younes at 2 s, Skhirat), bodybuilder repeating the bac, falls for the lycee's female supervisor (hijab, 104-148); pays a neighbourhood kid to harass her outside a bar so he can rescue her, the kid turns out to be a taekwondo champion and beats him (307-345, Hilal advice 346-363, names Abdelkabir 303/397); 15 days later she asks how he is (405-428), affair (429-456 sexual, skip); later gigolo life, a Dutch mafia widow takes him to La Mamounia (499-693, hotel/price digressions); alone, he meets a mafioso's wife who invites him to a private bungalow, husband walks in (694-830); Whisper lost 846+. Hilal rant on the poor 784-814 (cut out of m3).",
+  "note": "maker B 18 Dec: narrator (named Younes at 2 s, Skhirat), bodybuilder repeating the bac, falls for the lycee's female supervisor (hijab, 104-148); pays a neighbourhood kid to harass her outside a bar so he can rescue her, the kid turns out to be a taekwondo champion and beats him (307-345, Hilal advice 346-363, names Abdelkabir 303/397); 15 days later she asks how he is (405-428), affair (429-456 sexual, skip); later gigolo life, a Dutch mafia widow takes him to La Mamounia (499-693, hotel/price digressions); alone, he meets a mafioso's wife who invites him to a private bungalow, husband walks in (694-830); Whisper lost 846+. Hilal rant on the poor 784-814 (cut out of m3). | A 21 Dec 03:4x: re-transcribed, re-mined gaps: m8 156-184 (bar rumour), m9 337-345+363-405 (fight backfires, she drives him home), m10_f 636-660 (Mamounia paid by the widow). Left: 190-307 doping rant, 429-499 sexual/gigolo life, 535-595 hotel digression, 661-701 sexual + she leaves, 728-754 Hilal language advice, 830+ sexual/Whisper lost. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -11441,9 +11441,19 @@
     "status": "queued",
     "date": "2026-12-21",
     "file": "1797825637_story_s9_w3dJo1Q8CP0_m9.mp4"
+   },
+   {
+    "k": 10,
+    "start": 636.1,
+    "end": 660.34,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش خلصات عليا الهولندية؟",
+    "status": "queued",
+    "date": "2026-12-21",
+    "file": "1797825681_story_s10_w3dJo1Q8CP0_m10_f.mp4"
    }
-  ],
-  "reserved": "2026-12-21T03:43:07Z"
+  ]
  },
  "qVj7Np0g3TY": {
   "maker": "B",
