@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "max_per_day": 6,
  "concepts": [
   {
@@ -193,7 +193,7 @@
   {
    "id": "C5",
    "name": "Curiosity explainers",
-   "status": "testing",
+   "status": "fail",
    "reels": [
     {
      "k": 1,
@@ -232,12 +232,14 @@
      "shortcode": "DhD0ljdoHQn"
     }
    ],
-   "verdict_due": "2026-12-17T19Z +72h"
+   "verdict_due": "2026-12-17T19Z +72h",
+   "verdict": "72 h: 0.2K / 1.4K / 2.9K vs lab _f median ~4.1K — 0 of 3 above; r1 dead-started.",
+   "verdict_date": "2026-12-21"
   },
   {
    "id": "C6",
    "name": "Relationship & life advice",
-   "status": "testing",
+   "status": "fail",
    "reels": [
     {
      "k": 1,
@@ -276,7 +278,9 @@
      "shortcode": "DhEJL8qTohW"
     }
    ],
-   "verdict_due": "2026-12-17T22Z +72h"
+   "verdict_due": "2026-12-17T22Z +72h",
+   "verdict": "72 h: 0.1K / 1.7K / 0.1K vs lab _f median ~4.1K — 0 of 3 above; r1 + r3 dead-started.",
+   "verdict_date": "2026-12-21"
   },
   {
    "id": "C7",

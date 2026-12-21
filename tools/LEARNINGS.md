@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 21 Dec 2026 (loop)
+- @_ilal_ 19 Dec at 24 h: median 2.5K; w3dJo1Q8CP0 m2 39.6K + m1 22.4K. Since 5 Dec: median 2.8K, 12 ≥20K, 1 ≥100K. Since 24 Nov: 4.0K / 39 / 8.
+- Lab 19 Dec: median 1.9K; w3dJo1Q8CP0 m3_f 16.8K → APPROVED (winner list, mine every moment). 20 Dec: main 9/9, lab 12/12, no blocks.
+- Followers 20 Dec: main 379,799 (−11), lab 65,089 (+260).
+- Concepts: C5 FAIL (0.2K/1.4K/2.9K), C6 FAIL (0.1K/1.7K/0.1K). Round done: 1 PASS (C4 MRE) of 6. Summary in concepts/CONCEPTS.md.
+- 20 Dec: Hilal asked to hide his face Q&A reels (279 found). Instagram web has no Archive; a scripted try hit a web throttle → stopped. Never script Instagram's private web API. Drive face videos on hold (POSTER.md DRIVE HOLD).
+- Low-profile mode: nothing else changed.
+
 ## 19 Dec — daily loop (18 Dec at 24 h; 19 Dec at 3 h)
 - @_ilal_ 18 Dec at 24 h: 8.3K, 4.8K, rest ≤2.7K. 19 Dec at 3 h: 7.7K + 5.4K (w3dJo1Q8CP0 m1/m2). 9/9.
   Since 24 Nov: median 4.1K (n=221), 37 over 20K, 8 over 100K. Since 5 Dec: 2.9K (n=124), 10 over 20K, 1 over 100K.
