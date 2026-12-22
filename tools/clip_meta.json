@@ -20103,5 +20103,46 @@
   "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (not the narrator's, c0 ok) so no family-woman/aimed-at-narrator points; vague act (searches online)",
   "note": "short @_ilal_: a husband sits at his wife's laptop, Google suggests what she searched: divorce cost in Morocco, how long a divorce takes; 'we have no problem, we're happy, nobody wanted a divorce' - ends before he realises why (his affair)",
   "made": "2026-12-22T21:58:20Z"
+ },
+ "1797977006_story_s11_X1lbBEpwQzM_m5_f.mp4": {
+  "story": "X1lbBEpwQzM",
+  "moment": 5,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.67,
+  "ws": 3,
+  "maker": "B",
+  "cta": "follow",
+  "test": "H17",
+  "title": "علاش غوتات الطبيبة على راجلها؟",
+  "pieces": [
+   [
+    311.84,
+    341.2
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (not the narrator's, c0 ok), act aimed at her husband not the narrator",
+  "note": "short lab (H17 follow slide): at breakfast the husband puts the laptop in front of his wife 'what's this here?', she explodes screaming, neighbours call the police, 'you're cheating with Rabab' (name at ~20 s), he begs sorry; ends on 'how did she find out?'",
+  "made": "2026-12-22T22:04:16Z"
  }
 }
