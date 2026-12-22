@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 22 Dec 2026 (loop)
+- @_ilal_ 20 Dec at 24 h: 9 clips, median 3.1K; w3dJo1Q8CP0 m4 73.5K, B4gI60tE8M4 m9 60.9K. Since 5 Dec 2.9K / 14 ≥20K / 1 ≥100K.
+- Lab 20 Dec: median 4.6K (best day in a while); J5JLjLFhhdU m13_f 17.3K → APPROVED; _-Cv0tlsQsM m15_f 14.9K.
+- Followers 21 Dec: main 379,879 (+80), lab 65,460 (+371).
+- 21 Dec: usable stock ran out — main slate 8/9, lab 6/12. Makers ended runs with 0 after 2–3 skipped stories. RUNBOOK fix:
+  when winner stories are mined out go straight to new Drive stories, try up to 6 per run until 3 usable clips.
+
 ## 21 Dec 2026 (loop)
 - @_ilal_ 19 Dec at 24 h: median 2.5K; w3dJo1Q8CP0 m2 39.6K + m1 22.4K. Since 5 Dec: median 2.8K, 12 ≥20K, 1 ≥100K. Since 24 Nov: 4.0K / 39 / 8.
 - Lab 19 Dec: median 1.9K; w3dJo1Q8CP0 m3_f 16.8K → APPROVED (winner list, mine every moment). 20 Dec: main 9/9, lab 12/12, no blocks.
