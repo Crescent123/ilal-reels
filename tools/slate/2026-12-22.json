@@ -181,7 +181,7 @@
    "status": "posted",
    "permalink": "https://www.instagram.com/reel/DhRFrg_pd_K/",
    "posted_t": "2026-12-22T22:08:17Z",
-   "archive": "archived + queue_rm"
+   "archive": "queue_rm only (posted_add misfired, file not archived to trial-posted)"
   }
  ]
 }
