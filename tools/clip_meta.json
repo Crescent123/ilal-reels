@@ -20064,5 +20064,44 @@
   ],
   "ws_why": "+3 mom (family woman) acts, +1 question, +1 why-title; not aimed at him as a secret, narrator at fault",
   "note": "short: mom goes with him to the injured boy's family, he begs forgiveness, mom is the one worn out, the brother refuses to drop it and files the report; ends on his first night in custody, before the verdict"
+ },
+ "1797976622_story_s12_X1lbBEpwQzM_m1.mp4": {
+  "story": "X1lbBEpwQzM",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.24,
+  "ws": 3,
+  "maker": "B",
+  "title": "علاش كتقلب مراتو على الطلاق؟",
+  "pieces": [
+   [
+    176.84,
+    202.96
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (not the narrator's, c0 ok) so no family-woman/aimed-at-narrator points; vague act (searches online)",
+  "note": "short @_ilal_: a husband sits at his wife's laptop, Google suggests what she searched: divorce cost in Morocco, how long a divorce takes; 'we have no problem, we're happy, nobody wanted a divorce' - ends before he realises why (his affair)",
+  "made": "2026-12-22T21:58:20Z"
  }
 }

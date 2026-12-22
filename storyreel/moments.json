@@ -12149,8 +12149,51 @@
   "moments": []
  },
  "X1lbBEpwQzM": {
-  "reserved": "2026-12-22T21:42:49Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-22",
+  "note": "B 22 Dec: third-person (Hilal narrates). Dentist couple Kamal & Mariam (names spoken often; Rabab = his assistant). Kamal secretly sleeps with assistant Rabab at the clinic (215-290); finds his wife's Google suggestions: divorce cost/how long (176-203); she yells at him with a hickey? (311-340, garbled); she sends a friend to sit in the clinic (465-500, names in first 8 s); fake Meknes trip + inflatable mattress trap (521-574); caught at the door (581-612, name at start); divorce/aftermath 612-740. Names everywhere: check first 8 s for each cut.",
+  "moments": [
+   {
+    "k": 2,
+    "start": 521.72,
+    "end": 573.94,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش كذبات الطبيبة على راجلها؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 581.66,
+    "end": 612.38,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "name (Mariam/Rabab) in first 8 s"
+   },
+   {
+    "k": 4,
+    "start": 465.5,
+    "end": 500.22,
+    "type": "secret",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "name Kamal in first 8 s"
+   },
+   {
+    "k": 1,
+    "start": 176.84,
+    "end": 202.96,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش كتقلب مراتو على الطلاق؟",
+    "status": "queued",
+    "date": "2026-12-22",
+    "file": "1797976622_story_s12_X1lbBEpwQzM_m1.mp4"
+   }
+  ]
  },
  "6l_A8G7z9qw": {
   "reserved": "2026-12-22T21:42:49Z",
