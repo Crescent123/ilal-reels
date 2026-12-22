@@ -19625,5 +19625,46 @@
   ],
   "ws_why": "+2 aimed at narrator (asks him to buy), +1 question, +1 motive; -2 girlfriend",
   "note": "short 28.1 s, comic: as a kid he used to snatch sfenj; 'that day something I never imagined happened'; girlfriend asks him for a sfenj, he has one dirham; ends before his plan (Oct clip starts later at 476)"
+ },
+ "1797903184_story_s7_hYgbuLuDHDo_m2_f.mp4": {
+  "story": "hYgbuLuDHDo",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 50.6,
+  "made": "2026-12-22T01:34:12Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "شنو وقع لوجهي عند مول السفنج؟",
+  "pieces": [
+   [
+    617.0,
+    667.6
+   ]
+  ],
+  "ws_why": "+1 question; no woman actor (injury scene)",
+  "note": "long lab (H17 follow slide): hot oil hits half his face at the sfenj shop, crowd gathers, girlfriend panics, the sfenj man drives him to hospital, water makes it burn more; ends before the doctor's verdict",
+  "cta": "follow",
+  "test": "H17"
  }
 }
