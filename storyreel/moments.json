@@ -11890,14 +11890,72 @@
  },
  "Ul3tmiRTRUE": {
   "reserved": "2026-12-22T03:42:11Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "note": "A 22 Dec: narrator (named Saad at 131 s, Sale, studied in Rabat) - mom designs/embroiders unique handmade clothes at home; childhood friend Ayman (named 233 s+) learns sewing from him, opens a tailor shop; keeps photographing mom's pieces in the sewing room; a burglary empties mom's gold and the sewing room; Ayman blocks him and vanishes; months later confesses he sold the designs to a known brand for 13M. 380-445 = narrator's girlfriend + Ayman (gf, c0). Friend story, no family-woman act: ws ~2.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 601.5,
+    "end": 650.1,
+    "type": "secret",
+    "score": 11,
+    "hook": "شكون دخل لدارنا فالليل؟",
+    "status": "todo",
+    "why": "long: mom wakes him screaming at dawn, thieves came at night, rooms turned over, mom's gold and hidden money gone, only the sewing-machine room robbed, mom terrified, dad arrives; ends before he suspects his friend"
+   },
+   {
+    "k": 2,
+    "start": 517.95,
+    "end": 546.62,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش صاحبي كيصور كلشي فدارنا؟",
+    "status": "todo",
+    "why": "short: sitting in the sewing room full of mom's handmade pieces, the friend keeps photographing everything and dresses him up to photograph; ends before the theft"
+   },
+   {
+    "k": 3,
+    "start": 683.9,
+    "end": 708.45,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش هرب صاحبي فالليل؟",
+    "status": "todo",
+    "why": "short: friend does not answer, blocked him on Instagram, he goes to his house, the friend's mom says he left last night and vanished; ends before the police complaint"
+   },
+   {
+    "k": 4,
+    "start": 779.3,
+    "end": 830.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "friend's WhatsApp confession = reveal of the story (and brand deal); twist"
+   },
+   {
+    "k": 5,
+    "start": 385.0,
+    "end": 445.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator's girlfriend stays with the friend - girlfriend actor (c0)"
+   }
+  ]
  },
  "1uFi47SgF0k": {
-  "reserved": "2026-12-22T03:51:06Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "skip": "A 22 Dec: third-person story of two friends (Imad and Nouh named throughout), girlfriend drama, sponsorship/Canada digressions; no family/house woman - no usable moment",
+  "moments": []
  },
  "gIJQH3dIV68": {
-  "reserved": "2026-12-22T03:51:06Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "skip": "A 22 Dec: Whisper output MSA-translated and garbled; third-person (Hamza) short-height/girls complex + Tinder/riad girlfriend; no family/house woman - no usable moment",
+  "moments": []
  }
 }
