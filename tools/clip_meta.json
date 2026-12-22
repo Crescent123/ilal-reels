@@ -19945,5 +19945,44 @@
   ],
   "ws_why": "+1 question; actor is a drunk stranger (not a family woman), narrator is witness",
   "note": "short: in a Casablanca street at 1 a.m. a drunk 40-year-old follows two girls and grabs one by the wrist; his companion urges him to do something; ends before he steps in"
+ },
+ "1797961635_story_s7_H5uRkLUXtIw_m2.mp4": {
+  "story": "H5uRkLUXtIw",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.41,
+  "made": "2026-12-22T17:48:28Z",
+  "ws": 1,
+  "maker": "B",
+  "title": "شنو دار ليا السكران فالليل؟",
+  "pieces": [
+   [
+    1146.05,
+    1198.15
+   ]
+  ],
+  "ws_why": "+1 question; drunk stranger actor, no family woman",
+  "note": "long: he sends his companion to the car, walks up to the huge drunk man holding a girl, 'bro the girls are with me'; the man lets her go and charges at him; ends before the hit"
  }
 }
