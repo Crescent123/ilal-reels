@@ -11799,6 +11799,78 @@
   ]
  },
  "hYgbuLuDHDo": {
-  "reserved": "2026-12-22T01:16:19Z"
+  "reserved": "2026-12-22T01:16:19Z",
+  "mined": "2026-12-22",
+  "note": "maker B 22 Dec 01:2x: narrator (named Rachid at 40 s, Mansouria) dates Salwa (girlfriend, named 286/397/633/814/947); Oct clip 476-545 = he reaches over the sfenj counter. 545-600 oil pan spills on his face (reveal of Oct clip, injury); 600-617 Hilal aside; 617-667 crowd, sfenj man drives him to hospital; 668-720 doctor, 3rd-degree burn; 720-760 friend Mohamed takes him to the doctor (wholesome); 793-846 mirror, Salwa abandons him (name 814); 948-1012 she blocks him on WhatsApp; 1012-1068 he sees her with his friend Mohamed holding hands (name 1017) + depression; 1068+ take/outro. Girlfriend story: T1 0, ws low.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 382.3,
+    "end": 410.35,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش طلبات مني صاحبتي سفنجة؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 617.0,
+    "end": 667.6,
+    "type": "twist",
+    "score": 7,
+    "hook": "شنو وقع لوجهي عند مول السفنج؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 965.0,
+    "end": 1012.7,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش بلوكاتني صاحبتي فجأة؟",
+    "status": "queued",
+    "date": "2026-12-22",
+    "file": "1797903007_story_s11_hYgbuLuDHDo_m3.mp4"
+   },
+   {
+    "k": 4,
+    "start": 544.8,
+    "end": 595.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "injury scene, reveal of the posted Oct clip"
+   },
+   {
+    "k": 5,
+    "start": 793.5,
+    "end": 845.6,
+    "type": "take",
+    "score": 6,
+    "hook": "شكون تخلا عليا ملي تحرقت؟",
+    "status": "todo"
+   },
+   {
+    "k": 6,
+    "start": 1012.7,
+    "end": 1068.0,
+    "type": "secret",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "friend named Mohamed in first 8 s"
+   },
+   {
+    "k": 7,
+    "start": 720.0,
+    "end": 760.6,
+    "type": "advice",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "wholesome friend help"
+   }
+  ]
  }
 }
