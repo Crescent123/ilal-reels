@@ -19586,5 +19586,44 @@
   ],
   "ws_why": "+2 aimed at narrator (blocks him), +1 question, +1 motive; -2 girlfriend",
   "note": "long 47.7 s: after his burn the girlfriend leaves a WhatsApp message and blocks him, 'don't ask why'; he knows it's his face; friend says let her go; ends on 'and imagine...' before he sees her with his friend"
+ },
+ "1797903078_story_s11_hYgbuLuDHDo_m1.mp4": {
+  "story": "hYgbuLuDHDo",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.05,
+  "made": "2026-12-22T01:33:02Z",
+  "ws": 2,
+  "maker": "B",
+  "title": "علاش طلبات مني صاحبتي سفنجة؟",
+  "pieces": [
+   [
+    382.3,
+    410.35
+   ]
+  ],
+  "ws_why": "+2 aimed at narrator (asks him to buy), +1 question, +1 motive; -2 girlfriend",
+  "note": "short 28.1 s, comic: as a kid he used to snatch sfenj; 'that day something I never imagined happened'; girlfriend asks him for a sfenj, he has one dirham; ends before his plan (Oct clip starts later at 476)"
  }
 }
