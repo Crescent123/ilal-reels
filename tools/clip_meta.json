@@ -19787,5 +19787,44 @@
   "note": "short lab (H17 follow slide): friend won't answer, blocked him on Instagram, at his house his mom says he left last night and vanished; ends before the police complaint",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797956682_story_s11_iPwgfY1_9EY_m1.mp4": {
+  "story": "iPwgfY1_9EY",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.5,
+  "made": "2026-12-22T16:26:04Z",
+  "ws": 6,
+  "maker": "A",
+  "title": "علاش جراتني الشيخة نشطح؟",
+  "pieces": [
+   [
+    391.05,
+    437.55
+   ]
+  ],
+  "ws_why": "+1 question, +2 aimed at narrator, +1 why-title, +2 visible physical act (dances at him, drags him); shikha (stranger) not family",
+  "note": "long: family street wedding, a shikha dances right at him, he pulls out 200 DH, she laughs and drags him into the middle, he dances like crazy; ends before the family hears"
  }
 }
