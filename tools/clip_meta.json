@@ -19506,5 +19506,46 @@
   ],
   "ws_why": "+1 question, +1 secret; not aimed at narrator",
   "note": "short: he sees her Snapchat with a rich Saudi; she breaks her own no-questions rule and answers - cut before what she says about him"
+ },
+ "1797897663_story_s11_yobCoKbSNiI_m3_f.mp4": {
+  "story": "yobCoKbSNiI",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.8,
+  "made": "2026-12-22T00:01:52Z",
+  "ws": 6,
+  "maker": "A",
+  "title": "شكون دخل علينا فدارها؟",
+  "pieces": [
+   [
+    867.88,
+    891.4
+   ]
+  ],
+  "ws_why": "+2 aimed at narrator, +2 visible (invites him to her flat), +1 question, +1 secret",
+  "note": "short lab (H17 follow slide): she invites him over on a Saturday, half an hour in the Saudi walks in with a stick - cut before the beating",
+  "cta": "follow",
+  "test": "H17"
  }
 }
