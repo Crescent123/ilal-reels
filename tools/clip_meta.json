@@ -19668,5 +19668,124 @@
   "note": "long lab (H17 follow slide): hot oil hits half his face at the sfenj shop, crowd gathers, girlfriend panics, the sfenj man drives him to hospital, water makes it burn more; ends before the doctor's verdict",
   "cta": "follow",
   "test": "H17"
+ },
+ "1797912385_story_s11_Ul3tmiRTRUE_m1.mp4": {
+  "story": "Ul3tmiRTRUE",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 48.6,
+  "made": "2026-12-22T04:09:51Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "شكون دخل لدارنا فالليل؟",
+  "pieces": [
+   [
+    601.5,
+    650.1
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; burglary of mom's gold, mom is the victim not the actor",
+  "note": "long: mom wakes him screaming at dawn, thieves in the night, mom's gold gone, only the sewing room robbed, dad arrives; ends before he suspects his friend"
+ },
+ "1797912446_story_s10_Ul3tmiRTRUE_m2.mp4": {
+  "story": "Ul3tmiRTRUE",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.67,
+  "made": "2026-12-22T04:09:51Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "علاش صاحبي كيصور كلشي فدارنا؟",
+  "pieces": [
+   [
+    517.95,
+    546.62
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; friend (not a woman) is the actor",
+  "note": "short: in the sewing room full of mom's handmade pieces the friend keeps photographing everything and dresses him up for photos (friend's name spoken at 9.6 s); ends before the theft"
+ },
+ "1797912511_story_s8_Ul3tmiRTRUE_m3_f.mp4": {
+  "story": "Ul3tmiRTRUE",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 1,
+   "H1": 0,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.55,
+  "made": "2026-12-22T04:09:51Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "علاش هرب صاحبي فالليل؟",
+  "pieces": [
+   [
+    683.9,
+    708.45
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; friend actor",
+  "note": "short lab (H17 follow slide): friend won't answer, blocked him on Instagram, at his house his mom says he left last night and vanished; ends before the police complaint",
+  "cta": "follow",
+  "test": "H17"
  }
 }
