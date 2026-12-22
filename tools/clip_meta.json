@@ -19826,5 +19826,44 @@
   ],
   "ws_why": "+1 question, +2 aimed at narrator, +1 why-title, +2 visible physical act (dances at him, drags him); shikha (stranger) not family",
   "note": "long: family street wedding, a shikha dances right at him, he pulls out 200 DH, she laughs and drags him into the middle, he dances like crazy; ends before the family hears"
+ },
+ "1797956829_story_s12_iPwgfY1_9EY_m2.mp4": {
+  "story": "iPwgfY1_9EY",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.1,
+  "made": "2026-12-22T16:28:21Z",
+  "ws": 2,
+  "maker": "A",
+  "title": "علاش شطحت مع الشيخة قدام المدير؟",
+  "pieces": [
+   [
+    697.3,
+    724.4
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title; the narrator is the actor (shikha, not family)",
+  "note": "short: at the boss son classy wedding he sits on the floor with the shikha, tie on his head, boss stunned, colleagues laughing, hangs 2000 DH on her and walks out (before they marry)"
  }
 }
