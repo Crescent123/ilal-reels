@@ -11967,23 +11967,69 @@
   "moments": []
  },
  "4PAppdIo4yc": {
-  "reserved": "2026-12-22T15:42:08Z",
-  "maker": "A"
- },
- "X1lbBEpwQzM": {
-  "reserved": "2026-12-22T15:42:08Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "skip": "A 22 Dec: third-person trip of 4 named friends (names throughout), two friends turn out gay (sexual scene, overheard); garbled Whisper; no family/house woman - no usable moment",
+  "moments": []
  },
  "KXa4ReYOssU": {
-  "reserved": "2026-12-22T15:42:08Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "skip": "A 22 Dec: Whisper output is garbled MSA (village gang stealing livestock, third person, no family/house woman) - no usable moment",
+  "moments": []
  },
  "Dx89zfPzD_E": {
-  "reserved": "2026-12-22T16:00:54Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "skip": "A 22 Dec: short 9-min friends' trip to Tangier, names (Zaki, Ayoub, Jawad) in every passage, night girls; no family/house woman - no usable moment",
+  "moments": []
  },
  "iPwgfY1_9EY": {
   "reserved": "2026-12-22T16:00:54Z",
-  "maker": "A"
+  "mined": "2026-12-22",
+  "maker": "A",
+  "note": "A 22 Dec: narrator (named Youssef at 32 s, a town in the Gharb), raised strictly religious (mom from a religious university), dad loves shikhat; at a family street wedding a shikha dances at him and pulls him to dance (391-437); 440-490 garbled (dad/mom react); years later at his boss's son's wedding he sits on the floor with a shikha, tie on his head, hangs 2000 DH on her (697-724), asks her number, she has a master's (724-771); later he marries her (wife after ~860 = c0). Light/comic, no family-woman act.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 391.05,
+    "end": 437.55,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش جراتني الشيخة نشطح؟",
+    "status": "todo",
+    "why": "long: at a street wedding a shikha dances right at him, he pulls out 200 DH, she laughs and drags him into the middle, he dances like crazy; ends before the family finds out"
+   },
+   {
+    "k": 2,
+    "start": 697.3,
+    "end": 724.4,
+    "type": "twist",
+    "score": 12,
+    "hook": "علاش شطحت مع الشيخة قدام المدير؟",
+    "status": "todo",
+    "why": "short: at the boss's son's classy wedding he sits on the floor with the shikha, tie on his head, boss stunned, colleagues laughing, hangs 2000 DH on her and walks out (pre-marriage)"
+   },
+   {
+    "k": 3,
+    "start": 724.62,
+    "end": 771.1,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو قالت ليا الشيخة فالعرس؟",
+    "status": "todo",
+    "why": "long lab: embarrassed, colleagues film him, he goes straight to the shikha and asks her number, she says 'I'm a shikha but not what you think', gives the number, nickname at work, she has a master's (pre-marriage)"
+   },
+   {
+    "k": 4,
+    "start": 860.0,
+    "end": 900.0,
+    "type": "take",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "married, she is his wife (c0)"
+   }
+  ]
  }
 }
