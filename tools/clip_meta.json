@@ -19865,5 +19865,46 @@
   ],
   "ws_why": "+1 question, +1 why-title; the narrator is the actor (shikha, not family)",
   "note": "short: at the boss son classy wedding he sits on the floor with the shikha, tie on his head, boss stunned, colleagues laughing, hangs 2000 DH on her and walks out (before they marry)"
+ },
+ "1797956973_story_s10_iPwgfY1_9EY_m3_f.mp4": {
+  "story": "iPwgfY1_9EY",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.5,
+  "made": "2026-12-22T16:30:37Z",
+  "ws": 3,
+  "maker": "A",
+  "title": "شنو قالت ليا الشيخة فالعرس؟",
+  "pieces": [
+   [
+    724.62,
+    771.1
+   ]
+  ],
+  "ws_why": "+1 question, +2 aimed at narrator (gives him her number); shikha not family, vague act",
+  "note": "long lab (H17 follow slide): embarrassed after the dance, colleagues film him, he asks the shikha for her number, she says she is not what he thinks, gives it, teased at work, she has a master s (before they marry)",
+  "cta": "follow",
+  "test": "H17"
  }
 }

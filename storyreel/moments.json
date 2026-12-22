@@ -11985,7 +11985,6 @@
   "moments": []
  },
  "iPwgfY1_9EY": {
-  "reserved": "2026-12-22T16:00:54Z",
   "mined": "2026-12-22",
   "maker": "A",
   "note": "A 22 Dec: narrator (named Youssef at 32 s, a town in the Gharb), raised strictly religious (mom from a religious university), dad loves shikhat; at a family street wedding a shikha dances at him and pulls him to dance (391-437); 440-490 garbled (dad/mom react); years later at his boss's son's wedding he sits on the floor with a shikha, tie on his head, hangs 2000 DH on her (697-724), asks her number, she has a master's (724-771); later he marries her (wife after ~860 = c0). Light/comic, no family-woman act.",
@@ -12021,8 +12020,10 @@
     "type": "secret",
     "score": 10,
     "hook": "شنو قالت ليا الشيخة فالعرس؟",
-    "status": "todo",
-    "why": "long lab: embarrassed, colleagues film him, he goes straight to the shikha and asks her number, she says 'I'm a shikha but not what you think', gives the number, nickname at work, she has a master's (pre-marriage)"
+    "status": "queued",
+    "why": "long lab: embarrassed, colleagues film him, he goes straight to the shikha and asks her number, she says 'I'm a shikha but not what you think', gives the number, nickname at work, she has a master's (pre-marriage)",
+    "date": "2026-12-22",
+    "file": "1797956973_story_s10_iPwgfY1_9EY_m3_f.mp4"
    },
    {
     "k": 4,
