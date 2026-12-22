@@ -20025,5 +20025,44 @@
   ],
   "ws_why": "+3 mom (family woman), +1 question, +1 why-title, +1 secret, +2 visible act (cries on the phone)",
   "note": "short lab (H17 follow slide): he runs home in panic after a street fight, mom asks what's wrong, then he hears her on the phone 'oh no, he'll go to jail' and finds her holding her head crying; ends before the explanation"
+ },
+ "1797972384_story_s12_-CQNEJ1Vk74_m2.mp4": {
+  "story": "-CQNEJ1Vk74",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.11,
+  "made": "2026-12-22T20:50:00Z",
+  "ws": 5,
+  "maker": "A",
+  "title": "علاش مشات ماما عند عائلة الدري؟",
+  "pieces": [
+   [
+    649.95,
+    677.75
+   ]
+  ],
+  "ws_why": "+3 mom (family woman) acts, +1 question, +1 why-title; not aimed at him as a secret, narrator at fault",
+  "note": "short: mom goes with him to the injured boy's family, he begs forgiveness, mom is the one worn out, the brother refuses to drop it and files the report; ends on his first night in custody, before the verdict"
  }
 }
