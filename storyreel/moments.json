@@ -12077,7 +12077,31 @@
   ]
  },
  "-CQNEJ1Vk74": {
-  "reserved": "2026-12-22T17:25:15Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-22",
+  "note": "B 22 Dec: Imad, grew up with mom, dad (vegetable seller), little sister and brother. Neighborhood guys mock his dad at the stall (~510-545); he runs at one, throws a stone and hits his eye (~547-588, narrator's own wrongdoing); runs home, hears mom crying on the phone about jail (592-614); victim's family files a complaint, 1 year prison sentence (~640-725), prison life later. Narrator = wrongdoer for most passages.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 592.4,
+    "end": 613.75,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش ماما كتبكي فالتيليفون؟",
+    "status": "queued",
+    "date": "2026-12-22",
+    "file": "1797962063_story_s10_-CQNEJ1Vk74_m1_f.mp4"
+   },
+   {
+    "k": 2,
+    "start": 648.9,
+    "end": 700.7,
+    "type": "conflict",
+    "score": 7,
+    "hook": "علاش مشات ماما للبوليس معايا؟",
+    "status": "todo",
+    "why": "mom goes with him to the victim's family / police, he begs forgiveness, the case goes to court; check transcript before cutting"
+   }
+  ]
  }
 }

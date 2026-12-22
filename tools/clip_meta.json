@@ -19984,5 +19984,46 @@
   ],
   "ws_why": "+1 question; drunk stranger actor, no family woman",
   "note": "long: he sends his companion to the car, walks up to the huge drunk man holding a girl, 'bro the girls are with me'; the man lets her go and charges at him; ends before the hit"
+ },
+ "1797962063_story_s10_-CQNEJ1Vk74_m1_f.mp4": {
+  "story": "-CQNEJ1Vk74",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 21.61,
+  "made": "2026-12-22T17:55:58Z",
+  "ws": 8,
+  "maker": "B",
+  "cta": "follow",
+  "test": "H17",
+  "title": "علاش ماما كتبكي فالتيليفون؟",
+  "pieces": [
+   [
+    592.4,
+    613.75
+   ]
+  ],
+  "ws_why": "+3 mom (family woman), +1 question, +1 why-title, +1 secret, +2 visible act (cries on the phone)",
+  "note": "short lab (H17 follow slide): he runs home in panic after a street fight, mom asks what's wrong, then he hears her on the phone 'oh no, he'll go to jail' and finds her holding her head crying; ends before the explanation"
  }
 }
