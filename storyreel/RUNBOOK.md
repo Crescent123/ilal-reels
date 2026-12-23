@@ -1,5 +1,19 @@
 # 2D story reel runbook (ilal Stories → Instagram Trial Reels)
 
+**23 Dec — SAVE OPENAI MONEY (Hilal OK; $100 lasted ~8 days, the reels key spent $129 in Dec):
+(1) CHECK BEFORE ANY PAID STEP: before transcription (step 4) and again before images (step 8), drop the story/moment if the
+    narrator's wife/girlfriend/fiancée is an actor, it needs names on screen, it is set abroad, or it is a hard reject. Decide
+    from the title, the Drive file name and the moments you already have — never pay for images of a clip the poster drops.
+    Reuse a story's existing work/tr.json (or moments.json) instead of transcribing the same story twice.
+(2) ONE IMAGE SET PER STORY: plan the scenes of all clips of this run together (same story, same characters, same house).
+    Generate each character's establishing shots and each location ONCE in one scenes.json and reuse those files across the
+    clips wherever the action fits; only moments that show a new action get a new image. Target: 3 clips from ≤ ~1.7× the
+    images of one clip. Same visual rules as before (fast intro: a new image every 1.5–2.5 s in the first 12 s, strongest first) —
+    a reused image counts as a new image if it was not on screen just before.
+(3) LOW-QUALITY TEST (lab only, 23–26 Dec): for the 3rd (_f, lab-bound) clip of each run put "quality": "low" at the top level of
+    its scenes.json (default stays "medium"), and set clip_meta "imgq": "low". Clips for @_ilal_ stay "medium". The 26 Dec loop
+    compares lab _f clips low vs medium at 24 h (plays, skip) and looks at frames; if low is clearly worse, back to medium.**
+
 **22 Dec — STOCK IS EMPTY (21 Dec: @_ilal_ 8/9, lab 6/12 — no usable clip left). Winner stories a)/b) are mostly mined out:
 do NOT end a run with 0 clips after 2–3 skips. Go straight to c) then d): reserve the next unused Drive story, and keep
 trying new stories (up to 6 reservations per run) until you have 3 usable clips (no wife/girlfriend/fiancée actor, no

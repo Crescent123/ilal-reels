@@ -1,3 +1,5 @@
+> **23 Dec 2026: lab only — after its normal fill, empty lab slots take c0-dropped clips (pick "c0fill", tools/POSTER_STORIES.md header). @_ilal_ unchanged.**
+
 > 14 Dec: LAB slate takes concept_* queue files first (max 6/day, never on @_ilal_) — details in tools/POSTER_STORIES.md header + concepts/CONCEPTS.md.
 
 > **8 Dec — ROLES (Hilal):** @_ilal_ is the account we bet on: it only gets proven concepts/ideas/templates (winner-list
