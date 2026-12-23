@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 23 Dec 2026 (loop)
+- @_ilal_ 21 Dec at 24 h: 8 clips, median 20.0K (best day since reposts stopped); cH4ajjE3xMw m9 138.5K (first 100K+ since 7 Dec),
+  m10 34.2K, J5JLjLFhhdU 27.1K/21.0K. Since 5 Dec: 3.2K / 18 ≥20K / 2 ≥100K. Followers 22 Dec: 380,381 (+502).
+- Lab 21 Dec: 6 clips, median 3.8K; no ≥15K. Followers 65,713 (+253).
+- Stock: RUNBOOK 22 Dec fix works — @_ilal_ back to 9/9 on 22 Dec; lab 7/12 (it only gets the _f clip of each run).
+  Decision: accept the lab under cap while stock is short (low-profile mode; no reposts, no volume change). @_ilal_ comes first.
+
 ## 22 Dec 2026 (loop)
 - @_ilal_ 20 Dec at 24 h: 9 clips, median 3.1K; w3dJo1Q8CP0 m4 73.5K, B4gI60tE8M4 m9 60.9K. Since 5 Dec 2.9K / 14 ≥20K / 1 ≥100K.
 - Lab 20 Dec: median 4.6K (best day in a while); J5JLjLFhhdU m13_f 17.3K → APPROVED; _-Cv0tlsQsM m15_f 14.9K.
