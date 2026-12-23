@@ -20224,5 +20224,47 @@
   "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (Hilal narrates, not his wife, c0 ok), act aimed at her husband not the narrator",
   "note": "short @_ilal_: the wife secretly goes through her husband's phone, follows him when he says he's at the café with a friend, starts suspecting; ends on 'until one day she came to the clinic'",
   "made": "2026-12-23T21:31:18Z"
+ },
+ "1798061481_story_s13_X1lbBEpwQzM_m7_f.mp4": {
+  "story": "X1lbBEpwQzM",
+  "moment": 7,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.73,
+  "ws": 3,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش كتجي الطبيبة للكابيني بلا خبار؟",
+  "pieces": [
+   [
+    428.48,
+    456.88
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (Hilal narrates, not his wife, c0 ok), act aimed at her husband not the narrator",
+  "note": "short lab (H17 follow slide): the wife drops in at the clinic unannounced, finds the doors locked, husband and assistant inside see her on the camera and fix themselves, 'we're doing the accounts'; ends on 'but her husband's face...'",
+  "made": "2026-12-23T21:31:52Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
