@@ -18,6 +18,7 @@ jobs:
       - name: Run new jobs
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
           BEFORE: ${{ github.event.before }}
           GHT: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
@@ -41,7 +42,7 @@ jobs:
           done
           [ -f "/tmp/res/$s/done.txt" ] || { tail -c 600 "/tmp/res/$s/log.txt" > "/tmp/res/$s/done.txt"; }
           # scrub: never let the key (or any sk- token / Bearer header) reach the public branch
-          for f in "/tmp/res/$s"/*.txt; do sed -i -E 's/sk-[A-Za-z0-9_-]{8,}/[key]/g; s/Bearer [^ '"'"'"]+/Bearer [key]/g' "$f"; done
+          for f in "/tmp/res/$s"/*.txt; do sed -i -E 's/sk-[A-Za-z0-9_-]{8,}/[key]/g; s/Bearer [^ '"'"'"]+/Bearer [key]/g; s/Key [A-Za-z0-9:_-]{20,}/Key [key]/g' "$f"; done
           # publish this one result right away
           URL="https://x-access-token:${GHT}@github.com/${REPO}"; W=$(mktemp -d)
           for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
@@ -53,7 +54,7 @@ jobs:
           done
           SH
           sed -i 's/^          //' /tmp/one.sh
-          export OPENAI_API_KEY
+          export OPENAI_API_KEY FAL_KEY
           export GHT REPO
           xargs -a /tmp/jobs.txt -r -n1 -P8 bash /tmp/one.sh
       - name: Publish results to ai-out (keep the last 24 h)

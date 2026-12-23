@@ -1,0 +1,6 @@
+{
+ "provider": "fal",
+ "model": "fal-ai/z-image/turbo",
+ "since": "2026-12-23",
+ "note": "Hilal 23 Dec: test fal for both accounts (Z-Image Turbo kept the white-head style best of 5 models, ~$0.01/image). Set provider to openai to go back."
+}
