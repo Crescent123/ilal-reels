@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-23",
+ "account": "stories",
+ "built": "2026-12-23T18:17:30Z",
+ "note": "Built per SLOTS.md §3 + POSTER_STORIES (cap 12 frozen) on the 13:14 run. No concept_ files; no clips tagged with an ACTIVE hypothesis (H17 kept). Fresh = the only never-on-IG maker clip queued since yesterday's slate and not in today's @_ilal_ slate (X1lbBEpwQzM m1 is on @_ilal_ today; -CQNEJ1Vk74 m2 already posted there). c0 ok (third-person wife). No reposts/crossings (stopped 5 Dec). Fill: remaining never-on-IG stock unchanged since 21/22 Dec builds (c0 wife/girlfriend actor, minor, salvage-skip, hard reject, tiktok_pool or explainer). 1 of 12 slots fillable. Drive videos never on the lab.",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1797977006_story_s11_X1lbBEpwQzM_m5_f.mp4",
+   "pick": "fresh",
+   "src": "queue",
+   "v4": 11,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 3,
+   "length": 29.67,
+   "test": "H17",
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1797977006_story_s11_X1lbBEpwQzM_m5_f.mp4"
+  }
+ ]
+}
