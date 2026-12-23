@@ -20184,5 +20184,45 @@
   "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (Hilal narrates, not his wife, c0 ok), act aimed at her husband not the narrator",
   "note": "long @_ilal_: the wife lies that she must visit family in Meknes for a week, goes to her mother's in Casa and tells them the house is being painted; flashback: she pulled out an old inflatable mattress 'we'll need it' - ends before the trap",
   "made": "2026-12-23T21:30:09Z"
+ },
+ "1798061448_story_s13_X1lbBEpwQzM_m6.mp4": {
+  "story": "X1lbBEpwQzM",
+  "moment": 6,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.71,
+  "ws": 3,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش كتفتش الطبيبة تيليفون راجلها؟",
+  "pieces": [
+   [
+    365.2,
+    393.64
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (Hilal narrates, not his wife, c0 ok), act aimed at her husband not the narrator",
+  "note": "short @_ilal_: the wife secretly goes through her husband's phone, follows him when he says he's at the café with a friend, starts suspecting; ends on 'until one day she came to the clinic'",
+  "made": "2026-12-23T21:31:18Z"
  }
 }
