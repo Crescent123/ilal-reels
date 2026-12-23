@@ -20144,5 +20144,45 @@
   "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (not the narrator's, c0 ok), act aimed at her husband not the narrator",
   "note": "short lab (H17 follow slide): at breakfast the husband puts the laptop in front of his wife 'what's this here?', she explodes screaming, neighbours call the police, 'you're cheating with Rabab' (name at ~20 s), he begs sorry; ends on 'how did she find out?'",
   "made": "2026-12-22T22:04:16Z"
+ },
+ "": {
+  "story": "X1lbBEpwQzM",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.36,
+  "ws": 3,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش كذبات الطبيبة على راجلها؟",
+  "pieces": [
+   [
+    521.72,
+    573.94
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +1 secret; third-person wife (Hilal narrates, not his wife, c0 ok), act aimed at her husband not the narrator",
+  "note": "long @_ilal_: the wife lies that she must visit family in Meknes for a week, goes to her mother's in Casa and tells them the house is being painted; flashback: she pulled out an old inflatable mattress 'we'll need it' - ends before the trap",
+  "made": "2026-12-23T21:30:09Z"
  }
 }
