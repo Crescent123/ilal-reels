@@ -20836,5 +20836,47 @@
   "ws_why": "+1 question; friends at a party, no family woman",
   "note": "leaving the party, a 2 m guy and friends decide to all cram into the small elevator together; ends as they squeeze in, before it gets stuck",
   "made": "2026-12-24T17:45:21Z"
+ },
+ "1798134323_story_s7_LoU5RZXn3Xw_m3_f.mp4": {
+  "story": "LoU5RZXn3Xw",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 1,
+   "H1": 0,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 25.4,
+  "ws": 1,
+  "maker": "B",
+  "img": "fal",
+  "title": "واش غيخرجو من الأسانسور؟",
+  "pieces": [
+   [
+    363.46,
+    388.66
+   ]
+  ],
+  "ws_why": "+1 question; friends stuck in an elevator, no family woman",
+  "note": "lab H17 follow slide: nine people in an elevator for 4-5 get stuck, press buttons, emergency doesn't come for an hour, girls pray; ends before the rescue",
+  "made": "2026-12-24T17:47:11Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
