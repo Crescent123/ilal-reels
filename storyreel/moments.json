@@ -12426,13 +12426,14 @@
    },
    {
     "k": 4,
-    "start": 1154.5,
-    "end": 1194.0,
+    "start": 1166.5,
+    "end": 1194.92,
     "type": "secret",
-    "score": 8,
+    "score": 11,
     "hook": "شنو بغا يقولي ولد راجلي؟",
-    "status": "todo",
-    "why": "39.5 s: fits neither range as is; 1167.5-1194 short (message: I want to talk to you about something) is possible"
+    "status": "queued",
+    "date": "2026-12-24",
+    "file": "1798128730_story_s11_AXQ-13cuz6U_m4.mp4"
    },
    {
     "k": 5,

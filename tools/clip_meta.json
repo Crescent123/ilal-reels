@@ -20634,5 +20634,45 @@
   "test": "H17",
   "cta": "follow",
   "made": "2026-12-24T04:07:25Z"
+ },
+ "1798128730_story_s11_AXQ-13cuz6U_m4.mp4": {
+  "story": "AXQ-13cuz6U",
+  "moment": 4,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.55,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو بغا يقولي ولد راجلي؟",
+  "pieces": [
+   [
+    1166.5,
+    1194.92
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator, -3 woman-narrated",
+  "note": "late husband's son texts her: tonight I want to talk to you about something; she calls, he says he knows the years since his dad died were hard and he feels comfortable with her; ends right before he says he wants to propose",
+  "made": "2026-12-24T16:16:20Z"
  }
 }
