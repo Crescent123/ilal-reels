@@ -12564,6 +12564,57 @@
  },
  "NCohk2PwG5w": {
   "reserved": "2026-12-24T19:42:02Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-24",
+  "note": "maker A 24 Dec: narrator Osama (named 9 s), Casablanca, delivery rider. 136-240 last order of the night: a woman customer at a villa keeps him chatting, leaves 30 dh extra, keeps his number; 264-294 three days later she calls him (named Rania at 275) to come to her villa; 294-325 Hilal digression; 327-370 at the villa she offers him a job in her company (reveal 344+); 376-500 job, she gets closer (boss), dinners; 500-534 her backstory + gives him the villa keys; 534-566 night surprise with chocolate, hears sounds (562-600 sexual: skip); 600-735 he filmed them, fired, she pays 20K to delete (narrator wrongdoing: skip); 735+ outro. First Oct clip: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 189.32,
+    "end": 214.28,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش خلات ليا الزبونة 30 درهم؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 266.16,
+    "end": 343.86,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش عيطات ليا الزبونة لدارها؟",
+    "status": "todo",
+    "pieces": [
+     [
+      266.16,
+      293.72
+     ],
+     [
+      327.08,
+      343.86
+     ]
+    ]
+   },
+   {
+    "k": 3,
+    "start": 533.88,
+    "end": 561.3,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو سمعت فالفيلا ديال الباطرونة؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 562.0,
+    "end": 735.0,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "sexual + narrator films/blackmail"
+   }
+  ]
  }
 }
