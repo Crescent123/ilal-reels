@@ -20674,5 +20674,45 @@
   "ws_why": "+1 question, +1 secret, +2 aimed at narrator, -3 woman-narrated",
   "note": "late husband's son texts her: tonight I want to talk to you about something; she calls, he says he knows the years since his dad died were hard and he feels comfortable with her; ends right before he says he wants to propose",
   "made": "2026-12-24T16:16:20Z"
+ },
+ "1798128990_story_s13_AXQ-13cuz6U_m7.mp4": {
+  "story": "AXQ-13cuz6U",
+  "moment": 7,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.76,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش بغاني ولد راجلي نجي للرباط؟",
+  "pieces": [
+   [
+    967.38,
+    1013.74
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator, +1 why-title, -3 woman-narrated",
+  "note": "after the court case her late husband's son goes back to France; they keep texting, then video calls, shyness gone; he says he is coming to Morocco in two months and wants her to come to Rabat; ends on 'tell me so I book'",
+  "made": "2026-12-24T16:18:05Z"
  }
 }
