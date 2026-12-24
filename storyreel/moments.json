@@ -12370,7 +12370,24 @@
   ]
  },
  "rM8A2XW9DXc": {
-  "reserved": "2026-12-24T03:41:02Z",
+  "maker": "A",
+  "mined": "2026-12-24",
+  "note": "A 24 Dec: narrator Mourad (named 26 s) and friend Ayman; Ayman's friend Souhail (bad guy with a pretty girlfriend) shows the narrator an intimate video of a girl who turns out to be Ayman's sister (Iman); narrator sends it to Souhail's girlfriend; Ayman hits his sister with a pan (ICU), threats, police. Core = sexual video + violence, transcript heavily garbled, names throughout. No usable moment.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 930,
+    "end": 1250,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "intimate video of the friend's sister + violence (pan to the head, ICU)"
+   }
+  ]
+ },
+ "AXQ-13cuz6U": {
+  "reserved": "2026-12-24T03:48:04Z",
   "maker": "A"
  }
 }
