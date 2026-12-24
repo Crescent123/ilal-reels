@@ -21044,5 +21044,45 @@
   "ws_why": "+3 cousin (family woman), +2 winner story, +1 question, +2 aimed at him, +1 علاش, +2 visible (screams, insults, cries)",
   "note": "after they drift apart the cousin suddenly screams at him and insults his whole family; he snaps and insults her past; she keeps going and starts crying; ends right before m4 (go see your sister)",
   "made": "2026-12-24T21:30:05Z"
+ },
+ "1798147895_story_s12_cH4ajjE3xMw_m13.mp4": {
+  "story": "cH4ajjE3xMw",
+  "moment": 13,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 51.73,
+  "ws": 6,
+  "maker": "B",
+  "img": "fal",
+  "title": "بنت عمي غتجي تسكن معانا؟",
+  "pieces": [
+   [
+    590.54,
+    641.92
+   ]
+  ],
+  "ws_why": "+3 cousin (family/house woman, H18 coming to stay), +2 winner story, +1 question; her act is not aimed at him",
+  "note": "the clever village cousin was pulled out of school by her father; narrator plans to bring her to live with them in the city to tutor kids, tells his parents and they do not like it; ends before m2 (why they refused)",
+  "made": "2026-12-24T21:32:41Z"
  }
 }
