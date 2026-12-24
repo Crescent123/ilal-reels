@@ -21084,5 +21084,47 @@
   "ws_why": "+3 cousin (family/house woman, H18 coming to stay), +2 winner story, +1 question; her act is not aimed at him",
   "note": "the clever village cousin was pulled out of school by her father; narrator plans to bring her to live with them in the city to tutor kids, tells his parents and they do not like it; ends before m2 (why they refused)",
   "made": "2026-12-24T21:32:41Z"
+ },
+ "1798147970_story_s12_cH4ajjE3xMw_m14_f.mp4": {
+  "story": "cH4ajjE3xMw",
+  "moment": 14,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.89,
+  "ws": 8,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش حبسو بنت عمي فالعروبية؟",
+  "pieces": [
+   [
+    490.42,
+    519.02
+   ]
+  ],
+  "ws_why": "+3 cousin (family woman), +2 winner story, +1 question, +1 secret, +1 علاش; not aimed at him",
+  "note": "lab H17 follow slide: after her village scandal the beautiful cousin is kept in the village, not allowed to go to the city, they give up on her; ends on: she was the only girl who talks with my sister (m10 hook)",
+  "made": "2026-12-24T21:33:50Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
