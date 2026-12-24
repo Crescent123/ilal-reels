@@ -20592,5 +20592,47 @@
   "ws_why": "+1 question, +1 secret, +2 aimed at narrator, +1 why-title, +2 visible (comes to sleep at her house), -3 woman-narrated; H18-like stay-over",
   "note": "her late husband's son visits Tangier, wants a hotel, she insists he sleep at his father's house; ends on him downstairs, her upstairs",
   "made": "2026-12-24T04:05:12Z"
+ },
+ "1798085168_story_s10_AXQ-13cuz6U_m3_f.mp4": {
+  "story": "AXQ-13cuz6U",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.76,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو كان كيظن فيا ولد راجلي؟",
+  "pieces": [
+   [
+    927.76,
+    951.3
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator, -3 woman-narrated",
+  "note": "lab H17 follow slide: the widow learns her late husband's son and his mother suspect she harmed his father; ends on 'I am young and he was old'",
+  "test": "H17",
+  "cta": "follow",
+  "made": "2026-12-24T04:07:25Z"
  }
 }
