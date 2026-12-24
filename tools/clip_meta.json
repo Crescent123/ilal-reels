@@ -20552,5 +20552,45 @@
   "ws_why": "+1 question, +1 secret, +2 aimed at narrator, +1 why-title, +2 visible (grabs her hand), -3 woman-narrated; story first clip 22K",
   "note": "widow at the inheritance court: her late husband's son walks in, stares, grabs her hand after the session, invites her for coffee; ends as he greets her at the cafe",
   "made": "2026-12-24T04:02:45Z"
+ },
+ "1798085060_story_s12_AXQ-13cuz6U_m2.mp4": {
+  "story": "AXQ-13cuz6U",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.72,
+  "ws": 4,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش بات ولد راجلي عندي؟",
+  "pieces": [
+   [
+    1021.78,
+    1067.2
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator, +1 why-title, +2 visible (comes to sleep at her house), -3 woman-narrated; H18-like stay-over",
+  "note": "her late husband's son visits Tangier, wants a hotel, she insists he sleep at his father's house; ends on him downstairs, her upstairs",
+  "made": "2026-12-24T04:05:12Z"
  }
 }
