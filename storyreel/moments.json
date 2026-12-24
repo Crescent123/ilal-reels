@@ -12387,7 +12387,69 @@
   ]
  },
  "AXQ-13cuz6U": {
-  "reserved": "2026-12-24T03:48:04Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-24",
+  "note": "A 24 Dec: WOMAN-NARRATED (Hilal reads her; name Wijdane at 5 s, 865, 924). Meknes girl married at 18 to Taher (~60, divorced, back from France, Tangier). He dies of internal bleeding (707-800, heavy: skip). His son Ayoub (28, from France; named 867, 925) sues for the inheritance; they meet at court (813-866), she sees a psy; he and his mom suspect she harmed his father (936-951); texts/video calls (977-1000); he visits Tangier and sleeps at his father's house, downstairs (1021-1072); Chefchaouen day (1090-1120); summer: he proposes (1167-1206 = reveal); family reaction, wedding, life in France (1206-1340, abroad); take 1355+. First clip (Oct, 22K) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 813.08,
+    "end": 863.86,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش شدني ولد راجلي من يدي؟",
+    "status": "queued",
+    "date": "2026-12-24",
+    "file": "1798084899_story_s11_AXQ-13cuz6U_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 1021.78,
+    "end": 1067.2,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش بات ولد راجلي عندي؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 927.76,
+    "end": 951.3,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو كان كيظن فيا ولد راجلي؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 1154.5,
+    "end": 1194.0,
+    "type": "secret",
+    "score": 8,
+    "hook": "شنو بغا يقولي ولد راجلي؟",
+    "status": "todo",
+    "why": "39.5 s: fits neither range as is; 1167.5-1194 short (message: I want to talk to you about something) is possible"
+   },
+   {
+    "k": 5,
+    "start": 707.0,
+    "end": 800.0,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "husband vomits blood, coma, death (heavy)"
+   },
+   {
+    "k": 6,
+    "start": 1206.0,
+    "end": 1340.0,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "why": "proposal reveal, family, wedding, life in France (abroad)"
+   }
+  ]
  }
 }

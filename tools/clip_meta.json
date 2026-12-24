@@ -20512,5 +20512,45 @@
   "made": "2026-12-24T01:44:23Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1798084899_story_s11_AXQ-13cuz6U_m1.mp4": {
+  "story": "AXQ-13cuz6U",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 50.95,
+  "ws": 4,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش شدني ولد راجلي من يدي؟",
+  "pieces": [
+   [
+    813.08,
+    863.86
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret, +2 aimed at narrator, +1 why-title, +2 visible (grabs her hand), -3 woman-narrated; story first clip 22K",
+  "note": "widow at the inheritance court: her late husband's son walks in, stares, grabs her hand after the session, invites her for coffee; ends as he greets her at the cafe",
+  "made": "2026-12-24T04:02:45Z"
  }
 }
