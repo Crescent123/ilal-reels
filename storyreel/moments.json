@@ -12248,7 +12248,57 @@
   "skip": "garbled transcript; podcast/stream interview about a scam in Dubai/South Africa (abroad)"
  },
  "N_11F29vKF0": {
-  "reserved": "2026-12-23T23:51:42Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-23",
+  "note": "A 23 Dec: Redouane (22, Bouznika) and his only friend Anis co-own an orange Picanto bought for going out with girls (registered in Anis's name). Transcript 0-400 s is garbled/MSA. 600-760 = narrator scams his own dad with a fake study-abroad lottery (narrator wrongdoing: skip). Friend brags/mocks him, smashes the car (1105-1160), blocks him; months later the friend's girlfriend Chaima (named 1312, 1332) tells him about the friend's accident (1309-1372); he then meets Chaima and shows her the chats (1400-1440, revenge-ish: skip). No woman of the family/house.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1314.75,
+    "end": 1367.75,
+    "type": "twist",
+    "score": 10,
+    "hook": "علاش صيفطات ليا صاحبتو فوكال؟",
+    "status": "queued",
+    "date": "2026-12-23",
+    "file": "1798070859_story_s10_N_11F29vKF0_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 939.55,
+    "end": 965.45,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش كيكذب صاحبي على البنات؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 1105.75,
+    "end": 1153.05,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش صاحبي هرس الطونوبيل ديالنا؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 600,
+    "end": 760,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip"
+   },
+   {
+    "k": 5,
+    "start": 1400,
+    "end": 1440,
+    "type": "skip",
+    "score": 0,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
  }
 }

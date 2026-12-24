@@ -20266,5 +20266,45 @@
   "made": "2026-12-23T21:31:52Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1798070859_story_s10_N_11F29vKF0_m1.mp4": {
+  "story": "N_11F29vKF0",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 53.27,
+  "ws": 4,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش صيفطات ليا صاحبتو فوكال؟",
+  "pieces": [
+   [
+    1314.75,
+    1367.75
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title, +2 her act (voice note) aimed at the narrator; not a family/house woman (friend's girlfriend), vague act",
+  "note": "friend's girlfriend sends him a voice note: the friend crashed their shared car, she thought the car was his, asks why he never asked about him; ends on 'he told her to block me and said something bad'. Name Chaima only after 8 s.",
+  "made": "2026-12-24T00:08:28Z"
  }
 }
