@@ -20428,5 +20428,45 @@
   "ws_why": "+1 question about what he did; schoolyard bully, no woman of the house",
   "note": "bully throws stones in the yard, kicks the director's Golf 2, shoves a sponge in kids' mouths; ends on 'we prayed he'd die'",
   "made": "2026-12-24T01:40:37Z"
+ },
+ "1798076522_story_s9_CZotA8IS4bI_m2.mp4": {
+  "story": "CZotA8IS4bI",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.48,
+  "ws": 1,
+  "maker": "B",
+  "img": "fal",
+  "title": "شنو وقع للبرهوش فالسرحة؟",
+  "pieces": [
+   [
+    349.32,
+    395.62
+   ]
+  ],
+  "ws_why": "+1 question about what happened to him; schoolyard bully, no woman of the house",
+  "note": "kids armed with sticks, the bully arrives in a coat, a girl steps out, everyone jumps on him while the director watches; ends on 'then came negotiations'",
+  "made": "2026-12-24T01:42:42Z"
  }
 }
