@@ -21004,5 +21004,45 @@
   "made": "2026-12-24T20:01:34Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "": {
+  "story": "cH4ajjE3xMw",
+  "moment": 12,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.79,
+  "ws": 11,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش غوتات عليا بنت عمي؟",
+  "pieces": [
+   [
+    886.04,
+    915.52
+   ]
+  ],
+  "ws_why": "+3 cousin (family woman), +2 winner story, +1 question, +2 aimed at him, +1 علاش, +2 visible (screams, insults, cries)",
+  "note": "after they drift apart the cousin suddenly screams at him and insults his whole family; he snaps and insults her past; she keeps going and starts crying; ends right before m4 (go see your sister)",
+  "made": "2026-12-24T21:30:05Z"
  }
 }
