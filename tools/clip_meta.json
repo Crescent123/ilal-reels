@@ -20962,5 +20962,47 @@
   "ws_why": "+2 her act aimed at narrator, +1 question, +1 علاش motive, +1 secret; customer woman, not family; leaving money = vague act",
   "note": "last delivery of the night: the villa customer keeps him chatting at the gate, asks about his work and studies; he finds 30 dh extra in his hand; ends before she says it was on purpose",
   "made": "2026-12-24T19:58:06Z"
+ },
+ "1798142288_story_s10_NCohk2PwG5w_m3_f.mp4": {
+  "story": "NCohk2PwG5w",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 27.84,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو سمعت فالفيلا ديال الباطرونة؟",
+  "pieces": [
+   [
+    533.88,
+    561.3
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; his boss (workplace), not family, act not aimed at him",
+  "note": "lab H17 follow slide: he decides to surprise his boss at night with chocolate, lets himself into her villa with the spare key, hears a sound on the stairs; ends before the reveal",
+  "made": "2026-12-24T20:01:34Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
