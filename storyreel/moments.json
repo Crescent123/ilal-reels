@@ -12510,6 +12510,51 @@
   "maker": "B"
  },
  "LoU5RZXn3Xw": {
-  "reserved": "2026-12-24T17:28:32Z"
+  "reserved": "2026-12-24T17:28:32Z",
+  "mined": "2026-12-24",
+  "maker": "B",
+  "note": "B 24 Dec: Hilal narrates (3rd person) two Marrakech students (Yousra named 81/146/229 s, Imane 11 s) at a classmate's birthday party in a Marrakech apartment: a girl sits on their hidden bags on the bed and pretends not to hear (reveal 315 s: she was sitting on them); leaving, nine people cram into a small elevator and get stuck ~1 h (rescue 389 s); 3 days later money missing from jackets, suspicion on that girl (post-reveal). 0-115 setup with names + Hilal rant on parties, garbled Whisper. Mined: m1-m3.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 255.9,
+    "end": 308.14,
+    "type": "secret",
+    "score": 12,
+    "hook": "شنو كانت مخبية البنت فالناموسية؟",
+    "status": "queued",
+    "date": "2026-12-24",
+    "file": "1798134014_story_s12_LoU5RZXn3Xw_m1.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 2,
+    "start": 340.0,
+    "end": 362.7,
+    "type": "twist",
+    "score": 7,
+    "hook": "علاش ركبو تسعود فالأسانسور؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 363.46,
+    "end": 388.66,
+    "type": "twist",
+    "score": 7,
+    "hook": "واش غيخرجو من الأسانسور؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 405.74,
+    "end": 432.9,
+    "type": "secret",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "skip_why": "post-reveal, needs m1"
+   }
+  ]
  }
 }

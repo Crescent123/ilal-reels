@@ -20756,5 +20756,45 @@
   "made": "2026-12-24T16:22:08Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1798134014_story_s12_LoU5RZXn3Xw_m1.mp4": {
+  "story": "LoU5RZXn3Xw",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.53,
+  "ws": 2,
+  "maker": "B",
+  "img": "fal",
+  "title": "شنو كانت مخبية البنت فالناموسية؟",
+  "pieces": [
+   [
+    255.9,
+    308.14
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; girl at the party is not family/house, act not aimed at narrator",
+  "note": "party guest sits on the friends' hidden bags and pretends not to hear; ends before the reveal (she was sitting on them)",
+  "made": "2026-12-24T17:41:52Z"
  }
 }
