@@ -20346,5 +20346,47 @@
   "ws_why": "+1 question, +1 why-title; friend story, no woman of the house",
   "note": "friend brags to the girls in their shared Picanto that the car is his; ends on 'but what hurt me was...'",
   "made": "2026-12-24T00:10:06Z"
+ },
+ "1798071008_story_s8_N_11F29vKF0_m3_f.mp4": {
+  "story": "N_11F29vKF0",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 0,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 47.65,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش صاحبي هرس الطونوبيل ديالنا؟",
+  "pieces": [
+   [
+    1105.75,
+    1153.05
+   ]
+  ],
+  "ws_why": "+1 question, +1 why-title; friend conflict, beers mentioned (T3 0)",
+  "note": "lab H17 follow slide: friend mocks him in front of girls, fight in the parking, he chases him with a stone and smashes their shared car's windshield",
+  "made": "2026-12-24T00:11:16Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
