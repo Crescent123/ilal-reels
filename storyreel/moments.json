@@ -12312,7 +12312,6 @@
   "moments": []
  },
  "CZotA8IS4bI": {
-  "reserved": "2026-12-24T01:50:00Z",
   "mined": "2026-12-24",
   "maker": "B",
   "note": "B 24 Dec: primary-school bully (nickname 'Hamri', said at 6 s, 97.8, 123.2, 340, 409 - keep out of first 8 s) who lives near the narrator; 66-97 he visits a woman (sexual, minors - skip); 196-333 the director's plan against him = the Oct winner 'خطة المدير ضد البرهوش' (assume posted, never re-cut); 349-395 the plan's execution; 396-423 aftermath (name at 409); 423-448 he waits at the gate with stones; 458+ toilets/outro.",
@@ -12346,7 +12345,9 @@
     "type": "conflict",
     "score": 9,
     "hook": "شنو دار البرهوش فباب المدرسة؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-23",
+    "file": "1798076611_story_s9_CZotA8IS4bI_m3_f.mp4"
    },
    {
     "k": 4,
