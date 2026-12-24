@@ -20388,5 +20388,45 @@
   "made": "2026-12-24T00:11:16Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1798076382_story_s11_CZotA8IS4bI_m1.mp4": {
+  "story": "CZotA8IS4bI",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.61,
+  "ws": 1,
+  "maker": "B",
+  "img": "fal",
+  "title": "شنو كان كيدير البرهوش فالمدرسة؟",
+  "pieces": [
+   [
+    99.86,
+    123.18
+   ]
+  ],
+  "ws_why": "+1 question about what he did; schoolyard bully, no woman of the house",
+  "note": "bully throws stones in the yard, kicks the director's Golf 2, shoves a sponge in kids' mouths; ends on 'we prayed he'd die'",
+  "made": "2026-12-24T01:40:37Z"
  }
 }
