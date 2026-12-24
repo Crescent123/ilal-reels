@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 24 Dec 2026 (loop)
+- @_ilal_ 22 Dec at 24 h: 9 clips, median 3.0K; yobCoKbSNiI m1 21.1K. Since 5 Dec 3.2K / 19 ≥20K / 2 ≥100K.
+- Lab 22 Dec: median 2.8K; hYgbuLuDHDo m2_f 15.1K → APPROVED.
+- Followers 23 Dec: main 380,623 (+242), lab 65,880 (+167).
+- 23 Dec OUTAGE: OpenAI credit ran out 22 Dec 23:46Z → makers made 0 for ~22 h → @_ilal_ posted only 3/9 on 23 Dec. Lab 12/12 thanks to c0fill.
+  Fix: images moved to fal.ai Z-Image Turbo (both accounts, ~1/4 cost; tools/img_provider.json), Hilal topped up OpenAI for transcripts.
+  Makers back to 3/run with fal since 23 Dec 21:30Z. OpenAI spend Dec: reels key $129 → was ~$5–8/day on images.
+
 ## 23 Dec 2026 (loop)
 - @_ilal_ 21 Dec at 24 h: 8 clips, median 20.0K (best day since reposts stopped); cH4ajjE3xMw m9 138.5K (first 100K+ since 7 Dec),
   m10 34.2K, J5JLjLFhhdU 27.1K/21.0K. Since 5 Dec: 3.2K / 18 ≥20K / 2 ≥100K. Followers 22 Dec: 380,381 (+502).
