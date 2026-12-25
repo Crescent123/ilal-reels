@@ -12777,8 +12777,33 @@
   ]
  },
  "N0N9aDZLA38": {
-  "reserved": "2026-12-25T03:41:36Z",
-  "maker": "A"
+  "mined": "2026-12-25",
+  "maker": "A",
+  "note": "A 25 Dec: 3rd-person story of Khalid (named in nearly every sentence) + Hamza (named) + puppy Bouzouba, tent trip to the Rif / Badis; Whisper rough. First clip (Oct) unknown, assume first 90 s. Most passages have a name within 8 s; 300-343 Rif girls in the morning (Hamza 305) and 376-403 Hamza kisses the girl goodbye, a boy sees them, beating (names 380/386) -> skip unless re-cut around names. 460+ advice.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 343.3,
+    "end": 369.55,
+    "type": "twist",
+    "score": 11,
+    "hook": "علاش جبد الحاج الموكحلة؟",
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798170975_story_s11_N0N9aDZLA38_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 376.86,
+    "end": 403.58,
+    "type": "conflict",
+    "score": 6,
+    "hook": "شكون شافهم مع البنت؟",
+    "status": "skip",
+    "why": "Hamza named at 380 and Khalid at 386 (first 8 s); garbled"
+   }
+  ]
  },
  "OgkCQ4_IRf4": {
   "reserved": "2026-12-25T03:50:04Z",

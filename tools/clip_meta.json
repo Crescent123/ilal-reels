@@ -21370,5 +21370,45 @@
   "made": "2026-12-25T01:38:53Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1798170975_story_s11_N0N9aDZLA38_m1.mp4": {
+  "story": "N0N9aDZLA38",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.6,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش جبد الحاج الموكحلة؟",
+  "pieces": [
+   [
+    343.3,
+    369.55
+   ]
+  ],
+  "ws_why": "+1 question, +1 علاش; Rif village elder (stranger), the girl only giggles - no family woman",
+  "note": "two young campers (Rif, near Badis) go to a Rif girl's family as 'guests of God'; one winks at the girl, tells the hajj 'I like your daughter', hajj says eat, drink and go, then pulls out his old rifle; ends before the dog runs and the beating. Names (Hamza 9.6 s) after 8 s; Bouzouba is the puppy.",
+  "made": "2026-12-25T03:56:00Z"
  }
 }
