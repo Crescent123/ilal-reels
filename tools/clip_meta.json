@@ -21818,5 +21818,47 @@
   ],
   "note": "moqaddem brings him a summons from the authorities at his shop; panic, what did I do; ends before the reason (bike theft 2016)",
   "made": "2026-12-25T21:48:38Z"
+ },
+ "1798235325_story_s9_gjjleeIe8Mo_m3.mp4": {
+  "story": "gjjleeIe8Mo",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.47,
+  "ws": 1,
+  "ws_why": "+1 question title; bike-shop owner demands 2 million, no family/house woman",
+  "maker": "B",
+  "img": "fal",
+  "cta": null,
+  "test": null,
+  "title": "شنو طلب مني مول البيكالات؟",
+  "pieces": [
+   [
+    1187.3,
+    1239.42
+   ]
+  ],
+  "note": "after the police he goes to the bike seller to apologise; seller calls him thief, demands 2 million, refuses 5000; ends before what follows",
+  "made": "2026-12-25T21:49:37Z"
  }
 }
