@@ -12859,7 +12859,6 @@
   "maker": "A"
  },
  "fi0YVLQDFqM": {
-  "reserved": "2026-12-25T17:17:13Z",
   "maker": "B",
   "mined": "2026-12-25",
   "note": "B 25 Dec: skinny guy (named Adam at 13 s and ~980 s) mocked for being thin, eats/trains, a male cousin suggests hormones, steroids, hair loss/acne, liver damage, chest pain and collapse in the gym, hospital, recovery and advice. Whisper first 6 min rough MSA. No family/house woman (ws ~1). First clip (Nov) = 351.55-391.62 party chair. Reuse tr: ai-out/1798219109_2670220682.",
@@ -12904,7 +12903,10 @@
     "type": "twist",
     "score": 10,
     "hook": "علاش طاح ليا شعري فجأة؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798219982_story_s8_fi0YVLQDFqM_m4_f.mp4",
+    "maker": "B"
    },
    {
     "k": 5,
