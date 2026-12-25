@@ -21654,5 +21654,45 @@
   "maker": "B",
   "img": "fal",
   "made": "2026-12-25T17:35:00Z"
+ },
+ "1798228181_story_s6_fi0YVLQDFqM_m6.mp4": {
+  "story": "fi0YVLQDFqM",
+  "moment": 6,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 50.94,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator on steroids, no family/house woman",
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو قال ليا الطبيب على الكبدة؟",
+  "pieces": [
+   [
+    957.6,
+    1008.26
+   ]
+  ],
+  "note": "blood tests: liver damaged, natural testosterone at zero, doctor guesses the steroids and tells him to stop or lose his life; he is scared but will only reduce little by little; ends before the night chest pain (m3). Name Adam at 13 s. Images reused from B job 1798219425.",
+  "made": "2026-12-25T19:51:49Z"
  }
 }
