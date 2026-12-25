@@ -21166,5 +21166,45 @@
   "ws_why": "+1 question, +1 secret; dad (family man), not a woman, not aimed at narrator",
   "note": "3rd-person story (Anwar, 26, bank clerk): his dad's drinking ruins the Derb Omar garage, clients/suppliers leave, Anwar sees at the bank the dad stopped paying his loan, goes to his flat; ends on: he walks in, table full of bottles (before he finds dad unconscious)",
   "made": "2026-12-25T00:10:18Z"
+ },
+ "1798157420_story_s10_Eaid4ltIMDA_m2.mp4": {
+  "story": "Eaid4ltIMDA",
+  "moment": 2,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.48,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو قال الطبيب على باباه؟",
+  "pieces": [
+   [
+    141.9,
+    170.08
+   ]
+  ],
+  "ws_why": "+1 question; dad, illness, no woman",
+  "note": "dad passed out, can't wake him, carries him down the stairs (no lift), rushes to the clinic, waits with mom; ends as the doctor comes out to tell him (before: urgent operation, 30 million)",
+  "made": "2026-12-25T00:10:50Z"
  }
 }
