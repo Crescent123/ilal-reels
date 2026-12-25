@@ -21490,5 +21490,47 @@
   "ws_why": "+1 question title; no family/house woman (tourist + robbers in the Rif forest)",
   "note": "robbers with a knife in the Rif forest: the tourist punches one, they take phones and money, try to flee on the quad, the tourist pulls one off and fights; ends as the blood starts. Ilyas named only after 46 s (not in clip).",
   "made": "2026-12-25T16:00:54Z"
+ },
+ "1798214461_story_s9_OgkCQ4_IRf4_m3_f.mp4": {
+  "story": "OgkCQ4_IRf4",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 25.95,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "واش غينجا الكاوري فالغابة؟",
+  "pieces": [
+   [
+    466.28,
+    492.02
+   ]
+  ],
+  "ws_why": "+1 question title; no family/house woman (tourist + robbers in the Rif forest)",
+  "note": "after the robbery the wounded tourist starts to faint, the phones are gone, Ilyas tells him to keep pressing the wound and runs for help; ends before he finds a car. Ilyas named at 12 s (after 8 s).",
+  "made": "2026-12-25T16:01:49Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
