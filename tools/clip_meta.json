@@ -21532,5 +21532,45 @@
   "made": "2026-12-25T16:01:49Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1798219795_story_s13_fi0YVLQDFqM_m2.mp4": {
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.21,
+  "ws": 1,
+  "ws_why": "+1 question title; actor is a male cousin (no family/house woman)",
+  "title": "شنو كيدير ولد خالتي باش كبر؟",
+  "pieces": [
+   [
+    551.44,
+    577.38
+   ]
+  ],
+  "note": "skinny narrator meets his same-age cousin who suddenly got huge, asks his program; ends before the cousin says hormones. No names.",
+  "story": "fi0YVLQDFqM",
+  "moment": 2,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "fal",
+  "made": "2026-12-25T17:31:41Z"
  }
 }

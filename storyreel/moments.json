@@ -12860,6 +12860,59 @@
  },
  "fi0YVLQDFqM": {
   "reserved": "2026-12-25T17:17:13Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-25",
+  "note": "B 25 Dec: skinny guy (named Adam at 13 s and ~980 s) mocked for being thin, eats/trains, a male cousin suggests hormones, steroids, hair loss/acne, liver damage, chest pain and collapse in the gym, hospital, recovery and advice. Whisper first 6 min rough MSA. No family/house woman (ws ~1). First clip (Nov) = 351.55-391.62 party chair. Reuse tr: ai-out/1798219109_2670220682.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 351.55,
+    "end": 391.62,
+    "type": "twist",
+    "status": "queued",
+    "file": "1794506536_story_s7_fi0YVLQDFqM.mp4",
+    "note": "first clip (Nov, maker A)"
+   },
+   {
+    "k": 2,
+    "start": 551.44,
+    "end": 577.38,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو كيدير ولد خالتي باش كبر؟",
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798219795_story_s13_fi0YVLQDFqM_m2.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 3,
+    "start": 1015.08,
+    "end": 1060.24,
+    "type": "twist",
+    "score": 9,
+    "hook": "شنو وقع ليا فالجيم فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 928.66,
+    "end": 957.3,
+    "type": "twist",
+    "score": 10,
+    "hook": "علاش طاح ليا شعري فجأة؟",
+    "status": "todo"
+   },
+   {
+    "k": 5,
+    "start": 751.46,
+    "end": 799.0,
+    "type": "conflict",
+    "score": 7,
+    "hook": "شنو قال ليا مول الكرسي؟",
+    "status": "todo",
+    "note": "meets the bodybuilder who took his chair at the party; apology, no real cliffhanger"
+   }
+  ]
  }
 }
