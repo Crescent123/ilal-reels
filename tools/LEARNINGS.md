@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 25 Dec 2026 (loop)
+- @_ilal_ 23 Dec (3 clips, outage day): 1.6–2.1K at 24 h. 24 Dec: 6/9 posted — 3 slots lost to the shared poster lock.
+  Fix: lab :14/:34 runs stop while the @_ilal_ slate has items left, lab never overwrites the lock (POSTER_STORIES header).
+- FAL vs OPENAI, first look (3 h): @_ilal_ fal clips median 1.6K (n=6) vs 1.8K for 10–22 Dec OpenAI clips (n=116). Too early; judge at 24 h on 26 Dec.
+- Lab 23 Dec: GzgMeEmVj0A m2 (c0fill, a wife-as-actor clip) 20.7K at 24 h, TNtq2upOdnE m1 (c0fill) 7.0K. c0 is not always dead on the lab.
+  Not mined for @_ilal_ (c0 rule there stays). Lab followers 66,087 (+207). Main 380,579 (−44).
+- Since 5 Dec @_ilal_: 3.1K / 19 ≥20K / 2 ≥100K.
+
 ## 24 Dec 2026 (loop)
 - @_ilal_ 22 Dec at 24 h: 9 clips, median 3.0K; yobCoKbSNiI m1 21.1K. Since 5 Dec 3.2K / 19 ≥20K / 2 ≥100K.
 - Lab 22 Dec: median 2.8K; hYgbuLuDHDo m2_f 15.1K → APPROVED.

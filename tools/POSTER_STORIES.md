@@ -1,3 +1,9 @@
+> **25 Dec 2026 — @_ilal_ FIRST (24 Dec @_ilal_ lost 3 of 9 slots to lock fights; a lab run even overwrote the @_ilal_ lock).
+> (1) NEVER overwrite or wait on tools/poster.lock: if it exists and is < 50 min old, STOP this run at once.
+> (2) While today's @_ilal_ slate (tools/slate/<date>.json) still has unposted items, ONLY the :54 runs may post; the :14 and
+> :34 runs stop at once. When the @_ilal_ slate is done (or after 17:45 Toronto), every lab run posts as usual.
+> The lab ending under its cap of 12 is fine — @_ilal_ comes first.**
+
 > **23 Dec 2026 — C0 FILL ON THE LAB (Hilal: "post all of them"): after fresh clips and the usual fill, fill EVERY empty lab
 > slot (up to the cap 12) with never-on-Instagram queue clips that were dropped ONLY by c0 (wife/girlfriend/fiancée as actor).
 > Every other rule still applies: not hard reject, no minors-skip, no explainer, no Dubai, no names, trial only, no caption,
