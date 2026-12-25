@@ -12708,8 +12708,8 @@
     "type": "conflict",
     "score": 8,
     "hook": "شنو وقع لباباه ملي تحبس ولدو؟",
-    "status": "todo",
-    "why": "long: news reaches home, mom hugs him, he gets 4 years, dad quits drinking and works again; reveals the arrest outcome"
+    "status": "skip",
+    "why": "overlaps m6 (A 25 Dec)"
    },
    {
     "k": 5,
@@ -12720,10 +12720,20 @@
     "hook": "",
     "status": "skip",
     "why": "wholesome release/reunion, no hook"
+   },
+   {
+    "start": 337.0,
+    "end": 359.54,
+    "type": "conflict",
+    "score": 8,
+    "hook": "شنو وقع للباك ملي تحبس ولدو؟",
+    "k": 6,
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798228486_story_s8_Eaid4ltIMDA_m6.mp4",
+    "maker": "A"
    }
-  ],
-  "reserved": "2026-12-25T19:43:48Z",
-  "reserved_by": "A"
+  ]
  },
  "GuxbyLGkv94": {
   "maker": "B",
@@ -12945,8 +12955,6 @@
     "file": "1798228383_story_s9_fi0YVLQDFqM_m7_f.mp4",
     "maker": "A"
    }
-  ],
-  "reserved": "2026-12-25T19:42:56Z",
-  "reserved_by": "A"
+  ]
  }
 }
