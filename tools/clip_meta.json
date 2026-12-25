@@ -21288,5 +21288,45 @@
   "ws_why": "+1 question; village men (strangers), no family woman",
   "note": "they walked into a remote Atlas village wedding (jinn-ritual dance); the wedding stops because of them, the girls tremble, a dancer slaps Youssef and walks out, old women mutter; ends on 'they went to bring a weapon to shoot us and bury us here' (before the village girl brings veils)",
   "made": "2026-12-25T01:36:42Z"
+ },
+ "1798162604_story_s10_GuxbyLGkv94_m3.mp4": {
+  "story": "GuxbyLGkv94",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.8,
+  "ws": 1,
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش لبسو الدريات الخمار؟",
+  "pieces": [
+   [
+    1085.48,
+    1108.84
+   ]
+  ],
+  "ws_why": "+1 question; village girl (stranger) veils the travellers' girlfriends - act not aimed at narrator",
+  "note": "a man brings a little veiled village girl with two white khimars, she dresses the two girls in them; narrator thinks they'll take the girls and kill the boys ('harem of the sultan'); ends before they are locked in a room",
+  "made": "2026-12-25T01:37:41Z"
  }
 }
