@@ -1,7 +1,6 @@
 {
- "provider": "openai",
+ "provider": "fal",
  "model": "fal-ai/z-image/turbo",
  "since": "2026-12-23",
- "note": "Hilal 23 Dec: test fal for both accounts (Z-Image Turbo kept the white-head style best of 5 models, ~$0.01/image). Set provider to openai to go back.",
- "paused_fal": "2026-12-25T09:58Z fal balance exhausted (User is locked). Back on OpenAI (medium) until Hilal tops up fal; then set provider back to fal."
+ "note": "Hilal 23 Dec: test fal for both accounts (Z-Image Turbo kept the white-head style best of 5 models, ~$0.01/image). Set provider to openai to go back. | fal back on 25 Dec after Hilal topped up."
 }
