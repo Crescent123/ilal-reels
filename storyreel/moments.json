@@ -12806,8 +12806,51 @@
   ]
  },
  "OgkCQ4_IRf4": {
-  "note": "A 25 Dec: transcribed but NOT mined - fal image balance exhausted mid-run. Reuse the transcript: https://raw.githubusercontent.com/Crescent123/ilal-reels/ai-out/1798170688_1549814865/tr.json (and tr_segments.txt); do not transcribe again.",
-  "moments": [],
-  "reserved": "2026-12-25T15:40:10Z"
+  "note": "A 25 Dec: Ilyas (named often), unemployed, travels alone to Chefchaouen, befriends a bearded foreign tourist (gawri), quad ride in the Rif forest, robbed with a knife, tourist wounded, Ilyas runs for help. Whisper rough. 333-363 untranscribed. No family/house woman (ws ~1). First clip (Oct) unknown, assume first 90 s. 513+ hospital/police/reflection, 600+ advice.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 309.55,
+    "end": 333.38,
+    "type": "twist",
+    "score": 8,
+    "hook": "شكون لاح عليهم الحجرة فالجبل؟",
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798214363_story_s8_OgkCQ4_IRf4_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 403.88,
+    "end": 450.05,
+    "type": "conflict",
+    "score": 10,
+    "hook": "شنو دار الكاوري للشفارة؟",
+    "status": "planned"
+   },
+   {
+    "k": 3,
+    "start": 466.28,
+    "end": 492.02,
+    "type": "twist",
+    "score": 9,
+    "hook": "واش غينجا الكاوري فالغابة؟",
+    "status": "planned"
+   },
+   {
+    "k": 4,
+    "start": 233.37,
+    "end": 280.93,
+    "type": "twist",
+    "score": 5,
+    "hook": "شكون هاد الكاوري فالقهوة؟",
+    "status": "todo",
+    "note": "meeting the tourist in a cafe; no cliffhanger; Ilyas named at 242.8 (9.4 s in)"
+   }
+  ],
+  "reserved": "2026-12-25T15:40:10Z",
+  "mined": "2026-12-25",
+  "maker": "A"
  }
 }

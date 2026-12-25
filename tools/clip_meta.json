@@ -21410,5 +21410,45 @@
   "ws_why": "+1 question, +1 علاش; Rif village elder (stranger), the girl only giggles - no family woman",
   "note": "two young campers (Rif, near Badis) go to a Rif girl's family as 'guests of God'; one winks at the girl, tells the hajj 'I like your daughter', hajj says eat, drink and go, then pulls out his old rifle; ends before the dog runs and the beating. Names (Hamza 9.6 s) after 8 s; Bouzouba is the puppy.",
   "made": "2026-12-25T03:56:00Z"
+ },
+ "1798214363_story_s8_OgkCQ4_IRf4_m1.mp4": {
+  "story": "OgkCQ4_IRf4",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.1,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "شكون لاح عليهم الحجرة فالجبل؟",
+  "pieces": [
+   [
+    309.55,
+    333.38
+   ]
+  ],
+  "ws_why": "+1 question title; no family/house woman (tourist + robbers in the Rif forest)",
+  "note": "the tourist takes Ilyas on a quad ride in the Rif hills above Chefchaouen, they sit and relax, then a stone flies out of nowhere; ends before the robbers appear. No names in the clip.",
+  "made": "2026-12-25T16:00:03Z"
  }
 }
