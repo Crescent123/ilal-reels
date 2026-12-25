@@ -12959,6 +12959,59 @@
  },
  "gjjleeIe8Mo": {
   "reserved": "2026-12-25T21:16:25Z",
-  "maker": "B"
+  "mined": "2026-12-25",
+  "maker": "B",
+  "note": "Salah (27, Youssoufia; named at 40 s) steals a bike in 2016, later opens a clothes shop near Ouarzazate, summoned for the theft; jealous friend Youssef reported him. No family/house woman; narrator's own wrongdoing - low ws. Whisper partly garbled.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 501.25,
+    "end": 528.36,
+    "type": "conflict",
+    "score": 10,
+    "hook": "شنو درت فمحل البيكالات؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 1090.2,
+    "end": 1113.68,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش جاني استدعاء من السلطة؟",
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798235255_story_s9_gjjleeIe8Mo_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 1187.3,
+    "end": 1239.42,
+    "type": "conflict",
+    "score": 9,
+    "hook": "شنو طلب مني مول البيكالات؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 658,
+    "end": 855,
+    "type": "take",
+    "score": 4,
+    "hook": "علاش الحاجة بغات تعاوني؟",
+    "status": "skip",
+    "why": "wholesome help by mom's employer, twist/take type"
+   },
+   {
+    "k": 5,
+    "start": 1242,
+    "end": 1377,
+    "type": "twist",
+    "score": 5,
+    "hook": "شكون بلغ عليا؟",
+    "status": "skip",
+    "why": "names Youssef in the first seconds; twist type"
+   }
+  ]
  }
 }

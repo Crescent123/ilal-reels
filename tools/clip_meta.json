@@ -21776,5 +21776,47 @@
   ],
   "note": "short cut of todo m4 (first half): news reaches home, mom hugs him and says you stood by your dad, Anwar gets 4 years, dad cannot accept it; ends before what dad does. Anwar named at 13 s. m4 (337-387.5) marked skip (overlap).",
   "made": "2026-12-25T19:55:44Z"
+ },
+ "1798235255_story_s9_gjjleeIe8Mo_m2.mp4": {
+  "story": "gjjleeIe8Mo",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 23.76,
+  "ws": 1,
+  "ws_why": "+1 question title; summons from the authorities (no family/house woman)",
+  "maker": "B",
+  "img": "fal",
+  "cta": null,
+  "test": null,
+  "title": "علاش جاني استدعاء من السلطة؟",
+  "pieces": [
+   [
+    1090.2,
+    1113.68
+   ]
+  ],
+  "note": "moqaddem brings him a summons from the authorities at his shop; panic, what did I do; ends before the reason (bike theft 2016)",
+  "made": "2026-12-25T21:48:38Z"
  }
 }
