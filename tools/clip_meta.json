@@ -21206,5 +21206,47 @@
   "ws_why": "+1 question; dad, illness, no woman",
   "note": "dad passed out, can't wake him, carries him down the stairs (no lift), rushes to the clinic, waits with mom; ends as the doctor comes out to tell him (before: urgent operation, 30 million)",
   "made": "2026-12-25T00:10:50Z"
+ },
+ "1798157452_story_s10_Eaid4ltIMDA_m3_f.mp4": {
+  "story": "Eaid4ltIMDA",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.97,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو دار فالبانكة على قبل باباه؟",
+  "pieces": [
+   [
+    206.86,
+    252.45
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; narrator-figure's own wrongdoing (bank theft), dad story",
+  "note": "lab H17 follow slide: a friend suggests 'borrowing' from the bank, Anwar moves 15 million from a rich client's rarely-checked account to a new account elsewhere, dad's operation goes well; ends before the police arrive at the clinic",
+  "made": "2026-12-25T00:12:11Z",
+  "test": "H17",
+  "cta": "follow"
  }
 }
