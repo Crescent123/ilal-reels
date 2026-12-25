@@ -12661,6 +12661,61 @@
   "moments": []
  },
  "Eaid4ltIMDA": {
-  "reserved": "2026-12-24T23:49:16Z"
+  "reserved": "2026-12-24T23:49:16Z",
+  "mined": "2026-12-25",
+  "maker": "A",
+  "note": "maker A 25 Dec: 3rd-person story of Anwar (named 0, 124, 200, 253, 350 s), 26, bank clerk in Casablanca; drunk dad's Derb Omar garage collapses; dad found unconscious (135-170), needs a 30M operation, Anwar takes 15M from a rich client's account (223-252), police arrest him at the clinic (252-300, garbled), 4 years prison (337-387), dad quits drinking, Anwar released, they work together (404-460), Hilal advice 460+. First clip (Oct) location unknown: assume first 90 s. No woman actor - lab clips (ws 1-2).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 96.4,
+    "end": 141.84,
+    "type": "secret",
+    "score": 12,
+    "hook": "شنو لقا فدار باباه؟",
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798157369_story_s12_Eaid4ltIMDA_m1.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 141.9,
+    "end": 170.08,
+    "type": "conflict",
+    "score": 10,
+    "hook": "شنو قال الطبيب على باباه؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 206.86,
+    "end": 252.45,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو دار فالبانكة على قبل باباه؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 337.0,
+    "end": 387.54,
+    "type": "conflict",
+    "score": 8,
+    "hook": "شنو وقع لباباه ملي تحبس ولدو؟",
+    "status": "todo",
+    "why": "long: news reaches home, mom hugs him, he gets 4 years, dad quits drinking and works again; reveals the arrest outcome"
+   },
+   {
+    "k": 5,
+    "start": 410.94,
+    "end": 455.62,
+    "type": "take",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "wholesome release/reunion, no hook"
+   }
+  ]
  }
 }

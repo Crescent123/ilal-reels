@@ -21126,5 +21126,45 @@
   "made": "2026-12-24T21:33:50Z",
   "test": "H17",
   "cta": "follow"
+ },
+ "1798157369_story_s12_Eaid4ltIMDA_m1.mp4": {
+  "story": "Eaid4ltIMDA",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.67,
+  "ws": 2,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو لقا فدار باباه؟",
+  "pieces": [
+   [
+    96.4,
+    141.84
+   ]
+  ],
+  "ws_why": "+1 question, +1 secret; dad (family man), not a woman, not aimed at narrator",
+  "note": "3rd-person story (Anwar, 26, bank clerk): his dad's drinking ruins the Derb Omar garage, clients/suppliers leave, Anwar sees at the bank the dad stopped paying his loan, goes to his flat; ends on: he walks in, table full of bottles (before he finds dad unconscious)",
+  "made": "2026-12-25T00:10:18Z"
  }
 }
