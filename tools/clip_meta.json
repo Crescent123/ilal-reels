@@ -21450,5 +21450,45 @@
   "ws_why": "+1 question title; no family/house woman (tourist + robbers in the Rif forest)",
   "note": "the tourist takes Ilyas on a quad ride in the Rif hills above Chefchaouen, they sit and relax, then a stone flies out of nowhere; ends before the robbers appear. No names in the clip.",
   "made": "2026-12-25T16:00:03Z"
+ },
+ "1798214409_story_s10_OgkCQ4_IRf4_m2.mp4": {
+  "story": "OgkCQ4_IRf4",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.49,
+  "ws": 1,
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو دار الكاوري للشفارة؟",
+  "pieces": [
+   [
+    403.88,
+    450.05
+   ]
+  ],
+  "ws_why": "+1 question title; no family/house woman (tourist + robbers in the Rif forest)",
+  "note": "robbers with a knife in the Rif forest: the tourist punches one, they take phones and money, try to flee on the quad, the tourist pulls one off and fights; ends as the blood starts. Ilyas named only after 46 s (not in clip).",
+  "made": "2026-12-25T16:00:54Z"
  }
 }
