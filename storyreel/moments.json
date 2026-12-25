@@ -12917,8 +12917,9 @@
     "type": "conflict",
     "score": 7,
     "hook": "شنو قال ليا مول الكرسي؟",
-    "status": "todo",
-    "note": "meets the bodybuilder who took his chair at the party; apology, no real cliffhanger"
+    "status": "skip",
+    "note": "meets the bodybuilder who took his chair at the party; apology, no real cliffhanger",
+    "why": "overlaps m7 (A 25 Dec)"
    },
    {
     "start": 957.6,
@@ -12930,6 +12931,18 @@
     "status": "queued",
     "date": "2026-12-25",
     "file": "1798228181_story_s6_fi0YVLQDFqM_m6.mp4",
+    "maker": "A"
+   },
+   {
+    "start": 708.66,
+    "end": 755.16,
+    "type": "twist",
+    "score": 9,
+    "hook": "شكون لقيت ملي وليت ضخم؟",
+    "k": 7,
+    "status": "queued",
+    "date": "2026-12-25",
+    "file": "1798228383_story_s9_fi0YVLQDFqM_m7_f.mp4",
     "maker": "A"
    }
   ],
