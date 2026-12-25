@@ -13031,6 +13031,47 @@
  },
  "9QtCkJulRnA": {
   "reserved": "2026-12-25T23:49:08Z",
-  "maker": "A"
+  "mined": "2026-12-25",
+  "maker": "A",
+  "note": "A 25 Dec: narrator (named Ismail at 42 s and 704.7 s) from a small town, 24, goes to Casablanca for work, money runs out, sleeps in the street 3 days hungry; at night an old homeless man with a long white beard buys him food and tells his story (246-292: wife and kids died in a fire - heavy), gives him an association's address; 10 years later narrator volunteers there and meets the old man again (678-790), the man refuses help. Whisper mostly MSA. No woman actor (ws ~0). First clip (Oct) location unknown: assume first 90 s. 840+ Hilal talk.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 197.16,
+    "end": 244.92,
+    "type": "secret",
+    "score": 10,
+    "hook": "شنو بغا مني الشارف فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 677.56,
+    "end": 703.26,
+    "type": "twist",
+    "score": 9,
+    "hook": "واش عقل عليا الشارف؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 147.92,
+    "end": 176.42,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش وليت ساكن فالزنقة؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 246.3,
+    "end": 292.2,
+    "type": "twist",
+    "score": 6,
+    "hook": "شنو وقع لعائلة الشارف؟",
+    "status": "skip",
+    "why": "deaths in a fire (heavy); reveal of m1"
+   }
+  ]
  }
 }
