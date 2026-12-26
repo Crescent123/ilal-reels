@@ -13227,6 +13227,57 @@
  },
  "aDBWGNWubgs": {
   "reserved": "2026-12-26T15:42:58Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-26",
+  "note": "A 26 Dec: zellige tiler (narrator, Morocco), engaged to Rashid's cousin Amal (fiancée - c0), sees an e-commerce reel, a sweet-voiced girl calls him at night (677-726), seminar hall where a woman pitches a 2500 DH training (734-760), he chats with the caller and lies he's a rich farmer, she gets interested (761-806), dates/spends wedding savings (806-899 = Oct first clip 849-899), she says she's pregnant, he smashes the phone, Rashid quits, Amal calls crying (fiancée actor), he flees the city. Narrator cheats (T2 low). Names: Rashid 394/673, Amal 405+. Outro/plug 1139+.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 677.45,
+    "end": 726.16,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش عيطات ليا هاد البنت فالليل؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 761.3,
+    "end": 806.1,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش ولات مهتمة بيا فجأة؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 734.38,
+    "end": 760.24,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو كانت كتبيع هاد البنت؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 895.7,
+    "end": 936.3,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "narrator's own wrongdoing (affair, pregnancy) + overlaps Oct clip"
+   },
+   {
+    "k": 5,
+    "start": 963.0,
+    "end": 997.0,
+    "type": "conflict",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "fiancée actor (c0)"
+   }
+  ]
  }
 }
