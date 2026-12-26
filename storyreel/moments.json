@@ -13150,7 +13150,6 @@
   ]
  },
  "CZz4gJfJPLs": {
-  "reserved": "2026-12-26T03:40:55Z",
   "mined": "2026-12-26",
   "maker": "A",
   "note": "A 26 Dec: narrator (named العربي at 6.9 s, 686, 707.8) from the countryside near El Jadida rents a ground-floor flat from a lady and her daughter Siham (name 279.5); daughter brings couscous, they get engaged (fiancée = actor in most of the story: phone 'dadi' 466-494, mom-traveling lie 556-606, found with a cousin 636-660). Landlady (future mother-in-law) falls, accuses narrator, calls his parents and threatens police while he is in Casablanca (660-748). Whisper partly garbled. Original first clip (Oct) location unknown: assume first 90 s.",
@@ -13188,8 +13187,11 @@
     "type": "secret",
     "score": 9,
     "hook": "شنو بغات بنت مولات الدار مني؟",
-    "status": "todo",
-    "note": "landlady's daughter brings couscous every Friday; ends the day she didn't come Friday (before the drunk Saturday scene). Daughter later becomes his fiancée -> lab only"
+    "status": "queued",
+    "note": "landlady's daughter brings couscous every Friday; ends the day she didn't come Friday (before the drunk Saturday scene). Daughter later becomes his fiancée -> lab only",
+    "date": "2026-12-26",
+    "file": "1798257522_story_s12_CZz4gJfJPLs_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,

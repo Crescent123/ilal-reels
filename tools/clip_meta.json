@@ -22226,5 +22226,47 @@
   ],
   "note": "landlady insults him on the phone, threatens prison, her cousin is a cop; he is in Casablanca and sends photos; ends 'she didn't believe me'",
   "made": "2026-12-26T03:58:41Z"
+ },
+ "1798257522_story_s12_CZz4gJfJPLs_m3_f.mp4": {
+  "story": "CZz4gJfJPLs",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 50.58,
+  "ws": 7,
+  "ws_why": "+3 landlady's daughter (household woman), +2 her act aimed at narrator (brings him couscous), +1 question title, +1 secret; vague act (0); she later becomes his fiancée -> lab only",
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو بغات بنت مولات الدار مني؟",
+  "pieces": [
+   [
+    262.74,
+    313.0
+   ]
+  ],
+  "note": "landlady's daughter brings him couscous every Friday, he stays shy; ends the Friday she didn't come (before the drunk Saturday scene). Name سيهام at 16.7 s",
+  "made": "2026-12-26T03:59:45Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
