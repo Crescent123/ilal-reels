@@ -10,11 +10,11 @@
     clips wherever the action fits; only moments that show a new action get a new image. Target: 3 clips from ≤ ~1.7× the
     images of one clip. Same visual rules as before (fast intro: a new image every 1.5–2.5 s in the first 12 s, strongest first) —
     a reused image counts as a new image if it was not on screen just before.
-(3) IMAGES NOW ON FAL.AI (Hilal 23 Dec: "use it for both to test well"): tools/img_provider.json = fal, model Z-Image Turbo
-    (kept the bald-white-head style best of 5 models, ~1/4–1/5 of the OpenAI price). Nothing changes in how you make
-    scenes.json or call tools/ai.sh images; the log lines say "ok fal". Look at the contact sheet as always: if a fal image
-    breaks the style (hair, real faces, text, a phone frame) regenerate that scene once. Set clip_meta "img": "fal" on every
-    clip. The low-quality OpenAI test is cancelled. Transcription stays on OpenAI (cheap).**
+(3) IMAGES (26 Dec loop): @_ilal_ clips (the 2 plain clips) use OpenAI again — default in tools/img_provider.json.
+    The LAB _f clip of each run uses fal: put "provider": "fal" at the top level of its scenes.json and set clip_meta
+    "img": "fal" (plain clips "img": "openai"). Why: fal clips did 2.1K vs 2.9K on @_ilal_ at 24 h (n=7). Look at the contact
+    sheet as always; if a fal image breaks the style (hair, real faces, text, a phone frame) regenerate that scene once.
+    If fal says "Exhausted balance", drop the "provider" line (OpenAI) and note it. Transcription stays on OpenAI.**
 
 **22 Dec — STOCK IS EMPTY (21 Dec: @_ilal_ 8/9, lab 6/12 — no usable clip left). Winner stories a)/b) are mostly mined out:
 do NOT end a run with 0 clips after 2–3 skips. Go straight to c) then d): reserve the next unused Drive story, and keep

@@ -11,7 +11,7 @@ import json,sys,os
 t,i,o=sys.argv[1:4]
 if t=='transcribe': j={"type":"transcribe","url":i}
 else:
-    d=json.load(open(i)); j={"type":"images","chars":d['chars'],"quality":d.get('quality','medium'),"scenes":[{"name":s.get('name') or os.path.basename(s['out']),"chars":s['chars'],"scene":s['scene']} for s in d['scenes']]}
+    d=json.load(open(i)); j={"type":"images","chars":d['chars'],"quality":d.get('quality','medium'),"provider":d.get('provider',''),"scenes":[{"name":s.get('name') or os.path.basename(s['out']),"chars":s['chars'],"scene":s['scene']} for s in d['scenes']]}
 json.dump(j,open(o,'w'),ensure_ascii=False)
 P
 cd "$REPO"

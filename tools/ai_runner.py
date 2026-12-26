@@ -18,7 +18,7 @@ if J['type']=='transcribe':
         r=subprocess.run(['bash',R+'/storyreel/transcribe.sh',a,O+'/tr.json'],capture_output=True,text=True)
         if r.returncode or not os.path.exists(O+'/tr_segments.txt'): errs.append('transcribe failed: '+(r.stderr or r.stdout)[-400:])
 elif J['type']=='images':
-    sc={"chars":J['chars'],"quality":J.get('quality','medium'),"scenes":[{"out":O+'/'+s['name'],"chars":s['chars'],"scene":s['scene']} for s in J['scenes']]}
+    sc={"chars":J['chars'],"quality":J.get('quality','medium'),"provider":J.get('provider',''),"scenes":[{"out":O+'/'+s['name'],"chars":s['chars'],"scene":s['scene']} for s in J['scenes']]}
     f=tempfile.mktemp(suffix='.json'); json.dump(sc,open(f,'w'))
     r=subprocess.run(['python3',R+'/storyreel/gen_images.py',f],capture_output=True,text=True)
     errs+=[l for l in r.stdout.splitlines() if ' ERR ' in l]

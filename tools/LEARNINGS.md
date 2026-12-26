@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 26 Dec 2026 (loop)
+- FAL vs OPENAI at 24 h: @_ilal_ fal 2.1K median (n=7: 5.8K, 4.1K, 3.3K, 2.1K, 1.6K, 1.5K, 0.2K) vs OpenAI 2.9K (n=100, 12–23 Dec);
+  same pick type "fill": fal 2.4K (n=6) vs OpenAI 3.8K (n=39). Lab fal 1.5K (n=6) vs 2.4K. Skip 40% vs 36%.
+  Small sample and mostly new stories, but lower on both accounts → @_ilal_ back on OpenAI, lab _f clips stay on fal (cheap test).
+- 25 Dec: @_ilal_ 9/9 (lab-yields rule works), lab 7/12. Followers 25 Dec: main 380,500 (−79), lab 66,266 (+179).
+- fal ran dry 25 Dec 03:57Z, Hilal topped up the same day.
+
 ## 25 Dec 2026 (loop)
 - @_ilal_ 23 Dec (3 clips, outage day): 1.6–2.1K at 24 h. 24 Dec: 6/9 posted — 3 slots lost to the shared poster lock.
   Fix: lab :14/:34 runs stop while the @_ilal_ slate has items left, lab never overwrites the lock (POSTER_STORIES header).

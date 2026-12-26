@@ -1,6 +1,6 @@
 {
- "provider": "fal",
+ "provider": "openai",
  "model": "fal-ai/z-image/turbo",
  "since": "2026-12-23",
- "note": "Hilal 23 Dec: test fal for both accounts (Z-Image Turbo kept the white-head style best of 5 models, ~$0.01/image). Set provider to openai to go back. | fal back on 25 Dec after Hilal topped up."
+ "note": "26 Dec loop: @_ilal_ back on OpenAI (fal clips 24 h median 2.1K vs 2.9K OpenAI on @_ilal_, 1.5K vs 2.4K on the lab, skip 40% vs 36%). Lab _f clips stay on fal (scenes.json \"provider\":\"fal\") to keep testing cheaply."
 }

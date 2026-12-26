@@ -9,6 +9,7 @@ import time
 STY=("2D cartoon illustration in a clean webcomic style: thick black outlines, flat colors with soft shading, a detailed painted muted realistic background. "
      "All people are simple stick-style characters with a big round plain BALD WHITE head (no hair, no ears), two black dot eyes, a simple line mouth, a thin white neck, round white mitten hands, normal clothes on a slim body. ")
 D=json.load(open(sys.argv[1])); CH=D['chars']; Q=D.get('quality','medium') if D.get('quality') in ('low','medium','high') else 'medium'
+if D.get('provider') in ('fal','openai'): PROV=dict(PROV,provider=D['provider'])
 def fal(p,out):
     # fal.ai text-to-image (23 Dec, Hilal: cheaper than OpenAI). Model from tools/img_provider.json.
     H={'Authorization':'Key '+FKEY,'Content-Type':'application/json'}
