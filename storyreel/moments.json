@@ -5436,10 +5436,21 @@
     "hook": "",
     "status": "skip",
     "why": "dad beats and ties him up: heavy"
+   },
+   {
+    "k": 7,
+    "start": 463.5,
+    "end": 486.95,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش عطاتني مرت الحاج فوطة جديدة؟",
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798306896_story_s13_cPDG8s0gvKs_m7.mp4",
+    "maker": "B"
    }
   ],
-  "reserved": "2026-12-26T17:32:14Z",
-  "reserved_by": "B"
+  "gaps_checked": "2026-12-26 maker B (fresh transcript, job 1798306422_1864313716): 195-320 dad/villa childhood/driver job setup (no woman act), 423-436 setup of m1, 463.5-487 made m7; 541-700 affair + slapping the Hajj (never), 700+ aftermath/take. Mined out."
  },
  "NTSe5HOvayw": {
   "mined": "2026-11-27",
