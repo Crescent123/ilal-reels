@@ -22064,5 +22064,45 @@
   ],
   "note": "morning after: he opens the hidden cash drawer, empty; calls the partners, they find him crying; they accuse him (gave the drawer keys, brought a girl, drank); ends before what he does",
   "made": "2026-12-26T01:37:02Z"
+ },
+ "1798249079_story_s8_D7Hw71gKzyw_m2.mp4": {
+  "story": "D7Hw71gKzyw",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.5,
+  "ws": 1,
+  "ws_why": "+1 question title; childhood friends lock him out of the shared shop and spread the rumour, no family/house woman",
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش سدو عليا صحابي المحل؟",
+  "pieces": [
+   [
+    1138.38,
+    1167.54
+   ]
+  ],
+  "note": "partners bar him from the shop until he brings the money back; two years of work gone; they tell the whole neighbourhood; ends before Covid/aftermath",
+  "made": "2026-12-26T01:39:06Z"
  }
 }
