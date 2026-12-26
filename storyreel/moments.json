@@ -13083,7 +13083,6 @@
   ]
  },
  "D7Hw71gKzyw": {
-  "reserved": "2026-12-26T01:16:42Z",
   "maker": "B",
   "mined": "2026-12-26",
   "note": "maker B 26 Dec: Hamza (named 41 s, near Casablanca/Settat) and two childhood friends (Ayman 104 s, Zakaria 119 s) rent the old widow's shop (596-641), sell second-hand clothes (700-754, Saturday auctions, name at 731); cash kept in a hidden drawer (778-805); Zakaria once takes 1000 DH (805-837, name at 806); his Facebook girlfriend (c0) spends the night in the shop, he drinks, she steals 12 million (899-1013 = c0, skip); friends blame him (1016-1068), contract/kick-out (1068-1113 garbled), police find nothing (1113-1137), barred + rumour (1138-1172), Covid and they grow without him (1172-1196), take/plug 1196+.",
@@ -13117,7 +13116,9 @@
     "type": "hook",
     "score": 10,
     "hook": "علاش قبلات الجارة تكري لينا بألف درهم؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798249285_story_s11_D7Hw71gKzyw_m3_f.mp4"
    },
    {
     "k": 4,

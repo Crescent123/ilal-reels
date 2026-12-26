@@ -22104,5 +22104,47 @@
   ],
   "note": "partners bar him from the shop until he brings the money back; two years of work gone; they tell the whole neighbourhood; ends before Covid/aftermath",
   "made": "2026-12-26T01:39:06Z"
+ },
+ "1798249285_story_s11_D7Hw71gKzyw_m3_f.mp4": {
+  "story": "D7Hw71gKzyw",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.41,
+  "ws": 1,
+  "ws_why": "+1 question title; old neighbour widow rents them her shop cheap - wholesome deal, not secret (+3 house woman? no secret act, so not counted)",
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش قبلات الجارة تكري لينا بألف درهم؟",
+  "pieces": [
+   [
+    596.22,
+    641.48
+   ]
+  ],
+  "note": "three friends visit the old widow landlady; one persuades her; she gives the shop 6 months at 1000 DH then 1500 'just to help them start'",
+  "made": "2026-12-26T01:42:24Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
