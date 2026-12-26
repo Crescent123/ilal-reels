@@ -13387,6 +13387,47 @@
  },
  "2ovKd5rShkU": {
   "reserved": "2026-12-26T21:20:45Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-26",
+  "note": "B 26 Dec: Hilal tells Marwan's story (Marrakech party guy, named at 6 s, 198, 213, 285, 436...). A Polish tourist on holiday with her boyfriend flirts with him: coffee, garden walk, she kisses him (249-300), plans to fake being sick to stay alone (338-388), lets him into the Airbnb, boyfriend comes back (407-441), Hilal digression on food 500-550, fight + she begs, she blocks him (550-670), later Instagram message / next trip (665-725). Original Oct clip location unknown: assume first 90 s. Whisper partly garbled. No family woman.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 407.48,
+    "end": 435.5,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش دخلاتو للدار فالسر؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 249.22,
+    "end": 300.22,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش بوساتو وهي عندها صاحبها؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 338.82,
+    "end": 388.48,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو خططات باش تبقى معاه؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 550.0,
+    "end": 600.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "شنو دار ليه صاحبها؟",
+    "status": "skip",
+    "why": "violence (fight) + long digressions, garbled"
+   }
+  ]
  }
 }
