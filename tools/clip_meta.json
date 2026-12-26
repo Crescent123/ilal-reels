@@ -22024,5 +22024,45 @@
   "made": "2026-12-26T00:05:35Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1798248965_story_s6_D7Hw71gKzyw_m1.mp4": {
+  "story": "D7Hw71gKzyw",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 0,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 52.09,
+  "ws": 1,
+  "ws_why": "+1 question title; friends blame him after the cash drawer is emptied (thief = his girlfriend, off screen, not the actor); narrator drank and broke the shop rules",
+  "maker": "B",
+  "img": "fal",
+  "title": "شكون خوا المجر ديال الفلوس؟",
+  "pieces": [
+   [
+    1016.78,
+    1068.72
+   ]
+  ],
+  "note": "morning after: he opens the hidden cash drawer, empty; calls the partners, they find him crying; they accuse him (gave the drawer keys, brought a girl, drank); ends before what he does",
+  "made": "2026-12-26T01:37:02Z"
  }
 }
