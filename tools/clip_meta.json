@@ -21902,5 +21902,45 @@
   ],
   "note": "bike costs 1000, he has 700, seller stubborn and busy, goes inside and leaves him alone; ends before he rides off with it",
   "made": "2026-12-25T21:50:33Z"
+ },
+ "1798243361_story_s9_9QtCkJulRnA_m1.mp4": {
+  "story": "9QtCkJulRnA",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 48.07,
+  "ws": 1,
+  "ws_why": "+1 question title; homeless narrator helped by an old homeless man, no family/house woman",
+  "maker": "A",
+  "img": "fal",
+  "title": "شنو بغا مني الشارف فالليل؟",
+  "pieces": [
+   [
+    197.16,
+    244.92
+   ]
+  ],
+  "note": "homeless 3 days hungry, an old bearded homeless man approaches at night, buys him food; ends as he asks the man how he got here (before his story)",
+  "made": "2026-12-26T00:03:38Z"
  }
 }
