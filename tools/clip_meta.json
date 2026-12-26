@@ -22592,5 +22592,45 @@
   ],
   "note": "Marrakech: the Polish tourist waits for her boyfriend to leave, lets Marwan into the Airbnb, they hear the door - her boyfriend is back; ends on her trembling, before what happens. Name only at 435.5 (after the cut).",
   "made": "2026-12-26T21:33:34Z"
+ },
+ "1798320975_story_s12_2ovKd5rShkU_m2.mp4": {
+  "story": "2ovKd5rShkU",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 51.48,
+  "ws": 5,
+  "ws_why": "+1 question title, +1 علاش, +1 secret type, +2 visible physical act toward him (she kisses him); no family/house woman (a tourist), not a winner story",
+  "maker": "B",
+  "img": "openai",
+  "title": "علاش بوساتو وهي عندها صاحبها؟",
+  "pieces": [
+   [
+    249.22,
+    300.22
+   ]
+  ],
+  "note": "Marrakech garden: the Polish tourist grabs Marwan's hand, he shows her the city, she kisses him, says she likes him though her boyfriend is in town; ends on her 'yes but I like you'. Name Marwan at 36 s only.",
+  "made": "2026-12-26T21:36:54Z"
  }
 }
