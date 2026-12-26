@@ -13310,7 +13310,6 @@
   "note": "A 26 Dec: transcript garbled (Whisper translated to MSA, broken from 380 s); core = girls taken in a car, police, rape/kidnap (crime/heavy, T3 0), outro take on rape; first clip already covers the build. No usable moment - mined out."
  },
  "pFBmHXrEOzk": {
-  "reserved": "2026-12-26T19:47:57Z",
   "mined": "2026-12-26",
   "maker": "A",
   "note": "Hilal narrates a girl's story (Marrakech hotel receptionist) and Jad, a flashy Moroccan expat from Holland: respectful dinner, dates, he vanishes (number off, Instagram off), she hunts his family on Facebook, cousin reveals trouble with police in Holland; 2 years later he returns rich, proposes, marriage goes bad, divorce. Name Jad spoken at 110, 129, 273, 288. No family woman (ws low). Transcript partly garbled.",
@@ -13344,7 +13343,9 @@
     "type": "secret",
     "score": 13,
     "hook": "شنو بغا الزماگري منها؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798315345_story_s13_pFBmHXrEOzk_m3_f.mp4"
    },
    {
     "k": 4,

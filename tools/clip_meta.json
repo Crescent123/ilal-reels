@@ -22510,5 +22510,47 @@
   ],
   "note": "Jad vanishes: number off, Instagram off, no contact with his family; she doubts herself; a month later his Instagram is back with a story but he still ignores her - ends before she hunts his family. No name inside.",
   "made": "2026-12-26T20:01:09Z"
+ },
+ "1798315345_story_s13_pFBmHXrEOzk_m3_f.mp4": {
+  "story": "pFBmHXrEOzk",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 47.04,
+  "ws": 1,
+  "ws_why": "+1 question title; no family/house woman, not a winner story",
+  "maker": "A",
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "title": "شنو بغا الزماگري منها؟",
+  "pieces": [
+   [
+    96.04,
+    142.84
+   ]
+  ],
+  "note": "Jad (expat from Holland) checks into her Marrakech hotel, chats her up daily, asks for her Instagram, takes her to dinner with friends, makes no move and drops her home - ends on the puzzle. Name Jad at 14.5 s and 33 s (not first 8 s). Dinner/drop-off scenes reuse 2 OpenAI images (fal regen broke style).",
+  "made": "2026-12-26T20:03:49Z"
  }
 }
