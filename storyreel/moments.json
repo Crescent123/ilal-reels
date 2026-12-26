@@ -13436,11 +13436,74 @@
   ]
  },
  "znfI2JXCKR4": {
+  "mined": "2026-12-26",
   "reserved": "2026-12-26T23:43:01Z",
-  "maker": "A"
+  "note": "maker A 26 Dec: narrator (named Youssef at 0.4 s, Casablanca-type popular derb) - school diarrhoea comic 10-68 (assumed covered by the Oct first clip), drugs + prison 98-152 (crime), hotel-school paid by dad and sister 255-282, mom waits two days at the boss's gate for his internship 292-300, hotel internship 300-335, job switching advice 336-386, roommate teaches him French 386-452, Luxembourg tourist (37) at the hotel 458-525, she comes back every 3 months, joints night, she asks a favour (marry + papers) 527-558, she died of Covid 561 (reveal), Luxembourg/Germany abroad 597+, friend gone mad 655-673 (heavy), outro 683+. Whisper is MSA-ish but readable.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 458.32,
+    "end": 505.64,
+    "type": "secret",
+    "score": 10,
+    "hook": "علاش بغات الكاورية نساريها؟",
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798329507_story_s10_znfI2JXCKR4_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 527.1,
+    "end": 548.2,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو طلبات مني الكاورية؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 292.4,
+    "end": 320.62,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش جلسات ماما قدام الفيلا؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 119.6,
+    "end": 151.36,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "prison life + drugs (crime, narrator's own wrongdoing)"
+   },
+   {
+    "k": 5,
+    "start": 9.94,
+    "end": 68.1,
+    "type": "twist",
+    "score": 9,
+    "hook": "",
+    "status": "skip",
+    "why": "classroom accident - inside the first 90 s (assumed Oct first clip)"
+   },
+   {
+    "k": 6,
+    "start": 655.3,
+    "end": 673.66,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "friend gone mad in the street - heavy"
+   }
+  ]
  },
  "ORmKSS_7Zvk": {
-  "reserved": "2026-12-26T23:43:01Z",
-  "maker": "A"
+  "mined": "2026-12-26",
+  "skip": "maker A 26 Dec: Hilal tells (third person) a 20-year-old Casablanca thief's story (stealing at a wedding during Covid); Whisper output is word-by-word MSA garbage, no clean cut possible - mined out",
+  "moments": []
  }
 }
