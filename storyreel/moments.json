@@ -13030,7 +13030,6 @@
   "moments": []
  },
  "9QtCkJulRnA": {
-  "reserved": "2026-12-25T23:49:08Z",
   "mined": "2026-12-25",
   "maker": "A",
   "note": "A 25 Dec: narrator (named Ismail at 42 s and 704.7 s) from a small town, 24, goes to Casablanca for work, money runs out, sleeps in the street 3 days hungry; at night an old homeless man with a long white beard buys him food and tells his story (246-292: wife and kids died in a fire - heavy), gives him an association's address; 10 years later narrator volunteers there and meets the old man again (678-790), the man refuses help. Whisper mostly MSA. No woman actor (ws ~0). First clip (Oct) location unknown: assume first 90 s. 840+ Hilal talk.",
@@ -13066,7 +13065,10 @@
     "type": "conflict",
     "score": 8,
     "hook": "علاش وليت ساكن فالزنقة؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798243479_story_s6_9QtCkJulRnA_m3_f.mp4",
+    "maker": "A"
    },
    {
     "k": 4,

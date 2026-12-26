@@ -21982,5 +21982,47 @@
   ],
   "note": "10 years later he sees a man in the same jacket and white beard, runs and hugs him; ends before whether the man remembers him (narrator's name at 704.7 excluded)",
   "made": "2026-12-26T00:04:38Z"
+ },
+ "1798243479_story_s6_9QtCkJulRnA_m3_f.mp4": {
+  "story": "9QtCkJulRnA",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.66,
+  "ws": 1,
+  "ws_why": "+1 question title; homeless narrator helped by an old homeless man, no family/house woman",
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش وليت ساكن فالزنقة؟",
+  "pieces": [
+   [
+    147.92,
+    176.42
+   ]
+  ],
+  "note": "money runs out in Casablanca, walks all day in the sun, any job, nobody calls; ends as he starts living in the street",
+  "made": "2026-12-26T00:05:35Z",
+  "cta": "follow",
+  "test": "H17"
  }
 }
