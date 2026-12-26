@@ -22552,5 +22552,45 @@
   ],
   "note": "Jad (expat from Holland) checks into her Marrakech hotel, chats her up daily, asks for her Instagram, takes her to dinner with friends, makes no move and drops her home - ends on the puzzle. Name Jad at 14.5 s and 33 s (not first 8 s). Dinner/drop-off scenes reuse 2 OpenAI images (fal regen broke style).",
   "made": "2026-12-26T20:03:49Z"
+ },
+ "1798320780_story_s9_2ovKd5rShkU_m1.mp4": {
+  "story": "2ovKd5rShkU",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.32,
+  "ws": 3,
+  "ws_why": "+1 question title, +1 علاش, +1 secret type; no family/house woman (a tourist), not a winner story",
+  "maker": "B",
+  "img": "openai",
+  "title": "علاش دخلاتو للدار فالسر؟",
+  "pieces": [
+   [
+    407.48,
+    435.5
+   ]
+  ],
+  "note": "Marrakech: the Polish tourist waits for her boyfriend to leave, lets Marwan into the Airbnb, they hear the door - her boyfriend is back; ends on her trembling, before what happens. Name only at 435.5 (after the cut).",
+  "made": "2026-12-26T21:33:34Z"
  }
 }
