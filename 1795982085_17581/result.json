@@ -1,0 +1,347 @@
+{
+ "82c6364985984d7284ead65813357a9d": {
+  "success": true,
+  "post": {
+   "request_id": "82c6364985984d7284ead65813357a9d",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-11-26 18:58:48.947000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18084224807380943",
+    "post_url": "https://www.instagram.com/reel/DgNzV7eB24x/",
+    "error_message": null,
+    "media_size_bytes": 17689551,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 72,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 2686,
+     "impressions": 2686,
+     "reach": 2277,
+     "saves": 7,
+     "shares": 6,
+     "likes_insight": 72,
+     "comments_insight": 0,
+     "total_interactions": 85,
+     "ig_reels_avg_watch_time": 17772,
+     "ig_reels_video_view_total_time": 39970431,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 29.2,
+     "avg_watch_seconds": 17.772,
+     "watch_time_seconds": 39970.431
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-11-29T19:54:54.889901Z",
+    "next_refresh_at": "2026-11-29T19:59:56.195330Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 46186,
+     "reach": 6159,
+     "views": 17849,
+     "impressions": 17849,
+     "profileViews": 211,
+     "likes": 227,
+     "comments": 3,
+     "shares": 56,
+     "saves": 20
+    },
+    "profile_snapshot_latest": {
+     "followers": 53956,
+     "reach": 510848,
+     "views": 1425321,
+     "impressions": 1425321,
+     "profileViews": 45968,
+     "likes": 43937,
+     "comments": 171,
+     "shares": 8105,
+     "saves": 6068
+    },
+    "profile_snapshot_latest_date": "2026-11-29"
+   }
+  },
+  "as_of": "2026-11-29T19:54:54.889901Z",
+  "next_refresh_at": "2026-11-29T19:59:56.195330Z"
+ },
+ "f7ea28c9215d4a4790dc3c2f6cfca576": {
+  "success": true,
+  "post": {
+   "request_id": "f7ea28c9215d4a4790dc3c2f6cfca576",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-11-26 19:18:41.547000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18131689957872983",
+    "post_url": "https://www.instagram.com/reel/DgN1mvGMq7l/",
+    "error_message": null,
+    "media_size_bytes": 16634389,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 71,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 2582,
+     "impressions": 2582,
+     "reach": 2175,
+     "saves": 9,
+     "shares": 9,
+     "likes_insight": 71,
+     "comments_insight": 0,
+     "total_interactions": 90,
+     "ig_reels_avg_watch_time": 13662,
+     "ig_reels_video_view_total_time": 29879699,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 26.1,
+     "avg_watch_seconds": 13.662,
+     "watch_time_seconds": 29879.699
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-11-29T19:54:57.641587Z",
+    "next_refresh_at": "2026-11-29T19:59:58.986706Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 46186,
+     "reach": 6159,
+     "views": 17849,
+     "impressions": 17849,
+     "profileViews": 211,
+     "likes": 227,
+     "comments": 3,
+     "shares": 56,
+     "saves": 20
+    },
+    "profile_snapshot_latest": {
+     "followers": 53956,
+     "reach": 510848,
+     "views": 1425321,
+     "impressions": 1425321,
+     "profileViews": 45968,
+     "likes": 43937,
+     "comments": 171,
+     "shares": 8105,
+     "saves": 6068
+    },
+    "profile_snapshot_latest_date": "2026-11-29"
+   }
+  },
+  "as_of": "2026-11-29T19:54:57.641587Z",
+  "next_refresh_at": "2026-11-29T19:59:58.986706Z"
+ },
+ "a316eba7ebbf46a5b5137ae643c4bd8c": {
+  "success": true,
+  "post": {
+   "request_id": "a316eba7ebbf46a5b5137ae643c4bd8c",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-11-28 18:58:41.042000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18081799550435390",
+    "post_url": "https://www.instagram.com/reel/DgS88rrR6qU/",
+    "error_message": null,
+    "media_size_bytes": 8942815,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 60,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 2424,
+     "impressions": 2424,
+     "reach": 1870,
+     "saves": 6,
+     "shares": 6,
+     "likes_insight": 60,
+     "comments_insight": 0,
+     "total_interactions": 75,
+     "ig_reels_avg_watch_time": 11940,
+     "ig_reels_video_view_total_time": 22566783,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 35.6,
+     "avg_watch_seconds": 11.94,
+     "watch_time_seconds": 22566.783
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-11-29T19:55:00.471516Z",
+    "next_refresh_at": "2026-11-29T20:00:01.937935Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 53430,
+     "reach": 452215,
+     "views": 1301108,
+     "impressions": 1301108,
+     "profileViews": 43472,
+     "likes": 40389,
+     "comments": 158,
+     "shares": 7612,
+     "saves": 5651
+    },
+    "profile_snapshot_latest": {
+     "followers": 53956,
+     "reach": 510848,
+     "views": 1425321,
+     "impressions": 1425321,
+     "profileViews": 45968,
+     "likes": 43937,
+     "comments": 171,
+     "shares": 8105,
+     "saves": 6068
+    },
+    "profile_snapshot_latest_date": "2026-11-29"
+   }
+  },
+  "as_of": "2026-11-29T19:55:00.471516Z",
+  "next_refresh_at": "2026-11-29T20:00:01.937935Z"
+ },
+ "f26980ebd95d4b7e8ef854967913c721": {
+  "success": true,
+  "post": {
+   "request_id": "f26980ebd95d4b7e8ef854967913c721",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-11-28 19:18:54.124000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "17991115356096264",
+    "post_url": "https://www.instagram.com/reel/DgS_QlbBqgY/",
+    "error_message": null,
+    "media_size_bytes": 14765275,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 244,
+     "comments": 3,
+     "media_product_type": "REELS",
+     "views": 5793,
+     "impressions": 5793,
+     "reach": 4211,
+     "saves": 32,
+     "shares": 7,
+     "likes_insight": 244,
+     "comments_insight": 3,
+     "total_interactions": 290,
+     "ig_reels_avg_watch_time": 19236,
+     "ig_reels_video_view_total_time": 85966967,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 26.7,
+     "avg_watch_seconds": 19.236,
+     "watch_time_seconds": 85966.967
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-11-29T19:55:03.386241Z",
+    "next_refresh_at": "2026-11-29T20:00:04.947093Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 53430,
+     "reach": 452215,
+     "views": 1301108,
+     "impressions": 1301108,
+     "profileViews": 43472,
+     "likes": 40389,
+     "comments": 158,
+     "shares": 7612,
+     "saves": 5651
+    },
+    "profile_snapshot_latest": {
+     "followers": 53956,
+     "reach": 510848,
+     "views": 1425321,
+     "impressions": 1425321,
+     "profileViews": 45968,
+     "likes": 43937,
+     "comments": 171,
+     "shares": 8105,
+     "saves": 6068
+    },
+    "profile_snapshot_latest_date": "2026-11-29"
+   }
+  },
+  "as_of": "2026-11-29T19:55:03.386241Z",
+  "next_refresh_at": "2026-11-29T20:00:04.947093Z"
+ },
+ "36869f79de424a4c9edf42b790fcf9d2": {
+  "success": true,
+  "post": {
+   "request_id": "36869f79de424a4c9edf42b790fcf9d2",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-11-28 19:39:16.800000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18229987912336889",
+    "post_url": "https://www.instagram.com/reel/DgTBlsOBDXe/",
+    "error_message": null,
+    "media_size_bytes": 21299514,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 960,
+     "comments": 5,
+     "media_product_type": "REELS",
+     "views": 20156,
+     "impressions": 20156,
+     "reach": 14020,
+     "saves": 147,
+     "shares": 137,
+     "likes_insight": 960,
+     "comments_insight": 5,
+     "total_interactions": 1276,
+     "ig_reels_avg_watch_time": 22781,
+     "ig_reels_video_view_total_time": 332352329,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 30.0,
+     "avg_watch_seconds": 22.781,
+     "watch_time_seconds": 332352.329
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-11-29T19:55:06.581932Z",
+    "next_refresh_at": "2026-11-29T20:00:07.990104Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 53430,
+     "reach": 452215,
+     "views": 1301108,
+     "impressions": 1301108,
+     "profileViews": 43472,
+     "likes": 40389,
+     "comments": 158,
+     "shares": 7612,
+     "saves": 5651
+    },
+    "profile_snapshot_latest": {
+     "followers": 53956,
+     "reach": 510848,
+     "views": 1425321,
+     "impressions": 1425321,
+     "profileViews": 45968,
+     "likes": 43937,
+     "comments": 171,
+     "shares": 8105,
+     "saves": 6068
+    },
+    "profile_snapshot_latest_date": "2026-11-29"
+   }
+  },
+  "as_of": "2026-11-29T19:55:06.581932Z",
+  "next_refresh_at": "2026-11-29T20:00:07.990104Z"
+ }
+}

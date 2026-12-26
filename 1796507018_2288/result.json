@@ -1,0 +1,60 @@
+{
+ "success": true,
+ "message": "Upload initiated successfully in background. Your synchronous request was taking too long and has been durably handed off to the upload worker. Check its status with GET /api/uploadposts/status?request_id=d394829e91ca4e25862e5c3eb4e5fbdd. Docs: https://docs.upload-post.com/api/upload-status",
+ "request_id": "d394829e91ca4e25862e5c3eb4e5fbdd",
+ "total_platforms": 1,
+ "job_id": "be6ebafb94764d82be14b2af3f5f8de5",
+ "status_poll": {
+  "status": "completed",
+  "completed": 1,
+  "total": 1,
+  "results": [
+   {
+    "user_email": "[email]",
+    "profile_username": "default",
+    "platform": "tiktok",
+    "media_type": "video",
+    "upload_timestamp": {
+     "$date": "2026-12-05T21:45:08.032Z"
+    },
+    "success": true,
+    "platform_post_id": "7715938407385435410",
+    "post_url": "https://www.tiktok.com/@_ilal_/video/7715938407385435410",
+    "error_message": null,
+    "error_signature": null,
+    "error_code": null,
+    "failure_stage": null,
+    "media_size_bytes": 22710448,
+    "post_title": "القصة كاملة فيوتيوب: ilal Stories 🎧",
+    "post_caption": "",
+    "is_async": true,
+    "dashboard": false,
+    "source": "api",
+    "client": "curl",
+    "client_version": "8.18.0",
+    "video_was_transcoded": false,
+    "changes": [],
+    "prevalidation_metadata": {
+     "width": 1080,
+     "height": 1920,
+     "fps": 30.0,
+     "duration": 49.734,
+     "container": "mov,mp4,m4a,3gp,3g2,mj2",
+     "video_codec": "h264",
+     "audio_codec": "aac"
+    },
+    "target_linkedin_page_id": null,
+    "original_publish_id": "v_pub_url~v2.7715938331774830613",
+    "request_id": "d394829e91ca4e25862e5c3eb4e5fbdd",
+    "request_id_logs": "d394829e91ca4e25862e5c3eb4e5fbdd",
+    "job_id": "be6ebafb94764d82be14b2af3f5f8de5",
+    "request_total_platforms": 1
+   }
+  ],
+  "external_id": null,
+  "last_update": {
+   "$date": "2026-12-05T21:45:08.032Z"
+  },
+  "request_id": "d394829e91ca4e25862e5c3eb4e5fbdd"
+ }
+}

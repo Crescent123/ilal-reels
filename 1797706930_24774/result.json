@@ -1,0 +1,130 @@
+[
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18102564881402531",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "166ab0690fe3484d9fd45ce233ad6edd",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-18 18:09:59.976000",
+   "post_url": "https://www.instagram.com/reel/DhGXOp-Bu-I/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18102564881402531",
+    "post_metrics": {
+     "likes": 41,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 1709,
+     "impressions": 1709,
+     "reach": 1454,
+     "saves": 3,
+     "shares": 3,
+     "likes_insight": 41,
+     "comments_insight": 0,
+     "total_interactions": 47,
+     "ig_reels_avg_watch_time": 11841,
+     "ig_reels_video_view_total_time": 17738319,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 41.3,
+     "avg_watch_seconds": 11.841,
+     "watch_time_seconds": 17738.319
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-19T19:02:25.552229Z",
+    "next_refresh_at": "2026-12-19T19:07:27.517647Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2026-12-19T19:02:25.552229Z",
+  "next_refresh_at": "2026-12-19T19:07:27.517647Z"
+ },
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18122521862038150",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "b020556e87804c989fb17614ae2cb64c",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-18 18:33:25.853000",
+   "post_url": "https://www.instagram.com/reel/DhGZ8sMhhA4/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18122521862038150",
+    "post_metrics": {
+     "likes": 30,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 1530,
+     "impressions": 1530,
+     "reach": 1273,
+     "saves": 3,
+     "shares": 3,
+     "likes_insight": 30,
+     "comments_insight": 0,
+     "total_interactions": 37,
+     "ig_reels_avg_watch_time": 9088,
+     "ig_reels_video_view_total_time": 11769321,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 45.6,
+     "avg_watch_seconds": 9.088,
+     "watch_time_seconds": 11769.321
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-19T19:02:29.674199Z",
+    "next_refresh_at": "2026-12-19T19:07:31.739709Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2026-12-19T19:02:29.674199Z",
+  "next_refresh_at": "2026-12-19T19:07:31.739709Z"
+ }
+]
