@@ -22308,5 +22308,45 @@
   ],
   "note": "e-commerce girl calls him at night after he messaged their WhatsApp; sweet professional voice, explains, sends a location; ends 'I'll go meet her face to face' (before the seminar crowd). Name Amal ~12 s (not in first 8 s)",
   "made": "2026-12-26T15:57:15Z"
+ },
+ "1798300718_story_s9_aDBWGNWubgs_m2.mp4": {
+  "story": "aDBWGNWubgs",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 45.0,
+  "ws": 4,
+  "ws_why": "+2 her act aimed at narrator (gets interested once he claims land), +1 question title, +1 علاش; stranger woman, no winner story",
+  "maker": "A",
+  "img": "openai",
+  "title": "علاش ولات مهتمة بيا فجأة؟",
+  "pieces": [
+   [
+    761.3,
+    806.1
+   ]
+  ],
+  "note": "back home he chats with the caller on WhatsApp, she convinces him to pay 2500; ashamed to say he's a zellige worker he claims to be a farmer with land and cows; she becomes very interested, accepts coffee on Sunday; ends before the date",
+  "made": "2026-12-26T15:59:48Z"
  }
 }
