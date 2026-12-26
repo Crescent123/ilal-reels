@@ -13310,6 +13310,70 @@
   "note": "A 26 Dec: transcript garbled (Whisper translated to MSA, broken from 380 s); core = girls taken in a car, police, rape/kidnap (crime/heavy, T3 0), outro take on rape; first clip already covers the build. No usable moment - mined out."
  },
  "pFBmHXrEOzk": {
-  "reserved": "2026-12-26T19:47:57Z"
+  "reserved": "2026-12-26T19:47:57Z",
+  "mined": "2026-12-26",
+  "maker": "A",
+  "note": "Hilal narrates a girl's story (Marrakech hotel receptionist) and Jad, a flashy Moroccan expat from Holland: respectful dinner, dates, he vanishes (number off, Instagram off), she hunts his family on Facebook, cousin reveals trouble with police in Holland; 2 years later he returns rich, proposes, marriage goes bad, divorce. Name Jad spoken at 110, 129, 273, 288. No family woman (ws low). Transcript partly garbled.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 195.42,
+    "end": 224.58,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش غبر عليها فجأة؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 322.14,
+    "end": 371.6,
+    "type": "secret",
+    "score": 13,
+    "hook": "علاش رجع ليها من بعد عامين؟",
+    "status": "queued",
+    "date": "2026-12-26",
+    "file": "1798315131_story_s13_pFBmHXrEOzk_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 96.04,
+    "end": 142.84,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو بغا الزماگري منها؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 226.32,
+    "end": 252.3,
+    "type": "conflict",
+    "score": 6,
+    "hook": "علاش خلات خدمتها؟",
+    "status": "skip",
+    "why": "weak: she quits after a row with her boss, no secret"
+   },
+   {
+    "k": 5,
+    "start": 264.0,
+    "end": 313.3,
+    "type": "twist",
+    "score": 6,
+    "hook": "",
+    "status": "skip",
+    "why": "name Jad in first 8 s from any start + reveal (police in Holland), garbled"
+   },
+   {
+    "k": 6,
+    "start": 411.7,
+    "end": 480.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "marriage/divorce aftermath = reveal; Ibiza abroad"
+   }
+  ]
  }
 }
