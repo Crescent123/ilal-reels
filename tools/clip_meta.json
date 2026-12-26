@@ -21942,5 +21942,45 @@
   ],
   "note": "homeless 3 days hungry, an old bearded homeless man approaches at night, buys him food; ends as he asks the man how he got here (before his story)",
   "made": "2026-12-26T00:03:38Z"
+ },
+ "1798243420_story_s8_9QtCkJulRnA_m2.mp4": {
+  "story": "9QtCkJulRnA",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.14,
+  "ws": 1,
+  "ws_why": "+1 question title; homeless narrator helped by an old homeless man, no family/house woman",
+  "maker": "A",
+  "img": "fal",
+  "title": "واش عقل عليا الشارف؟",
+  "pieces": [
+   [
+    677.56,
+    703.26
+   ]
+  ],
+  "note": "10 years later he sees a man in the same jacket and white beard, runs and hugs him; ends before whether the man remembers him (narrator's name at 704.7 excluded)",
+  "made": "2026-12-26T00:04:38Z"
  }
 }
