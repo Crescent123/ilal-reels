@@ -13150,6 +13150,71 @@
   ]
  },
  "CZz4gJfJPLs": {
-  "reserved": "2026-12-26T03:40:55Z"
+  "reserved": "2026-12-26T03:40:55Z",
+  "mined": "2026-12-26",
+  "maker": "A",
+  "note": "A 26 Dec: narrator (named العربي at 6.9 s, 686, 707.8) from the countryside near El Jadida rents a ground-floor flat from a lady and her daughter Siham (name 279.5); daughter brings couscous, they get engaged (fiancée = actor in most of the story: phone 'dadi' 466-494, mom-traveling lie 556-606, found with a cousin 636-660). Landlady (future mother-in-law) falls, accuses narrator, calls his parents and threatens police while he is in Casablanca (660-748). Whisper partly garbled. Original first clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 660.86,
+    "end": 711.5,
+    "type": "secret",
+    "score": 11,
+    "hook": "علاش عيطات مولات الدار للبوليس؟",
+    "status": "todo",
+    "note": "landlady wakes up, thinks narrator was the man with her daughter, calls his parents, wants police; ends before he proves he was in Casablanca"
+   },
+   {
+    "k": 2,
+    "start": 725.02,
+    "end": 747.98,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش بغات مولات الدار تحبسني؟",
+    "status": "todo",
+    "note": "landlady threatens prison, cousin is a cop; he sends photos, she doesn't believe"
+   },
+   {
+    "k": 3,
+    "start": 262.74,
+    "end": 313.0,
+    "type": "secret",
+    "score": 9,
+    "hook": "شنو بغات بنت مولات الدار مني؟",
+    "status": "todo",
+    "note": "landlady's daughter brings couscous every Friday; ends the day she didn't come Friday (before the drunk Saturday scene). Daughter later becomes his fiancée -> lab only"
+   },
+   {
+    "k": 4,
+    "start": 466.0,
+    "end": 494.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "شكون دادي فتيليفون خطيبتي؟",
+    "status": "skip",
+    "note": "fiancée actor (c0)"
+   },
+   {
+    "k": 5,
+    "start": 556.0,
+    "end": 606.0,
+    "type": "secret",
+    "score": 0,
+    "hook": "علاش ما بغاتنيش نقول لماها؟",
+    "status": "skip",
+    "note": "fiancée actor (c0)"
+   },
+   {
+    "k": 6,
+    "start": 320.2,
+    "end": 365.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "narrator drunk (own wrongdoing)"
+   }
+  ]
  }
 }
