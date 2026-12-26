@@ -22470,5 +22470,45 @@
   ],
   "note": "Hilal narrating a girl's story: two years after vanishing, Jad messages her on Instagram, comes to Casa rich with a food business, explains, 'I want to marry you' - ends before her answer and before the bad marriage. No name inside the cut.",
   "made": "2026-12-26T19:59:43Z"
+ },
+ "1798315239_story_s11_pFBmHXrEOzk_m1.mp4": {
+  "story": "pFBmHXrEOzk",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 29.62,
+  "ws": 3,
+  "ws_why": "+1 question title, +1 علاش, +1 secret type; no family/house woman, not a winner story",
+  "maker": "A",
+  "img": "openai",
+  "title": "علاش غبر عليها فجأة؟",
+  "pieces": [
+   [
+    195.42,
+    224.58
+   ]
+  ],
+  "note": "Jad vanishes: number off, Instagram off, no contact with his family; she doubts herself; a month later his Instagram is back with a story but he still ignores her - ends before she hunts his family. No name inside.",
+  "made": "2026-12-26T20:01:09Z"
  }
 }
