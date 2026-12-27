@@ -22754,5 +22754,47 @@
   ],
   "note": "The Luxembourg tourist keeps coming back every 3 months; one night on a rooftop (they smoke joints, spoken) she turns serious and asks him for a favour; ends on the question, before the marriage/papers offer. No name.",
   "made": "2026-12-27T00:02:25Z"
+ },
+ "1798329746_story_s10_znfI2JXCKR4_m3_f.mp4": {
+  "story": "znfI2JXCKR4",
+  "moment": 3,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 0,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.53,
+  "ws": 5,
+  "ws_why": "+3 family woman (mom), +1 question title, +1 asks her motive, +2 visible act (sits two days at the boss gate), -2 wholesome",
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش جلسات ماما قدام الفيلا؟",
+  "pieces": [
+   [
+    292.4,
+    320.62
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "Mom sits two days at a rich man gate to beg an internship for her failing son; then his first nights at the luxury hotel (drunk rich guests). fal images; b1/b4/b5 regenerated once (style), b1 still shows a second standing woman beside mom, b5 newspaper has a small text mark. No name.",
+  "made": "2026-12-27T00:03:28Z"
  }
 }

@@ -13437,7 +13437,6 @@
  },
  "znfI2JXCKR4": {
   "mined": "2026-12-26",
-  "reserved": "2026-12-26T23:43:01Z",
   "note": "maker A 26 Dec: narrator (named Youssef at 0.4 s, Casablanca-type popular derb) - school diarrhoea comic 10-68 (assumed covered by the Oct first clip), drugs + prison 98-152 (crime), hotel-school paid by dad and sister 255-282, mom waits two days at the boss's gate for his internship 292-300, hotel internship 300-335, job switching advice 336-386, roommate teaches him French 386-452, Luxembourg tourist (37) at the hotel 458-525, she comes back every 3 months, joints night, she asks a favour (marry + papers) 527-558, she died of Covid 561 (reveal), Luxembourg/Germany abroad 597+, friend gone mad 655-673 (heavy), outro 683+. Whisper is MSA-ish but readable.",
   "moments": [
    {
@@ -13469,7 +13468,9 @@
     "type": "conflict",
     "score": 8,
     "hook": "علاش جلسات ماما قدام الفيلا؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-27",
+    "file": "1798329746_story_s10_znfI2JXCKR4_m3_f.mp4"
    },
    {
     "k": 4,
