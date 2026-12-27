@@ -22836,5 +22836,45 @@
   ],
   "note": "Maid (lives in) has been with him 6 months; strange things in the house; he finds the outside door half open though he always tells her to close it; asks if she went out - cut before her answer. Name Fatima at ~10 s and ~18 s (after 8 s). fal images; door_ajar2 shows a 2nd figure in the doorway.",
   "made": "2026-12-27T20:12:52Z"
+ },
+ "1798402416_story_s12_h3bWhPkoMs4_m13.mp4": {
+  "story": "h3bWhPkoMs4",
+  "moment": 13,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 0,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 51.48,
+  "ws": 8,
+  "ws_why": "+3 house woman (maid), +2 winner story, +1 question title, +1 secret type, +1 asks her motive; talking alone is not aimed at him",
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش كتهضر الخدامة بوحدها فالليل؟",
+  "pieces": [
+   [
+    591.6,
+    642.48
+   ]
+  ],
+  "note": "Right after the first clip (543-591.42): the live-in maid tells him she has felt a presence since she came, a family lived here before, their little boy died, the mom left, the boy spirit never left, she talks to him every night; he doubts - cut before the guard. Child death in her tale (T3 0). Her later confession (~798) shows she invented it.",
+  "made": "2026-12-27T20:14:17Z"
  }
 }
