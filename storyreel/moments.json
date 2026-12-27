@@ -4002,7 +4002,7 @@
  "bPSVD-5c-wo": {
   "mined": "2026-11-25",
   "maker": "A",
-  "note": "Casablanca: narrator (18) dates Sohaila; she leaves to study in Canada and entrusts him with her divorced mom; affair with the mom follows. First clip (12 Nov, 1.7K) = 671.5-684.85 + 863.2-896.3 (mouse night). Name Sohaila recurs everywhere - check first 8 s. Whisper dropped 1140.7-1151.3 (re-transcribed: 'I said no, I don't like this; she pleads... a neighbour saw'). Avoid 512-529 (crude), 900-1030 and 1166-1230 (sexual), 1543+ plug.",
+  "note": "Casablanca: narrator (18) dates Sohaila; she leaves to study in Canada and entrusts him with her divorced mom; affair with the mom follows. First clip (12 Nov, 1.7K) = 671.5-684.85 + 863.2-896.3 (mouse night). Name Sohaila recurs everywhere - check first 8 s. Whisper dropped 1140.7-1151.3 (re-transcribed: 'I said no, I don't like this; she pleads... a neighbour saw'). Avoid 512-529 (crude), 900-1030 and 1166-1230 (sexual), 1543+ plug. | B 27 Dec: re-transcribed (fal, job 1798407064_372719945; timings are segment starts only after ~280 s) and re-read 280-1560: made m10 (896.3-924.8). Left: 414-451 girlfriend proposes studying at her house (c0), 505-560 chemistry help (wholesome/crude), 1166-1230 rented flat (sexual, skip), 1290-1470 police aftermath, garbled. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -4107,9 +4107,21 @@
     "file": "1795830577_story_s12_bPSVD-5c-wo_m9.mp4",
     "maker": "A",
     "note": "neighbour woman stops him on the stairs ('mouse business?'), warns him the mom lives alone and neighbours talk; jealous of the mom; ends 'she keeps watching me'. Starts after the name at 1045.9; gap 1062-1069 re-transcribed (ai job 1795830199)."
+   },
+   {
+    "k": 10,
+    "start": 896.3,
+    "end": 924.8,
+    "type": "secret",
+    "score": 12,
+    "hook": "علاش بغات ماما صاحبتي نبات عندها؟",
+    "status": "queued",
+    "date": "2026-12-27",
+    "file": "1798407697_story_s12_bPSVD-5c-wo_m10.mp4",
+    "maker": "B",
+    "note": "B 27 Dec (fal transcript): one piece 896.3-924.8 (voice 28.8 s), right after the first clip's mouse night (ended 896.3) and before m8 (928.2): she asks him to stay the night because she is scared, he hesitates, lies to his family that he sleeps at a friend's, she makes him a bed; ends as he closes his eyes. Short overflow."
    }
-  ],
-  "reserved": "2026-12-27T21:29:45Z"
+  ]
  },
  "xTdFufAJVp4": {
   "mined": "2026-11-26",

@@ -22918,5 +22918,45 @@
   "made": "2026-12-27T20:15:05Z",
   "cta": "follow",
   "test": "H17"
+ },
+ "1798407697_story_s12_bPSVD-5c-wo_m10.mp4": {
+  "story": "bPSVD-5c-wo",
+  "moment": 10,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.81,
+  "ws": 10,
+  "ws_why": "+3 house woman (girlfriend's mom, as on m8/m9) +1 question title +1 secret type +2 aimed at the narrator +1 asks motive +2 visible act (holds him, asks him to stay the night)",
+  "maker": "B",
+  "img": "fal",
+  "title": "علاش بغات ماما صاحبتي نبات عندها؟",
+  "pieces": [
+   [
+    896.3,
+    924.8
+   ]
+  ],
+  "note": "B 27 Dec (fal transcript): one piece 896.3-924.8 (voice 28.8 s), right after the first clip's mouse night (ended 896.3) and before m8 (928.2): she asks him to stay the night because she is scared, he hesitates, lies to his family that he sleeps at a friend's, she makes him a bed; ends as he closes his eyes. Short overflow.",
+  "made": "2026-12-27T21:42:27Z"
  }
 }
