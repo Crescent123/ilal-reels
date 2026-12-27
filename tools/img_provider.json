@@ -2,6 +2,6 @@
  "provider": "fal",
  "model": "fal-ai/z-image/turbo",
  "since": "2026-12-23",
- "note": "26 Dec loop: @_ilal_ back on OpenAI (fal clips 24 h median 2.1K vs 2.9K OpenAI on @_ilal_, 1.5K vs 2.4K on the lab, skip 40% vs 36%). Lab _f clips stay on fal (scenes.json \"provider\":\"fal\") to keep testing cheaply.",
- "paused_openai": "2026-12-27T04:07Z OpenAI credit exhausted again \u2014 images on fal for both accounts until Hilal tops up OpenAI; then set provider back to openai (lab _f keeps fal)."
+ "note": "26 Dec loop: @_ilal_ back on OpenAI (fal clips 24 h median 2.1K vs 2.9K OpenAI on @_ilal_, 1.5K vs 2.4K on the lab, skip 40% vs 36%). Lab _f clips stay on fal (scenes.json \"provider\":\"fal\") to keep testing cheaply. | 27 Dec: Hilal moved everything to fal (transcripts too: fal-ai/whisper).",
+ "transcribe": "fal"
 }
