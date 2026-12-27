@@ -22714,5 +22714,45 @@
   ],
   "note": "Moroccan hotel: a 37-year-old Luxembourg tourist locks eyes with him, watches him, meets him after work and asks him to show her the city; ends before what she wanted. No name in the clip.",
   "made": "2026-12-26T23:59:24Z"
+ },
+ "1798329644_story_s7_znfI2JXCKR4_m2.mp4": {
+  "story": "znfI2JXCKR4",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 2,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 21.42,
+  "ws": 4,
+  "ws_why": "+1 question title, +1 secret type, +2 her act aimed at the narrator; a tourist, not a family/house woman; favour request is vague (0)",
+  "maker": "A",
+  "img": "openai",
+  "title": "شنو طلبات مني الكاورية؟",
+  "pieces": [
+   [
+    527.1,
+    548.2
+   ]
+  ],
+  "note": "The Luxembourg tourist keeps coming back every 3 months; one night on a rooftop (they smoke joints, spoken) she turns serious and asks him for a favour; ends on the question, before the marriage/papers offer. No name.",
+  "made": "2026-12-27T00:02:25Z"
  }
 }
