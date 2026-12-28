@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-28",
+ "built": "2026-12-28T18:58:35Z",
+ "note": "Built on the 13:54 run (13:14/13:34 runs yielded to @_ilal_, whose slate still has unposted items). Cap 12. No concept_ files, no clips tagged with an ACTIVE hypothesis (H17 kept). Fresh = today's never-on-IG _f maker clips not in today's @_ilal_ slate. Then old stock (T1>=1, not tiktok_pool, c0, highest v4, max 2/story), then lab fill (any non-hard-reject never-on-IG clip, highest v4). Excluded: social_skip, xTdFufAJVp4 (minors), explainers, hard rejects, c0, today's @_ilal_ slate, Dubai stories, h3bWhPkoMs4 m12 (30.2 s). No c0fill needed (cap filled).",
+ "items": [
+  {
+   "pos": 1,
+   "file": "1798477589_story_s7_bZSrGABhpMg_m1_f.mp4",
+   "pick": "fresh",
+   "src": "queue",
+   "v4": 7,
+   "story": 1,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 1,
+   "length": 22.71,
+   "test": "H17",
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1798477589_story_s7_bZSrGABhpMg_m1_f.mp4"
+  },
+  {
+   "pos": 2,
+   "file": "1798479179_story_s6_7goRV-SCoAE_m3_f.mp4",
+   "pick": "fresh",
+   "src": "queue",
+   "v4": 6,
+   "story": 2,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 1,
+   "length": 26.22,
+   "test": "H17",
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1798479179_story_s6_7goRV-SCoAE_m3_f.mp4"
+  },
+  {
+   "pos": 3,
+   "file": "1795666355_story_s11_nrVKL_UkW4w_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 11,
+   "story": 4,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 2,
+   "length": 52.5,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795666355_story_s11_nrVKL_UkW4w_m2.mp4"
+  },
+  {
+   "pos": 4,
+   "file": "1795799887_story_s11_3cw7uqgowws_m3.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 11,
+   "story": 3,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 0,
+   "length": 50.8,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795799887_story_s11_3cw7uqgowws_m3.mp4"
+  },
+  {
+   "pos": 5,
+   "file": "1795446154_story_s10_K8KAnee9s6s_m6.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "build": 0,
+    "ending": 1
+   },
+   "ws": -1,
+   "length": 54.3,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795446154_story_s10_K8KAnee9s6s_m6.mp4"
+  },
+  {
+   "pos": 6,
+   "file": "1795454330_story_s10_K8KAnee9s6s_m8.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": null,
+   "ws": -2,
+   "length": 53.47,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795454330_story_s10_K8KAnee9s6s_m8.mp4"
+  },
+  {
+   "pos": 7,
+   "file": "1795640412_story_s10_j4c--PNL9DE_m2.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 10,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": -2,
+   "length": 25.4,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795640412_story_s10_j4c--PNL9DE_m2.mp4"
+  },
+  {
+   "pos": 8,
+   "file": "1795741326_story_s10_4KwcgXEsxdU_m1.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 2,
+   "length": 53.56,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795741326_story_s10_4KwcgXEsxdU_m1.mp4"
+  },
+  {
+   "pos": 9,
+   "file": "1795796685_story_s10_TNtq2upOdnE_m3.mp4",
+   "pick": "fill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 0,
+   "length": 47.57,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795796685_story_s10_TNtq2upOdnE_m3.mp4"
+  },
+  {
+   "pos": 10,
+   "file": "1798070910_story_s10_N_11F29vKF0_m2.mp4",
+   "pick": "labfill",
+   "src": "queue",
+   "v4": 10,
+   "story": 4,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 2,
+   "length": 26.24,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1798070910_story_s10_N_11F29vKF0_m2.mp4"
+  },
+  {
+   "pos": 11,
+   "file": "1795808885_story_s10_VosyX5nfSR0_m3.mp4",
+   "pick": "labfill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "length": "long",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 1,
+   "length": 45.69,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795808885_story_s10_VosyX5nfSR0_m3.mp4"
+  },
+  {
+   "pos": 12,
+   "file": "1795876239_story_s10_wvKdKe3lqXU_m1.mp4",
+   "pick": "labfill",
+   "src": "queue",
+   "v4": 10,
+   "story": 3,
+   "arm": {
+    "length": "short",
+    "build": 1,
+    "ending": 0
+   },
+   "ws": 2,
+   "length": 28.75,
+   "test": null,
+   "video_url": "https://raw.githubusercontent.com/Crescent123/ilal-reels/trial-queue/1795876239_story_s10_wvKdKe3lqXU_m1.mp4"
+  }
+ ]
+}
