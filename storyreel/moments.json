@@ -13733,7 +13733,6 @@
   "moments": []
  },
  "7goRV-SCoAE": {
-  "reserved": "2026-12-28T17:18:23Z",
   "maker": "B",
   "mined": "2026-12-28",
   "note": "B 28 Dec: 3rd-person story of a man (named Nabil, garbled 'نابيل/نابي/نابير', at 0-3, 146-152, 190, 226-230, 249, ~500 s; 'بوغوس' at 164/208/485 maybe a nickname) raised by his 'grandma', leaves school for the souk, a knife fight puts him in a reformatory (0-98, = first clip area, assume first 90 s), at 19 moved to adult prison (185-215), an older inmate teaches him a craft (218-265), released early, works with ex-inmate Tijani (garbled timings 268-345), garage/cars business, later companies in Qatar/Saudi/UAE (412-480, abroad), searches for his real family in Morocco (481-536): the 'grandma' was not his grandma, he had been sold to her as a child (514-530 reveal). fal transcript, segment-level only, much MSA/garbled; 98-139 and 536-566 Whisper loops. Reuse tr: ai-out/1798478389_145322415.",
@@ -13759,6 +13758,17 @@
     "status": "queued",
     "date": "2026-12-28",
     "file": "1798479096_story_s10_7goRV-SCoAE_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 238.6,
+    "end": 264.5,
+    "type": "twist",
+    "score": 6,
+    "hook": "شكون هاد السيد لي عاونو؟",
+    "status": "queued",
+    "date": "2026-12-28",
+    "file": "1798479179_story_s6_7goRV-SCoAE_m3_f.mp4"
    }
   ]
  }

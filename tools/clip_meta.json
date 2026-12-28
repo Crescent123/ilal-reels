@@ -23246,5 +23246,47 @@
   "handle": "@_ilal_",
   "note": "B 28 Dec: one piece 192.42-238.6. At 19 he is moved from the reformatory to the adult prison, sees who is there (hash, long sentences, a man who killed his whole family), decides to keep his head down; an older respected inmate asks what he can do, he breaks down crying and starts telling his story. Name at 190.2 kept out (start after the 192.4 pause). Segment-level transcript; Whisper partly MSA.",
   "made": "2026-12-28T17:32:07Z"
+ },
+ "1798479179_story_s6_7goRV-SCoAE_m3_f.mp4": {
+  "story": "7goRV-SCoAE",
+  "moment": 3,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.22,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman - lab clip",
+  "maker": "B",
+  "img": "openai",
+  "title": "شكون هاد السيد لي عاونو؟",
+  "pieces": [
+   [
+    238.6,
+    264.5
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "B 28 Dec: one piece 238.6-264.5 right after m2: he tells the older inmate about the reformatory and wanting to study/see the director; the man says he'll put him with people to learn a craft, keep his head down; the man was respected and taught the young inmates. Name ~249.7 (11 s in). Reuses the OpenAI set (no fal images needed).",
+  "made": "2026-12-28T17:33:34Z"
  }
 }
