@@ -5429,7 +5429,9 @@
     "status": "skip",
     "why": "rests on the minor relationship + heart attack (heavy)"
    }
-  ]
+  ],
+  "reserved": "2026-12-28T01:28:31Z",
+  "reserved_by": "B"
  },
  "cPDG8s0gvKs": {
   "mined": "2026-11-27",
@@ -13629,7 +13631,9 @@
   "moments": []
  },
  "op63mVmbzhk": {
-  "reserved": "2026-12-28T01:23:44Z",
-  "reserved_by": "B"
+  "mined": "2026-12-28",
+  "maker": "B",
+  "skip": "B 28 Dec (fal job 1798421102_2807827009, transcript mostly MSA-garbled): he lodges with a family in Tangier, marries the daughter's friend; her ex (a thug just out of prison) stalks the wife (wife = actor, c0), street fight, the ex falls into a coma, narrator jailed - violence/prison + wife-centred. Nothing usable.",
+  "moments": []
  }
 }
