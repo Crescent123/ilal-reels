@@ -22998,5 +22998,45 @@
   ],
   "note": "A 28 Dec: one piece 674.08-698.7 (voice 24.9 s), between m13 (ends 642.5) / guard talk and m11 (fqih, 704.5): after the maid's ghost tale he admits the fear got him too, keeps quiet so she won't be more scared, starts waking at night feeling watched and hearing that talk, decides to bring a fqih - ends before the fqih comes. Names (Fatima) at 662.7 and 698.8 stay outside the cut. Reused 2 fal images of this story (corner, said_night) + 3 new (one cropped).",
   "made": "2026-12-28T00:14:14Z"
+ },
+ "1798422713_story_s13_IlW5uOO-oKQ_m6.mp4": {
+  "story": "IlW5uOO-oKQ",
+  "moment": 6,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.85,
+  "ws": 5,
+  "ws_why": "+3 family woman (his mom, 'possessed'), +1 question title, +1 secret type; the faqih is the actor, not aimed at the narrator",
+  "maker": "B",
+  "img": "fal",
+  "title": "شنو كان كيدير الفقيه لمّو؟",
+  "pieces": [
+   [
+    323.95,
+    350.61
+   ]
+  ],
+  "note": "B 28 Dec (fal transcript): one piece 323.95-350.61 (voice 26.9 s), right after m2 (ended 323.2): the faqih shuts everyone out, reads on the mom, hits and pinches her, pours water, says it is the king of the jinn and tightens his control; ends long before the abuse reveal (454+). Name Ahmed only at ~351 (outside). 7 fal images (mom/boy regenerated once for real faces).",
+  "made": "2026-12-28T01:52:36Z"
  }
 }

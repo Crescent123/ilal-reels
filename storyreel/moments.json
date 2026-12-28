@@ -6616,7 +6616,7 @@
  "IlW5uOO-oKQ": {
   "maker": "B",
   "mined": "2026-12-01",
-  "note": "B 1 Dec: village douar near a city; told by Hilal (3rd person) from Ahmed (name spoken often, e.g. 11, 35, 248, 275, 310). The faqih (named Abdeljabbar at 11-13) beats the kids, 'treats' possessed women; Ahmed's mom is 'possessed' weekly, glares and insults him; the faqih shuts the door to 'read' on her; Ahmed peeks from the tin roof and sees him abusing her (sexual, 500-515); Ahmed tells his dad, dad splits the faqih's head (violence, 590-610), faqih vanishes. First clip location unknown (Oct 18): assume 0-90. 375-454 = Hilal's own jinn-hallucination aside.",
+  "note": "B 1 Dec: village douar near a city; told by Hilal (3rd person) from Ahmed (name spoken often, e.g. 11, 35, 248, 275, 310). The faqih (named Abdeljabbar at 11-13) beats the kids, 'treats' possessed women; Ahmed's mom is 'possessed' weekly, glares and insults him; the faqih shuts the door to 'read' on her; Ahmed peeks from the tin roof and sees him abusing her (sexual, 500-515); Ahmed tells his dad, dad splits the faqih's head (violence, 590-610), faqih vanishes. First clip location unknown (Oct 18): assume 0-90. 375-454 = Hilal's own jinn-hallucination aside. | B 28 Dec: re-transcribed (fal job), re-read 0-640: made m6 (323.95-350.61). Left: 0-240 faqih/village setup (faqih named at 11-13, kids beaten), 240-266 mom intro (name 'Ahmed' at ~247 in the first 8 s of any cut), 350-375 short tail + Hilal aside, 454+ abuse/violence. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -6670,10 +6670,20 @@
     "hook": "",
     "status": "skip",
     "why": "Hilal's own aside, take"
+   },
+   {
+    "k": 6,
+    "start": 323.95,
+    "end": 350.61,
+    "type": "secret",
+    "score": 13,
+    "hook": "شنو كان كيدير الفقيه لمّو؟",
+    "status": "queued",
+    "date": "2026-12-28",
+    "file": "1798422713_story_s13_IlW5uOO-oKQ_m6.mp4",
+    "maker": "B"
    }
-  ],
-  "reserved": "2026-12-28T01:40:09Z",
-  "reserved_by": "B"
+  ]
  },
  "g-ChhnfJix4": {
   "mined": "2026-12-01",
