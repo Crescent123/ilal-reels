@@ -23204,5 +23204,47 @@
   "handle": "@_ilal_",
   "note": "B 28 Dec (fal transcript job 1798478389_145322415, segment-level only): one piece 485.98-514.55. Grown-up, rich, still feels he has no family; goes back to where he lived, asks his grandma's friends in the souk, finds the family and a sister, backstory (mother dead, poverty) and he learns the woman who raised him was not his grandma at all; cut before 'they had sold him as a child' (514.6+). Name (garbled 'نابير') ~500 s only (>8 s in); 'بوغوس' at 485 kept out. No Qatar mention. 6 OpenAI images (shared set p1-p14 for m1-m3).",
   "made": "2026-12-28T17:30:25Z"
+ },
+ "1798479096_story_s10_7goRV-SCoAE_m2.mp4": {
+  "story": "7goRV-SCoAE",
+  "moment": 2,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 46.44,
+  "ws": 1,
+  "ws_why": "+1 question title; prison story (like the B4gI60tE8M4 / _-Cv0tlsQsM prison winners) but no family/house woman",
+  "maker": "B",
+  "img": "openai",
+  "title": "شنو لقا فحبس الكبار؟",
+  "pieces": [
+   [
+    192.42,
+    238.6
+   ]
+  ],
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "note": "B 28 Dec: one piece 192.42-238.6. At 19 he is moved from the reformatory to the adult prison, sees who is there (hash, long sentences, a man who killed his whole family), decides to keep his head down; an older respected inmate asks what he can do, he breaks down crying and starts telling his story. Name at 190.2 kept out (start after the 192.4 pause). Segment-level transcript; Whisper partly MSA.",
+  "made": "2026-12-28T17:32:07Z"
  }
 }
