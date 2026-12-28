@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 28 Dec 2026 (loop)
+- @_ilal_ 26 Dec at 24 h: 9 clips, median 2.3K; cPDG8s0gvKs m7 9.7K, aDBWGNWubgs m2 9.7K. 27 Dec: 9/9 posted.
+- Lab 26 Dec: fi0YVLQDFqM m7_f 26.9K (fal images!) → APPROVED; gjjleeIe8Mo m1_f 13.3K (fal). Lab 27 Dec: 5 posted.
+- Fal running total at 24 h: @_ilal_ 2.0K (n=18) vs OpenAI 2.8K (n=107); lab 1.5K (n=20, incl. the 26.9K hit) vs 2.4K.
+- 27 Dec: Hilal moved EVERYTHING to fal (images both accounts + transcripts with fal Whisper) for cost; OpenAI out of the reels.
+- Followers 27 Dec: main 380,100 (−190), lab 66,478 (+135). Main has lost ~520 in 4 days; no 100K+ clip since 21 Dec.
+
 ## 27 Dec 2026 (loop)
 - @_ilal_ 25 Dec at 24 h: 9 clips (all fal images), median 2.5K; NCohk2PwG5w m2 14.0K, cH4ajjE3xMw m12 10.0K, fi0YVLQDFqM m2 6.7K.
 - FAL running total at 24 h: @_ilal_ 2.3K (n=16) vs OpenAI 2.9K (n=100); lab 1.5K (n=13) vs 2.4K. Gap on @_ilal_ narrowed; keep @_ilal_ on OpenAI for now.
