@@ -23080,5 +23080,45 @@
   ],
   "note": "A 28 Dec (fal transcript job 1798429772_178817319): one piece 416.55-440.72 (voice 24.55 s), right after m1 (ended 416.4): the cousin gets into a man's car, he kisses her cheek, they drive off; narrator cries, can't eat, 8 pm and she's still not back, he tells his uncle he's going to the shop (to wait for her). Ends before she is dropped off (name Asmaa at 450.8 stays outside). 5 fal images.",
   "made": "2026-12-28T03:59:10Z"
+ },
+ "1798431551_story_s14_b0GqfER3tik_m8.mp4": {
+  "story": "b0GqfER3tik",
+  "moment": 8,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.73,
+  "ws": 5,
+  "ws_why": "+3 family woman (older sister), +2 winner story (lab-approved 11 Dec, new cut for @_ilal_), +1 question title, +1 asks her motive (علاش), -2 family-conflict (parents' fights)",
+  "maker": "A",
+  "img": "fal",
+  "title": "علاش خلاتني ختي بوحدي؟",
+  "pieces": [
+   [
+    185.58,
+    209.95
+   ]
+  ],
+  "note": "A 28 Dec (fresh fal transcript job for b0GqfER3tik): one piece 185.58-209.95 (voice 24.7 s) = old m8, which was skipped only because Whisper had dropped 193.8-203.2. Sister marries at 17 and leaves him alone with the parents; their fights reach the street, neighbours separate them, he hides crying; the day they decide to separate he is glad, not knowing the disasters to come. Ends right before m6 (mom packs and leaves, 209.96). Name Youssef only at 32 s. 5 fal images.",
+  "made": "2026-12-28T04:20:01Z"
  }
 }
