@@ -1769,7 +1769,7 @@
  "ujby1DpbnSY": {
   "mined": "2026-11-20",
   "maker": "A",
-  "note": "narrator (Casablanca, web developer) marries; finds his wife's WhatsApp chat with his close friend; his older sister later defends the wife. Earlier clip location unknown (assume 0-90). Wife is named (Nisrine) from 876 on; the friend (Mounir) at 565 and 598.",
+  "note": "narrator (Casablanca, web developer) marries; finds his wife's WhatsApp chat with his close friend; his older sister later defends the wife. Earlier clip location unknown (assume 0-90). Wife is named (Nisrine) from 876 on; the friend (Mounir) at 565 and 598. | A 28 Dec: re-transcribed (fal job 1798415953_578327196) and read gaps 653-789, 842-892, 951-1016, 1062-1187: wife's messages/confrontation (c0, name Nisrine 877+), sister defending the wife = m3/m4 area, 967-995 sister stops visiting (needs m3, weak), 1116-1185 wife's apology + her sister (garbled loop 1163-1179, names 1185+). Nothing new usable - mined out.",
   "moments": [
    {
     "k": 1,
@@ -1846,9 +1846,7 @@
     "status": "skip",
     "why": "under 40 s"
    }
-  ],
-  "reserved": "2026-12-27T23:57:04Z",
-  "reserved_by": "A"
+  ]
  },
  "qpUDTizlg3c": {
   "mined": "2026-11-21",
@@ -2819,7 +2817,9 @@
     "file": "1798402459_story_s11_h3bWhPkoMs4_m14_f.mp4",
     "note": "A 27 Dec re-mine (fal transcript)"
    }
-  ]
+  ],
+  "reserved": "2026-12-28T00:05:19Z",
+  "reserved_by": "A"
  },
  "Dguqml2SLtg": {
   "mined": "2026-11-24",
