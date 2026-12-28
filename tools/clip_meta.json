@@ -23040,5 +23040,45 @@
   ],
   "note": "B 28 Dec (fal transcript): one piece 323.95-350.61 (voice 26.9 s), right after m2 (ended 323.2): the faqih shuts everyone out, reads on the mom, hits and pinches her, pours water, says it is the king of the jinn and tightens his control; ends long before the abuse reveal (454+). Name Ahmed only at ~351 (outside). 7 fal images (mom/boy regenerated once for real faces).",
   "made": "2026-12-28T01:52:36Z"
+ },
+ "1798430311_story_s13_5qfbg1tlgLo_m13.mp4": {
+  "story": "5qfbg1tlgLo",
+  "moment": 13,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.55,
+  "ws": 5,
+  "ws_why": "+3 family/house woman (cousin he lives with at his uncle's), +1 question title, +1 secret type; not aimed at him, not a winner story",
+  "maker": "A",
+  "img": "fal",
+  "title": "مع من ركبات بنت عمي فالليل؟",
+  "pieces": [
+   [
+    416.55,
+    440.72
+   ]
+  ],
+  "note": "A 28 Dec (fal transcript job 1798429772_178817319): one piece 416.55-440.72 (voice 24.55 s), right after m1 (ended 416.4): the cousin gets into a man's car, he kisses her cheek, they drive off; narrator cries, can't eat, 8 pm and she's still not back, he tells his uncle he's going to the shop (to wait for her). Ends before she is dropped off (name Asmaa at 450.8 stays outside). 5 fal images.",
+  "made": "2026-12-28T03:59:10Z"
  }
 }

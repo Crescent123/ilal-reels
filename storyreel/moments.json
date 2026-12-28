@@ -4252,7 +4252,7 @@
  "5qfbg1tlgLo": {
   "mined": "2026-11-26",
   "maker": "A",
-  "note": "Narrator (named Mohamed at 20 s) from a village near Kenitra lives at his uncle's in town to study; falls for his older cousin (named Asmaa, spoken often). Later he hacks her PC, finds intimate photos, steals her swimsuit and sends her photos to her fiance (Ahmed) to break the engagement: narrator's own wrongdoing and dark, skip all of 540-1290. First clip location unknown (assume first 90 s). Whisper rough.",
+  "note": "Narrator (named Mohamed at 20 s) from a village near Kenitra lives at his uncle's in town to study; falls for his older cousin (named Asmaa, spoken often). Later he hacks her PC, finds intimate photos, steals her swimsuit and sends her photos to her fiance (Ahmed) to break the engagement: narrator's own wrongdoing and dark, skip all of 540-1290. First clip location unknown (assume first 90 s). Whisper rough. | A 28 Dec re-read with fal transcript: 460-528 school/phone/social media (no act), 661-705 mom yells at her + narrator reads her WhatsApp (snooping, T2=0); added m13 (416.55-440.72). Mined out.",
   "moments": [
    {
     "k": 1,
@@ -4388,11 +4388,21 @@
     "hook": "",
     "status": "skip",
     "why": "continues m1 (car picks her up, he waits for her return); opens on unexplained she, Asmaa at 452"
+   },
+   {
+    "k": 13,
+    "start": 416.55,
+    "end": 440.72,
+    "type": "secret",
+    "score": 13,
+    "hook": "مع من ركبات بنت عمي فالليل؟",
+    "status": "queued",
+    "date": "2026-12-28",
+    "file": "1798430311_story_s13_5qfbg1tlgLo_m13.mp4",
+    "maker": "A"
    }
   ],
-  "remined": "B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these. | B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these. | B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these.",
-  "reserved": "2026-12-28T03:48:12Z",
-  "reserved_by": "A"
+  "remined": "B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these. | B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these. | B 19 Dec: re-transcribed, read whole story: added m8-m10 (mirror neck mark 633-661, fiance warning 1017-1066, uncle brings suitor 1294-1315); 90-317 childhood/photo collecting, 541-630 PC nude photos (skip), 770-846 swimsuit (skip), 1093-1290 fake account/photos leak (narrator wrongdoing). Mined out after these."
  },
  "nrVKL_UkW4w": {
   "mined": "2026-11-26",
