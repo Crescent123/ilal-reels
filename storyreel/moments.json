@@ -1764,7 +1764,9 @@
     "note": "A 27 Nov: re-mined gaps; after the birthday dinner his mom won't let the cake girl go home at night, makes her stay and gives her his room (sets up m3 at 739.84). Gaps left: 625-657 weak (cake photos/WhatsApp), 837-867 untranscribed = the night reveal."
    }
   ],
-  "gaps_checked": "2026-12-26 maker B (fresh transcript, job 1798306056_2623122801): 85-444 Canada/consulting plug, choosing a business, opening the laundry (no woman); 444-506 a lady customer brings 6 coats, Ayoub asks about her husband (stranger, Whisper loses 476-506, names Ayoub/Saad); 620-657 cake order covered by m6/m2; 706-717 film/dinner filler. Mined out."
+  "gaps_checked": "2026-12-26 maker B (fresh transcript, job 1798306056_2623122801): 85-444 Canada/consulting plug, choosing a business, opening the laundry (no woman); 444-506 a lady customer brings 6 coats, Ayoub asks about her husband (stranger, Whisper loses 476-506, names Ayoub/Saad); 620-657 cake order covered by m6/m2; 706-717 film/dinner filler. Mined out.",
+  "reserved": "2026-12-28T01:32:04Z",
+  "reserved_by": "B"
  },
  "ujby1DpbnSY": {
   "mined": "2026-11-20",
@@ -5373,7 +5375,7 @@
  "5CB-xNRcg7E": {
   "mined": "2026-11-27",
   "maker": "B",
-  "note": "Casablanca: narrator (named Anas at 856 s, 16 then) learns French; a ~30-year-old French-Moroccan woman (named Chloe, 270 s+) moves in upstairs, mysterious; they get close; from ~740 s she seduces him while he is a MINOR (never use), ~999-1050 she has a heart attack, leaves for France, lost contact. First clip (13 Oct) assumed 0-90 s. Whisper lost 280-290, 325-338, 876-907. 338-389 Hilal digression.",
+  "note": "Casablanca: narrator (named Anas at 856 s, 16 then) learns French; a ~30-year-old French-Moroccan woman (named Chloe, 270 s+) moves in upstairs, mysterious; they get close; from ~740 s she seduces him while he is a MINOR (never use), ~999-1050 she has a heart attack, leaves for France, lost contact. First clip (13 Oct) assumed 0-90 s. Whisper lost 280-290, 325-338, 876-907. 338-389 Hilal digression. | B 28 Dec: re-transcribed (fal job 1798421391_203533198), read 230-760: 609-735 her backstory (dad died, came to Morocco, no kids/marriage plans) is low value and leads straight into the adult-woman/minor part (740+). Mined out - never re-mine (minor).",
   "moments": [
    {
     "k": 1,
@@ -5429,9 +5431,7 @@
     "status": "skip",
     "why": "rests on the minor relationship + heart attack (heavy)"
    }
-  ],
-  "reserved": "2026-12-28T01:28:31Z",
-  "reserved_by": "B"
+  ]
  },
  "cPDG8s0gvKs": {
   "mined": "2026-11-27",
