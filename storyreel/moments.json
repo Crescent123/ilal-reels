@@ -13688,7 +13688,42 @@
   "moments": []
  },
  "bZSrGABhpMg": {
-  "reserved": "2026-12-28T16:50:52Z",
-  "maker": "A"
+  "mined": "2026-12-28",
+  "maker": "A",
+  "note": "A 28 Dec: Omar (24, named at 20 s, Sidi Bennour) learns hacking as a teen; a classmate's dad's bank card / Roblox coins (312-335), buys things with stolen card data (420-470, garbled), parcels at home + mom's question + knock at the door (494-517, m1), fal transcript loops 516-560 (24 h deadline / authorities?), later bug bounty, job with a US company, San Francisco (abroad). Narrator's own wrongdoing all story (T2 0), no family-woman secret. First clip (Oct) location unknown: assume first 90 s. Reuse tr: ai-out/1798476736_192153797.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 494.45,
+    "end": 516.86,
+    "type": "secret",
+    "score": 7,
+    "hook": "شكون دق علينا الباب؟",
+    "status": "queued",
+    "date": "2026-12-28",
+    "file": "1798477589_story_s7_bZSrGABhpMg_m1_f.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 2,
+    "start": 312.6,
+    "end": 335.7,
+    "type": "twist",
+    "score": 4,
+    "hook": "",
+    "status": "skip",
+    "why": "classmate's card/Roblox coins: narrator's wrongdoing, no cliffhanger, garbled"
+   },
+   {
+    "k": 3,
+    "start": 700.0,
+    "end": 850.0,
+    "type": "take",
+    "score": 2,
+    "hook": "",
+    "status": "skip",
+    "why": "bug bounty / US job / San Francisco: abroad + wholesome ending"
+   }
+  ]
  }
 }

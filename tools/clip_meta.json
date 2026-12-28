@@ -23120,5 +23120,47 @@
   ],
   "note": "A 28 Dec (fresh fal transcript job for b0GqfER3tik): one piece 185.58-209.95 (voice 24.7 s) = old m8, which was skipped only because Whisper had dropped 193.8-203.2. Sister marries at 17 and leaves him alone with the parents; their fights reach the street, neighbours separate them, he hides crying; the day they decide to separate he is glad, not knowing the disasters to come. Ends right before m6 (mom packs and leaves, 209.96). Name Youssef only at 32 s. 5 fal images.",
   "made": "2026-12-28T04:20:01Z"
+ },
+ "1798477589_story_s7_bZSrGABhpMg_m1_f.mp4": {
+  "story": "bZSrGABhpMg",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 22.71,
+  "ws": 1,
+  "ws_why": "+1 question title; the secret is the narrator's own (card hacking as a teen), mom only suspects (vague) - lab clip",
+  "maker": "A",
+  "img": "fal",
+  "title": "شكون دق علينا الباب؟",
+  "pieces": [
+   [
+    494.45,
+    516.86
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "note": "A 28 Dec: one piece 494.45-516.86 (22.7 s voice). Parcels keep arriving at home, mom senses something, asks what it is, he lies 'giveaways', 5 years like that without thinking of consequences, until one day a knock at the door (cut before who it is; fal transcript loops after 516.8). Name Omar only at 20 s. 5 fal images.",
+  "made": "2026-12-28T17:07:00Z"
  }
 }
