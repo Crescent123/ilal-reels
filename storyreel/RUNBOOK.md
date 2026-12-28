@@ -10,11 +10,10 @@
     clips wherever the action fits; only moments that show a new action get a new image. Target: 3 clips from ≤ ~1.7× the
     images of one clip. Same visual rules as before (fast intro: a new image every 1.5–2.5 s in the first 12 s, strongest first) —
     a reused image counts as a new image if it was not on screen just before.
-(3) EVERYTHING ON FAL (Hilal 27 Dec: "at the cost of OpenAI and no follower gain I prefer fal"): images for BOTH accounts
-    and transcripts run on fal.ai (tools/img_provider.json provider "fal", transcribe "fal"; fal Whisper writes the same
-    tr.json segments). No "provider" line needed in scenes.json. Set clip_meta "img": "fal". Look at the contact sheet as
-    always; if a fal image breaks the style (hair, real faces, text, a phone frame) regenerate that scene once.
-    If fal says "Exhausted balance": release the story and note it — the health check tells Hilal.**
+(3) IMAGES (28 Dec — Hilal: "go back to OpenAI" for @_ilal_): the 2 @_ilal_ clips use OpenAI images (default in
+    tools/img_provider.json). The lab _f clip uses fal: put "provider": "fal" at the top of its scenes.json. Transcripts stay
+    on fal Whisper (transcribe "fal"). clip_meta "img": "openai" / "fal". If OpenAI says insufficient_quota, put
+    "provider": "fal" on all 3 and note it — the health check tells Hilal.**
 
 **22 Dec — STOCK IS EMPTY (21 Dec: @_ilal_ 8/9, lab 6/12 — no usable clip left). Winner stories a)/b) are mostly mined out:
 do NOT end a run with 0 clips after 2–3 skips. Go straight to c) then d): reserve the next unused Drive story, and keep
@@ -57,9 +56,10 @@ narrated by a woman; a new topic or title style the ledger lists) and set "test"
 those go to @ilalstories first. Approved lab stories (≥15K at 24 h there) join the winner list.
 
 ## H17 FOLLOW END SLIDE — WON IN THE LAB (12 Dec)
-SPLIT PER RUN (12 Dec fix): of your 3 clips, the first 2 are PLAIN clips for @_ilal_ (no follow slide, normal file name); the 3rd is lab-bound and gets "cta":"follow" in its build json → build.py swaps the YouTube end
-slide for "كل نهار قصة جديدة / دير فولو باش ما تفوتكش" + avatar + @ilalstories. Set clip_meta "cta":"follow" (and "test":"H17")
-and name the file ..._f.mp4. Never put a follow slide on a clip for @_ilal_ unless Hilal says yes (asked 12 Dec).
+SPLIT PER RUN (28 Dec — Hilal: follow slide on @_ilal_ too): of your 3 clips, the first 2 are for @_ilal_: normal file name
+(no _f), build json "cta":"follow" AND "handle":"@_ilal_" (the slide then says دير فولو + avatar + @_ilal_). The 3rd is
+lab-bound: "cta":"follow" (handle defaults to @ilalstories), file name ..._f.mp4. Set clip_meta "cta":"follow" on all 3
+(and "test":"H17" on the _f one).
 
 ## H18 THE TOP FORMAT (1 Dec): a woman STAYING/SLEEPING in the house (sister's friend, a guest, the brother's wife, a cousin
 visiting) who does something secret or aimed at the narrator. Search new Drive stories for this setup first (transcript

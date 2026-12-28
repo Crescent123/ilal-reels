@@ -58,7 +58,7 @@ body{{background:{OR}}}.txt{{position:absolute;top:280px;left:120px;right:150px;
 .hd img{{width:96px;height:96px;border-radius:50%;border:6px solid {BK}}}.hd span{{background:{BK};color:{OR};font-family:Anton;font-size:52px;padding:8px 34px 12px;border-radius:60px;line-height:1}}
 {CTA_FOLLOW_CSS}</style></head><body><div class=txt>{CTA_LINES}</div>
 <div class=th>{'<img src="'+b64(S['thumb'],'image/jpeg')+'">' if S.get('thumb') and os.path.exists(S['thumb']) else ''}</div><div class=yb><svg width=60 height=60 viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
-<div class=ti>{S.get('video_title','')}</div><div class=hd><img src="{b64(A+'avatar.png','image/png')}"><span>@ilalstories</span></div></body></html>"""
+<div class=ti>{S.get('video_title','')}</div><div class=hd><img src="{b64(A+'avatar.png','image/png')}"><span>{S.get('handle','@ilalstories')}</span></div></body></html>"""
 FIT="document.fonts.ready.then(()=>{document.querySelectorAll('.t,.l').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);e.style.whiteSpace='nowrap';e.style.width='max-content';e.style.margin='0 auto';while(e.getBoundingClientRect().width>800&&f>30){f-=2;e.style.fontSize=f+'px'}});document.querySelectorAll('.c').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);while(e.getBoundingClientRect().height>170&&f>40){f-=2;e.style.fontSize=f+'px'}})})"
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':W,'height':H})
