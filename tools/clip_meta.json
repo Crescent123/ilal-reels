@@ -23162,5 +23162,47 @@
   "test": "H17",
   "note": "A 28 Dec: one piece 494.45-516.86 (22.7 s voice). Parcels keep arriving at home, mom senses something, asks what it is, he lies 'giveaways', 5 years like that without thinking of consequences, until one day a knock at the door (cut before who it is; fal transcript loops after 516.8). Name Omar only at 20 s. 5 fal images.",
   "made": "2026-12-28T17:07:00Z"
+ },
+ "1798478979_story_s13_7goRV-SCoAE_m1.mp4": {
+  "story": "7goRV-SCoAE",
+  "moment": 1,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 28.92,
+  "ws": 5,
+  "ws_why": "+3 family woman (the 'grandma' who raised him turns out not to be his grandma), +1 question title, +1 secret type; not a visible act aimed at him, not a winner story",
+  "maker": "B",
+  "img": "openai",
+  "title": "شكون بصح لي ربّاتو؟",
+  "pieces": [
+   [
+    485.98,
+    514.55
+   ]
+  ],
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "note": "B 28 Dec (fal transcript job 1798478389_145322415, segment-level only): one piece 485.98-514.55. Grown-up, rich, still feels he has no family; goes back to where he lived, asks his grandma's friends in the souk, finds the family and a sister, backstory (mother dead, poverty) and he learns the woman who raised him was not his grandma at all; cut before 'they had sold him as a child' (514.6+). Name (garbled 'نابير') ~500 s only (>8 s in); 'بوغوس' at 485 kept out. No Qatar mention. 6 OpenAI images (shared set p1-p14 for m1-m3).",
+  "made": "2026-12-28T17:30:25Z"
  }
 }
