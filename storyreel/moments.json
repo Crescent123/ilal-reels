@@ -2654,7 +2654,7 @@
  "h3bWhPkoMs4": {
   "maker": "A",
   "mined": "2026-11-23",
-  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on. | A 30 Nov re-read 470-560 (decides to install the camera = lead-in of the first clip, Whisper lost 505-513), 630-760 (fqih visit; names at 698/703/713, 'her' unexplained) - no other standalone moment; m6 window 785-847 still holds the confession (reveal). | A 13 Dec: re-read 330-920 with a fresh transcript; added m9 (cat, 868.4-893.3), m10 (guard, 727.56-776.72), m11_f (fqih reads on her, 704.46-725.36). Left: 353-393 door (name at 360), 656-704 (names at 663/699/704) - nothing clean left. | A 27 Dec: re-transcribed (fal) and re-mined gaps: m12 342.9-372.3 (door left open, name after 8 s), m13 591.6-642.5 (her haunted-house tale), m14_f 494.6-543.2 (hidden camera lead-in). Left: 486-494, 656-704 (names), 797-868 confession = reveal.",
+  "note": "Said (30s, obsessively tidy, alone outside Casablanca) hires older maid Khalti Fatima. First clip (used.json) 543.0-591.42 = hidden camera + 'something you must know'. Names: Said at 27 s and in her lines; Fatima from ~290 s on. | A 30 Nov re-read 470-560 (decides to install the camera = lead-in of the first clip, Whisper lost 505-513), 630-760 (fqih visit; names at 698/703/713, 'her' unexplained) - no other standalone moment; m6 window 785-847 still holds the confession (reveal). | A 13 Dec: re-read 330-920 with a fresh transcript; added m9 (cat, 868.4-893.3), m10 (guard, 727.56-776.72), m11_f (fqih reads on her, 704.46-725.36). Left: 353-393 door (name at 360), 656-704 (names at 663/699/704) - nothing clean left. | A 27 Dec: re-transcribed (fal) and re-mined gaps: m12 342.9-372.3 (door left open, name after 8 s), m13 591.6-642.5 (her haunted-house tale), m14_f 494.6-543.2 (hidden camera lead-in). Left: 486-494, 656-704 (names), 797-868 confession = reveal. | A 28 Dec: m15 674.08-698.7 (fear gets him, night talk, decides on a fqih). Left: 642-674 guard/name area (Fatima at 653, 663), 486-494 - nothing standalone. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -2816,10 +2816,20 @@
     "date": "2026-12-27",
     "file": "1798402459_story_s11_h3bWhPkoMs4_m14_f.mp4",
     "note": "A 27 Dec re-mine (fal transcript)"
+   },
+   {
+    "k": 15,
+    "start": 674.08,
+    "end": 698.7,
+    "type": "secret",
+    "score": 12,
+    "hook": "شكون كيهضر مع الخدامة فالليل؟",
+    "status": "queued",
+    "date": "2026-12-28",
+    "file": "1798416810_story_s12_h3bWhPkoMs4_m15.mp4",
+    "maker": "A"
    }
-  ],
-  "reserved": "2026-12-28T00:05:19Z",
-  "reserved_by": "A"
+  ]
  },
  "Dguqml2SLtg": {
   "mined": "2026-11-24",

@@ -22958,5 +22958,45 @@
   ],
   "note": "B 27 Dec (fal transcript): one piece 896.3-924.8 (voice 28.8 s), right after the first clip's mouse night (ended 896.3) and before m8 (928.2): she asks him to stay the night because she is scared, he hesitates, lies to his family that he sleeps at a friend's, she makes him a bed; ends as he closes his eyes. Short overflow.",
   "made": "2026-12-27T21:42:27Z"
+ },
+ "1798416810_story_s12_h3bWhPkoMs4_m15.mp4": {
+  "story": "h3bWhPkoMs4",
+  "moment": 15,
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 24.93,
+  "ws": 7,
+  "ws_why": "+3 house woman (live-in maid), +2 winner story, +1 question title, +1 secret type; her night talk is not aimed at him, no visible act toward him",
+  "maker": "A",
+  "img": "fal",
+  "title": "شكون كيهضر مع الخدامة فالليل؟",
+  "pieces": [
+   [
+    674.08,
+    698.7
+   ]
+  ],
+  "note": "A 28 Dec: one piece 674.08-698.7 (voice 24.9 s), between m13 (ends 642.5) / guard talk and m11 (fqih, 704.5): after the maid's ghost tale he admits the fear got him too, keeps quiet so she won't be more scared, starts waking at night feeling watched and hearing that talk, decides to bring a fqih - ends before the fqih comes. Names (Fatima) at 662.7 and 698.8 stay outside the cut. Reused 2 fal images of this story (corner, said_night) + 3 new (one cropped).",
+  "made": "2026-12-28T00:14:14Z"
  }
 }
