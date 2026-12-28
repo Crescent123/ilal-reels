@@ -2337,7 +2337,9 @@
     "status": "todo",
     "why": "wife leaves with the kids, divorce, daughter asks for him, regret; heavy. End on debate line if found."
    }
-  ]
+  ],
+  "reserved": "2026-12-28T23:54:30Z",
+  "reserved_by": "A"
  },
  "t_11yIcRc8M": {
   "mined": "2026-11-23",
@@ -11022,7 +11024,7 @@
  "J5JLjLFhhdU": {
   "mined": "2026-12-16",
   "maker": "A",
-  "note": "maker A 16 Dec: PART 4 of the Facebook-post prison story (series of winner B4gI60tE8M4; narrator Soufiane named ~1144 and 1895). Whisper mostly MSA/garbled. 0-120 intro/Hilal prison talk; 120-207 prison food; 207-258 80 DH missing at the shop (tense); 258-330 writes requests for inmates, prison types, doctors; 330-532 theft/rules/advice + drug-dealer recruiting; 532-710 the 'rat' spreads a rumour he is gay, fight (sexual slur, skip); 713-790 inmates torture a guy, he nearly slashes him with a razor at night (violence, skip); 790-1020 Ismail, books from FB group; 1020-1080 scabies, no doctor; 1082-1112 = m2 (chief watches him drink fruit smoothie); 1112-1218 war with chief, commission visit, transfer; 1218-1366 back with Ismail, clothes burnt, mental patients cell (comic, possible short 1252-1275); 1367-1413 = m1 (visit, dad in a wheelchair); 1416-1423 Whisper lost; 1423-1660 guilt, talk with dad, psych doctor; 1667-1718 = m3_f (speech to the judge); 1724-1748 verdict = reveal; 1750+ release, take, plug. First clip (Oct, 53.7 s) location unknown: assume first 90 s.",
+  "note": "maker A 16 Dec: PART 4 of the Facebook-post prison story (series of winner B4gI60tE8M4; narrator Soufiane named ~1144 and 1895). Whisper mostly MSA/garbled. 0-120 intro/Hilal prison talk; 120-207 prison food; 207-258 80 DH missing at the shop (tense); 258-330 writes requests for inmates, prison types, doctors; 330-532 theft/rules/advice + drug-dealer recruiting; 532-710 the 'rat' spreads a rumour he is gay, fight (sexual slur, skip); 713-790 inmates torture a guy, he nearly slashes him with a razor at night (violence, skip); 790-1020 Ismail, books from FB group; 1020-1080 scabies, no doctor; 1082-1112 = m2 (chief watches him drink fruit smoothie); 1112-1218 war with chief, commission visit, transfer; 1218-1366 back with Ismail, clothes burnt, mental patients cell (comic, possible short 1252-1275); 1367-1413 = m1 (visit, dad in a wheelchair); 1416-1423 Whisper lost; 1423-1660 guilt, talk with dad, psych doctor; 1667-1718 = m3_f (speech to the judge); 1724-1748 verdict = reveal; 1750+ release, take, plug. First clip (Oct, 53.7 s) location unknown: assume first 90 s. | A 28 Dec 23:5x: fresh fal transcript (job 1798501482_885015048) has fake zero-length segment times after 818 s (246 of 881 segments) - 845-905 rat/cachot passage can't be cut reliably; released.",
   "moments": [
    {
     "k": 1,
@@ -11165,9 +11167,7 @@
     "file": "1797739326_story_s10_J5JLjLFhhdU_m13_f.mp4"
    }
   ],
-  "remined": "A 20 Dec 03:5x: re-transcribed, made m11 (1562-1590 staff woman calls the chief), m12 (1021-1067 scabies, no doctor), m13_f (1301-1354 cell with mental patients). Left: 120-207 food, 258-330 requests/doctors (talky), 790-1020 snitch/rat revenge + books (845-905 rat sent to cachot, possible), 1423-1550 guilt/dad talk (heavy), 1590-1660 dentist helps (reveal of m11).",
-  "reserved": "2026-12-28T23:41:33Z",
-  "reserved_by": "A"
+  "remined": "A 20 Dec 03:5x: re-transcribed, made m11 (1562-1590 staff woman calls the chief), m12 (1021-1067 scabies, no doctor), m13_f (1301-1354 cell with mental patients). Left: 120-207 food, 258-330 requests/doctors (talky), 790-1020 snitch/rat revenge + books (845-905 rat sent to cachot, possible), 1423-1550 guilt/dad talk (heavy), 1590-1660 dentist helps (reveal of m11)."
  },
  "t0ebChQePeA": {
   "maker": "B",
@@ -12976,7 +12976,9 @@
    }
   ],
   "mined": "2026-12-25",
-  "maker": "A"
+  "maker": "A",
+  "reserved": "2026-12-28T23:54:30Z",
+  "reserved_by": "A"
  },
  "fi0YVLQDFqM": {
   "maker": "B",
