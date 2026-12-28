@@ -1672,7 +1672,7 @@
  "tMcdf896iHI": {
   "mined": "2026-11-20",
   "maker": "B",
-  "note": "Saad+Ayoub open a laundry (المصبانة); Saad likes the cake girl, orders his mom's birthday cake, mom keeps her overnight, they marry. Names (Saad/Ayoub) are spoken often: check first 8 s. Whisper lost 841-871 (continuous speech). Earlier clip location unknown (assume first 90 s). | B 26 Nov 21:2x: re-mined; Whisper still loses 832-862 (likely the night itself, sexual) and 866-871 is the girl's 'marry me'. Gaps left: 576-657 (cake order/she won't take money, romance, low value), 706-739 (dinner/film, filler).",
+  "note": "Saad+Ayoub open a laundry (المصبانة); Saad likes the cake girl, orders his mom's birthday cake, mom keeps her overnight, they marry. Names (Saad/Ayoub) are spoken often: check first 8 s. Whisper lost 841-871 (continuous speech). Earlier clip location unknown (assume first 90 s). | B 26 Nov 21:2x: re-mined; Whisper still loses 832-862 (likely the night itself, sexual) and 866-871 is the girl's 'marry me'. Gaps left: 576-657 (cake order/she won't take money, romance, low value), 706-739 (dinner/film, filler). | B 28 Dec: re-transcribed (fal job, Whisper still loops 832-841); 841-875 = he goes up to her room at night, then she says 'marry me or there'll be a problem' (sexual, narrator at fault); 790-808 is only 18 s (bed in the salon + her thank-you text with his name). Mined out.",
   "moments": [
    {
     "k": 1,
@@ -1764,9 +1764,7 @@
     "note": "A 27 Nov: re-mined gaps; after the birthday dinner his mom won't let the cake girl go home at night, makes her stay and gives her his room (sets up m3 at 739.84). Gaps left: 625-657 weak (cake photos/WhatsApp), 837-867 untranscribed = the night reveal."
    }
   ],
-  "gaps_checked": "2026-12-26 maker B (fresh transcript, job 1798306056_2623122801): 85-444 Canada/consulting plug, choosing a business, opening the laundry (no woman); 444-506 a lady customer brings 6 coats, Ayoub asks about her husband (stranger, Whisper loses 476-506, names Ayoub/Saad); 620-657 cake order covered by m6/m2; 706-717 film/dinner filler. Mined out.",
-  "reserved": "2026-12-28T01:32:04Z",
-  "reserved_by": "B"
+  "gaps_checked": "2026-12-26 maker B (fresh transcript, job 1798306056_2623122801): 85-444 Canada/consulting plug, choosing a business, opening the laundry (no woman); 444-506 a lady customer brings 6 coats, Ayoub asks about her husband (stranger, Whisper loses 476-506, names Ayoub/Saad); 620-657 cake order covered by m6/m2; 706-717 film/dinner filler. Mined out."
  },
  "ujby1DpbnSY": {
   "mined": "2026-11-20",
@@ -9740,7 +9738,9 @@
     "status": "skip",
     "why": "mom dies - heavy"
    }
-  ]
+  ],
+  "reserved": "2026-12-28T01:35:43Z",
+  "reserved_by": "B"
  },
  "3PiEn9Pg8tU": {
   "maker": "B",
