@@ -9095,7 +9095,9 @@
     "status": "skip",
     "why": "set in France (abroad)"
    }
-  ]
+  ],
+  "reserved": "2026-12-29T21:19:52Z",
+  "reserved_by": "B"
  },
  "QOxirMq8Nfg": {
   "mined": "2026-12-11",
@@ -14101,7 +14103,9 @@
   "moments": []
  },
  "NZKS-Ri7bT4": {
-  "reserved": "2026-12-29T21:16:01Z",
-  "maker": "B"
+  "mined": "2026-12-29",
+  "maker": "B",
+  "note": "B 29 Dec: fal transcript badly garbled (repeats, broken timings); story centres on girlfriend Khawla (riad in Marrakech, receptionist, then a stick fight) - no usable non-gf moment",
+  "moments": []
  }
 }
