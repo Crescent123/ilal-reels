@@ -2263,7 +2263,7 @@
  "PKjA5MhsMIc": {
   "mined": "2026-11-23",
   "maker": "B",
-  "note": "Aziz (named often, first at 133.6) tells Hilal: serial womaniser, 42; caught over the years; the veg seller at the souk becomes his lover; later an affair with a married employee whose 16-year-old daughter films them; divorce. Earlier clip location unknown (assume first 90 s). Narrator does wrong in most moments (T2 low). Whisper rough.",
+  "note": "Aziz (named often, first at 133.6) tells Hilal: serial womaniser, 42; caught over the years; the veg seller at the souk becomes his lover; later an affair with a married employee whose 16-year-old daughter films them; divorce. Earlier clip location unknown (assume first 90 s). Narrator does wrong in most moments (T2 low). Whisper rough. | A 29 Dec: fresh fal transcript (job 1798502447_178544164) has fake timings (180/776 zero-length from 138 s); m5 (1336-1390) = the employee's husband shouting at the door over the narrator's affair, wife crying (wife involved, narrator at fault); m6 take garbled. Closed.",
   "moments": [
    {
     "k": 1,
@@ -2300,8 +2300,8 @@
     "type": "conflict",
     "score": 7,
     "hook": "مرتي شدتني كنكذب عليها",
-    "status": "todo",
-    "why": "he snaps at his son, wife drags him to the bedroom, sees through his lies, calls her mother. Narrator at fault."
+    "status": "skip",
+    "why": "A 29 Dec: fal transcript garbled/fake timings"
    },
    {
     "k": 4,
@@ -2324,8 +2324,8 @@
     "type": "conflict",
     "score": 5,
     "hook": "الجزار جا يغوت فالباب",
-    "status": "todo",
-    "why": "the butcher shouts at his door, neighbours, wife cries; heavy (T3 0). Check content, Whisper rough."
+    "status": "skip",
+    "why": "A 29 Dec: fal transcript garbled/fake timings"
    },
    {
     "k": 6,
@@ -2334,12 +2334,10 @@
     "type": "take",
     "score": 4,
     "hook": "خسرت عائلتي على غلطة",
-    "status": "todo",
-    "why": "wife leaves with the kids, divorce, daughter asks for him, regret; heavy. End on debate line if found."
+    "status": "skip",
+    "why": "A 29 Dec: fal transcript garbled/fake timings"
    }
-  ],
-  "reserved": "2026-12-28T23:54:30Z",
-  "reserved_by": "A"
+  ]
  },
  "t_11yIcRc8M": {
   "mined": "2026-11-23",
@@ -12936,7 +12934,7 @@
   ]
  },
  "OgkCQ4_IRf4": {
-  "note": "A 25 Dec: Ilyas (named often), unemployed, travels alone to Chefchaouen, befriends a bearded foreign tourist (gawri), quad ride in the Rif forest, robbed with a knife, tourist wounded, Ilyas runs for help. Whisper rough. 333-363 untranscribed. No family/house woman (ws ~1). First clip (Oct) unknown, assume first 90 s. 513+ hospital/police/reflection, 600+ advice.",
+  "note": "A 25 Dec: Ilyas (named often), unemployed, travels alone to Chefchaouen, befriends a bearded foreign tourist (gawri), quad ride in the Rif forest, robbed with a knife, tourist wounded, Ilyas runs for help. Whisper rough. 333-363 untranscribed. No family/house woman (ws ~1). First clip (Oct) unknown, assume first 90 s. 513+ hospital/police/reflection, 600+ advice. | A 29 Dec: fresh fal transcript (job 1798502147_2230423584) garbled with fake zero-length timings (196/351) and loops 261-305; m4 cafe passage can't be cut, weak anyway - closed.",
   "moments": [
    {
     "k": 1,
@@ -12981,14 +12979,13 @@
     "type": "twist",
     "score": 5,
     "hook": "شكون هاد الكاوري فالقهوة؟",
-    "status": "todo",
-    "note": "meeting the tourist in a cafe; no cliffhanger; Ilyas named at 242.8 (9.4 s in)"
+    "status": "skip",
+    "note": "meeting the tourist in a cafe; no cliffhanger; Ilyas named at 242.8 (9.4 s in)",
+    "why": "A 29 Dec: fal transcript garbled/fake timings"
    }
   ],
   "mined": "2026-12-25",
-  "maker": "A",
-  "reserved": "2026-12-28T23:54:30Z",
-  "reserved_by": "A"
+  "maker": "A"
  },
  "fi0YVLQDFqM": {
   "maker": "B",
@@ -13075,7 +13072,9 @@
     "file": "1798228383_story_s9_fi0YVLQDFqM_m7_f.mp4",
     "maker": "A"
    }
-  ]
+  ],
+  "reserved": "2026-12-29T00:04:43Z",
+  "reserved_by": "A"
  },
  "gjjleeIe8Mo": {
   "mined": "2026-12-25",
