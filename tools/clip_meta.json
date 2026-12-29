@@ -23708,5 +23708,47 @@
   ],
   "handle": "@_ilal_",
   "note": "A 29 Dec: at a party a pretty girl approaches him, takes him to a quiet corner, says her dad is a Dubai businessman visiting Morocco; they were 22 with a small marketing agency. Ends before the deal she brings."
+ },
+ "1798560279_story_s11_TdWvJnIDqOo_m2.mp4": {
+  "story": "TdWvJnIDqOo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "made": "2026-12-29T16:05:50Z",
+  "moment": 2,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 48.44,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret; the setup is by the girl's dad (no family/house woman on screen)",
+  "title": "علاش جا البوليس للشركة ديالنا؟",
+  "pieces": [
+   [
+    588.8,
+    636.92
+   ]
+  ],
+  "handle": "@_ilal_",
+  "note": "A 29 Dec: police show up downstairs at the new company, take him, open the boxes and find hashish; at the station the contracts show he is the one responsible for everything. Ends before the reveal that the girl's dad staged it."
  }
 }
