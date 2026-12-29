@@ -23666,5 +23666,47 @@
   ],
   "test": "H17",
   "note": "A 29 Dec: lab _f. The landlord walks the new teacher half an hour to the house he will rent: a dark, dusty ruin with cracked walls and no shutter; ends as the landlord names the rent (before 2500 DH)."
+ },
+ "1798560066_story_s10_TdWvJnIDqOo_m1.mp4": {
+  "story": "TdWvJnIDqOo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "made": "2026-12-29T16:03:18Z",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.64,
+  "ws": 5,
+  "ws_why": "+2 her act aimed at the narrator (she walks up to him at the party), +1 question title, +1 motive title, +1 secret; stranger, not family",
+  "title": "علاش قربات مني بنت السهرة؟",
+  "pieces": [
+   [
+    329.16,
+    354.48
+   ]
+  ],
+  "handle": "@_ilal_",
+  "note": "A 29 Dec: at a party a pretty girl approaches him, takes him to a quiet corner, says her dad is a Dubai businessman visiting Morocco; they were 22 with a small marketing agency. Ends before the deal she brings."
  }
 }
