@@ -9026,7 +9026,7 @@
  "ecYEBfBqL6E": {
   "maker": "A",
   "mined": "2026-12-10",
-  "note": "maker A 11 Dec: Hilal reads a man's story (small Moroccan town, now works in France - clips stay in the Moroccan childhood parts). Dad a known hash/pills dealer always in prison, mom also a dealer and brings men home (heavy); a French teacher humiliates him in class over dad's job (33-131), he runs away (131-144), the AUNT (خالتي, Whisper often writes أختي) who lives upstairs and raised him finds him, marches to school next day and beats the teacher, police take her (187-238); court: teacher got stitches, judge hears the boy, asks the teacher if it's true (243-270), reveal: aunt acquitted (271-282). Mom brings men home while aunt calls him upstairs (362-400). Later: police dream refused, Rabat, France, takes aunt with him, cuts parents off, marries an Uzbek woman the aunt picked in a supermarket (665-805, abroad). Whisper lost 220.7-230.1 (speech, content unknown) and 108.5-116.5. No names spoken in the childhood part (teacher named Hayat at 33 s). | B 20 Dec 17:2x: re-transcribed, read 0-700: 131-177 runs away + suicidal thoughts/Hilal advice (heavy), 282-360 aunt acquitted (reveal) + Bader Hari take + life in France, 412-470 mom prostitute/derb insults (heavy), 470-560 police dream refused, Rabat, France; 665+ France supermarket (abroad). Nothing new - mined out.",
+  "note": "maker A 11 Dec: Hilal reads a man's story (small Moroccan town, now works in France - clips stay in the Moroccan childhood parts). Dad a known hash/pills dealer always in prison, mom also a dealer and brings men home (heavy); a French teacher humiliates him in class over dad's job (33-131), he runs away (131-144), the AUNT (خالتي, Whisper often writes أختي) who lives upstairs and raised him finds him, marches to school next day and beats the teacher, police take her (187-238); court: teacher got stitches, judge hears the boy, asks the teacher if it's true (243-270), reveal: aunt acquitted (271-282). Mom brings men home while aunt calls him upstairs (362-400). Later: police dream refused, Rabat, France, takes aunt with him, cuts parents off, marries an Uzbek woman the aunt picked in a supermarket (665-805, abroad). Whisper lost 220.7-230.1 (speech, content unknown) and 108.5-116.5. No names spoken in the childhood part (teacher named Hayat at 33 s). | B 20 Dec 17:2x: re-transcribed, read 0-700: 131-177 runs away + suicidal thoughts/Hilal advice (heavy), 282-360 aunt acquitted (reveal) + Bader Hari take + life in France, 412-470 mom prostitute/derb insults (heavy), 470-560 police dream refused, Rabat, France; 665+ France supermarket (abroad). Nothing new - mined out. | B 29 Dec: re-transcribed; read 0-880: m7 aunt matchmaking in the supermarket (654-683), m8 teacher humiliation without the name (105-130). Left: 270-282 court reveal (too short), 412-470 heavy (mom/slurs), 498-640 France/move abroad + Hilal talk, 688+ France/Uzbekistan wedding (abroad).",
   "moments": [
    {
     "k": 1,
@@ -9096,6 +9096,19 @@
     "hook": "",
     "status": "skip",
     "why": "set in France (abroad)"
+   },
+   {
+    "k": 7,
+    "start": 654.23,
+    "end": 683.05,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش وقفات خالتي بنت فالسوبرمارشي؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798580090_story_s14_ecYEBfBqL6E_m7.mp4",
+    "maker": "B",
+    "why": "short 29.2 s: aunt nags him to marry, stops a girl in the supermarket and asks her out for him, gives him her number - cut before the call"
    }
   ],
   "reserved": "2026-12-29T21:19:52Z",
