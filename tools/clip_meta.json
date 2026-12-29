@@ -23792,5 +23792,47 @@
    ]
   ],
   "note": "A 29 Dec: lab _f. The friends prepare a plan to pitch a partnership to the girl's rich dad; they meet him, see the luxury cars he arrives in, the narrator dreams of reaching 'Dubai level'. Ends before the dad's offer (names at 489)."
+ },
+ "1798565238_story_s7_h-OoQuZeVtg_m1_f.mp4": {
+  "story": "h-OoQuZeVtg",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "fal",
+  "cta": "follow",
+  "made": "2026-12-29T17:27:00Z",
+  "moment": 1,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 52.82,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman (new teacher's appointment)",
+  "title": "فين صيفطو الأستاذ الجديد؟",
+  "pieces": [
+   [
+    130.37,
+    182.9
+   ]
+  ],
+  "test": "H17",
+  "note": "B 29 Dec: lab _f. The new teacher can't say the place he was appointed to and still tries to forget it; asks around, broke, packs, family prays for him, long hot coach ride from city to city; ends as they arrive at a place of dust and potholes (before the douar is described). fal images (d9 dropped: nonsense)."
  }
 }
