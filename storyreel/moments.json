@@ -13877,7 +13877,43 @@
   "moments": []
  },
  "VK2mdAT_FYs": {
-  "reserved": "2026-12-29T01:26:19Z",
-  "maker": "B"
+  "mined": "2026-12-29",
+  "maker": "B",
+  "note": "B 29 Dec: fresh fal transcript (Darija mostly OK 0-514, garbled/looped 514-575 and 700-730). Narrator (Ayoub, named at 0 and 6 s) - mom died, dad sick, 2 sisters; quits school at 14, flour warehouse job; boss's son (Bilal, named 92 s) has a big bike; saves for years; works in Bilal's moto-accessories shop under Ibrahim (named 372 s); buys the bike, opens his own shop at 19. Wholesome success story, no family/house woman secret (ws <=1). First clip (Oct) location unknown: assume first 90 s. Left: 254-277 dad's answer (reveal of m1, wholesome), 356-448 shop work/Ibrahim's kindness (weak), 494-600 advice + shop (garbled), 600+ outro/take.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 200.72,
+    "end": 253.9,
+    "type": "secret",
+    "score": 11,
+    "hook": "شنو قال ليا بابا على الموطور؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798508459_story_s11_VK2mdAT_FYs_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 324.54,
+    "end": 347.88,
+    "type": "twist",
+    "score": 9,
+    "hook": "علاش اختارني ولد الباطرون؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798508503_story_s9_VK2mdAT_FYs_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 448.9,
+    "end": 493.86,
+    "type": "twist",
+    "score": 10,
+    "hook": "شنو نصحني مول المحل؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798508561_story_s10_VK2mdAT_FYs_m3_f.mp4"
+   }
+  ]
  }
 }
