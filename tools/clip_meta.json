@@ -23540,5 +23540,47 @@
   ],
   "test": "H17",
   "note": "B 29 Dec: lab _f. He finally has the 6 million for the motorbike, only dad knows; asks the shop owner for a bike, owner hears the whole story and says 'I'll give you advice like a little brother'; ends right before the advice. Reuses the m1 image set."
+ },
+ "1798516763_story_s10_h-OoQuZeVtg_m3.mp4": {
+  "story": "h-OoQuZeVtg",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "made": "2026-12-29T04:00:49Z",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.36,
+  "ws": 1,
+  "ws_why": "+1 question title; pupils (no woman)",
+  "title": "علاش التلاميذ كيرجمو دار الأستاذ؟",
+  "pieces": [
+   [
+    739.79,
+    768.15
+   ]
+  ],
+  "handle": "@_ilal_",
+  "note": "A 29 Dec: new teacher in a remote douar hears stones, two of his pupils are stoning his house and do not run, window broken; ends as he waits for them in class (before he confronts them). fal transcript zero-length segments; cut points checked against audio dips."
  }
 }
