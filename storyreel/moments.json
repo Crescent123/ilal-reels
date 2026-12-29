@@ -12990,7 +12990,7 @@
  "fi0YVLQDFqM": {
   "maker": "B",
   "mined": "2026-12-25",
-  "note": "B 25 Dec: skinny guy (named Adam at 13 s and ~980 s) mocked for being thin, eats/trains, a male cousin suggests hormones, steroids, hair loss/acne, liver damage, chest pain and collapse in the gym, hospital, recovery and advice. Whisper first 6 min rough MSA. No family/house woman (ws ~1). First clip (Nov) = 351.55-391.62 party chair. Reuse tr: ai-out/1798219109_2670220682.",
+  "note": "B 25 Dec: skinny guy (named Adam at 13 s and ~980 s) mocked for being thin, eats/trains, a male cousin suggests hormones, steroids, hair loss/acne, liver damage, chest pain and collapse in the gym, hospital, recovery and advice. Whisper first 6 min rough MSA. No family/house woman (ws ~1). First clip (Nov) = 351.55-391.62 party chair. Reuse tr: ai-out/1798219109_2670220682. | A 29 Dec: fresh fal transcript job 1798502765_2153525179 (real timings 0-308 s, fake zero-length after 308; loops 205-232, 282-305, 652-670, 700). Made m8 (23.25-70.78) and m9_f (149.45-174.3). Left: 87-148 beach mockery + doctor (MSA-garbled), 186-205 party invite (leads into m1), 308+ unreliable timings.",
   "moments": [
    {
     "k": 1,
@@ -13071,10 +13071,32 @@
     "date": "2026-12-25",
     "file": "1798228383_story_s9_fi0YVLQDFqM_m7_f.mp4",
     "maker": "A"
+   },
+   {
+    "k": 8,
+    "start": 23.25,
+    "end": 70.78,
+    "type": "hook",
+    "score": 9,
+    "hook": "شنو دارو ليا ولاد الدرب فالبحر؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798503312_story_s9_fi0YVLQDFqM_m8.mp4",
+    "maker": "A"
+   },
+   {
+    "k": 9,
+    "start": 149.45,
+    "end": 174.3,
+    "type": "twist",
+    "score": 7,
+    "hook": "علاش البنات ما كيشوفوش فيا؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798503335_story_s7_fi0YVLQDFqM_m9_f.mp4",
+    "maker": "A"
    }
-  ],
-  "reserved": "2026-12-29T00:04:43Z",
-  "reserved_by": "A"
+  ]
  },
  "gjjleeIe8Mo": {
   "mined": "2026-12-25",

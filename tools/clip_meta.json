@@ -23330,5 +23330,89 @@
   "handle": "@_ilal_",
   "made": "2026-12-29T00:02:43Z",
   "note": "A 29 Dec: last unposted passage of rO5a (gap 994-1020 between m1-m11 and m9): at night he scrolls Instagram, finds the boss's daughter sent him a follow, follows back; only girl following him; ends right before her first message (m9 starts 1020.86). fal transcript job 1798501781_104525677."
+ },
+ "1798503312_story_s9_fi0YVLQDFqM_m8.mp4": {
+  "story": "fi0YVLQDFqM",
+  "moment": 8,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 47.74,
+  "ws": 3,
+  "ws_why": "+2 winner story (lab m7_f 26.9K) +1 question title; no woman",
+  "maker": "A",
+  "img": "openai",
+  "title": "شنو دارو ليا ولاد الدرب فالبحر؟",
+  "pieces": [
+   [
+    23.25,
+    70.78
+   ]
+  ],
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "made": "2026-12-29T00:16:23Z",
+  "note": "A 29 Dec: derb guys mock the skinny narrator (nicknames, 'eat to gain weight'), ends as he goes to the beach with them (before the plug at 70.8 and the beach scene). Name Adam at 13.7 is before the cut. fal transcript job 1798502765_2153525179."
+ },
+ "1798503335_story_s7_fi0YVLQDFqM_m9_f.mp4": {
+  "story": "fi0YVLQDFqM",
+  "moment": 9,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 25.22,
+  "ws": 3,
+  "ws_why": "+2 winner story +1 question title; girls at the faculty are strangers, no family woman",
+  "maker": "A",
+  "img": "openai",
+  "title": "علاش البنات ما كيشوفوش فيا؟",
+  "pieces": [
+   [
+    149.45,
+    174.3
+   ]
+  ],
+  "cta": "follow",
+  "test": "H17",
+  "made": "2026-12-29T00:16:23Z",
+  "note": "A 29 Dec: at the faculty every guy has a reason to be with girls (car, clothes) except him, 'like the sultan's servant who brings the girls', feels small. Reuses the m8 image set (OpenAI, one set per story)."
  }
 }
