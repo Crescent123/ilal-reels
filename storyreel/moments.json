@@ -13918,6 +13918,76 @@
  },
  "h-OoQuZeVtg": {
   "reserved": "2026-12-29T03:41:26Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-29",
+  "note": "A 29 Dec: new teacher (named Khalid at 25 s and 127 s) assigned in 2015 to a forgotten douar (place never named); landlord shows him a ruin for 2500 DH (449-486); pupils hostile, a book goes missing, his door lock is scratched, papers scattered (669-714); two pupils stone his house, glass broken (740-768); he drags them to the board and slaps one, lip cut, director runs in (768-812, narrator's violence: skip); villagers beat him (845-880, violence); house ransacked (915-941, fal gives duplicate overlapping segments: unreliable); reveal 1022-1086 = the previous teacher abused two girls of the douar (skip); 1130+ he quits, sells phones, take. No family/house woman (ws ~1-2). fal transcript: real ranges 0-290 and 441-538; elsewhere zero-length segments but their START times match audio dips (checked by RMS) - usable as cut points. Oct/Nov first clip: assume 0-90 s. Reuse tr: ai-out/1798515771_22592395.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 130.37,
+    "end": 182.9,
+    "type": "setup",
+    "score": 7,
+    "hook": "فين صيفطو الأستاذ الجديد؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 669.27,
+    "end": 714.54,
+    "type": "secret",
+    "score": 11,
+    "hook": "شكون بغا يدخل لدار الأستاذ؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 739.79,
+    "end": 768.15,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش التلاميذ كيرجمو دار الأستاذ؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 449.38,
+    "end": 476.24,
+    "type": "twist",
+    "score": 9,
+    "hook": "شنو لقا الأستاذ فالدوار؟",
+    "status": "todo"
+   },
+   {
+    "k": 5,
+    "start": 768.15,
+    "end": 812.0,
+    "type": "conflict",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "why": "narrator slaps a pupil (own wrongdoing, violence)"
+   },
+   {
+    "k": 6,
+    "start": 915.5,
+    "end": 941.2,
+    "type": "secret",
+    "score": 8,
+    "hook": "شكون دخل لدار الأستاذ؟",
+    "status": "skip",
+    "why": "fal duplicate/overlapping segments, cut unreliable"
+   },
+   {
+    "k": 7,
+    "start": 1022.1,
+    "end": 1086.2,
+    "type": "twist",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "why": "reveal is abuse of girls (heavy)"
+   }
+  ]
  }
 }
