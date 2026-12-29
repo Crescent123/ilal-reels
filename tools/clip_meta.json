@@ -23288,5 +23288,47 @@
   "test": "H17",
   "note": "B 28 Dec: one piece 238.6-264.5 right after m2: he tells the older inmate about the reformatory and wanting to study/see the director; the man says he'll put him with people to learn a craft, keep his head down; the man was respected and taught the young inmates. Name ~249.7 (11 s in). Reuses the OpenAI set (no fal images needed).",
   "made": "2026-12-28T17:33:34Z"
+ },
+ "1798502525_story_s9_rO5a-bkixf0_m12.mp4": {
+  "story": "rO5a-bkixf0",
+  "moment": 12,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 0,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "length": 26.63,
+  "ws": 10,
+  "ws_why": "+3 boss's daughter (house woman) +2 winner story +1 question about her act +1 secret +2 aimed at him (she follows him on Instagram) +1 علاش motive; act not physical 0",
+  "maker": "A",
+  "img": "openai",
+  "title": "علاش دارت ليا بنت المعلم فولو؟",
+  "pieces": [
+   [
+    994.46,
+    1020.77
+   ]
+  ],
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "made": "2026-12-29T00:02:43Z",
+  "note": "A 29 Dec: last unposted passage of rO5a (gap 994-1020 between m1-m11 and m9): at night he scrolls Instagram, finds the boss's daughter sent him a follow, follows back; only girl following him; ends right before her first message (m9 starts 1020.86). fal transcript job 1798501781_104525677."
  }
 }
