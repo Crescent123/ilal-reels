@@ -23624,5 +23624,47 @@
   ],
   "handle": "@_ilal_",
   "note": "A 29 Dec: a month in the douar, a book goes missing from class, nobody answers; next day his door lock is scratched, then his papers are scattered; he suspects a pupil. Ends before the stone-throwing (m3)."
+ },
+ "1798517030_story_s9_h-OoQuZeVtg_m4_f.mp4": {
+  "story": "h-OoQuZeVtg",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "fal",
+  "cta": "follow",
+  "made": "2026-12-29T04:04:40Z",
+  "moment": 4,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.86,
+  "ws": 1,
+  "ws_why": "+1 question title; landlord (no woman)",
+  "title": "شنو لقا الأستاذ فالدوار؟",
+  "pieces": [
+   [
+    449.38,
+    476.24
+   ]
+  ],
+  "test": "H17",
+  "note": "A 29 Dec: lab _f. The landlord walks the new teacher half an hour to the house he will rent: a dark, dusty ruin with cracked walls and no shutter; ends as the landlord names the rent (before 2500 DH)."
  }
 }
