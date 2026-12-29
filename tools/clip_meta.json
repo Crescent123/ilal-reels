@@ -24002,5 +24002,47 @@
    ]
   ],
   "note": "B 29 Dec: lab _f. Starts after the teacher says his name (96-99) and after her name (34 s): she shouts 'is your dad a dealer? lying?', the class laughs, tears, she lectures the class that his father sells hash to the youth - cut before he runs away (131). fal image b1 missing, used b2 as opener."
+ },
+ "1798580445_story_s11_QKC5nn4s9f0_m5.mp4": {
+  "story": "QKC5nn4s9f0",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "made": "2026-12-29T21:41:49Z",
+  "moment": 5,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 53.72,
+  "ws": 3,
+  "ws_why": "+2 winner story (QKC5nn4s9f0 42.8K lab / 27.5K main), +1 question title; dad/son business story, no woman",
+  "title": "علاش رفض بابا الفكرة ديالي؟",
+  "pieces": [
+   [
+    285.56,
+    339.01
+   ]
+  ],
+  "note": "B 29 Dec: right before m1. The idea: buy wrecked cars, fix and resell; dad likes it but refuses ('you only think of money and greed, we live by God's grace'), he argues it isn't greed, explains he needs dad's craft and money, shows him American auction videos every day; ends as the idea slowly gets into dad's head (before the Renault Express, m1 341). Name Rida at 11.9 s is outside the cut."
  }
 }
