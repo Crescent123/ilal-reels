@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 29 Dec 2026 (loop)
+- @_ilal_ 27 Dec at 24 h: 9 clips, median 2.5K, best znfI2JXCKR4 m1 7.4K; total 29K views/day (was 100K–1.6M late Nov).
+- 28 Dec: @_ilal_ 9/9, lab 9. @_ilal_ follow slide + OpenAI images started 28 Dec afternoon (first: 7goRV-SCoAE m1/m2).
+- Lab 27 Dec: 5 clips, median 2.1K. No lab approval.
+- Followers 28 Dec: main 379,890 (−210, −730 in 5 days), lab 66,620 (+142). Hilal worried; cause = no breakout clip since 21 Dec
+  + followers never see trials. Judge follow slide + OpenAI from 30–31 Dec (followers/day, 24 h median).
+
 ## 28 Dec 2026 (loop)
 - @_ilal_ 26 Dec at 24 h: 9 clips, median 2.3K; cPDG8s0gvKs m7 9.7K, aDBWGNWubgs m2 9.7K. 27 Dec: 9/9 posted.
 - Lab 26 Dec: fi0YVLQDFqM m7_f 26.9K (fal images!) → APPROVED; gjjleeIe8Mo m1_f 13.3K (fal). Lab 27 Dec: 5 posted.
