@@ -14002,7 +14002,6 @@
   "moments": []
  },
  "TdWvJnIDqOo": {
-  "reserved": "2026-12-29T15:46:11Z",
   "maker": "A",
   "mined": "2026-12-29",
   "note": "A 29 Dec: narrator (named Abdellah at ~8 s, Casablanca, 27) and his school friends Anas & Brahim (named 96-105 s, 489-492 s) start a social-media marketing agency at 22; at a party a girl says her dad is a Dubai businessman (329-354); they meet the dad, luxury cars, he offers a partnership in a company put in the narrator's name (435-548, names at 489/492); police raid finds hashish in the company's boxes (589-627); contracts show the narrator responsible for everything (627-637); reveal 637+: the dad staged it all as a front (crime), fines, girl jailed. fal transcript is MSA-garbled with loops at 354-380, 416-436, 570-574, 683-710; 0-329 = school/bac backstory (no hook). Oct first clip: assume 0-90 s. Reuse tr: ai-out/1798559250_1141113568.",
@@ -14036,7 +14035,9 @@
     "type": "setup",
     "score": 9,
     "hook": "علاش بغا باها يشارك معانا؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798560405_story_s8_TdWvJnIDqOo_m3_f.mp4"
    },
    {
     "k": 4,

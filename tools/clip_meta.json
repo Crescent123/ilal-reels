@@ -23750,5 +23750,47 @@
   ],
   "handle": "@_ilal_",
   "note": "A 29 Dec: police show up downstairs at the new company, take him, open the boxes and find hashish; at the station the contracts show he is the one responsible for everything. Ends before the reveal that the girl's dad staged it."
+ },
+ "1798560405_story_s8_TdWvJnIDqOo_m3_f.mp4": {
+  "story": "TdWvJnIDqOo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "made": "2026-12-29T16:07:39Z",
+  "moment": 3,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.75,
+  "ws": 1,
+  "ws_why": "+1 question title; the girl's dad (no family/house woman)",
+  "title": "علاش بغا باها يشارك معانا؟",
+  "pieces": [
+   [
+    435.66,
+    463.09
+   ]
+  ],
+  "note": "A 29 Dec: lab _f. The friends prepare a plan to pitch a partnership to the girl's rich dad; they meet him, see the luxury cars he arrives in, the narrator dreams of reaching 'Dubai level'. Ends before the dad's offer (names at 489)."
  }
 }
