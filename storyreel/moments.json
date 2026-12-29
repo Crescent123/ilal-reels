@@ -13919,7 +13919,7 @@
  "h-OoQuZeVtg": {
   "maker": "A",
   "mined": "2026-12-29",
-  "note": "A 29 Dec: new teacher (named Khalid at 25 s and 127 s) assigned in 2015 to a forgotten douar (place never named); landlord shows him a ruin for 2500 DH (449-486); pupils hostile, a book goes missing, his door lock is scratched, papers scattered (669-714); two pupils stone his house, glass broken (740-768); he drags them to the board and slaps one, lip cut, director runs in (768-812, narrator's violence: skip); villagers beat him (845-880, violence); house ransacked (915-941, fal gives duplicate overlapping segments: unreliable); reveal 1022-1086 = the previous teacher abused two girls of the douar (skip); 1130+ he quits, sells phones, take. No family/house woman (ws ~1-2). fal transcript: real ranges 0-290 and 441-538; elsewhere zero-length segments but their START times match audio dips (checked by RMS) - usable as cut points. Oct/Nov first clip: assume 0-90 s. Reuse tr: ai-out/1798515771_22592395.",
+  "note": "A 29 Dec: new teacher (named Khalid at 25 s and 127 s) assigned in 2015 to a forgotten douar (place never named); landlord shows him a ruin for 2500 DH (449-486); pupils hostile, a book goes missing, his door lock is scratched, papers scattered (669-714); two pupils stone his house, glass broken (740-768); he drags them to the board and slaps one, lip cut, director runs in (768-812, narrator's violence: skip); villagers beat him (845-880, violence); house ransacked (915-941, fal gives duplicate overlapping segments: unreliable); reveal 1022-1086 = the previous teacher abused two girls of the douar (skip); 1130+ he quits, sells phones, take. No family/house woman (ws ~1-2). fal transcript: real ranges 0-290 and 441-538; elsewhere zero-length segments but their START times match audio dips (checked by RMS) - usable as cut points. Oct/Nov first clip: assume 0-90 s. Reuse tr: ai-out/1798515771_22592395. | B 29 Dec re-mine: made m1_f (130-183), m8 (335.8-362, empty douar), m9 (478.8-523.9, villagers refuse). Left: 183-290 Hilal explains appointments + fal loop, 293-335 villagers' attitude intro, 362-405 school tour + membership plug, 405-441 setup to landlord (overlaps m4 lead-in), 524-554 garbled, 554-669 first school day (fal duplicate timings 552-568; 639-669 girls silent = lead-in to the abuse reveal, skip). Reuse openai images: ai-out/1798565861_1982418407 (e*, l*) + 1798566066_73447532.",
   "moments": [
    {
     "k": 1,
@@ -13994,9 +13994,30 @@
     "hook": "",
     "status": "skip",
     "why": "reveal is abuse of girls (heavy)"
+   },
+   {
+    "k": 8,
+    "start": 335.81,
+    "end": 362.03,
+    "type": "secret",
+    "score": 8,
+    "hook": "علاش كان الدوار خاوي؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798566389_story_s8_h-OoQuZeVtg_m8.mp4"
+   },
+   {
+    "k": 9,
+    "start": 478.78,
+    "end": 523.85,
+    "type": "conflict",
+    "score": 9,
+    "hook": "علاش ناس الدوار ما بغاوش الأستاذ؟",
+    "status": "queued",
+    "date": "2026-12-29",
+    "file": "1798566422_story_s9_h-OoQuZeVtg_m9.mp4"
    }
-  ],
-  "reserved": "2026-12-29T17:44:00Z"
+  ]
  },
  "KQ7ZWuPZVLc": {
   "mined": "2026-12-29",

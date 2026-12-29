@@ -23834,5 +23834,89 @@
   ],
   "test": "H17",
   "note": "B 29 Dec: lab _f. The new teacher can't say the place he was appointed to and still tries to forget it; asks around, broke, packs, family prays for him, long hot coach ride from city to city; ends as they arrive at a place of dust and potholes (before the douar is described). fal images (d9 dropped: nonsense)."
+ },
+ "1798566389_story_s8_h-OoQuZeVtg_m8.mp4": {
+  "story": "h-OoQuZeVtg",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "made": "2026-12-29T17:54:00Z",
+  "moment": 8,
+  "v4": {
+   "T1": 1,
+   "T2": 2,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 26.54,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman (empty douar on arrival)",
+  "title": "علاش كان الدوار خاوي؟",
+  "pieces": [
+   [
+    335.81,
+    362.03
+   ]
+  ],
+  "note": "B 29 Dec: the new teacher arrives in the douar: the school is empty, few small houses, nobody outside, everyone shut inside; he freezes, then calls the local man in charge of the school; ends before what the man tells him. Cut points from fal zero-length segment starts, checked on RMS dips."
+ },
+ "1798566422_story_s9_h-OoQuZeVtg_m9.mp4": {
+  "story": "h-OoQuZeVtg",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "made": "2026-12-29T17:54:00Z",
+  "moment": 9,
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.38,
+  "ws": 1,
+  "ws_why": "+1 question title; landlord/villagers (no woman)",
+  "title": "علاش ناس الدوار ما بغاوش الأستاذ؟",
+  "pieces": [
+   [
+    478.78,
+    523.85
+   ]
+  ],
+  "note": "B 29 Dec: right after m4 (rent 2500 DH): he argues, the landlord shrugs, cracked ceiling/walls, window without shutter, he phones the director, the house is far from school; the villagers answer 'we don't want anyone teaching our kids' - ends there (before why). Name 'Mustapha' spoken at ~39 s (not in first 8 s). Middle 500-516 fal-garbled: captions kept generic."
  }
 }
