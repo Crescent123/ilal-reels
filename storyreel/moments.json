@@ -14548,6 +14548,67 @@
   "moments": []
  },
  "Y8zRgxouPWo": {
-  "reserved": "2026-12-30T23:45:33Z"
+  "reserved": "2026-12-30T23:45:33Z",
+  "mined": "2026-12-30",
+  "note": "maker A 30 Dec: narrator (named Said at 20 s) and his friend Ayoub (named throughout) run a kefta sandwich cart in a rough douar; a teen thug harasses them, a knife fight with the father (425-500, violent); cart moved; friend Achraf (named 776+) proposes robbing the village's biggest shop while the owner travels for Mawlid (847-960); narrator is lookout in the freezing night (1019-1068); Achraf keeps the money (1096-1128). fal transcript mostly MSA paraphrase, garbled loops at 133-168, 528, 711, 846; timings zero-length 300-845 and broken after 1128. Narrator commits the crime himself (T2 0), no woman (ws ~1). No earlier clip.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 1019.29,
+    "end": 1067.76,
+    "type": "hook",
+    "score": 8,
+    "hook": "علاش خلاوني صحابي قدام الحانوت؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 926.73,
+    "end": 952.52,
+    "type": "hook",
+    "score": 6,
+    "hook": "شنو الخدمة لي عطاوني صحابي؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 965.9,
+    "end": 1015.99,
+    "type": "hook",
+    "score": 8,
+    "hook": "علاش رجليا كانو كيترعدو؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 333.35,
+    "end": 358.15,
+    "type": "conflict",
+    "score": 5,
+    "hook": "شكون هاد الشمكار لي كيجي كل ليلة؟",
+    "status": "todo",
+    "note": "zero-length timings: check cut by ear/silence"
+   },
+   {
+    "k": 5,
+    "start": 1107.98,
+    "end": 1128.08,
+    "type": "twist",
+    "score": 5,
+    "hook": "علاش بغا صاحبي يخلي الفلوس عندو؟",
+    "status": "todo",
+    "note": "20.1 s, 'he' unexplained; Achraf named at 1102-1103 just before"
+   },
+   {
+    "k": 6,
+    "start": 425.0,
+    "end": 500.0,
+    "type": "conflict",
+    "score": 3,
+    "hook": "",
+    "status": "skip",
+    "note": "knife fight with the father: violence"
+   }
+  ]
  }
 }
