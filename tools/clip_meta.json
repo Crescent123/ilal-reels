@@ -24086,5 +24086,47 @@
    ]
   ],
   "note": "A 29 Dec: new story (Drive stock empty). Inmate offers the guard 4.5 million to split the profit, guard thinks it over at home, accepts, drives the van in cap and mask, loads the goods, photos sent on WhatsApp; cut before the delivery/payment. Name Rachid at 27 s (outside first 8 s)."
+ },
+ "1798589128_story_s10_QegfwUnayVo_m2.mp4": {
+  "story": "QegfwUnayVo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T00:06:18Z",
+  "moment": 2,
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.64,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret type; the woman is an inmate wife (stranger), act not aimed at the narrator",
+  "title": "شنو خبات مرات الحباس فالقفة؟",
+  "pieces": [
+   [
+    360.88,
+    386.21
+   ]
+  ],
+  "note": "A 29 Dec: the inmate wife brings something hidden in the food basket at the visit, the guard weighs the risk (meeting her outside is too risky), stops to search the basket; cut before it passes. No names in the cut."
  }
 }
