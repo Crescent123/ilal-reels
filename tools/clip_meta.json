@@ -24170,5 +24170,48 @@
    ]
   ],
   "note": "A 29 Dec: lab _f (fal). The inmate wife passes his phone number to his old contacts, within a month a sale goes through, she is relieved; starts after the name Rachid (402-405)."
+ },
+ "1798593876_story_s10_QKC5nn4s9f0_m6_f.mp4": {
+  "story": "QKC5nn4s9f0",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "made": "2026-12-30T01:26:34Z",
+  "moment": 6,
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 50.72,
+  "ws": 3,
+  "ws_why": "+2 winner story (QKC5nn4s9f0), +1 question title; dad/son business story, no woman",
+  "title": "علاش بغيت نلعب فالتقيل مع بابا؟",
+  "pieces": [
+   [
+    483.43,
+    533.85
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "B 30 Dec: lab _f (fal). After 3 resold cars the money is good, greed sets in, he wants to 'play big' with all the capital and pushes dad; ends right before the 2006 Land Rover (m2 at 535). Reused fal transcript 1798580008_1970632316."
  }
 }
