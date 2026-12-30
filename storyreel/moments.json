@@ -14252,6 +14252,30 @@
   "moments": []
  },
  "Fpt4z97ZyTA": {
-  "reserved": "2026-12-30T01:46:22Z"
+  "mined": "2026-12-30",
+  "maker": "B",
+  "note": "B 30 Dec: Hilal tells (3rd person) of friends Younes, Hamza, Aziz (named at 4.5 s and throughout) building an app; Younes drifts away, then a copy of their app appears; 395-449 they trace the domain; 449-503 reveal: it is Younes (silence, 'donkeys'); 503+ Younes's success, take. fal transcript MSA, loop 381-395. No woman. Reuse tr: ai-out (Fpt4z97ZyTA job 30 Dec).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 395.02,
+    "end": 444.25,
+    "type": "secret",
+    "score": 8,
+    "hook": "شكون سرق الفكرة ديال صحابو؟",
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798595668_story_s8_Fpt4z97ZyTA_m1_f.mp4"
+   },
+   {
+    "k": 2,
+    "start": 449.0,
+    "end": 503.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
  }
 }

@@ -24256,5 +24256,48 @@
   ],
   "music": "music/suspense_3.mp3",
   "note": "B 30 Dec: lab _f (fal), pool empty. Third-person (Younes, named at 0-37 s and 178 s, outside the cut): day 3 of e-commerce, 1000 DH profit, skips his exams, boasts in the cafe, 'I make 8000 DH', greed grows; ends before he loses it all on ads (243)."
+ },
+ "1798595668_story_s8_Fpt4z97ZyTA_m1_f.mp4": {
+  "story": "Fpt4z97ZyTA",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "made": "2026-12-30T01:55:23Z",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 49.57,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret type; friends story (friend steals the app idea), no woman",
+  "title": "شكون سرق الفكرة ديال صحابو؟",
+  "pieces": [
+   [
+    395.02,
+    444.25
+   ]
+  ],
+  "music": "music/suspense_4.mp3",
+  "note": "B 30 Dec: lab _f (fal), pool empty. Third-person: Hamza and Aziz find a copy of their app, try to find who owns the domain (privacy hides it), Hamza's .ma trick, they wait; ends before the reveal that it is their friend Younes (449). Name Hamza ~25 s in (outside first 8 s)."
  }
 }
