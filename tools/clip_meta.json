@@ -24299,5 +24299,47 @@
   ],
   "music": "music/suspense_4.mp3",
   "note": "B 30 Dec: lab _f (fal), pool empty. Third-person: Hamza and Aziz find a copy of their app, try to find who owns the domain (privacy hides it), Hamza's .ma trick, they wait; ends before the reveal that it is their friend Younes (449). Name Hamza ~25 s in (outside first 8 s)."
+ },
+ "1798603024_story_s8_0AP8ln9PSrI_m1.mp4": {
+  "story": "0AP8ln9PSrI",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T03:57:58Z",
+  "moment": 1,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.0,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator's own scam (fake Qatar jobs), friends, no woman",
+  "title": "شنو قترحت على صاحبي فالليل؟",
+  "pieces": [
+   [
+    398.67,
+    426.34
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "note": "A 30 Dec: @_ilal_ (follow slide, handle @_ilal_). He calls his friend in Qatar at night: an adventure, win or go bust; sell the illusion of Qatar job contracts; takes a bank loan, friend has capital; ends before the office rentals."
  }
 }
