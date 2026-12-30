@@ -24510,5 +24510,48 @@
   ],
   "music": "music/suspense_1.mp3",
   "note": "A 30 Dec: @_ilal_ follow slide (handle @_ilal_), OpenAI images; fal transcript re-cut in chunks for real timings"
+ },
+ "1798646789_story_s12_nrVKL_UkW4w_m9_f.mp4": {
+  "story": "nrVKL_UkW4w",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T16:09:09Z",
+  "moment": 9,
+  "img": "fal",
+  "cta": "follow",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.73,
+  "ws": 5,
+  "ws_why": "+3 the secret (who paid the thug) is mom's, +1 question, +1 secret",
+  "title": "شكون صيفط الشمكار لمراتي؟",
+  "pieces": [
+   [
+    846.45,
+    873.88
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "A 30 Dec: lab _f (H17 follow slide, fal images); fal transcript re-cut in chunks for real timings",
+  "test": "H17"
  }
 }

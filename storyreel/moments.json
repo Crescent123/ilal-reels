@@ -4420,7 +4420,7 @@
  "nrVKL_UkW4w": {
   "mined": "2026-11-26",
   "maker": "B",
-  "note": "Fes taxi driver (narrator Aziz, named at 26 s) marries a laundry worker who studies; his strict mom moves in after their first baby, hates the wife (scarf, studying); wife starts crying and stops going out; one day runs home: the derb thug harassed her; mom mocks her; narrator fights the thug, who confesses 'the old woman in your house paid me'; he sends mom back to dad. Early story mentions attempted murder/sexual assault (173 s) - avoid. First clip location unknown (assume first 90 s).",
+  "note": "Fes taxi driver (narrator Aziz, named at 26 s) marries a laundry worker who studies; his strict mom moves in after their first baby, hates the wife (scarf, studying); wife starts crying and stops going out; one day runs home: the derb thug harassed her; mom mocks her; narrator fights the thug, who confesses 'the old woman in your house paid me'; he sends mom back to dad. Early story mentions attempted murder/sexual assault (173 s) - avoid. First clip location unknown (assume first 90 s). | A 30 Dec: fresh fal transcript + chunk re-transcribes (fake times after 235 s in the full one); made m7 514.85-544.10, m8 544.10-590.10, m9_f 846.45-873.88. Left: 90-460 taxi/childhood/marriage setup (garbled MSA), 461-512 mom leaves dad (family conflict), 875-990 reveal/aftermath, take. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -4512,9 +4512,20 @@
     "date": "2026-12-30",
     "file": "1798646699_story_s13_nrVKL_UkW4w_m8.mp4",
     "note": "A 30 Dec: wife without headscarf, wears it at mom's out of respect, mom moves in, wife welcomes her, baby; ends when mom starts whispering 'your wife goes out without a headscarf'. Last ~4 s overlap the start of m3 (585.92)."
+   },
+   {
+    "k": 9,
+    "start": 846.45,
+    "end": 873.88,
+    "type": "secret",
+    "score": 12,
+    "hook": "شكون صيفط الشمكار لمراتي؟",
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798646789_story_s12_nrVKL_UkW4w_m9_f.mp4",
+    "note": "A 30 Dec: after the derb scuffle the thug pulls him aside and starts 'tell that old woman in your house...' - cut right before 'she paid me' (reveal 873.9)"
    }
-  ],
-  "reserved": "2026-12-30T15:41:38Z"
+  ]
  },
  "Lwms6x8Y6ec": {
   "mined": "2026-11-26",
