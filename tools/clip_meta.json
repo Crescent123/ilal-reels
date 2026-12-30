@@ -24044,5 +24044,47 @@
    ]
   ],
   "note": "B 29 Dec: right before m1. The idea: buy wrecked cars, fix and resell; dad likes it but refuses ('you only think of money and greed, we live by God's grace'), he argues it isn't greed, explains he needs dad's craft and money, shows him American auction videos every day; ends as the idea slowly gets into dad's head (before the Renault Express, m1 341). Name Rida at 11.9 s is outside the cut."
+ },
+ "1798589050_story_s9_QegfwUnayVo_m1.mp4": {
+  "story": "QegfwUnayVo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T00:05:26Z",
+  "moment": 1,
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 53.95,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret type; no family/house woman (guard/inmate crime story), not on winner list",
+  "title": "شنو طلب الحباس من الحارس؟",
+  "pieces": [
+   [
+    746.27,
+    799.8
+   ]
+  ],
+  "note": "A 29 Dec: new story (Drive stock empty). Inmate offers the guard 4.5 million to split the profit, guard thinks it over at home, accepts, drives the van in cap and mask, loads the goods, photos sent on WhatsApp; cut before the delivery/payment. Name Rachid at 27 s (outside first 8 s)."
  }
 }
