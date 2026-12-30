@@ -24383,5 +24383,48 @@
   ],
   "music": "music/suspense_2.mp3",
   "note": "A 30 Dec: @_ilal_ (follow slide, handle @_ilal_). Fake Qatar recruiter: offices in Tangier/Casa/Marrakech/Agadir paid cash, 5 HR staff, Facebook ad, 2000 CVs in Tangier, he interviews in English, friend plays the Gulf boss, 1000 accepted, asked for passport photos for visas; ends before the plane-ticket trick (475)."
+ },
+ "1798603144_story_s8_0AP8ln9PSrI_m3_f.mp4": {
+  "story": "0AP8ln9PSrI",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T04:00:08Z",
+  "moment": 3,
+  "img": "fal",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 24.67,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator's own scam (fake Qatar jobs), friends, no woman",
+  "title": "شكون دار أكبر نصبة فالمغرب؟",
+  "pieces": [
+   [
+    637.26,
+    661.62
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "A 30 Dec: lab _f (fal). News: biggest scam in Morocco, 9000+ victims, staff and guards arrested and jailed; he tells his friend they must lie low, they change their look and split the money.",
+  "test": "H17"
  }
 }

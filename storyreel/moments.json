@@ -14279,7 +14279,6 @@
   ]
  },
  "0AP8ln9PSrI": {
-  "reserved": "2026-12-30T03:41:56Z",
   "maker": "A",
   "mined": "2026-12-30",
   "note": "A 30 Dec: fal transcript (job 1798602201_275118693) mostly MSA-translated/garbled; zero-length segment times, starts match RMS dips (checked at the cuts). Anonymous narrator (renamed 'Mustafa' at 10 s, outside cuts), English teacher dreaming of billions, now abroad (Canada) but the scam is in Morocco: fake Qatar recruitment company (friend in Gulf dress), offices in Tangier/Casa/Marrakech/Agadir, candidates pay their own plane ticket, 8 billion collected, vanish overnight; money buried; news: 9000 victims, staff jailed. Narrator's own wrongdoing (T2=0), no woman (ws low). 0-398 philosophy/backstory/rich-people rant; 475-543 = the trick + money (reveal); 543-592 advice; 665+ take/outro.",
@@ -14313,7 +14312,9 @@
     "type": "twist",
     "score": 6,
     "hook": "شكون دار أكبر نصبة فالمغرب؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798603144_story_s8_0AP8ln9PSrI_m3_f.mp4"
    },
    {
     "k": 4,
