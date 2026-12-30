@@ -14484,6 +14484,57 @@
  },
  "mXa3y9OovRQ": {
   "reserved": "2026-12-30T21:21:27Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-30",
+  "note": "B 30 Dec: fal transcript (job 1798665775_2399221284), real segment timings, Darija mixed with MSA paraphrase. Third-person: friends Youssef (named 6 s, 280, 377) and Yahya (named 46 s, ~401, 542; hotel receptionist in Casablanca). A rich older guest (al-sharef) checks into the hotel and spends wildly (155-247); they first plan to rob him (280-345), then switch to robbing the hotel's bank cash pickup with a bribed security guard (372-458), get 520 million and flee to AFRICA (459+ = abroad, reject); 504-577 someone finds them there (abroad); 577+ Nigeria, outro. No woman (ws ~1): lab-grade clips. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 194.65,
+    "end": 247.16,
+    "type": "hook",
+    "score": 8,
+    "hook": "شنو جاب هاد الضيف للأوطيل؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 433.34,
+    "end": 456.97,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش عطاو السيكوريتي الملايين؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 379.61,
+    "end": 426.24,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش بغاو يشفرو الأوطيل؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 280.49,
+    "end": 330.0,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip",
+    "note": "name Youssef at 280/Yahya 285 in first 8 s"
+   },
+   {
+    "k": 5,
+    "start": 459.0,
+    "end": 577.0,
+    "type": "twist",
+    "score": 0,
+    "hook": "",
+    "status": "skip",
+    "note": "set in Africa (abroad)"
+   }
+  ]
  }
 }
