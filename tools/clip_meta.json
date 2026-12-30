@@ -24341,5 +24341,47 @@
   ],
   "music": "music/suspense_1.mp3",
   "note": "A 30 Dec: @_ilal_ (follow slide, handle @_ilal_). He calls his friend in Qatar at night: an adventure, win or go bust; sell the illusion of Qatar job contracts; takes a bank loan, friend has capital; ends before the office rentals."
+ },
+ "1798603080_story_s9_0AP8ln9PSrI_m2.mp4": {
+  "story": "0AP8ln9PSrI",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T03:59:02Z",
+  "moment": 2,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 49.03,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator's own scam (fake Qatar jobs), friends, no woman",
+  "title": "علاش كرينا بيروات فطنجة؟",
+  "pieces": [
+   [
+    426.34,
+    475.1
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "A 30 Dec: @_ilal_ (follow slide, handle @_ilal_). Fake Qatar recruiter: offices in Tangier/Casa/Marrakech/Agadir paid cash, 5 HR staff, Facebook ad, 2000 CVs in Tangier, he interviews in English, friend plays the Gulf boss, 1000 accepted, asked for passport photos for visas; ends before the plane-ticket trick (475)."
  }
 }
