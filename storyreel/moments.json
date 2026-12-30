@@ -14213,6 +14213,30 @@
   "moments": []
  },
  "7eHwJXKuMiE": {
-  "reserved": "2026-12-30T01:31:15Z"
+  "mined": "2026-12-30",
+  "maker": "B",
+  "note": "B 30 Dec: 5.8-min third-person story (Younes, named 0, 9.7, 36.5, 178 s), English-lit student tries e-commerce, cafe job 5-12 pm, first product 650 DH/day, skips exams, greed, loses everything on ads (243-273), works at a spice seller to pay rent; 314+ Hilal advice. fal transcript partly MSA, loops 140-153. No woman. Reuse tr: ai-out/1798594353_183628941.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 195.8,
+    "end": 222.49,
+    "type": "twist",
+    "score": 6,
+    "hook": "علاش ما مشاش للامتحان؟",
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798594650_story_s6_7eHwJXKuMiE_m1_f.mp4"
+   },
+   {
+    "k": 2,
+    "start": 243.74,
+    "end": 273.69,
+    "type": "twist",
+    "score": 5,
+    "hook": "",
+    "status": "skip"
+   }
+  ]
  }
 }

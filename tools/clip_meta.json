@@ -24213,5 +24213,48 @@
   ],
   "music": "music/suspense_2.mp3",
   "note": "B 30 Dec: lab _f (fal). After 3 resold cars the money is good, greed sets in, he wants to 'play big' with all the capital and pushes dad; ends right before the 2006 Land Rover (m2 at 535). Reused fal transcript 1798580008_1970632316."
+ },
+ "1798594650_story_s6_7eHwJXKuMiE_m1_f.mp4": {
+  "story": "7eHwJXKuMiE",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "made": "2026-12-30T01:38:26Z",
+  "moment": 1,
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.01,
+  "ws": 1,
+  "ws_why": "+1 question title; third-person student/e-commerce story, no woman",
+  "title": "علاش ما مشاش للامتحان؟",
+  "pieces": [
+   [
+    195.8,
+    222.49
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "B 30 Dec: lab _f (fal), pool empty. Third-person (Younes, named at 0-37 s and 178 s, outside the cut): day 3 of e-commerce, 1000 DH profit, skips his exams, boasts in the cafe, 'I make 8000 DH', greed grows; ends before he loses it all on ads (243)."
  }
 }
