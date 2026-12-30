@@ -24595,5 +24595,47 @@
   ],
   "music": "music/suspense_3.mp3",
   "note": "B 30 Dec: stock empty, no family-woman story left; lab-grade clip from an unmined story (@_ilal_ follow slide, OpenAI images)"
+ },
+ "1798652110_story_s7_FCPlM9OlW9A_m2.mp4": {
+  "story": "FCPlM9OlW9A",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "made": "2026-12-30T17:37:22Z",
+  "moment": 2,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.77,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman, crypto/NFT nights",
+  "title": "شنو لقا فتويتر فالليل؟",
+  "pieces": [
+   [
+    137.58,
+    184.04
+   ]
+  ],
+  "music": "music/suspense_4.mp3",
+  "note": "B 30 Dec: stock empty, no family-woman story left; lab-grade clip from an unmined story (@_ilal_ follow slide, OpenAI images)"
  }
 }
