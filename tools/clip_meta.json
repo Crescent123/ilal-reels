@@ -24426,5 +24426,47 @@
   "music": "music/suspense_3.mp3",
   "note": "A 30 Dec: lab _f (fal). News: biggest scam in Morocco, 9000+ victims, staff and guards arrested and jailed; he tells his friend they must lie low, they change their look and split the money.",
   "test": "H17"
+ },
+ "1798646625_story_s13_nrVKL_UkW4w_m7.mp4": {
+  "story": "nrVKL_UkW4w",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T16:04:57Z",
+  "moment": 7,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 29.61,
+  "ws": 4,
+  "ws_why": "+3 mom (family woman) at the centre, +1 question title; her act is not secret/aimed at him",
+  "title": "علاش جبت ماما تسكن معانا؟",
+  "pieces": [
+   [
+    514.85,
+    544.1
+   ]
+  ],
+  "music": "music/suspense_4.mp3",
+  "note": "A 30 Dec: @_ilal_ follow slide (handle @_ilal_), OpenAI images; fal transcript re-cut in chunks for real timings"
  }
 }
