@@ -24128,5 +24128,47 @@
    ]
   ],
   "note": "A 29 Dec: the inmate wife brings something hidden in the food basket at the visit, the guard weighs the risk (meeting her outside is too risky), stops to search the basket; cut before it passes. No names in the cut."
+ },
+ "1798589180_story_s10_QegfwUnayVo_m3_f.mp4": {
+  "story": "QegfwUnayVo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T00:07:18Z",
+  "moment": 3,
+  "img": "fal",
+  "cta": "follow",
+  "test": "H17",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 1,
+   "D2": 0,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 22.01,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret type; inmate wife (stranger), not aimed at the narrator",
+  "title": "شنو ولات كدير مرات الحباس؟",
+  "pieces": [
+   [
+    405.26,
+    426.98
+   ]
+  ],
+  "note": "A 29 Dec: lab _f (fal). The inmate wife passes his phone number to his old contacts, within a month a sale goes through, she is relieved; starts after the name Rachid (402-405)."
  }
 }
