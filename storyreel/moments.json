@@ -14448,7 +14448,32 @@
   ]
  },
  "L0o8B8Nu3ic": {
-  "reserved": "2026-12-30T19:50:39Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-30",
+  "note": "A 30 Dec: fal transcript heavily MSA-garbled, loops 202-208, 258-267, 316-318, 383-389, 431-434; zero-length timings 145-344. Narrator (Mostafa, named at 8.2 s, Casablanca, 26) and childhood friend Amine (named 27 s and often; Amine studies in Canada) do charity since school; they join a big association's campaign (Atlas, winter) doing promotion/fundraising; the president stops answering (571-595, m1); they discover the association scams donors, donors turn on them, police, no legal papers (648-693, m2); cleared, Amine apologises, narrator goes to France (820+), advice/outro. First clip (Oct) location unknown: assume first 90 s.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 569.99,
+    "end": 595.27,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش غبر رئيس الجمعية؟",
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798660843_story_s9_L0o8B8Nu3ic_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 648.23,
+    "end": 692.81,
+    "type": "conflict",
+    "score": 8,
+    "hook": "علاش تقلبو علينا الناس؟",
+    "status": "todo",
+    "note": "lab _f long; images w2 set reused"
+   }
+  ],
+  "reserved": "2026-12-30T20:01:23Z"
  }
 }
