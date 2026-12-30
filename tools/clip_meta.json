@@ -24766,5 +24766,48 @@
   "music": "music/suspense_2.mp3",
   "note": "A 30 Dec: stock empty, Drive fully mined; lab-grade clip from an unmined story (@_ilal_ follow slide, OpenAI images). Name Amine may be at ~8.3 s (garbled transcript)",
   "made": "2026-12-30T20:01:23Z"
+ },
+ "1798660975_story_s9_L0o8B8Nu3ic_m2_f.mp4": {
+  "story": "L0o8B8Nu3ic",
+  "moment": 2,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "test": "H17",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.98,
+  "ws": 1,
+  "ws_why": "+1 question title; donors turn on the volunteers, police, no woman",
+  "title": "علاش تقلبو علينا الناس؟",
+  "pieces": [
+   [
+    649.61,
+    695.21
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "A 30 Dec: lab _f clip; reused the OpenAI image set of this story (one image set per story) instead of fal",
+  "made": "2026-12-30T20:03:40Z"
  }
 }
