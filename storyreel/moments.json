@@ -14420,8 +14420,32 @@
   "moments": []
  },
  "HDkWE1CL6-8": {
-  "reserved": "2026-12-30T19:45:36Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-30",
+  "note": "A 30 Dec: fal transcript MSA-garbled, loops 116-132, 288-303, 303-323, 566-587; broken zero-length timings 235-560. Third/first-person: office worker (32) and his wife save monthly for a flat with help from her father; he secretly gambles their savings on crypto/shitcoins; 563-629 wife finds 1500 DH in the account, he confesses, she explodes (wife actor = c0); 628-673 she calls her father, he comes with her brothers and scolds him (m1); 674+ baby born, he works off the debt, advice/outro. First clip (Oct) location unknown: assume first 90 s. Nothing else cuttable (timings).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 628.13,
+    "end": 673.16,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش جا حماي معصب للدار؟",
+    "status": "queued",
+    "date": "2026-12-30",
+    "file": "1798660555_story_s10_HDkWE1CL6-8_m1.mp4"
+   },
+   {
+    "k": 2,
+    "start": 597.21,
+    "end": 645.47,
+    "type": "conflict",
+    "score": 9,
+    "hook": "شنو قالت مراتي ملي عرفات؟",
+    "status": "skip",
+    "why": "wife is the actor (c0); overlaps m1"
+   }
+  ]
  },
  "L0o8B8Nu3ic": {
   "reserved": "2026-12-30T19:50:39Z",
