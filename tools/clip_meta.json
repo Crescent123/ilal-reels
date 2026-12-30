@@ -24637,5 +24637,48 @@
   ],
   "music": "music/suspense_4.mp3",
   "note": "B 30 Dec: stock empty, no family-woman story left; lab-grade clip from an unmined story (@_ilal_ follow slide, OpenAI images)"
+ },
+ "1798652244_story_s6_FCPlM9OlW9A_m3_f.mp4": {
+  "story": "FCPlM9OlW9A",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "made": "2026-12-30T17:38:48Z",
+  "moment": 3,
+  "img": "fal",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 21.86,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman, NFT win then the dream",
+  "title": "شنو الحلم لي بغا يدير؟",
+  "pieces": [
+   [
+    207.25,
+    228.8
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "note": "B 30 Dec: stock empty, no family-woman story left; lab-grade clip from an unmined story (lab _f, fal images)",
+  "test": "H17"
  }
 }
