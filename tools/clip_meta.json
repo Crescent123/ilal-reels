@@ -24809,5 +24809,48 @@
   "music": "music/suspense_3.mp3",
   "note": "A 30 Dec: lab _f clip; reused the OpenAI image set of this story (one image set per story) instead of fal",
   "made": "2026-12-30T20:03:40Z"
+ },
+ "1798666337_story_s9_mXa3y9OovRQ_m1.mp4": {
+  "story": "mXa3y9OovRQ",
+  "moment": 1,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 52.51,
+  "ws": 1,
+  "ws_why": "+1 question title; rich hotel guest + two friends planning a heist, no woman",
+  "title": "شنو جاب هاد الضيف للأوطيل؟",
+  "pieces": [
+   [
+    194.65,
+    247.16
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "made": "2026-12-30T21:33:13Z",
+  "handle": "@_ilal_",
+  "note": "B 30 Dec: @_ilal_ clip with follow slide (handle @_ilal_); one OpenAI image set for the 3 clips of this story"
  }
 }
