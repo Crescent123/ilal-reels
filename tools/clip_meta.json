@@ -24553,5 +24553,47 @@
   "music": "music/suspense_2.mp3",
   "note": "A 30 Dec: lab _f (H17 follow slide, fal images); fal transcript re-cut in chunks for real timings",
   "test": "H17"
+ },
+ "": {
+  "story": "FCPlM9OlW9A",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "made": "2026-12-30T17:33:33Z",
+  "moment": 1,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 2,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.32,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman, wholesome animal-obsessed kid",
+  "title": "شنو كان كيدير فالزو؟",
+  "pieces": [
+   [
+    86.63,
+    111.64
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "B 30 Dec: stock empty, no family-woman story left; lab-grade clip from an unmined story (@_ilal_ follow slide, OpenAI images)"
  }
 }

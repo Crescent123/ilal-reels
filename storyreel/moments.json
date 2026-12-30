@@ -14371,7 +14371,42 @@
   "moments": []
  },
  "FCPlM9OlW9A": {
-  "reserved": "2026-12-30T17:20:19Z",
-  "maker": "B"
+  "mined": "2026-12-30",
+  "maker": "B",
+  "note": "B 30 Dec: fal transcript (job 1798651300_2271226423), real segment timings, Darija mixed with MSA paraphrase. Third-person (Saad, named at 49/124/317 s), loner kid from Kenitra obsessed with animals, works an office job, crypto/NFT nights, gets rich, dream = safari in Tanzania (from ~243 s the trip is abroad = reject). 0-48 NFT sponsor plug. No woman (ws ~1): lab-grade clips. Left: 112-137 doberman/school/job (name 124), 243+ Tanzania (abroad), 357+ advice.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 86.63,
+    "end": 111.64,
+    "type": "twist",
+    "score": 7,
+    "hook": "شنو كان كيدير فالزو؟",
+    "status": "queued",
+    "why": "short: kid at the Ain Sebaa zoo every weekend feeding the lion croissants, National Geographic, brings every animal home; ends before the doberman",
+    "date": "2026-12-30",
+    "file": ""
+   },
+   {
+    "k": 2,
+    "start": 137.58,
+    "end": 184.04,
+    "type": "twist",
+    "score": 7,
+    "hook": "شنو لقا فتويتر فالليل؟",
+    "status": "todo",
+    "why": "long: empty office life, wants money, dreams, Twitter every night, crypto/NFT with American guys; ends 'after 3 months' before he invests"
+   },
+   {
+    "k": 3,
+    "start": 207.25,
+    "end": 228.8,
+    "type": "twist",
+    "score": 6,
+    "hook": "شنو الحلم لي بغا يدير؟",
+    "status": "todo",
+    "why": "short: NFT floor jumps, sells bit by bit, in 6 months reaches his number, 'now I do my dream - what dream?' ends before Tanzania"
+   }
+  ]
  }
 }
