@@ -24468,5 +24468,47 @@
   ],
   "music": "music/suspense_4.mp3",
   "note": "A 30 Dec: @_ilal_ follow slide (handle @_ilal_), OpenAI images; fal transcript re-cut in chunks for real timings"
+ },
+ "1798646699_story_s13_nrVKL_UkW4w_m8.mp4": {
+  "story": "nrVKL_UkW4w",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "made": "2026-12-30T16:06:26Z",
+  "moment": 8,
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.27,
+  "ws": 6,
+  "ws_why": "+3 mom secretly works against the wife, +1 question, +1 secret, +1 asks her motive",
+  "title": "علاش ماما ما عجباتهاش مراتي؟",
+  "pieces": [
+   [
+    544.1,
+    590.1
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "note": "A 30 Dec: @_ilal_ follow slide (handle @_ilal_), OpenAI images; fal transcript re-cut in chunks for real timings"
  }
 }
