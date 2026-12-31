@@ -13967,7 +13967,7 @@
  "VK2mdAT_FYs": {
   "mined": "2026-12-29",
   "maker": "B",
-  "note": "B 29 Dec: fresh fal transcript (Darija mostly OK 0-514, garbled/looped 514-575 and 700-730). Narrator (Ayoub, named at 0 and 6 s) - mom died, dad sick, 2 sisters; quits school at 14, flour warehouse job; boss's son (Bilal, named 92 s) has a big bike; saves for years; works in Bilal's moto-accessories shop under Ibrahim (named 372 s); buys the bike, opens his own shop at 19. Wholesome success story, no family/house woman secret (ws <=1). First clip (Oct) location unknown: assume first 90 s. Left: 254-277 dad's answer (reveal of m1, wholesome), 356-448 shop work/Ibrahim's kindness (weak), 494-600 advice + shop (garbled), 600+ outro/take.",
+  "note": "B 29 Dec: fresh fal transcript (Darija mostly OK 0-514, garbled/looped 514-575 and 700-730). Narrator (Ayoub, named at 0 and 6 s) - mom died, dad sick, 2 sisters; quits school at 14, flour warehouse job; boss's son (Bilal, named 92 s) has a big bike; saves for years; works in Bilal's moto-accessories shop under Ibrahim (named 372 s); buys the bike, opens his own shop at 19. Wholesome success story, no family/house woman secret (ws <=1). First clip (Oct) location unknown: assume first 90 s. Left: 254-277 dad's answer (reveal of m1, wholesome), 356-448 shop work/Ibrahim's kindness (weak), 494-600 advice + shop (garbled), 600+ outro/take. | B 31 Dec: fresh fal transcript job 1798737517_2814128410 (segment timings OK 0-500, MSA garble 97-133 + 278-305 + 488+, zero-length/looped 514+). Made m4 (347.95-395.27), m5 (421.73-449.44), m6_f (140.05-184.47). Left: 86-137 Bilal intro + Hilal MSA aside, 254-277 dad's answer (= m1 reveal), 395-421 Hilal take on bosses, 500+ garbled/outro. Mined out.",
   "moments": [
    {
     "k": 1,
@@ -14001,10 +14001,44 @@
     "status": "queued",
     "date": "2026-12-29",
     "file": "1798508561_story_s10_VK2mdAT_FYs_m3_f.mp4"
+   },
+   {
+    "k": 4,
+    "start": 347.95,
+    "end": 395.27,
+    "type": "twist",
+    "score": 11,
+    "hook": "شنو عطاني مول المحل فأول شهر؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798738217_story_s11_VK2mdAT_FYs_m4.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 5,
+    "start": 421.73,
+    "end": 449.44,
+    "type": "twist",
+    "score": 10,
+    "hook": "شنو حققت فعام وشهرين؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798738325_story_s10_VK2mdAT_FYs_m5.mp4",
+    "maker": "B"
+   },
+   {
+    "k": 6,
+    "start": 140.05,
+    "end": 184.47,
+    "type": "twist",
+    "score": 12,
+    "hook": "علاش تعلقت بموطور ولد الباطرون؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798738471_story_s12_VK2mdAT_FYs_m6_f.mp4",
+    "maker": "B"
    }
-  ],
-  "reserved": "2026-12-31T17:17:10Z",
-  "reserved_by": "B"
+  ]
  },
  "h-OoQuZeVtg": {
   "maker": "A",

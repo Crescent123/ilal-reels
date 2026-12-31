@@ -25458,5 +25458,134 @@
   "music": "music/suspense_4.mp3",
   "note": "A 31 Dec: lab _f clip; reused this story's OpenAI image set (one set per story) instead of fal; inmate named Driss only at 839-847 (before the cut).",
   "made": "2026-12-31T16:06:38Z"
+ },
+ "1798738217_story_s11_VK2mdAT_FYs_m4.mp4": {
+  "story": "VK2mdAT_FYs",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "made": "2026-12-31T17:37:02Z",
+  "moment": 4,
+  "img": "openai",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.32,
+  "ws": 3,
+  "ws_why": "+2 winner story (89K), +1 question title about what the shop owner did; no woman",
+  "title": "شنو عطاني مول المحل فأول شهر؟",
+  "pieces": [
+   [
+    347.95,
+    395.27
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "note": "B 31 Dec: winner story re-mined (fresh fal transcript job 1798737517_2814128410, segment timings, cut on energy pauses): salary/hours, new shop, kind owner (named at ~22 s), first month 3500 incl. 500 for the family; ends as he learns the boss's son explained his situation. Starts after m2's end (347.88). OpenAI images job 1798737756_52934078."
+ },
+ "1798738325_story_s10_VK2mdAT_FYs_m5.mp4": {
+  "story": "VK2mdAT_FYs",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "made": "2026-12-31T17:37:02Z",
+  "moment": 5,
+  "img": "openai",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.71,
+  "ws": 2,
+  "ws_why": "+2 winner story, question title; owner explains the raise (never money missing), a year and two months learning; ends on 'but the most important that year' before the 6M savings (m3)",
+  "title": "شنو حققت فعام وشهرين؟",
+  "pieces": [
+   [
+    421.73,
+    449.44
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "B 31 Dec: same image set as m4."
+ },
+ "1798738471_story_s12_VK2mdAT_FYs_m6_f.mp4": {
+  "story": "VK2mdAT_FYs",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "made": "2026-12-31T17:37:02Z",
+  "moment": 6,
+  "img": "fal",
+  "test": "H17",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 44.42,
+  "ws": 3,
+  "ws_why": "+2 winner story, +1 question title about the boss's son's bike; lunch breaks asking him about his big bike, 'little brother', left school, finds the bike passion; no woman",
+  "title": "علاش تعلقت بموطور ولد الباطرون؟",
+  "pieces": [
+   [
+    140.05,
+    184.47
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "B 31 Dec: lab _f clip, fal images job 1798737776_2075025702 (c6 had text in image -> reused c5). Boss's son named only at 90.9 (before the cut)."
  }
 }
