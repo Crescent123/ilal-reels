@@ -14664,6 +14664,63 @@
   ]
  },
  "7x1ezRAbrGo": {
-  "reserved": "2026-12-31T01:25:20Z"
+  "reserved": "2026-12-31T01:25:20Z",
+  "mined": "2026-12-31",
+  "note": "B 31 Dec: fal transcript (job 1798680400_2739310996) heavily MSA-garbled, zero-length timings 296-460 and 730-830, loops 931-960. Anas (27, El Jadida) visits friend Youssef in Ouarzazate, dates Meriem (Youssef's girl's friend); her ex Lokman 'Lobia' threatens him; three guys stop him at night ('are you Anas?') and beat him (826-866); later a car runs him over after a date (1147-1172). Earlier clip 727.30-761.95 (Nov).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 727.3,
+    "end": 761.95,
+    "type": "conflict",
+    "score": 7,
+    "hook": "(Nov first clip)",
+    "status": "queued",
+    "date": "2026-11-10",
+    "file": "1794338657_story_s7_7x1ezRAbrGo.mp4"
+   },
+   {
+    "k": 2,
+    "start": 826.99,
+    "end": 852.25,
+    "type": "twist",
+    "score": 10,
+    "hook": "علاش تلاتة سولوني على سميتي؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 703.17,
+    "end": 730.95,
+    "type": "twist",
+    "score": 6,
+    "hook": "علاش فارقات مريم مول الطوموبيل؟",
+    "status": "skip",
+    "why": "name (Meriem) in first 8 s, girlfriend actor, overlaps first clip"
+   },
+   {
+    "k": 4,
+    "start": 1102.91,
+    "end": 1150.41,
+    "type": "conflict",
+    "score": 5,
+    "hook": "علاش ما بغاتنيش نمشي؟",
+    "status": "skip",
+    "why": "girlfriend is the actor (c0)"
+   },
+   {
+    "k": 5,
+    "start": 1146.99,
+    "end": 1172.57,
+    "type": "twist",
+    "score": 4,
+    "hook": "شكون ضربني بالطوموبيل؟",
+    "status": "skip",
+    "why": "violent, reveal inside, garbled"
+   }
+  ]
+ },
+ "zxUYNHqFA3U": {
+  "reserved": "2026-12-31T01:31:05Z"
  }
 }
