@@ -25630,5 +25630,48 @@
   "music": "music/suspense_4.mp3",
   "handle": "@_ilal_",
   "note": "A 31 Dec: unmined story (first clip skipped as weak hook in Nov). Third-person story of a village Amazigh boy working in a Casablanca grocery: good marks, discrimination by the boss family, sleeps in the shop, daughter calls him shleuh laughing, boss wants to bind him to the shop. No names in clip. OpenAI images job 1798746483_1861423510."
+ },
+ "1798747265_story_s11_TOJNMcqm5sE_m2.mp4": {
+  "story": "TOJNMcqm5sE",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "made": "2026-12-31T20:02:33Z",
+  "moment": 2,
+  "img": "openai",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 2,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 11,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.22,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 asks motive (علاش); teacher, no woman",
+  "title": "علاش كيتمسخر عليه أستاذ الفيزيك؟",
+  "pieces": [
+   [
+    655.83,
+    682.77
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "handle": "@_ilal_",
+  "note": "A 31 Dec: physics teacher mocks the short boy who cannot reach the top of the board, students laugh, depression, he hates the subject. Same OpenAI image set as m1."
  }
 }
