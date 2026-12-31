@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 31 Dec 2026 (loop)
+- FOLLOW SLIDE + OPENAI on @_ilal_ WORKS: 29 Dec at 24 h median 8.9K (was ~2.5K), fi0YVLQDFqM m8 119K, VK2mdAT_FYs m1 89K,
+  h-OoQuZeVtg m3 19K, rO5a-bkixf0 m12 13K. Followers turned: main 379,921 (+142 on 30 Dec) after −111…−210/day.
+  (Caveat: strong stories too — fi0YVLQDFqM was lab-approved, VK2mdAT_FYs fresh. Keep watching.)
+- Lab 29 Dec: VK2mdAT_FYs m3_f 83K, fi0YVLQDFqM m9_f 65K (fal images) → both APPROVED. Lab followers 66,961 (+244).
+- 30 Dec @_ilal_ at 3 h: median 2.5K, nrVKL_UkW4w m8 10.4K. 30 Dec: @_ilal_ 9/9, lab 5.
+
 ## 30 Dec 2026 (loop)
 - 29 Dec = first full day of follow slide + OpenAI images on @_ilal_: at 3 h median 4.5K (vs ~1.5–1.8K at 3 h before),
   VK2mdAT_FYs m1 40.5K, fi0YVLQDFqM m8 29.2K, h-OoQuZeVtg m3 11.7K, rO5a-bkixf0 m12 9.7K; skip 20–26% (was 35–40%).
