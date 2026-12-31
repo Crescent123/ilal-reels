@@ -14871,6 +14871,57 @@
  },
  "TOJNMcqm5sE": {
   "reserved": "2026-12-31T19:42:22Z",
-  "maker": "A"
+  "maker": "A",
+  "mined": "2026-12-31",
+  "note": "A 31 Dec: fal transcript job 1798746223_2316117718 (segment timings only; MSA garble 255-275, 380-480, 590-640, 720-830 incl. loops 722-742/783-789; 1225+ outro/plug). Narrator lives abroad but tells the story of a man he met on a plane: Amazigh village boy, works summers in a Casablanca grocery (boss = mom's uncle), discrimination by the boss's family, daughter calls him shleuh, new young boss, studies + works, physics teacher mocks his height, bac -> biology -> med school in France, business. 184-239 = narrator's own childhood souk job leading into an assault attempt at 239-253 (dark, skip). No family-woman secret (ws 2-4). OpenAI images job 1798746483_1861423510, fal job 1798746503_86527700.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 489.7,
+    "end": 538.03,
+    "type": "conflict",
+    "score": 10,
+    "hook": "علاش بنت الباطرون كتضحك عليه؟",
+    "status": "todo"
+   },
+   {
+    "k": 2,
+    "start": 655.83,
+    "end": 682.77,
+    "type": "conflict",
+    "score": 11,
+    "hook": "علاش كيتمسخر عليه أستاذ الفيزيك؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 553.24,
+    "end": 599.33,
+    "type": "twist",
+    "score": 13,
+    "hook": "علاش سكن مع الباطرون الجديد؟",
+    "status": "todo"
+   },
+   {
+    "k": 4,
+    "start": 184.08,
+    "end": 236.77,
+    "type": "twist",
+    "score": 4,
+    "hook": null,
+    "status": "skip",
+    "note": "souk corn job, leads into a sexual assault attempt (239-253) - dark, never cut"
+   },
+   {
+    "k": 5,
+    "start": 1059.79,
+    "end": 1083.76,
+    "type": "take",
+    "score": 6,
+    "hook": "شنو قالت ليه بنت الباطرون دابا؟",
+    "status": "todo",
+    "note": "the boss's daughter still calls him shleuh, now with poison; needs m1 context - weak"
+   }
+  ]
  }
 }
