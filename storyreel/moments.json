@@ -14665,7 +14665,6 @@
   ]
  },
  "7x1ezRAbrGo": {
-  "reserved": "2026-12-31T01:25:20Z",
   "mined": "2026-12-31",
   "note": "B 31 Dec: fal transcript (job 1798680400_2739310996) heavily MSA-garbled, zero-length timings 296-460 and 730-830, loops 931-960. Anas (27, El Jadida) visits friend Youssef in Ouarzazate, dates Meriem (Youssef's girl's friend); her ex Lokman 'Lobia' threatens him; three guys stop him at night ('are you Anas?') and beat him (826-866); later a car runs him over after a date (1147-1172). Earlier clip 727.30-761.95 (Nov).",
   "moments": [
@@ -14687,7 +14686,9 @@
     "type": "twist",
     "score": 10,
     "hook": "علاش تلاتة سولوني على سميتي؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798681139_story_s7_7x1ezRAbrGo_m2.mp4"
    },
    {
     "k": 3,

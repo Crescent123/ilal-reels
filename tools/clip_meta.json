@@ -25110,5 +25110,48 @@
   "music": "music/suspense_3.mp3",
   "note": "B 31 Dec: lab _f clip, fal images (one regenerated: stray figure), fal transcript MSA-garbled (job 1798680038_625723490); girlfriend not on screen/actor, the actor is her friend",
   "made": "2026-12-31T01:37:58Z"
+ },
+ "1798681139_story_s7_7x1ezRAbrGo_m2.mp4": {
+  "story": "7x1ezRAbrGo",
+  "moment": 2,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.51,
+  "ws": 1,
+  "ws_why": "+1 question title; three strangers stop the narrator at night in Ouarzazate (before the beating), no woman",
+  "title": "علاش تلاتة سولوني على سميتي؟",
+  "pieces": [
+   [
+    826.99,
+    852.25
+   ]
+  ],
+  "music": "music/suspense_4.mp3",
+  "note": "B 31 Dec: stock empty, Drive fully used; fal transcript MSA-garbled (job 1798680400_2739310996). Narrator's name (Anas) is spoken at ~21 s, not in the first 8 s. Ends before the beating.",
+  "made": "2026-12-31T01:40:04Z"
  }
 }
