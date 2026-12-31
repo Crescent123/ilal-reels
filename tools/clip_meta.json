@@ -25200,5 +25200,48 @@
   "music": "music/suspense_1.mp3",
   "note": "B 31 Dec: childhood passage of an unmined story (comic: stone hits a neighbour kid, his mother keeps complaining, dad beats the narrator in front of her); fal transcript job 1798680687_178857767; no names in the clip",
   "made": "2026-12-31T01:43:00Z"
+ },
+ "1798689923_story_s8_Y8zRgxouPWo_m8.mp4": {
+  "story": "Y8zRgxouPWo",
+  "moment": 8,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.84,
+  "ws": 1,
+  "ws_why": "+1 question title; friend pitches robbing the village shop, narrator hesitant but involved, no woman",
+  "title": "شنو البلان لي جاب صاحبي؟",
+  "pieces": [
+   [
+    880.88,
+    926.3
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "note": "A 31 Dec: stock empty, Drive fully used (cLK_vTbIkYM + WyA2pcLSG-c tried and closed); new passage of Y8zRgxouPWo, cut points from audio pauses (fal timings fake here); reused OpenAI set of 30 Dec + 8 new images (ai job 1798689466_2853020467).",
+  "made": "2026-12-31T04:06:30Z"
  }
 }
