@@ -24981,5 +24981,48 @@
   "made": "2026-12-31T00:01:32Z",
   "note": "A 30 Dec: stock empty, Drive fully used; lab-grade clips from an unmined story (fal transcript job 1798674413_37244643; timings broken after ~1128 s). One OpenAI image set for all 3 clips.",
   "handle": "@_ilal_"
+ },
+ "1798675293_story_s6_Y8zRgxouPWo_m2.mp4": {
+  "story": "Y8zRgxouPWo",
+  "moment": 2,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 6,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.97,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator and two friends rob the village shop (narrator involved), no woman",
+  "title": "شنو الخدمة لي عطاوني صحابي؟",
+  "pieces": [
+   [
+    926.73,
+    952.52
+   ]
+  ],
+  "music": "music/suspense_1.mp3",
+  "made": "2026-12-31T00:02:23Z",
+  "note": "A 30 Dec: stock empty, Drive fully used; lab-grade clips from an unmined story (fal transcript job 1798674413_37244643; timings broken after ~1128 s). One OpenAI image set for all 3 clips.",
+  "handle": "@_ilal_"
  }
 }
