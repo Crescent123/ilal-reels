@@ -14617,7 +14617,6 @@
   ]
  },
  "rdn69EYblpc": {
-  "reserved": "2026-12-31T01:19:11Z",
   "mined": "2026-12-31",
   "note": "B 31 Dec: fal transcript (job 1798680038_625723490) Darija heavily mixed with MSA paraphrase, loops 687-715, zero-length timings 770-803, no word timings. Narrator (Rabat, 33) dates coworker Khadija (named 149+), her friend Amal (named 559+) secretly follows/messages him (344-392), he leaves Khadija and marries Amal; Khadija later breaks into their flat and attacks Amal with broken glass (823-860, violent), jailed. Earlier clip 540.85-579.52 (Nov).",
   "moments": [
@@ -14639,7 +14638,9 @@
     "type": "secret",
     "score": 9,
     "hook": "علاش صيفطات ليا صاحبة صاحبتي ميساج؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798681016_story_s10_rdn69EYblpc_m2_f.mp4"
    },
    {
     "k": 3,
