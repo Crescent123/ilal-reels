@@ -14723,6 +14723,31 @@
   ]
  },
  "zxUYNHqFA3U": {
-  "reserved": "2026-12-31T01:31:05Z"
+  "mined": "2026-12-31",
+  "note": "B 31 Dec: fal transcript (job 1798680687_178857767) MSA-mixed, real timings 0-300, zero-length timings in parts after ~300. Narrator (Rabat, 27, from Sidi Slimane) scams his employee friends Fouad and Yasser (named 234+) with a fake trading investment (his own wrongdoing, T2 0). Childhood passage 148-202: he hits a neighbourhood kid with a stone, the kid's mother keeps dragging her son to his parents and he gets beaten in front of her. Earlier clip 824.02-871.20 (Nov). Rest not mined: scam plot = narrator's own wrongdoing.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 824.02,
+    "end": 871.2,
+    "type": "twist",
+    "score": 7,
+    "hook": "(Nov first clip)",
+    "status": "queued",
+    "date": "2026-11-11",
+    "file": "1794439432_story_s7_zxUYNHqFA3U.mp4"
+   },
+   {
+    "k": 2,
+    "start": 148.22,
+    "end": 201.8,
+    "type": "conflict",
+    "score": 13,
+    "hook": "علاش مو الدري ديما كتجي لدارنا؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798681313_story_s13_zxUYNHqFA3U_m2.mp4"
+   }
+  ]
  }
 }
