@@ -25372,5 +25372,48 @@
   "music": "music/suspense_2.mp3",
   "note": "A 31 Dec: Drive fully used, unmined story; fal transcript job 1798732304_3035015081, cut by audio pauses; friend named only at 130 s (outside the clip); one OpenAI image set for 3 clips (job 1798732570_110136671).",
   "made": "2026-12-31T16:02:12Z"
+ },
+ "1798733095_story_s9_hw4EWQTybEE_m2.mp4": {
+  "story": "hw4EWQTybEE",
+  "moment": 2,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 2,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 51.07,
+  "ws": 0,
+  "ws_why": "+1 question title, +1 secret (dad hides something for his release), -2 wholesome family secret; no woman",
+  "title": "شنو دار بابا نهار خرجت من الحبس؟",
+  "pieces": [
+   [
+    947.4,
+    998.2
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "A 31 Dec: release from prison, family waiting, dad hugs him; ends right before dad gives him the shop. Cut by audio pauses.",
+  "made": "2026-12-31T16:04:55Z"
  }
 }
