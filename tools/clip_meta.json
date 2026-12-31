@@ -25329,5 +25329,48 @@
   "music": "music/suspense_3.mp3",
   "note": "A 31 Dec: lab _f clip; reused this story's OpenAI image set (one set per story) instead of fal; covers old todo m5 (now skip).",
   "made": "2026-12-31T04:09:19Z"
+ },
+ "": {
+  "story": "hw4EWQTybEE",
+  "moment": 1,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 0,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 24.7,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 secret moment; a friend who vanished comes back flashing money and a new job (ends before he says hashish), no woman",
+  "title": "شنو الخدمة الجديدة ديال صاحبي؟",
+  "pieces": [
+   [
+    145.3,
+    169.74
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "A 31 Dec: Drive fully used, unmined story; fal transcript job 1798732304_3035015081, cut by audio pauses; friend named only at 130 s (outside the clip); one OpenAI image set for 3 clips (job 1798732570_110136671).",
+  "made": "2026-12-31T16:02:12Z"
  }
 }
