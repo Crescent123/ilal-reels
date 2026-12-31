@@ -14617,6 +14617,53 @@
   ]
  },
  "rdn69EYblpc": {
-  "reserved": "2026-12-31T01:19:11Z"
+  "reserved": "2026-12-31T01:19:11Z",
+  "mined": "2026-12-31",
+  "note": "B 31 Dec: fal transcript (job 1798680038_625723490) Darija heavily mixed with MSA paraphrase, loops 687-715, zero-length timings 770-803, no word timings. Narrator (Rabat, 33) dates coworker Khadija (named 149+), her friend Amal (named 559+) secretly follows/messages him (344-392), he leaves Khadija and marries Amal; Khadija later breaks into their flat and attacks Amal with broken glass (823-860, violent), jailed. Earlier clip 540.85-579.52 (Nov).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 540.85,
+    "end": 579.52,
+    "type": "secret",
+    "score": 7,
+    "hook": "(Nov first clip)",
+    "status": "queued",
+    "date": "2026-11-10",
+    "file": "1794331291_story_s7_rdn69EYblpc.mp4"
+   },
+   {
+    "k": 2,
+    "start": 361.83,
+    "end": 388.39,
+    "type": "secret",
+    "score": 9,
+    "hook": "علاش صيفطات ليا صاحبة صاحبتي ميساج؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 826.5,
+    "end": 860.2,
+    "type": "conflict",
+    "score": 5,
+    "hook": "شكون دخلات لدارنا وضربات مراتي؟",
+    "status": "skip",
+    "why": "violent (broken-glass attack), wife victim; Khadija named at 826"
+   },
+   {
+    "k": 4,
+    "start": 252.16,
+    "end": 280.55,
+    "type": "twist",
+    "score": 5,
+    "hook": "شكون هاد البنت لي سلمات عليا؟",
+    "status": "skip",
+    "why": "girlfriend present, garbled, no act"
+   }
+  ]
+ },
+ "7x1ezRAbrGo": {
+  "reserved": "2026-12-31T01:25:20Z"
  }
 }
