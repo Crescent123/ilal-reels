@@ -25243,5 +25243,48 @@
   "music": "music/suspense_1.mp3",
   "note": "A 31 Dec: stock empty, Drive fully used (cLK_vTbIkYM + WyA2pcLSG-c tried and closed); new passage of Y8zRgxouPWo, cut points from audio pauses (fal timings fake here); reused OpenAI set of 30 Dec + 8 new images (ai job 1798689466_2853020467).",
   "made": "2026-12-31T04:06:30Z"
+ },
+ "1798689997_story_s9_Y8zRgxouPWo_m4.mp4": {
+  "story": "Y8zRgxouPWo",
+  "moment": 4,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 24.79,
+  "ws": 1,
+  "ws_why": "+1 question title; an 18-year-old drunk street thug comes to the food cart every night for free food, no woman",
+  "title": "علاش كيجينا الشمكار كل ليلة؟",
+  "pieces": [
+   [
+    333.38,
+    357.75
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "note": "A 31 Dec: cut by audio pauses (fal timings zero-length here); one image set per story.",
+  "made": "2026-12-31T04:07:40Z"
  }
 }
