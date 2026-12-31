@@ -11114,6 +11114,17 @@
     "score": 0,
     "status": "skip",
     "why": "mom shouts a name (~434 s) inside the first 8 s"
+   },
+   {
+    "k": 12,
+    "start": 1001.95,
+    "end": 1047.42,
+    "type": "conflict",
+    "score": 10,
+    "hook": "شنو سولني الحارس فالحبس؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798761263_story_s10_9QOaoZnK2HY_m12.mp4"
    }
   ],
   "reserved": "2026-12-31T23:42:06Z"
