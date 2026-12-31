@@ -25673,5 +25673,48 @@
   "music": "music/suspense_1.mp3",
   "handle": "@_ilal_",
   "note": "A 31 Dec: physics teacher mocks the short boy who cannot reach the top of the board, students laugh, depression, he hates the subject. Same OpenAI image set as m1."
+ },
+ "1798747388_story_s13_TOJNMcqm5sE_m3_f.mp4": {
+  "story": "TOJNMcqm5sE",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "made": "2026-12-31T20:06:41Z",
+  "moment": 3,
+  "img": "fal",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 13,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.39,
+  "ws": 2,
+  "ws_why": "+1 question title, +1 asks motive (علاش); new boss, no woman",
+  "title": "علاش سكن مع الباطرون الجديد؟",
+  "pieces": [
+   [
+    553.24,
+    599.33
+   ]
+  ],
+  "music": "music/suspense_2.mp3",
+  "test": "H17",
+  "note": "A 31 Dec: lab _f clip, fal images job 1798746503_86527700 (c3 shows the boy twice - minor). 16-year-old good at trade, young new boss, they share a room, no boarding place back home, idea to study in town and work for him; ends on the paperwork obstacles."
  }
 }

@@ -14870,7 +14870,6 @@
   ]
  },
  "TOJNMcqm5sE": {
-  "reserved": "2026-12-31T19:42:22Z",
   "maker": "A",
   "mined": "2026-12-31",
   "note": "A 31 Dec: fal transcript job 1798746223_2316117718 (segment timings only; MSA garble 255-275, 380-480, 590-640, 720-830 incl. loops 722-742/783-789; 1225+ outro/plug). Narrator lives abroad but tells the story of a man he met on a plane: Amazigh village boy, works summers in a Casablanca grocery (boss = mom's uncle), discrimination by the boss's family, daughter calls him shleuh, new young boss, studies + works, physics teacher mocks his height, bac -> biology -> med school in France, business. 184-239 = narrator's own childhood souk job leading into an assault attempt at 239-253 (dark, skip). No family-woman secret (ws 2-4). OpenAI images job 1798746483_1861423510, fal job 1798746503_86527700.",
@@ -14904,7 +14903,9 @@
     "type": "twist",
     "score": 13,
     "hook": "علاش سكن مع الباطرون الجديد؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798747388_story_s13_TOJNMcqm5sE_m3_f.mp4"
    },
    {
     "k": 4,
