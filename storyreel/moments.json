@@ -14549,7 +14549,7 @@
  },
  "Y8zRgxouPWo": {
   "mined": "2026-12-30",
-  "note": "maker A 30 Dec: narrator (named Said at 20 s) and his friend Ayoub (named throughout) run a kefta sandwich cart in a rough douar; a teen thug harasses them, a knife fight with the father (425-500, violent); cart moved; friend Achraf (named 776+) proposes robbing the village's biggest shop while the owner travels for Mawlid (847-960); narrator is lookout in the freezing night (1019-1068); Achraf keeps the money (1096-1128). fal transcript mostly MSA paraphrase, garbled loops at 133-168, 528, 711, 846; timings zero-length 300-845 and broken after 1128. Narrator commits the crime himself (T2 0), no woman (ws ~1). No earlier clip.",
+  "note": "maker A 30 Dec: narrator (named Said at 20 s) and his friend Ayoub (named throughout) run a kefta sandwich cart in a rough douar; a teen thug harasses them, a knife fight with the father (425-500, violent); cart moved; friend Achraf (named 776+) proposes robbing the village's biggest shop while the owner travels for Mawlid (847-960); narrator is lookout in the freezing night (1019-1068); Achraf keeps the money (1096-1128). fal transcript mostly MSA paraphrase, garbled loops at 133-168, 528, 711, 846; timings zero-length 300-845 and broken after 1128. Narrator commits the crime himself (T2 0), no woman (ws ~1). No earlier clip. | A 31 Dec: re-read 840-930 and 1066-1128: added m7 (1067.76-1117.18, after the robbery: counting the money, Achraf wants to keep it) and m8 (880.67-926.7, planning the robbery); m5 now inside m7 (skip).",
   "moments": [
    {
     "k": 1,
@@ -14601,8 +14601,8 @@
     "type": "twist",
     "score": 5,
     "hook": "علاش بغا صاحبي يخلي الفلوس عندو؟",
-    "status": "todo",
-    "note": "20.1 s, 'he' unexplained; Achraf named at 1102-1103 just before"
+    "status": "skip",
+    "note": "20.1 s, 'he' unexplained; Achraf named at 1102-1103 just before | A 31 Dec: covered by m7"
    },
    {
     "k": 6,
@@ -14613,8 +14613,27 @@
     "hook": "",
     "status": "skip",
     "note": "knife fight with the father: violence"
+   },
+   {
+    "k": 7,
+    "start": 1067.76,
+    "end": 1117.18,
+    "type": "twist",
+    "score": 8,
+    "hook": "علاش بغا صاحبي يخبي الفلوس عندو؟",
+    "status": "todo"
+   },
+   {
+    "k": 8,
+    "start": 880.67,
+    "end": 926.73,
+    "type": "hook",
+    "score": 7,
+    "hook": "شنو البلان لي جاب صاحبي؟",
+    "status": "todo"
    }
-  ]
+  ],
+  "reserved": "2026-12-31T03:55:52Z"
  },
  "rdn69EYblpc": {
   "mined": "2026-12-31",
@@ -14756,7 +14775,8 @@
   "note": "A 31 Dec: fal transcript (ai job 1798688742_836215975) partly MSA-garbled with loops 610-655 and zero-length timings from 655 s; 0-650 = Oujda narrator (named at 28 s) backstory, mom dies (heavy), security job, SMM follower-selling business; the 30M scam and the girl (girlfriend, c0) come after 960 s where timings are broken. No family/house woman, nothing usable. Closed. Reuse tr: ai-out/1798688742_836215975."
  },
  "WyA2pcLSG-c": {
-  "reserved": "2026-12-31T03:51:04Z",
-  "maker": "A"
+  "mined": "2026-12-31",
+  "maker": "A",
+  "note": "A 31 Dec: file is only 7.6 min (part 1: childhood with neighbour Youssef, pool, first phone, trip to the sea with Youssef's brother Amine); names Yassine/Youssef/Amine in nearly every passage, fal timings zero-length from 262 s, no woman; drowning not in this file (heavy anyway). No usable moment. Closed. Reuse tr: ai-out/1798689151_675119224."
  }
 }
