@@ -25759,5 +25759,48 @@
   "music": "music/suspense_3.mp3",
   "note": "B 31 Dec: re-transcribed (fal job 1798751961_493626567; segment starts ~1.3 s early here, cut on energy pauses). Asks the chief for a psychiatrist, fears for his mind, chief nods silently, the dentist is shocked; ends before she drags him to the office (= m15). Starts right after m11 (1562.7-1590.1). OpenAI images job 1798752251_2411231119.",
   "made": "2026-12-31T21:31:43Z"
+ },
+ "1798752712_story_s10_J5JLjLFhhdU_m15.mp4": {
+  "story": "J5JLjLFhhdU",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "moment": 15,
+  "img": "openai",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 0,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.97,
+  "ws": 4,
+  "ws_why": "+2 winner story, +1 question title about what the dentist did, +1 asks her motive (علاش); caring act by a staff woman, not family/suspicious",
+  "title": "علاش جراتني الطبيبة للبيرو؟",
+  "pieces": [
+   [
+    1619.3,
+    1666.27
+   ]
+  ],
+  "music": "music/suspense_4.mp3",
+  "note": "B 31 Dec: right after m14: the dentist drags him to her office, he tells her everything, painkillers + sleeping pills, cries silently in the cell corner, hard nights, appeal, fears his father dies while he is inside, trial morning; ends as he stands before the judge (m3_f = his speech, 1667.08). OpenAI images job 1798752251_2411231119 (shares the m14 set).",
+  "made": "2026-12-31T21:33:01Z"
  }
 }
