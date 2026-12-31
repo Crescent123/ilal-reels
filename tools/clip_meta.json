@@ -25286,5 +25286,48 @@
   "music": "music/suspense_2.mp3",
   "note": "A 31 Dec: cut by audio pauses (fal timings zero-length here); one image set per story.",
   "made": "2026-12-31T04:07:40Z"
+ },
+ "1798690078_story_s7_Y8zRgxouPWo_m7_f.mp4": {
+  "story": "Y8zRgxouPWo",
+  "moment": 7,
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "img": "openai",
+  "cta": "follow",
+  "test": "H17",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.13,
+  "ws": 1,
+  "ws_why": "+1 question title; after the robbery the friend wants to keep all the money, narrator involved, no woman",
+  "title": "علاش بغا صاحبي يخلي الفلوس عندو؟",
+  "pieces": [
+   [
+    1073.96,
+    1119.7
+   ]
+  ],
+  "music": "music/suspense_3.mp3",
+  "note": "A 31 Dec: lab _f clip; reused this story's OpenAI image set (one set per story) instead of fal; covers old todo m5 (now skip).",
+  "made": "2026-12-31T04:09:19Z"
  }
 }

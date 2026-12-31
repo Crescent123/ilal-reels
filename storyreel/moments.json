@@ -14623,7 +14623,9 @@
     "type": "twist",
     "score": 8,
     "hook": "علاش بغا صاحبي يخبي الفلوس عندو؟",
-    "status": "todo"
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798690078_story_s7_Y8zRgxouPWo_m7_f.mp4"
    },
    {
     "k": 8,
@@ -14636,8 +14638,7 @@
     "date": "2026-12-31",
     "file": "1798689923_story_s8_Y8zRgxouPWo_m8.mp4"
    }
-  ],
-  "reserved": "2026-12-31T03:55:52Z"
+  ]
  },
  "rdn69EYblpc": {
   "mined": "2026-12-31",
