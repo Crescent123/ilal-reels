@@ -25969,5 +25969,46 @@
   "note": "A 1 Jan: lab _f clip: cell 4 holds rape/assault/theft inmates, daily fights over food, old ruined cell, 45+ prisoners; he takes his mattress into the cursed room (cliffhanger). fal images job 1798760859_115512440. Left in story: 0-229 intro, 314-424 + 521-559 Hilal talk, 684-727, 855-1001 strip search/arrival (name Nabil 929, Zouhair 970), 1049-1079 advice, 1161-1240 cell life (names Zouhair), 1244-1300 dishes in toilet (gross, = part 2 opening), 1300+ outro. Nearly mined out.",
   "made": "2026-12-31T23:57:43Z",
   "test": "H17"
+ },
+ "1798766947_story_s14_RQv7S4uwqJU_m1.mp4": {
+  "story": "RQv7S4uwqJU",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 1,
+  "img": "openai",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 14,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 45.54,
+  "ws": 2,
+  "ws_why": "+1 question title +1 'علاش' motive; no woman of the house acts (older half-brother in Europe plans a paper marriage with an older lady, mom must not know)",
+  "title": "علاش بغا خويا نتزوج بمرا كبيرة؟",
+  "pieces": [
+   [
+    188.9,
+    234.44
+   ]
+  ],
+  "note": "B 1 Jan: brother sees a lady, proposes a white marriage for papers, she is older, he pays; problem: mom won't accept (16 s), marriage sacred/shame, 'I'll do it secretly and tell my mom...' (cliffhanger). Images openai job 1798766520_272578988.",
+  "made": "2027-01-01T01:29:50Z"
  }
 }

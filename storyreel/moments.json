@@ -15000,6 +15000,21 @@
  },
  "RQv7S4uwqJU": {
   "reserved": "2027-01-01T01:15:59Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2026-12-31",
+  "note": "B 1 Jan: fal transcript job 1798766242_124628868 (segment timings OK 0-234; zero-length/shifted 234-510, loops 701-725). Narrator named Salah at 2, 52, 179, 457, 948 s. 0-52 Hilal-style intro on goals; 52-118 fatherless childhood, bac, barber (name 52); 118-165 barbershop at 32, girls, marriage a failed project, mom (m3); 165-234 brother in Europe + paper marriage plan with an older lady, secret from mom (m2, m1); 267-420 agreement, he admits drugs/alcohol, FB girlfriend (gf actor, c0); 419-545 paper wife visits, Marrakech, drinking + sexual (skip); 570-700 girlfriend asks 'are you married?', friend told her (gf actor, c0); 700-900 Hilal talk, controlling gf; 900+ Europe (abroad). Left: nothing usable.",
+  "moments": [
+   {
+    "k": 1,
+    "start": 188.9,
+    "end": 234.44,
+    "type": "secret",
+    "score": 14,
+    "hook": "علاش بغا خويا نتزوج بمرا كبيرة؟",
+    "status": "queued",
+    "date": "2026-12-31",
+    "file": "1798766947_story_s14_RQv7S4uwqJU_m1.mp4"
+   }
+  ]
  }
 }
