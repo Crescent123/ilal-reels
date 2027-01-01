@@ -26175,5 +26175,47 @@
   ],
   "note": "A 1 Jan: @_ilal_: feels small/humiliated, keeps it to himself, few friends, a guy from the derb invites him to a party this week, 'ok I'm coming' (leads into the Nov party-chair clip, not shown). Images openai job 1798818809_2851823817 (n9-n12 + n6 reused).",
   "made": "2027-01-01T16:01:29Z"
+ },
+ "1798819700_story_s10_kSOJ7Q3zfXk_m8_f.mp4": {
+  "story": "kSOJ7Q3zfXk",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "moment": 8,
+  "img": "fal",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 24.4,
+  "ws": 7,
+  "ws_why": "+1 secret +2 aimed at him +2 winner list (lab approved) +1 question +1 'علاش'; married client, not family",
+  "title": "علاش بغات الزبونة نمرتي الثانية؟",
+  "pieces": [
+   [
+    426.8,
+    451.19
+   ]
+  ],
+  "note": "A 1 Jan: lab _f: the married client asks for his second number, prefers Instagram to WhatsApp, messages (name Mourad at ~11.6 s, not first 8 s); Whisper garbled here, captions kept general. fal images job 1798819525_114465693 (k3 doubled character and k4 missing: not used; k1 reused).",
+  "made": "2027-01-01T16:09:38Z",
+  "test": "H17"
  }
 }
