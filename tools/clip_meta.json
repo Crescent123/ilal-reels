@@ -26217,5 +26217,47 @@
   "note": "A 1 Jan: lab _f: the married client asks for his second number, prefers Instagram to WhatsApp, messages (name Mourad at ~11.6 s, not first 8 s); Whisper garbled here, captions kept general. fal images job 1798819525_114465693 (k3 doubled character and k4 missing: not used; k1 reused).",
   "made": "2027-01-01T16:09:38Z",
   "test": "H17"
+ },
+ "1798839186_story_s12_hNC_Pp6LMS0_m1_f.mp4": {
+  "story": "hNC_Pp6LMS0",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 1,
+  "img": "fal",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 2,
+   "H1": 2,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 47.9,
+  "ws": 1,
+  "ws_why": "+1 question title; police/narrator story, no family/house woman (pool exhausted: every Drive story already mined)",
+  "title": "علاش وقفني البوليسي بالشورط؟",
+  "pieces": [
+   [
+    263.33,
+    310.9
+   ]
+  ],
+  "note": "B 1 Jan: lab _f. Narrator goes to the police station in old clothes and shorts to get his ID card, a cop blocks him at the door, he demands a legal explanation, 'this is a respectable administration', insults, he walks in shouting and another officer grabs his hand (cut before what happens). Oath 'محمد' at 9.8 s (not a person). fal images job 1798838804_1731027505 (n6 had text: not used).",
+  "made": "2027-01-01T21:33:51Z",
+  "test": "H17"
  }
 }

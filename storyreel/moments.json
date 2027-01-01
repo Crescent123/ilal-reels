@@ -15118,6 +15118,40 @@
  },
  "hNC_Pp6LMS0": {
   "reserved": "2027-01-01T21:17:20Z",
-  "maker": "B"
+  "maker": "B",
+  "mined": "2027-01-01",
+  "note": "B 1 Jan: fal transcript job 1798838326_457415411 (MSA-garbled; real segment timings 0-323, fake 2 s / zero-length blocks after ~325). Narrator (named Driss at 15 s) street guy who hates the police; lost ID card, shorts incident at the commissariat (263-311), a woman dressed revealingly not stopped (325-350, fake timings), hashish arrest on the beach with friend Youssef (~557-680), prison, forged-ID charge, old crypto coin bought before jail is worth a fortune, buys his brother a project, meets the cop again and apologises (1087-1150), take/outro. No family/house woman (ws ~1). Narrator's own drug wrongdoing 557-680 (T2 0). First clip never made (used.json skip weak hook).",
+  "moments": [
+   {
+    "k": 1,
+    "start": 263.33,
+    "end": 310.9,
+    "type": "conflict",
+    "score": 12,
+    "hook": "علاش وقفني البوليسي بالشورط؟",
+    "status": "queued",
+    "date": "2027-01-01",
+    "file": "1798839186_story_s12_hNC_Pp6LMS0_m1_f.mp4"
+   },
+   {
+    "k": 2,
+    "start": 183.06,
+    "end": 209.78,
+    "type": "conflict",
+    "score": 7,
+    "hook": "علاش كنت كنكره البوليس؟",
+    "status": "todo"
+   },
+   {
+    "k": 3,
+    "start": 324.99,
+    "end": 352.99,
+    "type": "twist",
+    "score": 7,
+    "hook": "علاش ما وقفوش البنت؟",
+    "status": "skip",
+    "why": "fake segment timings after 325 - can't cut reliably"
+   }
+  ]
  }
 }
