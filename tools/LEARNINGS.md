@@ -1,5 +1,13 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 1 Jan 2027 (loop)
+- Uplift holds without mega hits: @_ilal_ 30 Dec at 24 h median 7.6K (9 clips; QKC5nn4s9f0 m5 22.2K, nrVKL_UkW4w m8 12.7K,
+  h-OoQuZeVtg m9 12.2K, QegfwUnayVo m1 11.4K) vs ~2.5K before 28 Dec. Follow slide + OpenAI images = new baseline.
+- 31 Dec at 3 h: VK2mdAT_FYs m4 16.5K, Y8zRgxouPWo m4 15.1K. 31 Dec: @_ilal_ 9/9, lab 4.
+- Followers 31 Dec: main 380,166 (+245, 2nd gain in a row), lab 67,513 (+552).
+- Lab 30 Dec (fal _f clips): median 1.8K — lab weaker than @_ilal_ now; fal images vs OpenAI likely part of it.
+- Hilal asked about YouTube Shorts (friend's idea) 31 Dec — awaiting his call (new platform).
+
 ## 31 Dec 2026 (loop)
 - FOLLOW SLIDE + OPENAI on @_ilal_ WORKS: 29 Dec at 24 h median 8.9K (was ~2.5K), fi0YVLQDFqM m8 119K, VK2mdAT_FYs m1 89K,
   h-OoQuZeVtg m3 19K, rO5a-bkixf0 m12 13K. Followers turned: main 379,921 (+142 on 30 Dec) after −111…−210/day.

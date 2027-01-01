@@ -220,6 +220,12 @@
    "cap": 12,
    "posted": 5,
    "block": false
+  },
+  {
+   "date": "2026-12-31",
+   "cap": 12,
+   "posted": 4,
+   "block": false
   }
  ],
  "ramp_frozen": true,
