@@ -32,3 +32,4 @@ LOW-PROFILE MODE (Hilal, 19 Dec: a propaganda campaign against storyteller Bilal
 30 Dec loop: 29 Dec @_ilal_ (follow slide + OpenAI) 3 h median 4.5K, VK2mdAT_FYs m1 40.5K + fi0YVLQDFqM m8 29.2K at 3 h — check their 24 h and the 30 Dec follower change; approve VK2mdAT_FYs / fi0YVLQDFqM lab _f at 24 h if ≥15K. Mine VK2mdAT_FYs.
 31 Dec loop: follow slide + OpenAI on @_ilal_ = keep (29 Dec median 8.9K at 24 h, followers +142). VK2mdAT_FYs + fi0YVLQDFqM approved, mine them.
 1 Jan loop: @_ilal_ 30 Dec median 7.6K at 24 h (uplift holds). YouTube Shorts: Hilal's call pending — don't build until he says which channel.
+1 Jan health check: maker yield low again — A 22:37 (31 Dec) 0, A 10:37 1, B 16:07 0 (stories closed: no usable moment / abroad / garbled fal transcript). Loop: check if fal Whisper garbles Darija stories (compare with OpenAI transcribe on 1–2) and how to get back to 3/run.
