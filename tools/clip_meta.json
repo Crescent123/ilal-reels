@@ -26010,5 +26010,46 @@
   ],
   "note": "B 1 Jan: brother sees a lady, proposes a white marriage for papers, she is older, he pays; problem: mom won't accept (16 s), marriage sacred/shame, 'I'll do it secretly and tell my mom...' (cliffhanger). Images openai job 1798766520_272578988.",
   "made": "2027-01-01T01:29:50Z"
+ },
+ "1798766997_story_s10_RQv7S4uwqJU_m2.mp4": {
+  "story": "RQv7S4uwqJU",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 2,
+  "img": "openai",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 23.5,
+  "ws": 1,
+  "ws_why": "+1 question title; brother/emigration setup, no woman",
+  "title": "شنو قال ليا خويا على أوروبا؟",
+  "pieces": [
+   [
+    165.4,
+    188.9
+   ]
+  ],
+  "note": "B 1 Jan: half-brother emigrated to Europe, like a big brother since childhood, warns 'Europe isn't the paradise you imagine' (name Salah at ~14 s, not first 8 s), narrator insists on going; ends right before the lady offer. Reuses n9/n10/n13/n8.",
+  "made": "2027-01-01T01:30:39Z"
  }
 }
