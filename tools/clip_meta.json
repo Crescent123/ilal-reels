@@ -26259,5 +26259,47 @@
   "note": "B 1 Jan: lab _f. Narrator goes to the police station in old clothes and shorts to get his ID card, a cop blocks him at the door, he demands a legal explanation, 'this is a respectable administration', insults, he walks in shouting and another officer grabs his hand (cut before what happens). Oath 'محمد' at 9.8 s (not a person). fal images job 1798838804_1731027505 (n6 had text: not used).",
   "made": "2027-01-01T21:33:51Z",
   "test": "H17"
+ },
+ "1798839237_story_s7_hNC_Pp6LMS0_m2_f.mp4": {
+  "story": "hNC_Pp6LMS0",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 2,
+  "img": "fal",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.0,
+  "ws": 1,
+  "ws_why": "+1 question title; police grudge, no family/house woman",
+  "title": "علاش كنت كنكره البوليس؟",
+  "pieces": [
+   [
+    183.06,
+    209.78
+   ]
+  ],
+  "note": "B 1 Jan: lab _f, reuses m1's fal images (+n9, n10 job 1798838840_234357712). Lost ID card, goes to the commissariat, grudge with the police, aggressive even when a cop just says salam, 'it was a trauma', he looks for the reason - cut before the school incident.",
+  "made": "2027-01-01T21:34:51Z",
+  "test": "H17"
  }
 }
