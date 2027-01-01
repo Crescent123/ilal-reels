@@ -26051,5 +26051,47 @@
   ],
   "note": "B 1 Jan: half-brother emigrated to Europe, like a big brother since childhood, warns 'Europe isn't the paradise you imagine' (name Salah at ~14 s, not first 8 s), narrator insists on going; ends right before the lady offer. Reuses n9/n10/n13/n8.",
   "made": "2027-01-01T01:30:39Z"
+ },
+ "1798767044_story_s9_RQv7S4uwqJU_m3_f.mp4": {
+  "story": "RQv7S4uwqJU",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 3,
+  "img": "fal",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 1,
+   "D1": 1,
+   "D2": 0,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.0,
+  "ws": 0,
+  "ws_why": "take moment (his view on marriage/mom), no woman acts",
+  "title": "علاش ما بغيتش نتزوج فالمغرب؟",
+  "pieces": [
+   [
+    139.5,
+    164.5
+   ]
+  ],
+  "note": "B 1 Jan: lab _f: marriage a failed project in Morocco, mom dear, a husband ends up between mom and wife, he'd side with mom, so he thinks of emigrating. fal images job 1798766540_590818128 (f1 had a name written on it and f6 a doubled character: not used; last scene reuses openai n8).",
+  "made": "2027-01-01T01:31:30Z",
+  "test": "H17"
  }
 }
