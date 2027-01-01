@@ -26093,5 +26093,46 @@
   "note": "B 1 Jan: lab _f: marriage a failed project in Morocco, mom dear, a husband ends up between mom and wife, he'd side with mom, so he thinks of emigrating. fal images job 1798766540_590818128 (f1 had a name written on it and f6 a doubled character: not used; last scene reuses openai n8).",
   "made": "2027-01-01T01:31:30Z",
   "test": "H17"
+ },
+ "1798819144_story_s9_fi0YVLQDFqM_m10.mp4": {
+  "story": "fi0YVLQDFqM",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "moment": 10,
+  "img": "openai",
+  "v4": {
+   "T1": 1,
+   "T2": 1,
+   "T3": 1,
+   "H1": 2,
+   "H2": 0,
+   "H3": 1,
+   "D1": 2,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 52.7,
+  "ws": 1,
+  "ws_why": "+1 question title; no woman (stranger mocks his thin body at the beach, doctor)",
+  "title": "شنو قال ليا واحد فالبحر؟",
+  "pieces": [
+   [
+    90.05,
+    142.78
+   ]
+  ],
+  "note": "A 1 Jan: @_ilal_: stranger at the beach mocks skinny Adam, he keeps playing hurt, goes home angry, doctor: anemia + vitamin D, 'everyone lives with these... except me' (cliffhanger). Images openai job 1798818809_2851823817 (n1-n8). Fresh fal transcript job 1798818309_1305725383 (real timings 0-308 only).",
+  "made": "2027-01-01T16:00:09Z"
  }
 }
