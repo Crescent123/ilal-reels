@@ -26427,5 +26427,47 @@
   "note": "B 2 Jan: @_ilal_ (cta follow, handle @_ilal_): the guys get greedy (parties, cars), he introduces them to a forger from another city, one night police storm the house, arrested, questioned about the two, they were caught selling a fake school certificate to a cop, named him: 'so I'm the gang leader' (cut before the trial). fal transcript job 1798852617_1287313858 (MSA-garbled, fake 2 s timings) + snippet re-transcripts 1798852790_915413415 / 1798852936 (tmp-b-snip). OpenAI images job 1798853151_303131863 (r1-r9).",
   "made": "2027-01-02T01:34:31Z",
   "handle": "@_ilal_"
+ },
+ "1798853682_story_s10_CW6Bv5DmT9M_m2.mp4": {
+  "story": "CW6Bv5DmT9M",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 2,
+  "img": "openai",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 2,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.89,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator's own counterfeiting, no family/house woman (pool exhausted)",
+  "title": "شنو طبعت فالدار فالليل؟",
+  "pieces": [
+   [
+    548.5,
+    576.14
+   ]
+  ],
+  "note": "B 2 Jan: @_ilal_ (cta follow, handle @_ilal_): goes home from the bar talk, lies down, idea: make 200-dirham notes, starts on the PC, paper quality problem, finds a paper type, that night shocked: about 100 come out, first time he sees such money, sweating, calls the guys 'come to my place now' (cut before they see it / spending). Same transcripts as m1. OpenAI images job 1798853151_303131863 (k1-k6).",
+  "made": "2027-01-02T01:35:28Z",
+  "handle": "@_ilal_"
  }
 }
