@@ -26469,5 +26469,47 @@
   "note": "B 2 Jan: @_ilal_ (cta follow, handle @_ilal_): goes home from the bar talk, lies down, idea: make 200-dirham notes, starts on the PC, paper quality problem, finds a paper type, that night shocked: about 100 come out, first time he sees such money, sweating, calls the guys 'come to my place now' (cut before they see it / spending). Same transcripts as m1. OpenAI images job 1798853151_303131863 (k1-k6).",
   "made": "2027-01-02T01:35:28Z",
   "handle": "@_ilal_"
+ },
+ "1798853742_story_s10_CW6Bv5DmT9M_m3_f.mp4": {
+  "story": "CW6Bv5DmT9M",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 3,
+  "img": "fal",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 10,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 28.33,
+  "ws": 2,
+  "ws_why": "+1 question title +1 'علاش'; lycee friends, no family/house woman (pool exhausted)",
+  "title": "علاش كيخلصوني صحابي فالليسي؟",
+  "pieces": [
+   [
+    106.78,
+    134.82
+   ]
+  ],
+  "note": "B 2 Jan: lab _f (H17): lycee 2007, first-term results, friends come to his house, he has a PC and is handy with Paint, 'how much will you pay if I raise your average?', swaps their bad marks for good ones, 5 DH a sheet (cut before he imagines half the school under his mercy). Same transcripts as m1. fal images job 1798853171_287959887 (g1-g5).",
+  "made": "2027-01-02T01:36:35Z",
+  "test": "H17"
  }
 }

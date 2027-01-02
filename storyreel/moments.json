@@ -15186,7 +15186,6 @@
   "moments": []
  },
  "CW6Bv5DmT9M": {
-  "reserved": "2027-01-02T01:15:32Z",
   "maker": "B",
   "moments": [
    {
@@ -15210,7 +15209,20 @@
     "status": "queued",
     "date": "2027-01-02",
     "file": "1798853682_story_s10_CW6Bv5DmT9M_m2.mp4"
+   },
+   {
+    "k": 3,
+    "start": 106.78,
+    "end": 134.82,
+    "type": "hook",
+    "score": 10,
+    "hook": "علاش كيخلصوني صحابي فالليسي؟",
+    "status": "queued",
+    "date": "2027-01-02",
+    "file": "1798853742_story_s10_CW6Bv5DmT9M_m3_f.mp4"
    }
-  ]
+  ],
+  "mined": "2027-01-02",
+  "note": "B 2 Jan: fal transcript job 1798852617_1287313858 (MSA-garbled 72-107, fake 2 s/1 s timings 107-123, 400-420, 593-613, 700-800); snippet re-transcripts on tmp-b-snip (jobs 1798852790_915413415, 1798852936_*) give real Darija + timings for 95-140, 530-596, 690-736. Narrator (named Abdelmoula at 2 s, Sale) forges lycee marks (2007), later school certificates/diplomas with neighbourhood guys (named Rida/Youssef 281+, 319+), counterfeit 200s, police raid, trial, Rida 3 years. Narrator's own wrongdoing throughout (T2 0), no family/house woman (ws 1-2). First clip (Oct, 48.7 s) location unknown: assumed first 90 s. Made m1 (raid, 689.2-734.88), m2 (counterfeit night, 548.5-576.14), m3_f (marks, 106.78-134.82). Left: 353-392 certificate business start, 476-532 Rida insults a girl + knife fight (violence), 579-613 spending/drinking in bars, 736-790 trial (fake timings), 790+ outro. Mined out for usable moments."
  }
 }
