@@ -26301,5 +26301,47 @@
   "note": "B 1 Jan: lab _f, reuses m1's fal images (+n9, n10 job 1798838840_234357712). Lost ID card, goes to the commissariat, grudge with the police, aggressive even when a cop just says salam, 'it was a trauma', he looks for the reason - cut before the school incident.",
   "made": "2027-01-01T21:34:51Z",
   "test": "H17"
+ },
+ "1798848443_story_s12_fhoN-nV4-Yo_m7.mp4": {
+  "story": "fhoN-nV4-Yo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "moment": 7,
+  "img": "openai",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 12,
+   "tier": "A",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 53.4,
+  "ws": 2,
+  "ws_why": "+1 question title +1 'علاش'; derb's bearded brothers (neighbours), no woman (pool exhausted)",
+  "title": "علاش عيطو عليا الإخوان فالليل؟",
+  "pieces": [
+   [
+    545.15,
+    598.3
+   ]
+  ],
+  "note": "A 2 Jan: @_ilal_ (cta follow, handle @_ilal_): walking home, the derb's bearded brothers call him, three at the door, 'we saw you at the mosque, you came back to God', the big one invites him to 'a night' with friends, they wait for him outside the mosque, he doesn't feel like going, 'and it isn't free' (cut before the night / the sacks). Fresh fal transcript job 1798846959_1909524766 (segment starts only, garbled MSA). OpenAI images job 1798847167_25239471 (n1-n8, n10-n14 shared with m8).",
+  "made": "2027-01-02T00:08:08Z",
+  "handle": "@_ilal_"
  }
 }
