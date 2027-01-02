@@ -1,0 +1,59 @@
+{
+ "success": true,
+ "message": "Upload initiated successfully in background. Your synchronous request was taking too long and has been durably handed off to the upload worker. Check its status with GET /api/uploadposts/status?request_id=9eef750e4c624dd5a685cb0a3133f1e9. Docs: https://docs.upload-post.com/api/upload-status",
+ "request_id": "9eef750e4c624dd5a685cb0a3133f1e9",
+ "total_platforms": 1,
+ "job_id": "a24e6ee4b00f44c39aff6124639d380f",
+ "status_poll": {
+  "status": "completed",
+  "completed": 1,
+  "total": 1,
+  "results": [
+   {
+    "user_email": "[email]",
+    "profile_username": "default",
+    "platform": "instagram",
+    "media_type": "video",
+    "upload_timestamp": {
+     "$date": "2026-12-20T19:06:56.178Z"
+    },
+    "success": true,
+    "platform_post_id": "18051469364829193",
+    "post_url": "https://www.instagram.com/reel/DhLnYGxBzjd/",
+    "error_message": null,
+    "error_signature": null,
+    "error_code": null,
+    "failure_stage": null,
+    "media_size_bytes": 14008865,
+    "post_title": "",
+    "post_caption": "",
+    "is_async": true,
+    "dashboard": false,
+    "source": "api",
+    "client": "curl",
+    "client_version": "8.18.0",
+    "video_was_transcoded": false,
+    "changes": [],
+    "prevalidation_metadata": {
+     "width": 1080,
+     "height": 1920,
+     "fps": 30.0,
+     "duration": 32.24,
+     "container": "mov,mp4,m4a,3gp,3g2,mj2",
+     "video_codec": "h264",
+     "audio_codec": "aac"
+    },
+    "target_linkedin_page_id": null,
+    "request_id": "9eef750e4c624dd5a685cb0a3133f1e9",
+    "request_id_logs": "9eef750e4c624dd5a685cb0a3133f1e9",
+    "job_id": "a24e6ee4b00f44c39aff6124639d380f",
+    "request_total_platforms": 1
+   }
+  ],
+  "external_id": null,
+  "last_update": {
+   "$date": "2026-12-20T19:06:56.178Z"
+  },
+  "request_id": "9eef750e4c624dd5a685cb0a3133f1e9"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "success": true,
+ "message": "Upload initiated successfully in background. Your synchronous request was taking too long and has been durably handed off to the upload worker. Check its status with GET /api/uploadposts/status?request_id=98e1c21047254426a12bf40a943683ac. Docs: https://docs.upload-post.com/api/upload-status",
+ "request_id": "98e1c21047254426a12bf40a943683ac",
+ "total_platforms": 1,
+ "job_id": "5fbd2030a8144fdfbd4a530d46c5c134",
+ "status_poll": {
+  "status": "completed",
+  "completed": 1,
+  "total": 1,
+  "results": [
+   {
+    "user_email": "[email]",
+    "profile_username": "default",
+    "platform": "instagram",
+    "media_type": "video",
+    "upload_timestamp": {
+     "$date": "2026-12-29T18:10:12.931Z"
+    },
+    "success": true,
+    "platform_post_id": "18102661190134504",
+    "post_url": "https://www.instagram.com/reel/DhisCenAGMt/",
+    "error_message": null,
+    "error_signature": null,
+    "error_code": null,
+    "failure_stage": null,
+    "media_size_bytes": 10738860,
+    "post_title": "",
+    "post_caption": "",
+    "is_async": true,
+    "dashboard": false,
+    "source": "api",
+    "client": "curl",
+    "client_version": "8.18.0",
+    "video_was_transcoded": false,
+    "changes": [],
+    "prevalidation_metadata": {
+     "width": 1080,
+     "height": 1920,
+     "fps": 30.0,
+     "duration": 30.43,
+     "container": "mov,mp4,m4a,3gp,3g2,mj2",
+     "video_codec": "h264",
+     "audio_codec": "aac"
+    },
+    "target_linkedin_page_id": null,
+    "request_id": "98e1c21047254426a12bf40a943683ac",
+    "request_id_logs": "98e1c21047254426a12bf40a943683ac",
+    "job_id": "5fbd2030a8144fdfbd4a530d46c5c134",
+    "request_total_platforms": 1
+   }
+  ],
+  "external_id": null,
+  "last_update": {
+   "$date": "2026-12-29T18:10:12.931Z"
+  },
+  "request_id": "98e1c21047254426a12bf40a943683ac"
+ }
+}

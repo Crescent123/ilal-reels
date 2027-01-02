@@ -1,0 +1,66 @@
+[
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18422833804095348",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "51614b52e9b349b9b9f99b2be9d37fe9",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-31 20:09:23.990000",
+   "post_url": "https://www.instagram.com/reel/DhoDOspNYmz/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18422833804095348",
+    "post_metrics": {
+     "likes": 43,
+     "comments": 1,
+     "media_product_type": "REELS",
+     "views": 1272,
+     "impressions": 1272,
+     "reach": 1100,
+     "saves": 1,
+     "shares": 0,
+     "likes_insight": 43,
+     "comments_insight": 1,
+     "total_interactions": 45,
+     "ig_reels_avg_watch_time": 6909,
+     "ig_reels_video_view_total_time": 7690669,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 42.8,
+     "avg_watch_seconds": 6.909,
+     "watch_time_seconds": 7690.669
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2027-01-01T20:59:11.975269Z",
+    "next_refresh_at": "2027-01-01T21:04:12.386662Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2027-01-01T20:59:11.975269Z",
+  "next_refresh_at": "2027-01-01T21:04:12.386662Z"
+ }
+]

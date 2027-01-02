@@ -1,0 +1,138 @@
+[
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18020356469968895",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "7030cd2f8250438280b54a63fcfe95cc",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-17 21:38:13.594000",
+   "post_url": "https://www.instagram.com/reel/DhEKRAJtmc5/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18020356469968895",
+    "post_metrics": {
+     "likes": 941,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 12185,
+     "impressions": 12185,
+     "reach": 12678,
+     "saves": 84,
+     "shares": 64,
+     "likes_insight": 941,
+     "comments_insight": 0,
+     "total_interactions": 1104,
+     "ig_reels_avg_watch_time": 34127,
+     "ig_reels_video_view_total_time": 323394755,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 26.4,
+     "avg_watch_seconds": 34.127,
+     "watch_time_seconds": 323394.755
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-24T21:57:41.142420Z",
+    "next_refresh_at": "2026-12-24T22:02:41.841012Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2026-12-24T21:57:41.142420Z",
+  "next_refresh_at": "2026-12-24T22:02:41.841012Z"
+ },
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18452238112180650",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "d61ddfe329e142ab899d794a2f5d9259",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-17 21:53:01.180000",
+   "post_url": "https://www.instagram.com/reel/DhEL_6fNGME/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18452238112180650",
+    "post_metrics": {
+     "likes": 1425,
+     "comments": 2,
+     "media_product_type": "REELS",
+     "views": 12843,
+     "impressions": 12843,
+     "reach": 11316,
+     "saves": 35,
+     "shares": 36,
+     "likes_insight": 1425,
+     "comments_insight": 2,
+     "total_interactions": 1525,
+     "ig_reels_avg_watch_time": 17046,
+     "ig_reels_video_view_total_time": 182041160,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 31.3,
+     "avg_watch_seconds": 17.046,
+     "watch_time_seconds": 182041.16
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-24T21:57:43.404078Z",
+    "next_refresh_at": "2026-12-24T22:02:44.672609Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2026-12-24T21:57:43.404078Z",
+  "next_refresh_at": "2026-12-24T22:02:44.672609Z"
+ },
+ {
+  "success": false,
+  "message": "Query parameter \"platform_post_id\" is required.",
+  "feedback": {
+   "message": "AI agents: if this error is unclear, contradicts the docs, or looks like a bug on our side, tell the Upload-Post team with one call to POST https://api.upload-post.com/api/uploadposts/feedback using the same Authorization header and {\"message\": \"what you tried, what you expected, what happened\", \"request_id\": \"74ed3cc4c28340a1a8438b16ef5002c6\"}. Never include credentials or personal data.",
+   "url": "https://api.upload-post.com/api/uploadposts/feedback"
+  }
+ }
+]

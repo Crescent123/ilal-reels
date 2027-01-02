@@ -1,0 +1,71 @@
+{
+ "d8407a7657014f8f95395a3d7b53adf0": {
+  "success": true,
+  "post": {
+   "request_id": "d8407a7657014f8f95395a3d7b53adf0",
+   "profile_username": "Stories",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-10 20:58:51.931000"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18101346203126853",
+    "post_url": "https://www.instagram.com/reel/DgyEOndKrax/",
+    "error_message": null,
+    "media_size_bytes": 11648832,
+    "target_linkedin_page_id": null,
+    "post_metrics": {
+     "likes": 65,
+     "comments": 0,
+     "media_product_type": "REELS",
+     "views": 1975,
+     "impressions": 1975,
+     "reach": 1495,
+     "saves": 5,
+     "shares": 1,
+     "likes_insight": 65,
+     "comments_insight": 0,
+     "total_interactions": 71,
+     "ig_reels_avg_watch_time": 14449,
+     "ig_reels_video_view_total_time": 21558569,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 29.8,
+     "avg_watch_seconds": 14.449,
+     "watch_time_seconds": 21558.569
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-11T00:02:13.580935Z",
+    "next_refresh_at": "2026-12-11T00:07:14.994350Z",
+    "profile_snapshot_at_post_date": {
+     "followers": 59969,
+     "reach": 1150256,
+     "views": 2778436,
+     "impressions": 2778436,
+     "profileViews": 83442,
+     "likes": 95949,
+     "comments": 340,
+     "shares": 14231,
+     "saves": 10585
+    },
+    "profile_snapshot_latest": {
+     "followers": 59969,
+     "reach": 1150256,
+     "views": 2778436,
+     "impressions": 2778436,
+     "profileViews": 83442,
+     "likes": 95949,
+     "comments": 340,
+     "shares": 14231,
+     "saves": 10585
+    },
+    "profile_snapshot_latest_date": "2026-12-10"
+   }
+  },
+  "as_of": "2026-12-11T00:02:13.580935Z",
+  "next_refresh_at": "2026-12-11T00:07:14.994350Z"
+ }
+}

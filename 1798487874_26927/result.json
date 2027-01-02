@@ -1,0 +1,66 @@
+[
+ {
+  "success": true,
+  "post": {
+   "platform_post_id": "18151630603572355",
+   "platform": "instagram",
+   "profile_username": "default",
+   "request_id": "17d4f3de432f479980eeaf21020de5f4",
+   "post_title": "",
+   "post_caption": "",
+   "media_type": "video",
+   "upload_timestamp": "2026-12-21 19:49:53.455000",
+   "post_url": "https://www.instagram.com/reel/DhORDA7iUL6/",
+   "source": "api_uploaded"
+  },
+  "platforms": {
+   "instagram": {
+    "success": true,
+    "platform_post_id": "18151630603572355",
+    "post_metrics": {
+     "likes": 1478,
+     "comments": 2,
+     "media_product_type": "REELS",
+     "views": 24862,
+     "impressions": 24862,
+     "reach": 19571,
+     "saves": 56,
+     "shares": 110,
+     "likes_insight": 1478,
+     "comments_insight": 2,
+     "total_interactions": 1680,
+     "ig_reels_avg_watch_time": 17673,
+     "ig_reels_video_view_total_time": 348090293,
+     "crossposted_views": null,
+     "facebook_views": null,
+     "reels_skip_rate": 35.6,
+     "avg_watch_seconds": 17.673,
+     "watch_time_seconds": 348090.293
+    },
+    "post_metrics_source": "platform_api",
+    "as_of": "2026-12-28T19:58:07.111335Z",
+    "next_refresh_at": "2026-12-28T20:03:07.529031Z",
+    "available_metrics": [
+     "followers",
+     "reach",
+     "views",
+     "impressions",
+     "profileViews",
+     "likes",
+     "comments",
+     "shares",
+     "saves"
+    ],
+    "metric_labels": {
+     "reach": "Unique Reach",
+     "views": "Views",
+     "impressions": "Views",
+     "profileViews": "Accounts Engaged"
+    },
+    "primary_impressions_field": "reach"
+   }
+  },
+  "as_of": "2026-12-28T19:58:07.111335Z",
+  "next_refresh_at": "2026-12-28T20:03:07.529031Z"
+ }
+]
