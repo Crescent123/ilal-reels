@@ -26385,5 +26385,47 @@
   "note": "A 2 Jan: lab _f: goes with the brothers to one of their houses at night, sits waiting to learn 'the subject', they start reading the Quran (an hour, hour and a half), he whispers he is not a hafiz, 'read with us slowly' (cut before Mustafa hands him a mushaf). Reuses OpenAI images job 1798847167_25239471 (n10-n14).",
   "made": "2027-01-02T00:09:17Z",
   "test": "H17"
+ },
+ "1798853622_story_s9_CW6Bv5DmT9M_m1.mp4": {
+  "story": "CW6Bv5DmT9M",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "B",
+  "cta": "follow",
+  "moment": 1,
+  "img": "openai",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 2,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "long",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 46.0,
+  "ws": 2,
+  "ws_why": "+1 question title +1 'علاش'; narrator's own forgery, no family/house woman (pool exhausted)",
+  "title": "علاش هجم البوليس على دارنا؟",
+  "pieces": [
+   [
+    689.2,
+    734.88
+   ]
+  ],
+  "note": "B 2 Jan: @_ilal_ (cta follow, handle @_ilal_): the guys get greedy (parties, cars), he introduces them to a forger from another city, one night police storm the house, arrested, questioned about the two, they were caught selling a fake school certificate to a cop, named him: 'so I'm the gang leader' (cut before the trial). fal transcript job 1798852617_1287313858 (MSA-garbled, fake 2 s timings) + snippet re-transcripts 1798852790_915413415 / 1798852936 (tmp-b-snip). OpenAI images job 1798853151_303131863 (r1-r9).",
+  "made": "2027-01-02T01:34:31Z",
+  "handle": "@_ilal_"
  }
 }
