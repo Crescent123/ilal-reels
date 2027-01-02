@@ -226,6 +226,12 @@
    "cap": 12,
    "posted": 4,
    "block": false
+  },
+  {
+   "date": "2027-01-01",
+   "cap": 12,
+   "posted": 7,
+   "block": false
   }
  ],
  "ramp_frozen": true,

@@ -1,5 +1,12 @@
 # What we've learned (running log — newest at the top). Updated by the daily learning check.
 
+## 2 Jan 2027 (loop)
+- @_ilal_ 31 Dec at 24 h: median 4.5K; VK2mdAT_FYs m4 34.5K, Y8zRgxouPWo m4 21.7K, zxUYNHqFA3U m2 14.0K.
+- Lab 31 Dec: VK2mdAT_FYs m6_f 14.9K (just under approval), rest ~1.5K.
+- 1 Jan at 3 h: fi0YVLQDFqM m10 14.0K, 9QOaoZnK2HY m12 10.7K. 1 Jan: @_ilal_ 9/9, lab 7.
+- Followers 1 Jan: main 380,366 (+200, 3 gains in a row: +142, +245, +200), lab 67,635 (+122).
+- Makers recovered after a low stretch: A 18:37 queued 2, B 20:07 queued 3.
+
 ## 1 Jan 2027 (loop)
 - Uplift holds without mega hits: @_ilal_ 30 Dec at 24 h median 7.6K (9 clips; QKC5nn4s9f0 m5 22.2K, nrVKL_UkW4w m8 12.7K,
   h-OoQuZeVtg m9 12.2K, QegfwUnayVo m1 11.4K) vs ~2.5K before 28 Dec. Follow slide + OpenAI images = new baseline.
