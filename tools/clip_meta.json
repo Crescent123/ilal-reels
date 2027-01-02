@@ -26557,5 +26557,47 @@
   ],
   "note": "A 2 Jan: fresh fal transcript job 1798861166_3028830387 (segment timings zero-length 300-812) + snippet re-transcript 530-830 (job 1798861300_3067610328, tmp-snip-a zx530.m4a, real timings). OpenAI images job 1798861463_3157213703 (z1-z12, shared by m3-m5). @_ilal_: friend hands him 54,000 DH, weekly 1000 DH payouts to build trust, he pushes the second friend in; (Hilal aside 752.9-779.7 cut) five months of payouts, second friend still hesitating, \"I reached a stage\" (cut before the second friend's 50,000 DH = Nov first clip 824).",
   "made": "2027-01-02T04:04:00Z"
+ },
+ "1798862651_story_s8_zxUYNHqFA3U_m4.mp4": {
+  "story": "zxUYNHqFA3U",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "handle": "@_ilal_",
+  "moment": 4,
+  "img": "openai",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 1,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 8,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 25.88,
+  "ws": 1,
+  "ws_why": "+1 question title; narrator scams his friends, no family/house woman (pool exhausted)",
+  "title": "شنو وريت لصحابي فالتيليفون؟",
+  "pieces": [
+   [
+    563.79,
+    589.43
+   ]
+  ],
+  "note": "A 2 Jan: OpenAI images job 1798861463_3157213703 (shared z1-z12); snippet re-transcript job 1798861300_3067610328. @_ilal_: he meets his employee friends, shows them 10,000 DH (dad's money) in a trading app as one trade's profit, treats them to a restaurant, \"friends, I'm going to take your money - why?\" (cut before the why).",
+  "made": "2027-01-02T04:05:03Z"
  }
 }
