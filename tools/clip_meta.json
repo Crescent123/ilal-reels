@@ -26599,5 +26599,47 @@
   ],
   "note": "A 2 Jan: OpenAI images job 1798861463_3157213703 (shared z1-z12); snippet re-transcript job 1798861300_3067610328. @_ilal_: he meets his employee friends, shows them 10,000 DH (dad's money) in a trading app as one trade's profit, treats them to a restaurant, \"friends, I'm going to take your money - why?\" (cut before the why).",
   "made": "2027-01-02T04:05:03Z"
+ },
+ "1798862714_story_s7_zxUYNHqFA3U_m5_f.mp4": {
+  "story": "zxUYNHqFA3U",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "test": "H17",
+  "moment": 5,
+  "img": "openai",
+  "v4": {
+   "T1": 0,
+   "T2": 0,
+   "T3": 1,
+   "H1": 1,
+   "H2": 0,
+   "H3": 2,
+   "D1": 2,
+   "D2": 1,
+   "total": 7,
+   "tier": "C",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 27.47,
+  "ws": 2,
+  "ws_why": "+1 question title +1 علاش; narrator scams a heartbroken friend, no family/house woman (pool exhausted)",
+  "title": "علاش لعبت على صاحبي المجروح؟",
+  "pieces": [
+   [
+    610.53,
+    637.79
+   ]
+  ],
+  "note": "A 2 Jan: OpenAI images job 1798861463_3157213703 (shared z1-z12, reused so no fal set); snippet re-transcript job 1798861300_3067610328. lab _f (H17): his friend just broke up with his girlfriend = easy target; he pitches joining his trading, weekly payouts, 80% profit, all in front of the second friend (cut before the membership plug).",
+  "made": "2027-01-02T04:06:14Z"
  }
 }
