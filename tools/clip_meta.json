@@ -26343,5 +26343,47 @@
   "note": "A 2 Jan: @_ilal_ (cta follow, handle @_ilal_): walking home, the derb's bearded brothers call him, three at the door, 'we saw you at the mosque, you came back to God', the big one invites him to 'a night' with friends, they wait for him outside the mosque, he doesn't feel like going, 'and it isn't free' (cut before the night / the sacks). Fresh fal transcript job 1798846959_1909524766 (segment starts only, garbled MSA). OpenAI images job 1798847167_25239471 (n1-n8, n10-n14 shared with m8).",
   "made": "2027-01-02T00:08:08Z",
   "handle": "@_ilal_"
+ },
+ "1798848506_story_s9_fhoN-nV4-Yo_m8_f.mp4": {
+  "story": "fhoN-nV4-Yo",
+  "exp1_slot": null,
+  "exp2_slot": null,
+  "overflow": true,
+  "maker": "A",
+  "cta": "follow",
+  "moment": 8,
+  "img": "openai",
+  "v4": {
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "H1": 1,
+   "H2": 0,
+   "H3": 1,
+   "D1": 1,
+   "D2": 1,
+   "total": 9,
+   "tier": "B",
+   "reject": false,
+   "reject_why": ""
+  },
+  "arm": {
+   "length": "short",
+   "build": 1,
+   "ending": 0
+  },
+  "length": 24.04,
+  "ws": 1,
+  "ws_why": "+1 question title; derb's bearded brothers, no woman (pool exhausted)",
+  "title": "شنو كيديرو الإخوان فالليل؟",
+  "pieces": [
+   [
+    641.65,
+    665.4
+   ]
+  ],
+  "note": "A 2 Jan: lab _f: goes with the brothers to one of their houses at night, sits waiting to learn 'the subject', they start reading the Quran (an hour, hour and a half), he whispers he is not a hafiz, 'read with us slowly' (cut before Mustafa hands him a mushaf). Reuses OpenAI images job 1798847167_25239471 (n10-n14).",
+  "made": "2027-01-02T00:09:17Z",
+  "test": "H17"
  }
 }
